@@ -64,3 +64,5 @@ P6 [cerrada limitada](research/P6/P6_DICTAMEN.md), P6.2B evidencia durable. P7.1
 P7.1 [negativa válida, archivo pendiente](research/P7/P7.1_READBACK.md): 0/2 semillas pasan; no ajustar gates. Hallazgo retrospectivo de menor descarga live en 3/3 pares, P7.2 candidata distinta (retención/demora) condicionada al archivo y diseño prospectivo. No repetir cauces por inercia.
 
 P7.1 [negativa archivada](research/P7/P7.1_RESULTADO.md). P7.2 [prerregistro](research/P7/P7.2_PROTOCOLO_RETENCION.md): dos semillas nuevas, fork común al480 y 3 geometrías hidráulicas durante 240 pasos secos; separar H/W, salida y efecto local de outlet. No demostrar cuenca ni permanencia. E7 abierta, E8 pendiente.
+
+P7.2 [incidencia instrumental](research/P7/P7.2_INCIDENCIA_1.md): padres válidos, ninguna rama seca ejecutada. [P7.2R](research/P7/P7.2R_PROTOCOLO_RECUPERACION.md) único retry desde padres archivados, ROI 120 excluyendo intersección (16,6), gates/forcings intactos; condicionado a archivo original.
