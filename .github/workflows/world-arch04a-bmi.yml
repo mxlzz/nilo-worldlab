@@ -1,8 +1,5 @@
 name: WorldLab ARCH-04A native BMI comparison
 on:
-  push:
-    paths:
-      - '.github/workflows/world-arch04a-bmi.yml'
   workflow_dispatch:
 permissions:
   contents: read
@@ -20,7 +17,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13.18'
-      - run: python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0 bmipy==2.0.1
+      - run: |
+          python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0 bmipy==2.0.1
       - name: Produce and consume independently
         shell: bash
         run: |

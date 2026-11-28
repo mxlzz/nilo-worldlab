@@ -291,3 +291,5 @@ Forced T media 300→300.0072448708K a12s→300.0044255013K a24s. Dark final299.
 - Extensión IDEA-WL-001: registrar hipótesis de resolución adaptativa sin asumir superioridad; conservar estado e interfaces, controlar intercambio entre resoluciones y comparar alternativas antes de implementar. Autoverificación documental, ningún gate experimental ni cambio de objetivo.
 
 - P6 cierre autoverificado: archivo P6.2B confirmado, horizonte limitado y E7/E8 no cerradas. P7.1 preregistro con nulo hidráulico congelado, semilla reservada, gates estructural/funcional independientes de integridad, plano diagnóstico no negativo obligatorio; no inferir cauce ni significancia estadística. Presupuesto 5min; idea adaptativa diferida. Sin auditor independiente.
+
+- P7.1 autoverificación: integridad positiva y función negativa conforme prerregistro; conservar ambos y E7 abierta. Diferencia exportación agua no preregistrada como gate alternativo, nueva hipótesis P7.2 pendiente; no afirmar almacenamiento persistente. Archivo antes de nuevo ensayo. Mantenimiento BMI reversible, defecto YAML reproducido, sin física ni retry.
