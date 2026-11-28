@@ -4,12 +4,12 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "P7",
-  "current_task": "P7.1",
-  "next_action": "Consultar worldlab-p71-function.yml; cotejar integridad/restart y gates funcionales por separado, archivar todos resultados incluso negativo. No repetir P6 ni granular. E8 pendiente.",
-  "scientific_next": "P7.1",
+  "current_task": "P7.1-archive",
+  "next_action": "Consultar worldlab-archive-p71.yml; cotejar ZIP, reportes, hashes y checkpoint; cerrar P7.1 negativa limitada. Diseñar P7.2 retención/demora prospectiva con control causal si aporta; no repetir P7.1 ni granular. E8 pendiente.",
+  "scientific_next": "P7.1-archive",
   "scientific_state": {
     "E0_E6": "provisional_limited",
-    "E7": "open_E71b_negative_P71_function_preregistered",
+    "E7": "open_E71b_negative_P71_negative_limited_archive_pending",
     "E8": "not_started",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
@@ -151,13 +151,16 @@
     "research/P2/IDEA_WL_001_COLUMNAS_SEGMENTADAS.md",
     "research/P6/P6_DICTAMEN.md",
     "evidence/P6/P62B/archive_manifest.json",
-    "research/P7/P7.1_PROTOCOLO_ORGANIZACION_TERRITORIAL.md"
+    "research/P7/P7.1_PROTOCOLO_ORGANIZACION_TERRITORIAL.md",
+    "research/P7/P7.1_READBACK.md",
+    "evidence/P7/P71/readback.json",
+    "research/ARCH/ARCH-04A_MANTENIMIENTO_WORKFLOWS.md"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "73df72a5eb1a2a8b47ecfe0cac60d5656bea5f00",
+  "last_confirmed_non_state_write": "313399e97c2171293a2300a229b0539806a4c77b",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -180,5 +183,5 @@
     "simulation": "documentary_pass",
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
-  "updated_at": "2026-11-26"
+  "updated_at": "2026-11-28"
 }
