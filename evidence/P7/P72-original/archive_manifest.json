@@ -1,0 +1,108 @@
+{
+  "artifact_id": 15284236136,
+  "checkpoint_verified": true,
+  "members": {
+    "checkpoint/seed26061108_live/manifest.json": {
+      "bytes": 202,
+      "sha256": "c79f3aa6036a4664ec48856dcd1d6c87218904c547748465fb72f78670ba2527"
+    },
+    "checkpoint/seed26061108_live/owner.nc": {
+      "bytes": 44068,
+      "sha256": "81a2380cd778648158ef5e661bd5510a566d7eb06209748b0c7496728fc43a7e"
+    },
+    "reference/result.json": {
+      "bytes": 11094,
+      "sha256": "260cb9d27d87548da8a06953d032010f1b42fe833adc4e1d85c20642c43410eb"
+    },
+    "reference/seed26061107_frozen/last_valid.nc": {
+      "bytes": 44068,
+      "sha256": "b6050d6eb7079e997b1cb5f6e1c7e7a8c21b805864e3a5c7d32facc1b7fc926f"
+    },
+    "reference/seed26061107_frozen/step0480.nc": {
+      "bytes": 44068,
+      "sha256": "b6050d6eb7079e997b1cb5f6e1c7e7a8c21b805864e3a5c7d32facc1b7fc926f"
+    },
+    "reference/seed26061107_live/last_valid.nc": {
+      "bytes": 44068,
+      "sha256": "70ff938abf14b5e8d359dba1a8bff35d59a43f4bc60214428616f180b0630412"
+    },
+    "reference/seed26061107_live/series.npz": {
+      "bytes": 108569,
+      "sha256": "7381b8157a4938f8a3def412c0d9efab930a4fa5ea277777b6c78c1e86450cae"
+    },
+    "reference/seed26061107_live/step0000.nc": {
+      "bytes": 44068,
+      "sha256": "511169260cb58ffa66ab18cdf310aeccb66b6f0b3e9e29850cf8fe5b0a5a0eb0"
+    },
+    "reference/seed26061107_live/step0240.nc": {
+      "bytes": 44068,
+      "sha256": "6140fa47b00304e44d8964a31ef0e251b6ec37c5c0332eae737ec06a230b9bb0"
+    },
+    "reference/seed26061107_live/step0480.nc": {
+      "bytes": 44068,
+      "sha256": "70ff938abf14b5e8d359dba1a8bff35d59a43f4bc60214428616f180b0630412"
+    },
+    "reference/seed26061107_outlet/last_valid.nc": {
+      "bytes": 44068,
+      "sha256": "0f59890e61d7af3124de128f7138dac99e7b10809450b057baf29364a269a40f"
+    },
+    "reference/seed26061107_outlet/step0480.nc": {
+      "bytes": 44068,
+      "sha256": "0f59890e61d7af3124de128f7138dac99e7b10809450b057baf29364a269a40f"
+    },
+    "reference/seed26061108_frozen/last_valid.nc": {
+      "bytes": 44068,
+      "sha256": "f56a0d5846ae15f8261a8659348aa313c06e810869f4b08202bf2a7ec7979c62"
+    },
+    "reference/seed26061108_frozen/step0480.nc": {
+      "bytes": 44068,
+      "sha256": "f56a0d5846ae15f8261a8659348aa313c06e810869f4b08202bf2a7ec7979c62"
+    },
+    "reference/seed26061108_live/last_valid.nc": {
+      "bytes": 44068,
+      "sha256": "81a2380cd778648158ef5e661bd5510a566d7eb06209748b0c7496728fc43a7e"
+    },
+    "reference/seed26061108_live/series.npz": {
+      "bytes": 109135,
+      "sha256": "189a5b4f002c16ad22d15560d03057932d06f23f2408824f822ec7bf3065c4e5"
+    },
+    "reference/seed26061108_live/step0000.nc": {
+      "bytes": 44068,
+      "sha256": "492fe92afebfc9151133eb38fdbfd03d413e019e5c773f4e42ed198e23bc26af"
+    },
+    "reference/seed26061108_live/step0240.nc": {
+      "bytes": 44068,
+      "sha256": "60766bd80375331e112af9da69038ce01d85ebe787f00da3bc1fd14dc1c686bc"
+    },
+    "reference/seed26061108_live/step0480.nc": {
+      "bytes": 44068,
+      "sha256": "81a2380cd778648158ef5e661bd5510a566d7eb06209748b0c7496728fc43a7e"
+    },
+    "reference/seed26061108_outlet/last_valid.nc": {
+      "bytes": 44068,
+      "sha256": "f992013e0a7d9a2b48d144b5decf024d8e01a67fb4316021cc0370d9ffc82f98"
+    },
+    "reference/seed26061108_outlet/step0480.nc": {
+      "bytes": 44068,
+      "sha256": "f992013e0a7d9a2b48d144b5decf024d8e01a67fb4316021cc0370d9ffc82f98"
+    },
+    "reference/source_archive_manifest.json": {
+      "bytes": 1752,
+      "sha256": "e15758cb3f4b980791e3c2eabd816c8ddcc2d23ff8c0d5ef4ada7fe437f95769"
+    },
+    "reference/source_manifest.json": {
+      "bytes": 1914,
+      "sha256": "3fcbffe5ae899b183cf97a6bddda11796596da895c4bc13cfd1e574fc1a10d7f"
+    },
+    "reference/upstream_license.md": {
+      "bytes": 1089,
+      "sha256": "c9583c11b4c5130b9a7ce5f9432b3a8881ffff0507afaba40b0fd758759196f0"
+    }
+  },
+  "outcome": "invalid_or_incomplete",
+  "parent_paths_verified": true,
+  "reports_equal": true,
+  "run_id": 46196581058,
+  "zip_bytes": 550774,
+  "zip_sha256": "cb9a53430913fbb25e2b864425682dde10e349318f01c99bd4a6378932dea8fd"
+}
