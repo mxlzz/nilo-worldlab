@@ -1,0 +1,63 @@
+name: WorldLab P7.2R hydraulic memory recovery
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/worldlab-p72r-retention.yml]
+permissions:
+  contents: read
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  horizon:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/p72r_retention.py
+            /evidence/P7/P72-original/p72-retention.zip
+            /evidence/P7/P72-original/archive_manifest.json
+            /evidence/P7/P72-original/readback.json
+            /experiments/p62_territory.py
+            /experiments/p6_horizon.py
+            /experiments/p6_horizon_r.py
+            /experiments/p6_limiter.py
+            /experiments/p6_dry_diagnostic.py
+            /evidence/P6/P61/15031640270.zip
+            /evidence/P5/P52/15030611016.zip
+            /experiments/p5_grain.py
+            /experiments/p4_evap.py
+            /experiments/p4_energy.py
+            /experiments/p3_reciprocal.py
+            /experiments/p3_water.py
+            /experiments/p3_pore.py
+            /experiments/p3_exner.py
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/source.zip
+            /evidence/P3/RBD_SOURCE/archive_manifest.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - run: |
+          python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0
+          python -m pip freeze
+          lscpu
+          mkdir p72r-retention
+          python experiments/p72r_retention.py produce p72r-retention/reference p72r-retention/checkpoint
+      - run: |
+          mv rbd-upstream rbd-producer
+          mkdir p72r-retention/consumer
+          python experiments/p72r_retention.py consume p72r-retention/checkpoint/seed26061108_live p72r-retention/consumer/seed26061108_live
+      - run: python experiments/p72r_retention.py compare p72r-retention/reference p72r-retention/consumer p72r-retention/compare.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: p72r-retention
+          path: p72r-retention
+          retention-days: 30

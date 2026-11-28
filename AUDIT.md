@@ -297,3 +297,5 @@ Forced T media 300→300.0072448708K a12s→300.0044255013K a24s. Dark final299.
 - P7.1 cierre negativo archivado, no rehash postpush; P7.2 nuevo protocolo, no ajustar gates anteriores. Control outlet artificial y posible efecto limitador explícitos, métricas de H/W y presupuesto separados; no prueba cuenca ni significancia. Autoverificación, sin auditor independiente.
 
 - P7.2 autoverificación: fallo propio de instrumento por contradicción de máscaras; coordenada(16,6) comprobada, ninguna respuesta seca observada. Preservar original y recuperar padres, corregir ROI conforme exclusión declarada, 120 nodos, gates intactos. No dictamen físico, único retry condicionado al archivo. Sin auditor independiente.
+
+- P7.2R autoverificación documental: archivo original confirmado, enmienda previa a respuesta seca, máscara disjunta; prefijo exacto archivado y checkpoint original, no extrapolar exactitud interhost. Gates y forcing intactos. Sin auditor independiente; no retry adicional.

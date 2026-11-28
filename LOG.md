@@ -207,3 +207,5 @@ CI45633814018 SUCCESS ya concluida antes de ARCH; log/JSON recuperados. Dos hori
 - 2026-11-28 P7.1 archive46193210660 SUCCESS, 43 miembros, negativa intacta. GO P7.2 memoria hidráulica, dos semillas nuevas y tres forks desde owner común, sin lluvia posterior. BMI sin nuevos fallos automáticos en push de archive. Usuario solicita botón Continúa si no necesita intervención.
 
 - P7.2 CI46196581058 FAILURE, ambos padres480 válidos; measure al480 falla por una celda compartida, cero pasos secos. Archivo original15284236136 en preparación; enmienda P7.2R prospectiva, no replay ni cambio de umbral.
+
+- P7.2 archive46197207492 SUCCESS, 24 miembros, padres y checkpoint cotejados; GO único P7.2R con ROI120 y recuperación sin replay. Rehash en runner y comprobación de prefijo. No nueva física.
