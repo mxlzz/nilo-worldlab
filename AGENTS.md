@@ -11,3 +11,5 @@ Al recibir «Continuá» leer README, OBJECTIVE, PLAN, METHODOLOGY, AGENTS, STAT
 
 No organismos, cognición, conducta, LLM, sociedad, GUI final ni habitantes. Observación física no mutante. No duplicar stock ni fuente canónica. Mantener snapshot heredado inalterado; nuevos ensayos y modificaciones específicas versionados en research/ y experiments/ con referencias al código base. Workflows activos nuevos solo tras adaptar rutas, revisar permisos, insumos y retención. No activar históricos. Si falla la escritura, recuperar desde el último estado confirmado.
 Dirección aprobada: leer ADR-WL-0001 y P2–P7 en PLAN; E7.1 negativa no bloquea P3–P6. No repetir montículos ni precisión interhost por inercia. Investigar capacidades del mundo, aplicar representación multiescala con propiedad exclusiva y selección física independiente del observador. No afirmar conversión general demostrada.
+
+Preferencia operativa del usuario (2026-11-28): al terminar respuesta sin intervención necesaria y con próxima acción viable, incluir botón «Continúa» que envíe ese mensaje en el mismo chat, si la interfaz lo admite. No sustituye la verificación de GitHub ni implica ejecución de fondo.

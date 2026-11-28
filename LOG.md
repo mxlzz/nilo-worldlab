@@ -203,3 +203,5 @@ CI45633814018 SUCCESS ya concluida antes de ARCH; log/JSON recuperados. Dos hori
 - P6.2B archivo45887104430 SUCCESS, 29 miembros/rutas/reportes/checkpoint verificados. P6 cierre limitado; GO P7.1, 3 pares live/frozen, 480 pasos, función sostenida en máscara erosionada seleccionada antes de ventana confirmatoria. Sin granular/voxel, sin cambiar leyes productivas.
 
 - 2026-11-28 P7.1 CI45894768946 SUCCESS, 6×480, 240 restart exacto, 7 rechazos, 0/2 pasan gates científicos, negativa limitada. Menor descarga live 3/3 exploratoria, no cuenca demostrada. Archivo artefacto15152324701 pendiente. BMI mantenimiento sintáctico y sólo manual; sin reapertura.
+
+- 2026-11-28 P7.1 archive46193210660 SUCCESS, 43 miembros, negativa intacta. GO P7.2 memoria hidráulica, dos semillas nuevas y tres forks desde owner común, sin lluvia posterior. BMI sin nuevos fallos automáticos en push de archive. Usuario solicita botón Continúa si no necesita intervención.
