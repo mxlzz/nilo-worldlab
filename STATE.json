@@ -4,12 +4,12 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "P7",
-  "current_task": "P7.2",
-  "next_action": "Consultar worldlab-p72-retention.yml; cotejar guards y restart, gates de H/interior/descarga separados y limitador; archivar resultado sin ajustar gates. No repetir P7.1. E8 pendiente.",
-  "scientific_next": "P7.2",
+  "current_task": "P7.2-original-archive",
+  "next_action": "Consultar worldlab-archive-p72-original.yml. Verificar archivo y ambos padres; implementar único P7.2R desde prefijos archivados, ROI120 excluye (16,6), no repetir desarrollo ni cambiar gates. Comparar sufijo y conservar resultado.",
+  "scientific_next": "P7.2R",
   "scientific_state": {
     "E0_E6": "provisional_limited",
-    "E7": "open_E71b_negative_P71_negative_archived_P72_preregistered",
+    "E7": "open_E71b_negative_P71_negative_archived_P72_instrument_failure_recovery_preregistered",
     "E8": "not_started",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
@@ -157,13 +157,16 @@
     "research/ARCH/ARCH-04A_MANTENIMIENTO_WORKFLOWS.md",
     "research/P7/P7.1_RESULTADO.md",
     "evidence/P7/P71/archive_manifest.json",
-    "research/P7/P7.2_PROTOCOLO_RETENCION.md"
+    "research/P7/P7.2_PROTOCOLO_RETENCION.md",
+    "research/P7/P7.2_INCIDENCIA_1.md",
+    "research/P7/P7.2R_PROTOCOLO_RECUPERACION.md",
+    "evidence/P7/P72-original/readback.json"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "2b39decd1db436338683c611224af90fc3fe4779",
+  "last_confirmed_non_state_write": "4cc7ca0e81ff1b804ede3be17a295dc35b68cd45",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
