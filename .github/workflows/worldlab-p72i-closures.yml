@@ -1,0 +1,58 @@
+name: WorldLab P7.2I infiltration closures
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/worldlab-p72i-closures.yml]
+permissions:
+  contents: read
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  horizon:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/p72i_closures.py
+            /experiments/p72f_retention.py
+            /evidence/P7/P72D/p72d-diagnosis.zip
+            /evidence/P7/P72D/archive_manifest.json
+            /evidence/P7/P72D/readback.json
+            /experiments/p62_territory.py
+            /experiments/p6_horizon.py
+            /experiments/p6_horizon_r.py
+            /experiments/p6_limiter.py
+            /experiments/p6_dry_diagnostic.py
+            /evidence/P6/P61/15031640270.zip
+            /evidence/P5/P52/15030611016.zip
+            /experiments/p5_grain.py
+            /experiments/p4_evap.py
+            /experiments/p4_energy.py
+            /experiments/p3_reciprocal.py
+            /experiments/p3_water.py
+            /experiments/p3_pore.py
+            /experiments/p3_exner.py
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/source.zip
+            /evidence/P3/RBD_SOURCE/archive_manifest.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - run: |
+          python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0
+          python -m pip freeze
+          lscpu
+          python experiments/p72i_closures.py p72i-closures
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: p72i-closures
+          path: p72i-closures
+          retention-days: 30

@@ -311,3 +311,5 @@ Forced T media 300→300.0072448708K a12s→300.0044255013K a24s. Dark final299.
 - P7.2D autoverificación de diseño: reutilización exacta de operadores y padres, comparación instrumentada/no instrumentada; identidad algebraica de remap y contraejemplo sintético no prueban alcanzabilidad natural. No modificar dictamen P7.2 ni adoptar corrección; E8 suspendida hasta diagnóstico. Sin auditor independiente.
 
 - P7.2D autoverificación: causa guard aislada, comparación exacta, contraejemplo algebraico/fixture no implica alcanzabilidad natural; P3.2b ya había previsto esta limitación, omisión de antecedente en decisión previa. No reinterpretar P7.2 ni invalidar resultados limitados P3–P6. Evaluar alternativas tras archivo sin clipear F/crear agua. Sin auditor independiente.
+
+- P7.2I autoverificación de diseño: elección reversible de dos candidatos, G referencia seca es cierre efectivo no historia real; B baseline sin capilaridad. Fuente Landlab latest no revisión exacta, pin runtime2.11. No adoptar ni integrar por éxito numérico. No alterar dictámenes previos. Sin auditor independiente.
