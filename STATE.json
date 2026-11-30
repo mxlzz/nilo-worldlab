@@ -3,14 +3,14 @@
   "project": "mxlzz/nilo-worldlab",
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
-  "stage": "P7",
-  "current_task": "P7.2K-archive",
-  "next_action": "Consultar worldlab-archive-p72k.yml; cotejar ZIP/reportes/parents/restart. Tras archivo, cerrar brecha P7.2D limitada y diseñar E8 con G candidato de trabajo reversible: escala controlada, contrato de consulta/intervención física y evaluación de brechas IDEA-WL-001. No reabrir retención ni optimización intensiva sin necesidad; preservar E7 abierta y objetivo. Leer hoja histórica E8 y ADR-WL-0001.",
-  "scientific_next": "E8-design",
+  "stage": "E8",
+  "current_task": "E8.1-preparation",
+  "next_action": "Leer research/E8/E8_DISENO_Y_SECUENCIA.md; preparar y prerregistrar E8.1 escala territorial DX fijo con regresión G archivada, controles de geometría/forcing, auditoría de hardcodes, costos y límites. Antes de activar CI comprobar Actions activos y ejecución gratuita. E8.2 contrato físico y E8.3 revisión multiescala después; no repetir P7.2 ni adoptar motor.",
+  "scientific_next": "E8.1-preparation",
   "scientific_state": {
     "E0_E6": "provisional_limited",
-    "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_archived_P72K_pass_limited_archive_pending",
-    "E8": "not_started",
+    "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited",
+    "E8": "design_complete_E81_preparation_pending",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
     "P1_A_R": "passed_ci_readback",
@@ -188,13 +188,15 @@
     "research/P7/P7.2K_PROTOCOLO_ACOPLE.md",
     "research/P7/P7.2K_READBACK.md",
     "evidence/P7/P72K/readback.json",
-    "evidence/P7/P72K/comparison.json"
+    "evidence/P7/P72K/comparison.json",
+    "evidence/P7/P72K/archive_manifest.json",
+    "research/E8/E8_DISENO_Y_SECUENCIA.md"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "f95dd8a9480fc24f46da624ff4d0afedeb90e4a5",
+  "last_confirmed_non_state_write": "51171a770539b5999705bcee486a7f57e5dd888a",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
