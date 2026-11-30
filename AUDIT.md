@@ -305,3 +305,5 @@ Forced T media 300→300.0072448708K a12s→300.0044255013K a24s. Dark final299.
 - P7.2R archivo verificado; P7.2F excepción explícita a decisión anterior por solicitud del usuario, repetición técnica no independiente, corrección ROI anterior, diagnóstico de sólo lectura, sin cambiar guard ni física. Preservar fallos y no insistir automáticamente. Autoverificación.
 
 - P7.2F defecto propio de retención de diagnóstico seco detectado postlanzamiento; no afirmar causa aislada, no cancelar ni duplicar corrida autorizada. Gates intactos.
+
+- P7.2F autoverificación: repetición desde0 reproduce estados y fallo; recuperación no es condición necesaria. stops vacío, causa de guard compuesto no aislada, no cambio de criterios ni dictamen. No tercer diseño ni nueva repetición; cierre de línea condicionado a archivo. Sin auditor independiente.
