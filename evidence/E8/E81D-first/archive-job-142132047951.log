@@ -1,0 +1,151 @@
+﻿2026-11-30T19:47:59.2006320Z Current runner version: '2.338.2'
+2026-11-30T19:47:59.2025832Z ##[group]Runner Image Provisioner
+2026-11-30T19:47:59.2026525Z Hosted Compute Agent
+2026-11-30T19:47:59.2026999Z Version: 20261111.635
+2026-11-30T19:47:59.2027490Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-11-30T19:47:59.2028028Z Build Date: 2026-11-11T01:49:01Z
+2026-11-30T19:47:59.2028534Z Worker ID: {5a7f9030-a6c3-4e1f-9c77-48da5cab69f8}
+2026-11-30T19:47:59.2029065Z Region: us-west-2
+2026-11-30T19:47:59.2029512Z Cloud: AWS
+2026-11-30T19:47:59.2029893Z ##[endgroup]
+2026-11-30T19:47:59.2030796Z ##[group]Operating System
+2026-11-30T19:47:59.2031283Z Ubuntu
+2026-11-30T19:47:59.2031666Z 24.04.5
+2026-11-30T19:47:59.2032032Z LTS
+2026-11-30T19:47:59.2032406Z ##[endgroup]
+2026-11-30T19:47:59.2032803Z ##[group]Runner Image
+2026-11-30T19:47:59.2033289Z Image: ubuntu-24.04
+2026-11-30T19:47:59.2033696Z Version: 20261122.23.1
+2026-11-30T19:47:59.2034603Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261122.23/images/ubuntu/Ubuntu2404-Readme.md
+2026-11-30T19:47:59.2035878Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261122.23
+2026-11-30T19:47:59.2036585Z ##[endgroup]
+2026-11-30T19:47:59.2037422Z ##[group]GITHUB_TOKEN Permissions
+2026-11-30T19:47:59.2039065Z Actions: read
+2026-11-30T19:47:59.2039483Z Contents: write
+2026-11-30T19:47:59.2040130Z Metadata: read
+2026-11-30T19:47:59.2040545Z ##[endgroup]
+2026-11-30T19:47:59.2042198Z Secret source: Actions
+2026-11-30T19:47:59.2042852Z Cache mode: write
+2026-11-30T19:47:59.2043333Z Prepare workflow directory
+2026-11-30T19:47:59.2274485Z Prepare all required actions
+2026-11-30T19:47:59.2311566Z Getting action download info
+2026-11-30T19:47:59.6099186Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-11-30T19:48:01.0548268Z Complete job name: archive
+2026-11-30T19:48:01.1157110Z ##[group]Run actions/checkout@v4
+2026-11-30T19:48:01.1157800Z with:
+2026-11-30T19:48:01.1158292Z   repository: mxlzz/nilo-worldlab
+2026-11-30T19:48:01.1161602Z   token: ***
+2026-11-30T19:48:01.1162032Z   ssh-strict: true
+2026-11-30T19:48:01.1162474Z   ssh-user: git
+2026-11-30T19:48:01.1162916Z   persist-credentials: true
+2026-11-30T19:48:01.1163413Z   clean: true
+2026-11-30T19:48:01.1163846Z   sparse-checkout-cone-mode: true
+2026-11-30T19:48:01.1164368Z   fetch-depth: 1
+2026-11-30T19:48:01.1165000Z   fetch-tags: false
+2026-11-30T19:48:01.1165461Z   show-progress: true
+2026-11-30T19:48:01.1165923Z   lfs: false
+2026-11-30T19:48:01.1166387Z   submodules: false
+2026-11-30T19:48:01.1166827Z   set-safe-directory: true
+2026-11-30T19:48:01.1167427Z   allow-unsafe-pr-checkout: false
+2026-11-30T19:48:01.1168136Z ##[endgroup]
+2026-11-30T19:48:03.3572255Z Syncing repository: mxlzz/nilo-worldlab
+2026-11-30T19:48:03.3574350Z ##[group]Getting Git version info
+2026-11-30T19:48:03.3575797Z Working directory is '/home/runner/work/nilo-worldlab/nilo-worldlab'
+2026-11-30T19:48:03.3577558Z [command]/usr/bin/git version
+2026-11-30T19:48:03.5821881Z git version 2.56.1
+2026-11-30T19:48:03.5836639Z ##[endgroup]
+2026-11-30T19:48:03.5847709Z Temporarily overriding HOME='/home/runner/work/_temp/147392d1-e42d-4606-bb21-56c02af0b097' before making global git config changes
+2026-11-30T19:48:03.5848705Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-30T19:48:03.5852789Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nilo-worldlab/nilo-worldlab
+2026-11-30T19:48:03.5903512Z Deleting the contents of '/home/runner/work/nilo-worldlab/nilo-worldlab'
+2026-11-30T19:48:03.5906524Z ##[group]Initializing the repository
+2026-11-30T19:48:03.5910264Z [command]/usr/bin/git init /home/runner/work/nilo-worldlab/nilo-worldlab
+2026-11-30T19:48:03.6069159Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-11-30T19:48:03.6069925Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-11-30T19:48:03.6070582Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-11-30T19:48:03.6071300Z hint: call:
+2026-11-30T19:48:03.6071610Z hint:
+2026-11-30T19:48:03.6071972Z hint: 	git config --global init.defaultBranch <name>
+2026-11-30T19:48:03.6072296Z hint:
+2026-11-30T19:48:03.6072631Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-11-30T19:48:03.6073084Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-11-30T19:48:03.6073570Z hint:
+2026-11-30T19:48:03.6073939Z hint: 	git branch -m <name>
+2026-11-30T19:48:03.6074297Z hint:
+2026-11-30T19:48:03.6074964Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-11-30T19:48:03.6075713Z Initialized empty Git repository in /home/runner/work/nilo-worldlab/nilo-worldlab/.git/
+2026-11-30T19:48:03.6082845Z [command]/usr/bin/git remote add origin https://github.com/mxlzz/nilo-worldlab
+2026-11-30T19:48:03.6138247Z ##[endgroup]
+2026-11-30T19:48:03.6138923Z ##[group]Disabling automatic garbage collection
+2026-11-30T19:48:03.6141327Z [command]/usr/bin/git config --local gc.auto 0
+2026-11-30T19:48:03.6166154Z ##[endgroup]
+2026-11-30T19:48:03.6166832Z ##[group]Setting up auth
+2026-11-30T19:48:03.6171548Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-30T19:48:03.6198933Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-30T19:48:03.9305433Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-30T19:48:03.9330936Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-30T19:48:03.9482186Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-30T19:48:03.9506363Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-30T19:48:03.9658713Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-11-30T19:48:03.9685858Z ##[endgroup]
+2026-11-30T19:48:03.9686561Z ##[group]Fetching the repository
+2026-11-30T19:48:03.9694533Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +5474f8d8b332b75fad5d05fd5359751d761d91b0:refs/remotes/origin/main
+2026-11-30T19:48:06.3482073Z From https://github.com/mxlzz/nilo-worldlab
+2026-11-30T19:48:06.3483080Z  * [new ref]         5474f8d8b332b75fad5d05fd5359751d761d91b0 -> origin/main
+2026-11-30T19:48:06.3486002Z ##[endgroup]
+2026-11-30T19:48:06.3486671Z ##[group]Determining the checkout info
+2026-11-30T19:48:06.3493040Z ##[endgroup]
+2026-11-30T19:48:06.3493474Z [command]/usr/bin/git sparse-checkout disable
+2026-11-30T19:48:06.3585934Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-11-30T19:48:06.3595746Z ##[group]Checking out the ref
+2026-11-30T19:48:06.3596141Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-11-30T19:48:06.5462968Z Switched to a new branch 'main'
+2026-11-30T19:48:06.5470864Z branch 'main' set up to track 'origin/main'.
+2026-11-30T19:48:06.5486338Z ##[endgroup]
+2026-11-30T19:48:06.5528541Z [command]/usr/bin/git log -1 --format=%H
+2026-11-30T19:48:06.5546838Z 5474f8d8b332b75fad5d05fd5359751d761d91b0
+2026-11-30T19:48:06.5729715Z ##[group]Run set -euo pipefail
+2026-11-30T19:48:06.5730066Z [36;1mset -euo pipefail[0m
+2026-11-30T19:48:06.5730338Z [36;1md=evidence/E8/E81D-first[0m
+2026-11-30T19:48:06.5730808Z [36;1mgh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15413649227/zip > "$d/e81d-diagnosis.zip"[0m
+2026-11-30T19:48:06.5731282Z [36;1mpython experiments/archive_e81d_first.py[0m
+2026-11-30T19:48:06.5731617Z [36;1mgit config user.name "github-actions[bot]"[0m
+2026-11-30T19:48:06.5732163Z [36;1mgit config user.email "41898282+github-actions[bot]@users.noreply.github.com"[0m
+2026-11-30T19:48:06.5732596Z [36;1mgit add "$d/e81d-diagnosis.zip" "$d/archive_manifest.json"[0m
+2026-11-30T19:48:06.5733081Z [36;1mgit commit -m "evidence: retain E8.1D first instrumental failure"[0m
+2026-11-30T19:48:06.5733424Z [36;1mgit pull --rebase origin main[0m
+2026-11-30T19:48:06.5733700Z [36;1mgit push origin HEAD:main[0m
+2026-11-30T19:48:07.1180378Z shell: /usr/bin/bash -e {0}
+2026-11-30T19:48:07.1181019Z env:
+2026-11-30T19:48:07.1183803Z   GH_TOKEN: ***
+2026-11-30T19:48:07.1184085Z ##[endgroup]
+2026-11-30T19:48:10.3909281Z VERIFIED 11 members; instrumentation failure preserved
+2026-11-30T19:48:10.5782298Z [main b538aa8] evidence: retain E8.1D first instrumental failure
+2026-11-30T19:48:10.5782738Z  2 files changed, 56 insertions(+)
+2026-11-30T19:48:10.5783217Z  create mode 100644 evidence/E8/E81D-first/archive_manifest.json
+2026-11-30T19:48:10.5783582Z  create mode 100644 evidence/E8/E81D-first/e81d-diagnosis.zip
+2026-11-30T19:48:10.9505265Z From https://github.com/mxlzz/nilo-worldlab
+2026-11-30T19:48:10.9505750Z  * branch            main       -> FETCH_HEAD
+2026-11-30T19:48:10.9506208Z    5474f8d..e5f1987  main       -> origin/main
+2026-11-30T19:48:10.9695808Z Rebasing (1/1)
+2026-11-30T19:48:10.9696170Z Successfully rebased and updated refs/heads/main.
+2026-11-30T19:48:13.0611964Z To https://github.com/mxlzz/nilo-worldlab
+2026-11-30T19:48:13.0612764Z  ! [remote rejected] HEAD -> main (cannot lock ref 'refs/heads/main': is at 037019d6dcb2059069651f63774be2a32eea38a1 but expected e5f19876edfeaf3f896b1eb9e29f8d38ccbfa7de)
+2026-11-30T19:48:13.0613547Z error: failed to push some refs to 'https://github.com/mxlzz/nilo-worldlab'
+2026-11-30T19:48:13.0635815Z ##[error]Process completed with exit code 1.
+2026-11-30T19:48:13.0739573Z Post job cleanup.
+2026-11-30T19:48:13.1383963Z [command]/usr/bin/git version
+2026-11-30T19:48:13.1412267Z git version 2.56.1
+2026-11-30T19:48:13.1437357Z Temporarily overriding HOME='/home/runner/work/_temp/90b380cf-7e15-43fb-9709-3b40719f17b3' before making global git config changes
+2026-11-30T19:48:13.1438557Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-30T19:48:13.1441649Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nilo-worldlab/nilo-worldlab
+2026-11-30T19:48:13.1469088Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-30T19:48:13.1493534Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-30T19:48:13.1652959Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-30T19:48:13.1668703Z http.https://github.com/.extraheader
+2026-11-30T19:48:13.1677311Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-11-30T19:48:13.1701579Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-30T19:48:13.1871715Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-30T19:48:13.1895308Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-30T19:48:13.2177780Z Cleaning up orphan processes
+2026-11-30T19:48:13.2439255Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
