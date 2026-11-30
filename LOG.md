@@ -233,3 +233,5 @@ CI45633814018 SUCCESS ya concluida antes de ARCH; log/JSON recuperados. Dos hori
 - 2026-11-30 P7.2J archive46482879616 SUCCESS 23 miembros; GO P7.2K, nuevo esquema G, migración exacta de stocks y control legado, 2×480 pasos live + restart240, prueba causal y guards. No optimización prematura.
 
 - 2026-11-30 P7.2K CI46484213915 SUCCESS, gates vacíos, regresión G4/4 exacta preinfiltración, 960 live, 423 pasos con dominio legado inválido bajo G, restart240 exacto. Artefacto15409307143 pendiente de archivo. GO E8 tras retención. Registrar potencial reutilizable sin reclamar novedad ni desviar objetivo.
+
+- 2026-11-30 P7.2K archivo confirmado a839e0b39526bbefd84a772135ecc3c83766d099, 43 miembros, 925119 bytes postpush. Cierre limitado de P7.2D; P7.2 inconclusa, E7 abierta. [E8 diseño](research/E8/E8_DISENO_Y_SECUENCIA.md), commit 72a24376f3db379ff0e7573b490b5166ddcc7b1d: separar escala, contrato y representación, próximo E8.1 preparación/prerregistro. Sin ejecución nueva, costo CI cero; cola completa no consultable con conector disponible.
