@@ -4,13 +4,13 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "E8.1-run-readback",
-  "next_action": "Consultar workflow worldlab-e81-scale.yml disparado por commit 20ede0a712cd09a8c1fcd949458f09c28cad2103. Usuario confirma sin bloqueos visibles y autoriza ejecución gratuita. Recuperar ID/estado/jobs/logs/artefacto; el conector por commit sólo lista PR, vacío no implica ausencia de run. No relanzar sin verificar. Cotejar controles original/adaptador, gates por escala, costos y parada; archivar evidencia antes de dictamen. No gasto pago.",
-  "scientific_next": "E8.1-execution",
+  "current_task": "E8.1-archive",
+  "next_action": "Verificar archive run46495770949 y ZIP/manifiesto en evidence/E8/E81, no duplicar. Si archivo válido, diagnóstico causal acotado E8.1D desde último owner scale47 paso234, intento235, con controles de instrumentación y sin cambiar guard ni leyes. Escala base 900 core para E8.2 tras dictamen; E7 abierta. Usar GET Actions por fetch GitHub; no gasto pago.",
+  "scientific_next": "E8.1D-preparation",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited",
-    "E8": "E81_workflow_activated_run_unconfirmed",
+    "E8": "E81_partial_225_900_pass_2025_hydraulic_guard_at235_archive_pending",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
     "P1_A_R": "passed_ci_readback",
@@ -194,13 +194,18 @@
     "research/E8/E8.1_PROTOCOLO_ESCALA.md",
     "experiments/e81_scale.py",
     "research/E8/worldlab-e81-scale.yml",
-    ".github/workflows/worldlab-e81-scale.yml"
+    ".github/workflows/worldlab-e81-scale.yml",
+    "research/E8/E8.1_READBACK.md",
+    "evidence/E8/E81/readback.json",
+    "evidence/E8/E81/job-142111897089.log",
+    "experiments/archive_e81.py",
+    ".github/workflows/worldlab-archive-e81.yml"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "7ff42dd86967f348e942f2092cb47305dd298cef",
+  "last_confirmed_non_state_write": "2b805d646477185a155b53c4704c44ba272d0984",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
