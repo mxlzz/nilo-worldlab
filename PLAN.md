@@ -68,3 +68,5 @@ P7.1 [negativa archivada](research/P7/P7.1_RESULTADO.md). P7.2 [prerregistro](re
 P7.2 [incidencia instrumental](research/P7/P7.2_INCIDENCIA_1.md): padres válidos, ninguna rama seca ejecutada. [P7.2R](research/P7/P7.2R_PROTOCOLO_RECUPERACION.md) único retry desde padres archivados, ROI 120 excluyendo intersección (16,6), gates/forcings intactos; condicionado a archivo original.
 
 P7.2 original archivada; [P7.2R preparada](research/P7/P7.2R_PREPARACION.md), recuperación exacta de padres y prefijos, 6×240 nuevos, consumidor 240. No replay ni cambio de umbrales. Dictamen pendiente.
+
+P7.2R [inconclusa](research/P7/P7.2R_READBACK.md): recuperación exacta, live/outlet completos, frozen falla guard preGA, sin restart nuevo. No tercer intento. [Auditoría provisional P7](research/P7/P7_AUDITORIA_PROVISIONAL.md): cerrar línea territorial tras archivo; E7 abierta, siguiente evaluación E8 y brechas de representación, sin arquitectura definitiva.

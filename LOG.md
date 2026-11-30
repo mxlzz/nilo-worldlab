@@ -209,3 +209,5 @@ CI45633814018 SUCCESS ya concluida antes de ARCH; log/JSON recuperados. Dos hori
 - P7.2 CI46196581058 FAILURE, ambos padres480 válidos; measure al480 falla por una celda compartida, cero pasos secos. Archivo original15284236136 en preparación; enmienda P7.2R prospectiva, no replay ni cambio de umbral.
 
 - P7.2 archive46197207492 SUCCESS, 24 miembros, padres y checkpoint cotejados; GO único P7.2R con ROI120 y recuperación sin replay. Rehash en runner y comprobación de prefijo. No nueva física.
+
+- 2026-11-30 P7.2R CI46203208110 FAILURE; 960 pasos recuperados, 960 nuevos válidos live/outlet, frozen falla primer paso guard pore/solid boundary en ambas semillas; restart omitido. Contraste inconcluso; no retry. Artefacto15286327243 archivo pendiente. GO condicionado auditoría E8 y brechas de representación.
