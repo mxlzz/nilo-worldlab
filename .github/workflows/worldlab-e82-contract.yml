@@ -41,7 +41,12 @@ jobs:
       - name: Consume checkpoint in a fresh process
         run: |
           cp -r e82-producer/A/checkpoint e82-input
-          python experiments/e82_contract.py consumer e82-input e82-consumer
+          root="$PWD"
+          mkdir -p e82-consumer-work/research e82-consumer-work/evidence
+          ln -s "$root/research/P3" e82-consumer-work/research/P3
+          ln -s "$root/evidence/P3" e82-consumer-work/evidence/P3
+          cd e82-consumer-work
+          python "$root/experiments/e82_contract.py" consumer "$root/e82-input" "$root/e82-consumer"
       - name: Compare suffix and event log
         run: python experiments/e82_contract.py compare e82-producer e82-consumer e82-comparison.json
       - uses: actions/upload-artifact@v4
