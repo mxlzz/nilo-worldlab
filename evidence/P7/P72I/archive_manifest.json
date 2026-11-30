@@ -1,0 +1,66 @@
+{
+  "artifact_id": 15387201941,
+  "candidate_pass": {
+    "B": true,
+    "G": true
+  },
+  "members": {
+    "result.json": {
+      "bytes": 9928,
+      "sha256": "1eb6a3c61e6edb0567c8e836e93de6f06054581fa5a6f7eb7d064a4468bfbca0"
+    },
+    "seed26061107_frozen-B.npz": {
+      "bytes": 14172,
+      "sha256": "6d8e20633b6e65b41be5bb1a9407a2d6b5624ecfcb2f5e1eb7d90f0820f8f2ac"
+    },
+    "seed26061107_frozen-G.npz": {
+      "bytes": 15342,
+      "sha256": "a57bac05f57055c738727dd87359dcf16001ba29adfd081452c797ca9a48975e"
+    },
+    "seed26061107_live-B.npz": {
+      "bytes": 14182,
+      "sha256": "056dd957aad67064447b78e2fdd1f2bb4e6b60eb04b852f2cbf2d1e1e3a111f6"
+    },
+    "seed26061107_live-G.npz": {
+      "bytes": 15344,
+      "sha256": "09ee96255e94b78b787360748a1e2886101751cd2ebeac60d5cfdf7fbabe7e99"
+    },
+    "seed26061107_outlet-B.npz": {
+      "bytes": 14180,
+      "sha256": "76691f730981723377273073abd53e8e33522b45ef8b98e9c05e0b562f59cacc"
+    },
+    "seed26061107_outlet-G.npz": {
+      "bytes": 15345,
+      "sha256": "177805a4ace3880b24a5fddd46eab9bcc10a3ba72c5b761d01649e848e5f90d2"
+    },
+    "seed26061108_frozen-B.npz": {
+      "bytes": 14257,
+      "sha256": "3de60d4a7f212af4ac1e492d204e675d6594553243094b0c1ac77a19b6581869"
+    },
+    "seed26061108_frozen-G.npz": {
+      "bytes": 15453,
+      "sha256": "d1e3ea6ed7d9c1dca862c13616efe7bfeecbd2892da9f62ee33b6d229336fd7c"
+    },
+    "seed26061108_live-B.npz": {
+      "bytes": 14248,
+      "sha256": "71577d91e6541504b6d0123d88a603d3767432f72cfae025f4e2fdc939740039"
+    },
+    "seed26061108_live-G.npz": {
+      "bytes": 15450,
+      "sha256": "a974efaf22eb9fdec1d30f21fe7e3dcf1a2b71d55c6685fe9f387cc18fc43912"
+    },
+    "seed26061108_outlet-B.npz": {
+      "bytes": 14246,
+      "sha256": "cb541509e3d3db33afceddd5f72311836c1d847961555b7cc3d137541eb82055"
+    },
+    "seed26061108_outlet-G.npz": {
+      "bytes": 15442,
+      "sha256": "51da2f652f6f1ca86b88c6e255488b50dfa7f98b5f4a95dbc8a85c72e0cd25f8"
+    }
+  },
+  "reports_equal": true,
+  "run_id": 46435337786,
+  "scope": "isolated_numerical_operator",
+  "zip_bytes": 170925,
+  "zip_sha256": "ad3fb372318026fe48402aa0b5087f5ad9fc69cb116136c9ba00d4b25a50ff8a"
+}
