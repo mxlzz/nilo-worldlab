@@ -4,12 +4,12 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "P7",
-  "current_task": "P7.2J-archive",
-  "next_action": "Consultar worldlab-archive-p72j.yml; verificar ZIP/22 NPZ y reporte. P7.2K preregistrar acople G reversible, esquema explícito, migración de estado, control legado, live y estrés frozen, restart y balances; no repetir P7.2 retención ni optimización prematura. E8 tras dictamen. Leer METHODOLOGY prioridad computacional ratificada.",
-  "scientific_next": "P7.2K-integration-design",
+  "current_task": "P7.2K",
+  "next_action": "Consultar worldlab-p72k-integration.yml; cotejar legacy y G, identidad pre-infiltración, dos live, fork y restart exacto, balances y costo; archivar y decidir cierre limitado de brecha y E8. No repetir retención ni optimizar por inercia.",
+  "scientific_next": "P7.2K",
   "scientific_state": {
     "E0_E6": "provisional_limited",
-    "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_archived_P72J_pass_limited_archive_pending",
+    "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_archived_P72K_preregistered",
     "E8": "not_started",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
@@ -183,13 +183,15 @@
     "evidence/P7/P72I/archive_manifest.json",
     "research/P7/P7.2J_PROTOCOLO_TRANSITORIO.md",
     "research/P7/P7.2J_READBACK.md",
-    "evidence/P7/P72J/readback.json"
+    "evidence/P7/P72J/readback.json",
+    "evidence/P7/P72J/archive_manifest.json",
+    "research/P7/P7.2K_PROTOCOLO_ACOPLE.md"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "f43c0ed93efec72ec6ad4fb2d3eb7986d4d633a2",
+  "last_confirmed_non_state_write": "2f21c8db4c49592da9057b8c6cef49d26f7f7eee",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
