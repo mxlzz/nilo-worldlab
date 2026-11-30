@@ -82,3 +82,5 @@ P7.2D [diagnóstico positivo](research/P7/P7.2D_READBACK.md): dominio GA equival
 P7.2D archivo46433748611 verificado. [Revisión P7.2I](research/P7/P7.2I_REVISION_INFILTRACION.md): ensayar cierre constante finito B y capilar referencia seca G, sin adopción. [Prerregistro](research/P7/P7.2I_PROTOCOLO_CIERRES.md): analíticas, corrupciones, seis muestras post-remap, comparación cuadratura, sin ejecución integrada ni cambio de GA histórica. E8 suspendida.
 
 P7.2I [ambos cierres pasan aislados](research/P7/P7.2I_READBACK.md), sin adopción; comparación transitoria fija/limitaciones de historia antes de integración, no calibración supuesta. E8 suspendida, archivo pendiente.
+
+P7.2I archivo46437852301 verificado. [P7.2J](research/P7/P7.2J_PROTOCOLO_TRANSITORIO.md) benchmark nominal de columna fija: cabeza constante, pulso finito, GA nativo, referencia independiente, historia y costo; no datos empíricos compatibles verificados. No integrar hasta dictamen.

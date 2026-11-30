@@ -315,3 +315,5 @@ Forced T media 300→300.0072448708K a12s→300.0044255013K a24s. Dark final299.
 - P7.2I autoverificación de diseño: elección reversible de dos candidatos, G referencia seca es cierre efectivo no historia real; B baseline sin capilaridad. Fuente Landlab latest no revisión exacta, pin runtime2.11. No adoptar ni integrar por éxito numérico. No alterar dictámenes previos. Sin auditor independiente.
 
 - P7.2I autoverificación: contrato aislado válido, referencias numéricas independientes no validan física, fuerte transitorio seco G y diferencia histórica explícitos; costo aislado no benchmark mundo. No integración/adopción. Preservar P7.2 inconclusa. Sin auditor independiente.
+
+- P7.2J autoverificación de diseño: referencia de ecuaciones no valida naturaleza, historial idéntico en stocks implica limitación no resoluble sin representación adicional. G provisional sólo si pasa, B control, sin elección por P7.2. Búsqueda acotada sin serie compatible verificada; no afirmar inexistencia. Sin auditor independiente.

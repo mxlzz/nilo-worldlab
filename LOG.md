@@ -225,3 +225,5 @@ CI45633814018 SUCCESS ya concluida antes de ARCH; log/JSON recuperados. Dos hori
 - 2026-11-30 P7.2D archive46433748611 SUCCESS, 18 miembros. Revisión externa dirigida de GA, déficit-constante, GAR/capas y Richards; GO P7.2I dos cierres aislados B/G, sin dependencias nuevas, gates prospectivos. E8 suspendida.
 
 - 2026-11-30 P7.2I CI46435337786 SUCCESS, B/G ambos gates positivos, 6/6 muestras y controles, .186s. G ~2.47× transferencia B, mayor costo aislado; no elegir por éxito numérico. Archivo15387201941 pendiente; siguiente benchmark físico nominal fijo y revisión historia.
+
+- 2026-11-30 P7.2I archive46437852301 SUCCESS, 13 miembros. GO P7.2J comparación transitoria fija nominal, dos dt, referencia independiente, nativo GA, memoria de frente y costo. Sin calibración empírica ni cambio de mundo.
