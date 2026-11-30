@@ -1,0 +1,635 @@
+{
+  "archive_full_prefix_exact": true,
+  "archive_owner_prefix_exact": true,
+  "archive_sha256": "87176adaf4362137873a71564aeced713be02d7db6b4bfbccfa05513c4cae4fe",
+  "archive_verified": true,
+  "budget_s": 240,
+  "cases": {
+    "adapter": {
+      "area_m2": 900,
+      "attempted_step": 240,
+      "case": "adapter",
+      "core": 225,
+      "cpu_s": 7.054181948,
+      "last": {
+        "T_max_K": 300.0016228895811,
+        "T_mean_K": 300.00006493301476,
+        "T_min_K": 299.99908518866624,
+        "class_res": 1.5631940186722204e-13,
+        "deposition": 0.5252085123639598,
+        "energy_res": 0.00010637645027600229,
+        "erosion": 0.5252085123639604,
+        "evap_local_K": 5.684341886080802e-14,
+        "exner_local": 2.99781900692242e-16,
+        "flow_local": 1.3173056395698879e-17,
+        "ga_local": 1.1102230246251565e-16,
+        "inc": 0,
+        "infiltration": 0.05357171030648486,
+        "legacy_invalid_nodes": 0,
+        "limited_links": 0,
+        "limited_nodes": 0,
+        "longwave_in_J": 7676593.3082886925,
+        "longwave_out_J": 9425155.459549375,
+        "max_dz": 0.053359636444353375,
+        "max_energy_op": 0.0000019073486328125,
+        "max_overdraw_m3": 0,
+        "min_F": 0.0018207152693170345,
+        "min_H_m3": 0.0018887962821092126,
+        "min_class_m3": 0.08271062021065032,
+        "out": 2.2607578138082203,
+        "owner_sha": "f9145811f1ba774d2f46a12d822ce0f0eede9bee962abee5ff0abb68c4cee68c",
+        "pore_local": 1.1102230246251565e-16,
+        "proposal_removed_m3": 0,
+        "rain": 0.16200000000000042,
+        "rain_J": 18181745.999999978,
+        "release": 0.5014911754719267,
+        "sensible_in_J": 0,
+        "sensible_out_J": 1080537.5308867511,
+        "shortwave_J": 5184000,
+        "solid_out": 0,
+        "solid_out_J": 0,
+        "solid_res": 0,
+        "step": 240,
+        "vapor_kg": 0.9372198827983645,
+        "vapor_latent_J": 2296188.712855994,
+        "vapor_sensible_J": 105196.82042108275,
+        "water_out_J": 253756494.09698412,
+        "water_res": 0
+      },
+      "limited_steps": 0,
+      "links": 544,
+      "max_residuals": {
+        "class_res": 2.2737367544323206e-13,
+        "energy_res": 0.00010637645027600229,
+        "max_energy_op": 0.000004079131031176075,
+        "solid_res": 1.4210854715202004e-14,
+        "water_res": 2.842170943040401e-14
+      },
+      "measures": {
+        "fine_change": 0.04082475896523452,
+        "max_dz_m": 0.053359636444353375
+      },
+      "n": 17,
+      "nodes": 289,
+      "outputs": {
+        "series.npz": {
+          "bytes": 58358,
+          "sha256": "016e77397e338b382817e03ecbb5e94663036f76a34f37ab53ae58c2325c127e"
+        },
+        "source_archive_manifest.json": {
+          "bytes": 1752,
+          "sha256": "e15758cb3f4b980791e3c2eabd816c8ddcc2d23ff8c0d5ef4ada7fe437f95769"
+        },
+        "source_manifest.json": {
+          "bytes": 1914,
+          "sha256": "3fcbffe5ae899b183cf97a6bddda11796596da895c4bc13cfd1e574fc1a10d7f"
+        },
+        "step0000.nc": {
+          "bytes": 44252,
+          "sha256": "3e147c2b0d3c91e0596927b39a3b2d3e96cf975f3580c64dbc6e08792da9a7a1"
+        },
+        "step0120.nc": {
+          "bytes": 44252,
+          "sha256": "e4839ee68791b68ba276572011185737c778d86c167b1b0d5bb665f3efd8d470"
+        },
+        "step0240.nc": {
+          "bytes": 44252,
+          "sha256": "3543119f8712d9384df10439a3c0d8236197dc1c2682d37e855d36ffe99adc3c"
+        },
+        "step_seconds.npy": {
+          "bytes": 2048,
+          "sha256": "8d28b5b2a127d2cc46cf1d20dc02e0f4d230d884c42b5dbffb5a234947febec4"
+        },
+        "upstream_license.md": {
+          "bytes": 1089,
+          "sha256": "c9583c11b4c5130b9a7ce5f9432b3a8881ffff0507afaba40b0fd758759196f0"
+        }
+      },
+      "peak_rss_kib": 211500,
+      "process_wall_s": 8.334786312000006,
+      "seed": 26061110,
+      "serialization_s": 0.08290488199997981,
+      "setup_s": 0.06346441099998401,
+      "snapshots": {
+        "0": {
+          "owner_sha": "855a136150889a253b7fe05c68408dc8cfd78d4c9620cc1d41fd837a37d979da",
+          "sha256": "3e147c2b0d3c91e0596927b39a3b2d3e96cf975f3580c64dbc6e08792da9a7a1"
+        },
+        "120": {
+          "owner_sha": "bcc5cf53b8ae681c3c6a7590308f2bdc4b28a947ed9235e64b7e233118af93b1",
+          "sha256": "e4839ee68791b68ba276572011185737c778d86c167b1b0d5bb665f3efd8d470"
+        },
+        "240": {
+          "owner_sha": "f9145811f1ba774d2f46a12d822ce0f0eede9bee962abee5ff0abb68c4cee68c",
+          "sha256": "3543119f8712d9384df10439a3c0d8236197dc1c2682d37e855d36ffe99adc3c"
+        }
+      },
+      "status": "passed",
+      "step_median_s": 0.02860040800001684,
+      "step_p95_s": 0.02929302960000655,
+      "steps": 240,
+      "wall_s": 7.054996500000016
+    },
+    "legacy": {
+      "area_m2": 900,
+      "attempted_step": 240,
+      "case": "legacy",
+      "core": 225,
+      "cpu_s": 6.988800757,
+      "last": {
+        "T_max_K": 300.0016228895811,
+        "T_mean_K": 300.00006493301476,
+        "T_min_K": 299.99908518866624,
+        "class_res": 1.5631940186722204e-13,
+        "deposition": 0.5252085123639598,
+        "energy_res": 0.00010637645027600229,
+        "erosion": 0.5252085123639604,
+        "evap_local_K": 5.684341886080802e-14,
+        "exner_local": 2.99781900692242e-16,
+        "flow_local": 1.3173056395698879e-17,
+        "ga_local": 1.1102230246251565e-16,
+        "inc": 0,
+        "infiltration": 0.05357171030648486,
+        "legacy_invalid_nodes": 0,
+        "limited_links": 0,
+        "limited_nodes": 0,
+        "longwave_in_J": 7676593.3082886925,
+        "longwave_out_J": 9425155.459549375,
+        "max_dz": 0.053359636444353375,
+        "max_energy_op": 0.0000019073486328125,
+        "max_overdraw_m3": 0,
+        "min_F": 0.0018207152693170345,
+        "min_H_m3": 0.0018887962821092126,
+        "min_class_m3": 0.08271062021065032,
+        "out": 2.2607578138082203,
+        "owner_sha": "f9145811f1ba774d2f46a12d822ce0f0eede9bee962abee5ff0abb68c4cee68c",
+        "pore_local": 1.1102230246251565e-16,
+        "proposal_removed_m3": 0,
+        "rain": 0.16200000000000042,
+        "rain_J": 18181745.999999978,
+        "release": 0.5014911754719267,
+        "sensible_in_J": 0,
+        "sensible_out_J": 1080537.5308867511,
+        "shortwave_J": 5184000,
+        "solid_out": 0,
+        "solid_out_J": 0,
+        "solid_res": 0,
+        "step": 240,
+        "vapor_kg": 0.9372198827983645,
+        "vapor_latent_J": 2296188.712855994,
+        "vapor_sensible_J": 105196.82042108275,
+        "water_out_J": 253756494.09698412,
+        "water_res": 0
+      },
+      "limited_steps": 0,
+      "links": 544,
+      "max_residuals": {
+        "class_res": 2.2737367544323206e-13,
+        "energy_res": 0.00010637645027600229,
+        "max_energy_op": 0.000004079131031176075,
+        "solid_res": 1.4210854715202004e-14,
+        "water_res": 2.842170943040401e-14
+      },
+      "measures": {
+        "fine_change": 0.04082475896523452,
+        "max_dz_m": 0.053359636444353375
+      },
+      "n": 17,
+      "nodes": 289,
+      "outputs": {
+        "series.npz": {
+          "bytes": 58358,
+          "sha256": "016e77397e338b382817e03ecbb5e94663036f76a34f37ab53ae58c2325c127e"
+        },
+        "source_archive_manifest.json": {
+          "bytes": 1752,
+          "sha256": "e15758cb3f4b980791e3c2eabd816c8ddcc2d23ff8c0d5ef4ada7fe437f95769"
+        },
+        "source_manifest.json": {
+          "bytes": 1914,
+          "sha256": "3fcbffe5ae899b183cf97a6bddda11796596da895c4bc13cfd1e574fc1a10d7f"
+        },
+        "step0000.nc": {
+          "bytes": 44252,
+          "sha256": "3e147c2b0d3c91e0596927b39a3b2d3e96cf975f3580c64dbc6e08792da9a7a1"
+        },
+        "step0120.nc": {
+          "bytes": 44252,
+          "sha256": "e4839ee68791b68ba276572011185737c778d86c167b1b0d5bb665f3efd8d470"
+        },
+        "step0240.nc": {
+          "bytes": 44252,
+          "sha256": "3543119f8712d9384df10439a3c0d8236197dc1c2682d37e855d36ffe99adc3c"
+        },
+        "step_seconds.npy": {
+          "bytes": 2048,
+          "sha256": "2cae98b26f7f52ac429e68d38923dc767617ad3274a5c422d9a04182f4bfa004"
+        },
+        "upstream_license.md": {
+          "bytes": 1089,
+          "sha256": "c9583c11b4c5130b9a7ce5f9432b3a8881ffff0507afaba40b0fd758759196f0"
+        }
+      },
+      "peak_rss_kib": 212756,
+      "process_wall_s": 11.993920475999971,
+      "seed": 26061110,
+      "serialization_s": 0.07900103800005809,
+      "setup_s": 0.10909175800003368,
+      "snapshots": {
+        "0": {
+          "owner_sha": "855a136150889a253b7fe05c68408dc8cfd78d4c9620cc1d41fd837a37d979da",
+          "sha256": "3e147c2b0d3c91e0596927b39a3b2d3e96cf975f3580c64dbc6e08792da9a7a1"
+        },
+        "120": {
+          "owner_sha": "bcc5cf53b8ae681c3c6a7590308f2bdc4b28a947ed9235e64b7e233118af93b1",
+          "sha256": "e4839ee68791b68ba276572011185737c778d86c167b1b0d5bb665f3efd8d470"
+        },
+        "240": {
+          "owner_sha": "f9145811f1ba774d2f46a12d822ce0f0eede9bee962abee5ff0abb68c4cee68c",
+          "sha256": "3543119f8712d9384df10439a3c0d8236197dc1c2682d37e855d36ffe99adc3c"
+        }
+      },
+      "status": "passed",
+      "step_median_s": 0.028150482999990345,
+      "step_p95_s": 0.028952349099978392,
+      "steps": 240,
+      "wall_s": 6.989509902000009
+    },
+    "scale17": {
+      "area_m2": 900,
+      "attempted_step": 240,
+      "case": "scale17",
+      "core": 225,
+      "cpu_s": 7.019925210999999,
+      "last": {
+        "T_max_K": 300.00163853458827,
+        "T_mean_K": 300.00008025793767,
+        "T_min_K": 299.9989206519449,
+        "class_res": 1.8474111129762605e-13,
+        "deposition": 0.5501661913218296,
+        "energy_res": 0.00010583910625427961,
+        "erosion": 0.550166191321825,
+        "evap_local_K": 5.684341886080802e-14,
+        "exner_local": 3.1086786790590626e-16,
+        "flow_local": 1.9081958235744878e-17,
+        "ga_local": 1.1102230246251565e-16,
+        "inc": 0,
+        "infiltration": 0.05340839203124967,
+        "legacy_invalid_nodes": 0,
+        "limited_links": 17,
+        "limited_nodes": 6,
+        "longwave_in_J": 7676593.3082886925,
+        "longwave_out_J": 9425155.6119413,
+        "max_dz": 0.05945286670626149,
+        "max_energy_op": 0.0000019073486328125,
+        "max_overdraw_m3": 0,
+        "min_F": 0.0009409480525993524,
+        "min_H_m3": 2.2617091107463277e-59,
+        "min_class_m3": 0.07675704631293506,
+        "out": 2.354011421594566,
+        "owner_sha": "729d88a3af919c8fa4f86b8d90319640f6b402630f152b962e227554e4f574e9",
+        "pore_local": 2.220446049250313e-16,
+        "proposal_removed_m3": 0.00024343378920393998,
+        "rain": 0.16200000000000042,
+        "rain_J": 18181745.999999978,
+        "release": 0.5261254928122284,
+        "sensible_in_J": 0,
+        "sensible_out_J": 1080537.7928079031,
+        "shortwave_J": 5184000,
+        "solid_out": 0,
+        "solid_out_J": 0,
+        "solid_res": 0,
+        "step": 240,
+        "vapor_kg": 0.9334370655547625,
+        "vapor_latent_J": 2286920.810609169,
+        "vapor_sensible_J": 104772.25824132969,
+        "water_out_J": 264223938.55562535,
+        "water_res": 0
+      },
+      "limited_steps": 70,
+      "links": 544,
+      "max_residuals": {
+        "class_res": 2.2026824808563106e-13,
+        "energy_res": 0.00010583910625427961,
+        "max_energy_op": 0.0000057220458984375,
+        "solid_res": 1.4210854715202004e-14,
+        "water_res": 1.4210854715202004e-14
+      },
+      "measures": {
+        "fine_change": 0.04825752276951234,
+        "max_dz_m": 0.05945286670626149
+      },
+      "n": 17,
+      "nodes": 289,
+      "outputs": {
+        "series.npz": {
+          "bytes": 59095,
+          "sha256": "fe55bcba956cd089587d8ed10a45105c005ff59964955355670ace5b2c1d2b99"
+        },
+        "source_archive_manifest.json": {
+          "bytes": 1752,
+          "sha256": "e15758cb3f4b980791e3c2eabd816c8ddcc2d23ff8c0d5ef4ada7fe437f95769"
+        },
+        "source_manifest.json": {
+          "bytes": 1914,
+          "sha256": "3fcbffe5ae899b183cf97a6bddda11796596da895c4bc13cfd1e574fc1a10d7f"
+        },
+        "step0000.nc": {
+          "bytes": 44252,
+          "sha256": "b71f6c80292ab89925c8733e94725937db987f9193dcb53cca275a4c05cac455"
+        },
+        "step0120.nc": {
+          "bytes": 44252,
+          "sha256": "17dd7fb69d474a5e1602964de33ccae3e790112c07409c572e2ace3731ff4da4"
+        },
+        "step0240.nc": {
+          "bytes": 44252,
+          "sha256": "31e09df7a631d1d44f5d16072931a377f0ea2f6eb14b6e3345ef03b3ca584cc5"
+        },
+        "step_seconds.npy": {
+          "bytes": 2048,
+          "sha256": "ba3a474a2dee04e4a04e39056452934a70754d9575a6b4fd151968256e6a8067"
+        },
+        "upstream_license.md": {
+          "bytes": 1089,
+          "sha256": "c9583c11b4c5130b9a7ce5f9432b3a8881ffff0507afaba40b0fd758759196f0"
+        }
+      },
+      "peak_rss_kib": 211164,
+      "process_wall_s": 8.340538869999989,
+      "seed": 26061111,
+      "serialization_s": 0.08329162600006157,
+      "setup_s": 0.0635521969999786,
+      "snapshots": {
+        "0": {
+          "owner_sha": "fe1edf7ac74db02d65e251dd8f96cb327c91c38402731083c5475f3f4e0b05c7",
+          "sha256": "b71f6c80292ab89925c8733e94725937db987f9193dcb53cca275a4c05cac455"
+        },
+        "120": {
+          "owner_sha": "9016436cfec17731484def7794ed9c5c90e1370060632a1e7e1bde2984ef4b2f",
+          "sha256": "17dd7fb69d474a5e1602964de33ccae3e790112c07409c572e2ace3731ff4da4"
+        },
+        "240": {
+          "owner_sha": "729d88a3af919c8fa4f86b8d90319640f6b402630f152b962e227554e4f574e9",
+          "sha256": "31e09df7a631d1d44f5d16072931a377f0ea2f6eb14b6e3345ef03b3ca584cc5"
+        }
+      },
+      "status": "passed",
+      "step_median_s": 0.028519728999981453,
+      "step_p95_s": 0.029110660299988923,
+      "steps": 240,
+      "wall_s": 7.020572541999968
+    },
+    "scale32": {
+      "area_m2": 3600,
+      "attempted_step": 240,
+      "case": "scale32",
+      "core": 900,
+      "cpu_s": 10.930981302000001,
+      "last": {
+        "T_max_K": 300.00174164584683,
+        "T_mean_K": 300.0001045963852,
+        "T_min_K": 299.9988829173771,
+        "class_res": 3.552713678800501e-12,
+        "deposition": 1.124664161508303,
+        "energy_res": 0.00044807448284700513,
+        "erosion": 1.1246641615083004,
+        "evap_local_K": 5.684341886080802e-14,
+        "exner_local": 5.884181183480382e-16,
+        "flow_local": 2.2985086056692694e-17,
+        "ga_local": 2.220446049250313e-16,
+        "inc": 0,
+        "infiltration": 0.21496009061711804,
+        "legacy_invalid_nodes": 0,
+        "limited_links": 22,
+        "limited_nodes": 8,
+        "longwave_in_J": 30706373.23315477,
+        "longwave_out_J": 37700624.27903594,
+        "max_dz": 0.051713111712236914,
+        "max_energy_op": 0.00000762939453125,
+        "max_overdraw_m3": 0,
+        "min_F": 0.0021301719940999483,
+        "min_H_m3": 2.3833169543414233e-59,
+        "min_class_m3": 0.0925964391562222,
+        "out": 2.0796018852755234,
+        "owner_sha": "b4c04ba4c9d271276518f6c2328d2e1c53667948a1bd763728315bcffcb775e1",
+        "pore_local": 2.220446049250313e-16,
+        "proposal_removed_m3": 0.0003031212847005352,
+        "rain": 0.6480000000000017,
+        "rain_J": 72726983.99999991,
+        "release": 2.5933648594520076,
+        "sensible_in_J": 0,
+        "sensible_out_J": 4322154.319410905,
+        "shortwave_J": 20736000,
+        "solid_out": 0,
+        "solid_out_J": 0,
+        "solid_res": -1.7053025658242404e-13,
+        "step": 240,
+        "vapor_kg": 3.745115728826892,
+        "vapor_latent_J": 9175533.535625882,
+        "vapor_sensible_J": 420364.9273618649,
+        "water_out_J": 233422896.82227525,
+        "water_res": 0
+      },
+      "limited_steps": 66,
+      "links": 1984,
+      "max_residuals": {
+        "class_res": 4.177991286269389e-12,
+        "energy_res": 0.00044807448284700513,
+        "max_energy_op": 0.00002288818359375,
+        "solid_res": 2.2737367544323206e-13,
+        "water_res": 5.684341886080802e-14
+      },
+      "measures": {
+        "fine_change": 0.029715769973275435,
+        "max_dz_m": 0.051713111712236914
+      },
+      "n": 32,
+      "nodes": 1024,
+      "outputs": {
+        "series.npz": {
+          "bytes": 59196,
+          "sha256": "602939900082676741cd96d32ff17522132f8f47a8979580e57420211f94731c"
+        },
+        "source_archive_manifest.json": {
+          "bytes": 1752,
+          "sha256": "e15758cb3f4b980791e3c2eabd816c8ddcc2d23ff8c0d5ef4ada7fe437f95769"
+        },
+        "source_manifest.json": {
+          "bytes": 1914,
+          "sha256": "3fcbffe5ae899b183cf97a6bddda11796596da895c4bc13cfd1e574fc1a10d7f"
+        },
+        "step0000.nc": {
+          "bytes": 152072,
+          "sha256": "e51d4b21338fbf2762d5b81ee1c57809fa1690a131b1ab403e4a065bf95bac4c"
+        },
+        "step0120.nc": {
+          "bytes": 152072,
+          "sha256": "4c060b2a4990853a168b066ade84b3ede82646006a3c94e31ce096860e0adc7d"
+        },
+        "step0240.nc": {
+          "bytes": 152072,
+          "sha256": "50c74435505a5d47a7aad5489c6540362d2d32502c47eed3b7200f02960c30e3"
+        },
+        "step_seconds.npy": {
+          "bytes": 2048,
+          "sha256": "df5669be9625c663f8fc77a94dc4e44a3a5e78dc9c32753a3e6f35ca8d73c77b"
+        },
+        "upstream_license.md": {
+          "bytes": 1089,
+          "sha256": "c9583c11b4c5130b9a7ce5f9432b3a8881ffff0507afaba40b0fd758759196f0"
+        }
+      },
+      "peak_rss_kib": 214980,
+      "process_wall_s": 12.194776295000054,
+      "seed": 26061111,
+      "serialization_s": 0.08726193799992643,
+      "setup_s": 0.06571689500003686,
+      "snapshots": {
+        "0": {
+          "owner_sha": "f19d76be155dcd11d596c8985030db4129ae8e1ca92b4ebaedf29f9b511e00c5",
+          "sha256": "e51d4b21338fbf2762d5b81ee1c57809fa1690a131b1ab403e4a065bf95bac4c"
+        },
+        "120": {
+          "owner_sha": "195a030ea27cfc707056280e63a6849ff2daf6d574b2bd84e054caefc0d3a53c",
+          "sha256": "4c060b2a4990853a168b066ade84b3ede82646006a3c94e31ce096860e0adc7d"
+        },
+        "240": {
+          "owner_sha": "b4c04ba4c9d271276518f6c2328d2e1c53667948a1bd763728315bcffcb775e1",
+          "sha256": "50c74435505a5d47a7aad5489c6540362d2d32502c47eed3b7200f02960c30e3"
+        }
+      },
+      "status": "passed",
+      "step_median_s": 0.044829275499978394,
+      "step_p95_s": 0.04575845264998577,
+      "steps": 240,
+      "wall_s": 10.931556147000038
+    },
+    "scale47": {
+      "area_m2": 8100,
+      "attempted_step": 235,
+      "case": "scale47",
+      "core": 2025,
+      "cpu_s": 17.226604147,
+      "error": "ValueError('hydraulic bounds')",
+      "last": {
+        "T_max_K": 300.00181018802164,
+        "T_mean_K": 300.00035818572826,
+        "T_min_K": 299.99926323336695,
+        "class_res": 1.4097167877480388e-11,
+        "deposition": 1.9008925508156862,
+        "energy_res": 0.0009109765524044633,
+        "erosion": 1.9008925508156795,
+        "evap_local_K": 5.684341886080802e-14,
+        "exner_local": 5.995204438854964e-16,
+        "flow_local": 2.5912431922403556e-17,
+        "ga_local": 1.1102230246251565e-16,
+        "inc": 0,
+        "infiltration": 0.47114656853999953,
+        "legacy_invalid_nodes": 0,
+        "limited_links": 85,
+        "limited_nodes": 29,
+        "longwave_in_J": 67362106.28023292,
+        "longwave_out_J": 82705813.59538755,
+        "max_dz": 0.060740810861019234,
+        "max_energy_op": 0.000015326309949159622,
+        "max_overdraw_m3": 0,
+        "min_F": 0.000544625595859119,
+        "min_H_m3": 5.213910206509495e-63,
+        "min_class_m3": 0.07371473475752059,
+        "out": 2.500381356564681,
+        "owner_sha": "4cc8e3110c826a1a222e0659a828e9bcd271acb28fae1b748016ef1320196e8a",
+        "pore_local": 1.1102230246251565e-16,
+        "proposal_removed_m3": 0.0016935553060172144,
+        "rain": 1.4579999999999995,
+        "rain_J": 163635714.00000057,
+        "release": 6.090272897889323,
+        "sensible_in_J": 0,
+        "sensible_out_J": 9481844.78104108,
+        "shortwave_J": 46656000,
+        "solid_out": 0,
+        "solid_out_J": 0,
+        "solid_res": 0,
+        "step": 234,
+        "vapor_kg": 8.20217037499194,
+        "vapor_latent_J": 20095317.41873026,
+        "vapor_sensible_J": 920642.6205718309,
+        "water_out_J": 280653627.7652025,
+        "water_res": 1.1368683772161603e-13
+      },
+      "limited_steps": 72,
+      "links": 4324,
+      "max_residuals": {
+        "class_res": 1.5802470443304628e-11,
+        "energy_res": 0.0009320996468886733,
+        "max_energy_op": 0.0000457763671875,
+        "solid_res": 1.1368683772161603e-13,
+        "water_res": 3.410605131648481e-13
+      },
+      "n": 47,
+      "nodes": 2209,
+      "outputs": {
+        "last_valid.nc": {
+          "bytes": 326492,
+          "sha256": "1263bf51e242f95b053127eca5ff60e2a8cb69c70b0ee05ee785620ede206854"
+        },
+        "series.npz": {
+          "bytes": 57990,
+          "sha256": "d9abfee86aade2d9a9c786ad0fa0bb5fcf2d40e578c95cb79bc14329a498e542"
+        },
+        "source_archive_manifest.json": {
+          "bytes": 1752,
+          "sha256": "e15758cb3f4b980791e3c2eabd816c8ddcc2d23ff8c0d5ef4ada7fe437f95769"
+        },
+        "source_manifest.json": {
+          "bytes": 1914,
+          "sha256": "3fcbffe5ae899b183cf97a6bddda11796596da895c4bc13cfd1e574fc1a10d7f"
+        },
+        "step0000.nc": {
+          "bytes": 326492,
+          "sha256": "7c60722870c77005484c0f0ca0761ace12e61e98db8dc7f2b3f14568df8eb6e4"
+        },
+        "step0120.nc": {
+          "bytes": 326492,
+          "sha256": "945cec0c0556e7f47d1a736ddaa4fc63e7a4b8c9be964de2f15659dae5441c53"
+        },
+        "step_seconds.npy": {
+          "bytes": 2000,
+          "sha256": "88adc7b2ce9c9e0bfa6dd00c61bf635b978a002e5a1f61cc9d700f1e848e279d"
+        },
+        "upstream_license.md": {
+          "bytes": 1089,
+          "sha256": "c9583c11b4c5130b9a7ce5f9432b3a8881ffff0507afaba40b0fd758759196f0"
+        }
+      },
+      "peak_rss_kib": 221280,
+      "process_wall_s": 18.51373042099999,
+      "seed": 26061111,
+      "serialization_s": 0.09470464500003573,
+      "setup_s": 0.07116643499995234,
+      "snapshots": {
+        "0": {
+          "owner_sha": "77d1a9642bd23afae8f711a8485497188ab4f4d7db76a727c4ffb04752483406",
+          "sha256": "7c60722870c77005484c0f0ca0761ace12e61e98db8dc7f2b3f14568df8eb6e4"
+        },
+        "120": {
+          "owner_sha": "a058c031671982f533372df5b1373ab45b0639dcad4c8882cad29d3fcf7aa8a3",
+          "sha256": "945cec0c0556e7f47d1a736ddaa4fc63e7a4b8c9be964de2f15659dae5441c53"
+        },
+        "last_valid": {
+          "owner_sha": "4cc8e3110c826a1a222e0659a828e9bcd271acb28fae1b748016ef1320196e8a",
+          "sha256": "1263bf51e242f95b053127eca5ff60e2a8cb69c70b0ee05ee785620ede206854"
+        }
+      },
+      "status": "guard_or_runtime_failure",
+      "step_median_s": 0.07278078500002039,
+      "step_p95_s": 0.07422180859998662,
+      "steps": 234,
+      "wall_s": 17.227665082999977
+    }
+  },
+  "experiment": "E8.1",
+  "same_host_regression_exact": true,
+  "status": "guard_or_runtime_failure",
+  "wall_s": 59.405537648999996
+}
