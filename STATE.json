@@ -4,12 +4,12 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "P7",
-  "current_task": "P7.2F-archive",
-  "next_action": "Consultar worldlab-archive-p72f.yml; verificar ZIP y comparación retrospectiva. Cerrar línea territorial P7 negativa/inconclusa, E7 abierta. Retomar E8 diseño mínimo de viabilidad/contrato y evaluación de brechas multiescala. No repetir P7.2.",
-  "scientific_next": "E8-design",
+  "current_task": "P7.2D",
+  "next_action": "Consultar worldlab-p72d-diagnosis.yml; cotejar D1/D2, operandos, nodos, identidad causal e instrumentación; archivar datos y decidir si dominio exige corrección física o sólo registrar límite. No E8 hasta dictamen, no repetir P7.2.",
+  "scientific_next": "P7.2D",
   "scientific_state": {
     "E0_E6": "provisional_limited",
-    "E7": "open_E71b_negative_P71_negative_archived_P72R_inconclusive_archived_P72F_replicated_inconclusive_archive_pending",
+    "E7": "open_P71_negative_P72R_P72F_inconclusive_archived_P72D_preregistered",
     "E8": "not_started",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
@@ -170,13 +170,15 @@
     "evidence/P7/P72R/archive_manifest.json",
     "research/P7/P7.2F_READBACK.md",
     "evidence/P7/P72F/readback.json",
-    "evidence/P7/P72F/comparison.json"
+    "evidence/P7/P72F/comparison.json",
+    "research/P7/P7.2D_PROTOCOLO_CAUSAL.md",
+    "evidence/P7/P72F/archive_manifest.json"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "15b0cd500f6bda47f1d2dc578be98fd08abdc09e",
+  "last_confirmed_non_state_write": "7548765fa8c3bc3e8d958b9d3d96427eeebccad4",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
