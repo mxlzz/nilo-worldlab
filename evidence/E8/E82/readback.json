@@ -1,0 +1,147 @@
+{
+  "consumer": {
+    "checkpoint": {
+      "event_id": "E82-transfer-001",
+      "events_sha256": "a4316156307b53113557da9fe3c662684f9ed6216d98c749588082d996ae35bd",
+      "owner_sha": "868f22927220a8a0ec39485645f9e5f1d7825a7fe3cb1b491a15a3575a7e9861",
+      "sha256": "f1b6e24673d574473298cebb8383904d5a85acfe026a286bcd43066fd8321d23",
+      "step": 124
+    },
+    "experiment": "E8.2-restart",
+    "gates": {
+      "events.json_rejected": true,
+      "manifest.json_rejected": true,
+      "owner.nc_rejected": true,
+      "restart_duplicate_rejected": true
+    },
+    "status": "passed"
+  },
+  "producer": {
+    "archive_reference_exact": true,
+    "cases": {
+      "A": {
+        "event": {
+          "after": "66a4249ea92023121e353fd937d3e644ae0e8f5e65f45452ebadac753e63cab2",
+          "amount_m3": 0.001,
+          "before": "195a030ea27cfc707056280e63a6849ff2daf6d574b2bd84e054caefc0d3a53c",
+          "energy_J": 112253.98482576049,
+          "request": {
+            "amount": 0.001,
+            "destination": [
+              22,
+              20
+            ],
+            "id": "E82-transfer-001",
+            "op": "transfer_surface_water",
+            "owner": "195a030ea27cfc707056280e63a6849ff2daf6d574b2bd84e054caefc0d3a53c",
+            "source": [
+              20,
+              20
+            ],
+            "step": 120,
+            "unit": "m3",
+            "version": "E82-v1"
+          },
+          "step": 120
+        },
+        "rejections": [
+          "duplicate",
+          "excess",
+          "halo",
+          "nan",
+          "negative",
+          "op",
+          "same",
+          "stale_owner",
+          "stale_step",
+          "unit",
+          "version",
+          "zero"
+        ]
+      },
+      "B": {
+        "event": {
+          "after": "66a4249ea92023121e353fd937d3e644ae0e8f5e65f45452ebadac753e63cab2",
+          "amount_m3": 0.001,
+          "before": "195a030ea27cfc707056280e63a6849ff2daf6d574b2bd84e054caefc0d3a53c",
+          "energy_J": 112253.98482576049,
+          "request": {
+            "amount": 0.001,
+            "destination": [
+              22,
+              20
+            ],
+            "id": "E82-transfer-001",
+            "op": "transfer_surface_water",
+            "owner": "195a030ea27cfc707056280e63a6849ff2daf6d574b2bd84e054caefc0d3a53c",
+            "source": [
+              20,
+              20
+            ],
+            "step": 120,
+            "unit": "m3",
+            "version": "E82-v1"
+          },
+          "step": 120
+        },
+        "rejections": [
+          "duplicate",
+          "excess",
+          "halo",
+          "nan",
+          "negative",
+          "op",
+          "same",
+          "stale_owner",
+          "stale_step",
+          "unit",
+          "version",
+          "zero"
+        ]
+      }
+    },
+    "checkpoint": {
+      "event_id": "E82-transfer-001",
+      "events_sha256": "a4316156307b53113557da9fe3c662684f9ed6216d98c749588082d996ae35bd",
+      "owner_sha": "868f22927220a8a0ec39485645f9e5f1d7825a7fe3cb1b491a15a3575a7e9861",
+      "sha256": "f1b6e24673d574473298cebb8383904d5a85acfe026a286bcd43066fd8321d23",
+      "step": 124
+    },
+    "effect": {
+      "E_J": 110560.03873909265,
+      "H_m3": 0.0009956616077607117
+    },
+    "experiment": "E8.2",
+    "gates": {
+      "causal_effect": true,
+      "clients_exact": true,
+      "query_rejections": [
+        "halo",
+        "inverted",
+        "unaligned",
+        "nan",
+        "field",
+        "unit",
+        "stale_owner",
+        "stale_step"
+      ],
+      "query_trajectory_exact": true,
+      "sham_rejections": [
+        "excess",
+        "halo",
+        "nan",
+        "negative",
+        "op",
+        "same",
+        "stale_owner",
+        "stale_step",
+        "unit",
+        "version",
+        "zero"
+      ]
+    },
+    "status": "passed"
+  },
+  "status": "passed",
+  "suffix_exact": true
+}
