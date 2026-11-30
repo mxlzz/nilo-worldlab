@@ -114,3 +114,5 @@ E8.1D archive46511779429 SUCCESS, 16 miembros, ZIP1243265 bytes. Cierre causal l
 E8.2 [resultado parcial/incidencia](research/E8/E8.2_INCIDENCIA_1.md): cuatro trayectorias 8 pasos, consultas no mutantes, A/B idénticos, efecto físico y rechazos pasan; consumidor falla por cwd compartido de RBD antes de avanzar. Archivo primero, único retry con cwd separado mismo host, sin modificar leyes/gates.
 
 E8.2-first archivo46512642861 SUCCESS, 31 miembros, ZIP durable05aaf5f42251f290ab09178e52304581999e4483. Retry único con cwd consumidor independiente (sólo workflow modificado), commit37b2361d99a939799b879c2c7d0ce7451aaf9af7. Mantener mismos gates, no nuevo retry.
+
+E8.2 [dictamen](research/E8/E8.2_READBACK.md): retry46518523066 SUCCESS, consulta/control y A/B exactos, 32 pasos productor+4 restart, sufijo exacto y 3 corrupciones+duplicate rechazados. Retención pendiente. GO E8.3 revisión documental después de archivo, no arquitectura definitiva.
