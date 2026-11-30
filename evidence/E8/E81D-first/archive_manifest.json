@@ -1,0 +1,56 @@
+{
+  "artifact_id": 15413649227,
+  "job_id": 142126050378,
+  "job_log_sha256": "a3d11acdd11e08072ba42b1ef19d90715fb7e75484432c3d55fa44b987d999d5",
+  "members": {
+    "e81d-env/head.txt": {
+      "bytes": 41,
+      "sha256": "309d130b0c0f43e1e68fc8ec730354aabe65a292b5f9453e3410823867149d8a"
+    },
+    "e81d-env/lscpu.txt": {
+      "bytes": 3464,
+      "sha256": "7477e580f70745319a6e68d2236db4049b5b21a31ca4a13e475901e8107b7493"
+    },
+    "e81d-env/pip-freeze.txt": {
+      "bytes": 738,
+      "sha256": "4a1185eef80b2053f5d93fce22d2433a6edcd7a03909eb6c5ae2a70d2ab3a663"
+    },
+    "e81d-env/python.txt": {
+      "bytes": 58,
+      "sha256": "22dd6c021d59a35274ef430188eaae413dac583674ce79dc5771b2ad3752c7c6"
+    },
+    "e81d/121/cache_observed.npz": {
+      "bytes": 62352,
+      "sha256": "82116ab0538848b33541fa563faa3b19364a9a46251f0a611b0f8b0b703c51e3"
+    },
+    "e81d/121/cache_plain.npz": {
+      "bytes": 62352,
+      "sha256": "82116ab0538848b33541fa563faa3b19364a9a46251f0a611b0f8b0b703c51e3"
+    },
+    "e81d/121/hydraulic.npz": {
+      "bytes": 522304,
+      "sha256": "0115a9f74613f1b510bd13eabf2a06c24d0c226811732827811382f00e1741cd"
+    },
+    "e81d/result.json": {
+      "bytes": 622,
+      "sha256": "381b2862fec3496361e5b8607a4b43dfc3767f2fe729678b8391576e9547b6ad"
+    },
+    "e81d/source_archive_manifest.json": {
+      "bytes": 1752,
+      "sha256": "e15758cb3f4b980791e3c2eabd816c8ddcc2d23ff8c0d5ef4ada7fe437f95769"
+    },
+    "e81d/source_manifest.json": {
+      "bytes": 1914,
+      "sha256": "3fcbffe5ae899b183cf97a6bddda11796596da895c4bc13cfd1e574fc1a10d7f"
+    },
+    "e81d/upstream_license.md": {
+      "bytes": 1089,
+      "sha256": "c9583c11b4c5130b9a7ce5f9432b3a8881ffff0507afaba40b0fd758759196f0"
+    }
+  },
+  "reports_equal": true,
+  "run_id": 46497451336,
+  "scope": "instrument failure after control121; step235 not attempted",
+  "zip_bytes": 614791,
+  "zip_sha256": "075cf359145fa9a63fc4ec23d13a53a2c39bcabe633d60394023adbb3e60da7a"
+}
