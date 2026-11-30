@@ -5,7 +5,7 @@
   "status": "running",
   "stage": "P7",
   "current_task": "P7.2F",
-  "next_action": "Consultar worldlab-p72f-retention.yml; verificar generación desde0, cotejar hashes de padres, diagnóstico guard y criterios originales, restart si íntegro, archivar resultado. No retry automático. E8 pendiente.",
+  "next_action": "Consultar run46417070492; verificar generación desde0, comparar hashes de padres, gates y restart si íntegro; archivar resultado. Guard_diag seco no se vuelca en stops: no afirmar causa aislada sin evidencia. No retry automático. E8 pendiente.",
   "scientific_next": "P7.2F",
   "scientific_state": {
     "E0_E6": "provisional_limited",
@@ -173,7 +173,7 @@
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "e101230290ebe88a9c404d54d645cf40f3948e27",
+  "last_confirmed_non_state_write": "52226a6fa872858e15c74cfc928911a0dc28d287",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
