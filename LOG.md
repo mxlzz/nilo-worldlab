@@ -217,3 +217,5 @@ CI45633814018 SUCCESS ya concluida antes de ARCH; log/JSON recuperados. Dos hori
 - P7.2F run46417070492 iniciado. Revisión postlanzamiento: guard_diag no se vuelca en except seco; limitación de diagnóstico accesorio, no de repetición. No duplicar run.
 
 - 2026-11-30 P7.2F CI46417070492 FAILURE, 1920 pasos nuevos válidos, ambos padres exactos, estados coincidentes y mismo fallo frozen al481; inconclusa, no restart. Artefacto15376572869 archivo pendiente. Retomar E8 tras archivo.
+
+- 2026-11-30 P7.2F archive46418105054 SUCCESS, 38 miembros. Usuario solicita diagnóstico causal; P7.2D prerregistro de 12 intentos de un paso y 3 fixtures, distinguir dominio GA y frontera sólida, sin cambio de guards.

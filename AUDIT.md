@@ -307,3 +307,5 @@ Forced T media 300→300.0072448708K a12s→300.0044255013K a24s. Dark final299.
 - P7.2F defecto propio de retención de diagnóstico seco detectado postlanzamiento; no afirmar causa aislada, no cancelar ni duplicar corrida autorizada. Gates intactos.
 
 - P7.2F autoverificación: repetición desde0 reproduce estados y fallo; recuperación no es condición necesaria. stops vacío, causa de guard compuesto no aislada, no cambio de criterios ni dictamen. No tercer diseño ni nueva repetición; cierre de línea condicionado a archivo. Sin auditor independiente.
+
+- P7.2D autoverificación de diseño: reutilización exacta de operadores y padres, comparación instrumentada/no instrumentada; identidad algebraica de remap y contraejemplo sintético no prueban alcanzabilidad natural. No modificar dictamen P7.2 ni adoptar corrección; E8 suspendida hasta diagnóstico. Sin auditor independiente.

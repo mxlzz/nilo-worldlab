@@ -74,3 +74,5 @@ P7.2R [inconclusa](research/P7/P7.2R_READBACK.md): recuperación exacta, live/ou
 P7.2R archivo46350053611 verificado, inconclusa intacta. Por solicitud explícita del usuario, [P7.2F](research/P7/P7.2F_PROTOCOLO_REPETICION.md) repetición íntegra desde0 con mismas semillas, ROI120 y guards; diagnóstico de sólo lectura. E8 en espera de dictamen, sin retry automático.
 
 P7.2F [inconclusa reproducida desde0](research/P7/P7.2F_READBACK.md): padres/estados y respuesta parcial coinciden, frozen falla mismo guard al481; sin restart nuevo. No insistir. E8 tras archivo.
+
+P7.2F archivo46418105054 verificado. Usuario autoriza diagnóstico causal antes de E8: [P7.2D](research/P7/P7.2D_PROTOCOLO_CAUSAL.md), un intervalo desde padres archivados con captura completa y controles, fixture de dominio remap. No repetir P7.2 ni cambiar leyes. E8 suspendida.
