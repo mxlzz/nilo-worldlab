@@ -4,12 +4,12 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "P7",
-  "current_task": "P7.2I",
-  "next_action": "Consultar worldlab-p72i-closures.yml; verificar fixtures, controles, referencia independiente y 6 muestras, archivar resultados. No adoptar por balance únicamente ni ejecutar P7.2. Evaluar benchmark físico/valor marginal antes de integración; E8 suspendida.",
-  "scientific_next": "P7.2I",
+  "current_task": "P7.2I-archive",
+  "next_action": "Consultar worldlab-archive-p72i.yml; verificar ZIP/12 NPZ y reportes. Diseñar benchmark transitorio fijo, contraste GA nativo y referencia independiente, límites de historia y costo, buscar datos físicos pertinentes sin ajustar gates. No adoptar ni integrar aún; E8 suspendida.",
+  "scientific_next": "P7.2I-benchmark-design",
   "scientific_state": {
     "E0_E6": "provisional_limited",
-    "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_cause_archived_P72I_preregistered",
+    "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_cause_archived_P72I_both_pass_isolated_archive_pending",
     "E8": "not_started",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
@@ -177,13 +177,15 @@
     "evidence/P7/P72D/readback.json",
     "evidence/P7/P72D/archive_manifest.json",
     "research/P7/P7.2I_REVISION_INFILTRACION.md",
-    "research/P7/P7.2I_PROTOCOLO_CIERRES.md"
+    "research/P7/P7.2I_PROTOCOLO_CIERRES.md",
+    "research/P7/P7.2I_READBACK.md",
+    "evidence/P7/P72I/readback.json"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "6e6e9421327e8aa83dc76db45e33be7f951ad720",
+  "last_confirmed_non_state_write": "b25d6ee5977b5763e7089894af608f8b1919e1a4",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
