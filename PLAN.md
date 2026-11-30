@@ -106,3 +106,5 @@ E8.1D [incidencia instrumental](research/E8/E8.1D_INCIDENCIA_1.md): control121 e
 E8.1D-first retención: verificación11 miembros positiva, push rechazado por concurrencia. Recuperar archivo con rerun del mismo job, sin escrituras concurrentes; sólo después corregir inspector y reejecutar diagnóstico.
 
 E8.1D-first archivo recuperado en 9630b97bcbe7f7ffc1c4595d6da2f82c3c95d8e9, 11 miembros. Corrección instrumental exacta 87c37f74ef8b8c8cab6be01563a031faff12762a; retry único activado 91e616e5e8c988d6e2873764ca5781636335529b. No física modificada ni nuevo retry permitido.
+
+E8.1D [dictamen causal](research/E8/E8.1D_READBACK.md): retry46504945207 SUCCESS, guard235 reproducido, nodo609, roundtrip volumen→caudal→volumen introduce exceso 1.77e-74m³. Archivo pendiente. Conservar negativo 2025, base900 para E8.2; diferir corrección hidráulica hasta necesidad, no relajar guard.
