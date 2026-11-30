@@ -1,3 +1,4 @@
+# Single instrumental retry: explicit xarray key access, unchanged gates.
 name: WorldLab E8.1D hydraulic diagnosis
 on:
   push:
