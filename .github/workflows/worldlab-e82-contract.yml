@@ -1,0 +1,57 @@
+name: WorldLab E8.2 physical contract
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/worldlab-e82-contract.yml]
+permissions:
+  contents: read
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  contract:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/
+            /evidence/E8/E81/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Install runtime and record environment
+        run: |
+          python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0
+          mkdir e82-env
+          python -m pip freeze > e82-env/pip-freeze.txt
+          lscpu > e82-env/lscpu.txt
+          python -VV > e82-env/python.txt
+          git rev-parse HEAD > e82-env/head.txt
+          python -m py_compile experiments/e82_contract.py
+      - name: Produce four controlled trajectories
+        run: python experiments/e82_contract.py producer e82-producer
+      - name: Consume checkpoint in a fresh process
+        run: |
+          cp -r e82-producer/A/checkpoint e82-input
+          python experiments/e82_contract.py consumer e82-input e82-consumer
+      - name: Compare suffix and event log
+        run: python experiments/e82_contract.py compare e82-producer e82-consumer e82-comparison.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: e82-contract
+          path: |
+            e82-env/
+            e82-producer/
+            e82-input/
+            e82-consumer/
+            e82-comparison.json
+          retention-days: 30
