@@ -64,14 +64,14 @@ def fracinfo(v):
     return {"rational":str(v),"approx":float(v),"sign":int(v>0)-int(v<0)}
 def inspect(cap,ds,b):
     h,q,hl,c=(cap["final_"+n] for n in ("hh","q","hl","c"))
-    active=ds.active.values.astype(bool);t=ds.tail.values;hd=ds.head.values
+    active=ds["active"].values.astype(bool);t=ds["tail"].values;hd=ds["head"].values
     pred={"negative_h":np.flatnonzero(h<0),"halo_h":np.flatnonzero(h[~c]!=b.FILM),"inactive_q":np.flatnonzero((~active)&(q!=0)),"active_hl":np.flatnonzero(active&~(hl>0))}
     pred["halo_h"]=np.flatnonzero((~c)&(h!=b.FILM))
     pred["nonfinite_h"]=np.flatnonzero(~np.isfinite(h));pred["nonfinite_q"]=np.flatnonzero(~np.isfinite(q));pred["nonfinite_hl"]=np.flatnonzero(~np.isfinite(hl))
     report={"violations":{n:v.tolist() for n,v in pred.items()},"minimum_h_m":float(np.min(h)),"nodes":[]}
     for i in pred["negative_h"]:
         i=int(i);H=cap["final_H"][i];rain=exact(float(cap["final_rr"])*b.DT*b.A) if c[i] else Fraction(0)
-        row={"node":i,"x_m":float(ds.x.values[i]),"y_m":float(ds.y.values[i]),"H_m3":float(H),"hh_m":float(h[i]),"native_h_m":float(cap["native_hh"][i]),"scale":float(cap["final_scale"][i]),"gross_m3":float(cap["final_gross"][i]),"incoming_m3":float(cap["final_incoming"][i]),"stages":{}}
+        row={"node":i,"x_m":float(ds["x"].values[i]),"y_m":float(ds["y"].values[i]),"H_m3":float(H),"hh_m":float(h[i]),"native_h_m":float(cap["native_hh"][i]),"scale":float(cap["final_scale"][i]),"gross_m3":float(cap["final_gross"][i]),"incoming_m3":float(cap["final_incoming"][i]),"stages":{}}
         for label in ("f","accepted","ff"):
             f=cap["final_"+label];source=np.where(f>=0,t,hd);dest=np.where(f>=0,hd,t)
             outgoing=sum((exact(abs(x)) for x in f[source==i]),Fraction(0))
