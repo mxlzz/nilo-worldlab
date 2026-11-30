@@ -4,12 +4,12 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "P7",
-  "current_task": "P7.2R",
-  "next_action": "Consultar worldlab-p72r-retention.yml; verificar recuperación, guards, sufijo y gates funcionales; archivar resultado aun negativo/inconcluso. No retry adicional ni cambiar umbrales. Auditar P7 y decidir E8 o brecha física.",
-  "scientific_next": "P7.2R",
+  "current_task": "P7.2R-archive",
+  "next_action": "Consultar worldlab-archive-p72r.yml; cotejar ZIP, prefijos, padres y checkpoint. Cerrar línea territorial P7 negativa/inconclusa, E7 abierta. Leer criterio original E8 y diseñar evaluación mínima de viabilidad/contrato, contrastar IDEA-WL-001 como brecha; no repetir P7.2 ni modificar guard. Sin arquitectura definitiva.",
+  "scientific_next": "E8-design",
   "scientific_state": {
     "E0_E6": "provisional_limited",
-    "E7": "open_E71b_negative_P71_negative_archived_P72_instrument_failure_archived_P72R_preregistered",
+    "E7": "open_E71b_negative_P71_negative_archived_P72R_inconclusive_archive_pending",
     "E8": "not_started",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
@@ -162,13 +162,16 @@
     "research/P7/P7.2R_PROTOCOLO_RECUPERACION.md",
     "evidence/P7/P72-original/readback.json",
     "research/P7/P7.2R_PREPARACION.md",
-    "evidence/P7/P72-original/archive_manifest.json"
+    "evidence/P7/P72-original/archive_manifest.json",
+    "research/P7/P7.2R_READBACK.md",
+    "research/P7/P7_AUDITORIA_PROVISIONAL.md",
+    "evidence/P7/P72R/readback.json"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "c43ce9c8086c2fadd1c2d9e21df8dd497492384e",
+  "last_confirmed_non_state_write": "cbda061f390daf201dd03eca7da27c480df56f91",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -191,5 +194,5 @@
     "simulation": "documentary_pass",
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
-  "updated_at": "2026-11-28"
+  "updated_at": "2026-11-30"
 }
