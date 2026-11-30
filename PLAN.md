@@ -80,3 +80,5 @@ P7.2F archivo46418105054 verificado. Usuario autoriza diagnóstico causal antes 
 P7.2D [diagnóstico positivo](research/P7/P7.2D_READBACK.md): dominio GA equivalente incompatible tras remap, frontera sólida válida, D2 contraejemplo conservativo (antecedente P3.2b). No demuestra alcanzabilidad live. E8 suspendida; después de archivo evaluar alternativas de infiltración antes de implementar; no repetir P7.2.
 
 P7.2D archivo46433748611 verificado. [Revisión P7.2I](research/P7/P7.2I_REVISION_INFILTRACION.md): ensayar cierre constante finito B y capilar referencia seca G, sin adopción. [Prerregistro](research/P7/P7.2I_PROTOCOLO_CIERRES.md): analíticas, corrupciones, seis muestras post-remap, comparación cuadratura, sin ejecución integrada ni cambio de GA histórica. E8 suspendida.
+
+P7.2I [ambos cierres pasan aislados](research/P7/P7.2I_READBACK.md), sin adopción; comparación transitoria fija/limitaciones de historia antes de integración, no calibración supuesta. E8 suspendida, archivo pendiente.

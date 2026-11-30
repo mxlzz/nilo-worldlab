@@ -1,0 +1,296 @@
+{
+  "K_m_s": 0.000001,
+  "candidate_failures": {
+    "B": [],
+    "G": []
+  },
+  "candidate_pass": {
+    "B": true,
+    "G": true
+  },
+  "cases": {
+    "seed26061107_frozen": {
+      "B": {
+        "global_res": 0,
+        "infiltration_invalid_nodes_m3": 4.0000000001150227e-7,
+        "infiltration_m3": 0.00008840000000251425,
+        "local_res": 0,
+        "previously_invalid_eligible_nodes": 1,
+        "reference_error_m": 2.875570976809943e-18,
+        "solve_seconds": 0.00015368900000112262
+      },
+      "G": {
+        "global_res": 0,
+        "infiltration_invalid_nodes_m3": 0.0000010267866041302476,
+        "infiltration_m3": 0.00021826559648716048,
+        "local_res": 1.1102230246251565e-16,
+        "previously_invalid_eligible_nodes": 1,
+        "reference_error_m": 2.452327406610486e-16,
+        "solve_seconds": 0.004931395999996369
+      },
+      "legacy_domain_valid": false
+    },
+    "seed26061107_live": {
+      "B": {
+        "global_res": 0,
+        "infiltration_invalid_nodes_m3": 0,
+        "infiltration_m3": 0.00008840000000251425,
+        "local_res": 0,
+        "previously_invalid_eligible_nodes": 0,
+        "reference_error_m": 2.875570976809943e-18,
+        "solve_seconds": 0.00015329800000074556
+      },
+      "G": {
+        "global_res": 0,
+        "infiltration_invalid_nodes_m3": 0,
+        "infiltration_m3": 0.00021795611792382874,
+        "local_res": 2.220446049250313e-16,
+        "previously_invalid_eligible_nodes": 0,
+        "reference_error_m": 2.460453893646003e-16,
+        "solve_seconds": 0.004995170999997356
+      },
+      "legacy_domain_valid": true,
+      "legacy_infiltration_m3": 0.0005016027835142711
+    },
+    "seed26061107_outlet": {
+      "B": {
+        "global_res": 0,
+        "infiltration_invalid_nodes_m3": 0,
+        "infiltration_m3": 0.00008840000000251425,
+        "local_res": 0,
+        "previously_invalid_eligible_nodes": 0,
+        "reference_error_m": 2.875570976809943e-18,
+        "solve_seconds": 0.00014584699999886652
+      },
+      "G": {
+        "global_res": 0,
+        "infiltration_invalid_nodes_m3": 0,
+        "infiltration_m3": 0.0002179624120556417,
+        "local_res": 2.220446049250313e-16,
+        "previously_invalid_eligible_nodes": 0,
+        "reference_error_m": 2.452327406610486e-16,
+        "solve_seconds": 0.005050052000001415
+      },
+      "legacy_domain_valid": true,
+      "legacy_infiltration_m3": 0.0005016967973936609
+    },
+    "seed26061108_frozen": {
+      "B": {
+        "global_res": 0,
+        "infiltration_invalid_nodes_m3": 8.000000000091267e-7,
+        "infiltration_m3": 0.00008842024723118569,
+        "local_res": 0,
+        "previously_invalid_eligible_nodes": 2,
+        "reference_error_m": 2.875570976809943e-18,
+        "solve_seconds": 0.00015160499999922195
+      },
+      "G": {
+        "global_res": 0,
+        "infiltration_invalid_nodes_m3": 0.0000041226303791191965,
+        "infiltration_m3": 0.00021926434854559196,
+        "local_res": 2.220446049250313e-16,
+        "previously_invalid_eligible_nodes": 2,
+        "reference_error_m": 2.471104274166542e-16,
+        "solve_seconds": 0.0048001210000023775
+      },
+      "legacy_domain_valid": false
+    },
+    "seed26061108_live": {
+      "B": {
+        "global_res": 0,
+        "infiltration_invalid_nodes_m3": 0,
+        "infiltration_m3": 0.00008842027703828692,
+        "local_res": 0,
+        "previously_invalid_eligible_nodes": 0,
+        "reference_error_m": 3.03853879237269e-18,
+        "solve_seconds": 0.00013269800000159648
+      },
+      "G": {
+        "global_res": 0,
+        "infiltration_invalid_nodes_m3": 0,
+        "infiltration_m3": 0.00021855067889953173,
+        "local_res": 1.1102230246251565e-16,
+        "previously_invalid_eligible_nodes": 0,
+        "reference_error_m": 2.478282613696726e-16,
+        "solve_seconds": 0.004849524000000827
+      },
+      "legacy_domain_valid": true,
+      "legacy_infiltration_m3": 0.0005169261068881936
+    },
+    "seed26061108_outlet": {
+      "B": {
+        "global_res": 0,
+        "infiltration_invalid_nodes_m3": 0,
+        "infiltration_m3": 0.00008842024723118569,
+        "local_res": 0,
+        "previously_invalid_eligible_nodes": 0,
+        "reference_error_m": 2.875570976809943e-18,
+        "solve_seconds": 0.00014944200000144292
+      },
+      "G": {
+        "global_res": 0,
+        "infiltration_invalid_nodes_m3": 0,
+        "infiltration_m3": 0.00021856104112846775,
+        "local_res": 2.220446049250313e-16,
+        "previously_invalid_eligible_nodes": 0,
+        "reference_error_m": 2.471104274166542e-16,
+        "solve_seconds": 0.004847912000002452
+      },
+      "legacy_domain_valid": true,
+      "legacy_infiltration_m3": 0.0005171082562309276
+    }
+  },
+  "dt_s": 0.1,
+  "experiment": "P7.2I",
+  "fixtures": {
+    "B": {
+      "K0": {
+        "global_res": 0,
+        "infiltration_m3": 0,
+        "local_res": 0,
+        "reference_error_m": 0,
+        "solve_seconds": 0.0000812709999991057
+      },
+      "dry_pore": {
+        "global_res": 0,
+        "infiltration_m3": 4e-7,
+        "local_res": 0,
+        "reference_error_m": 0,
+        "solve_seconds": 0.00023696199999534429
+      },
+      "dt0": {
+        "global_res": 0,
+        "infiltration_m3": 0,
+        "local_res": 0,
+        "reference_error_m": 0,
+        "solve_seconds": 0.00007102500000399914
+      },
+      "film": {
+        "global_res": 0,
+        "infiltration_m3": 0,
+        "local_res": 0,
+        "reference_error_m": 0,
+        "solve_seconds": 0.00006683000000151651
+      },
+      "no_soil": {
+        "global_res": 0,
+        "infiltration_m3": 0,
+        "local_res": 0,
+        "reference_error_m": 0,
+        "solve_seconds": 0.00008102099999973689
+      },
+      "no_surface": {
+        "global_res": 0,
+        "infiltration_m3": 0,
+        "local_res": 0,
+        "reference_error_m": 0,
+        "solve_seconds": 0.00006857200000354169
+      },
+      "partial": {
+        "global_res": 0,
+        "infiltration_m3": 3.999999999976245e-7,
+        "local_res": 0,
+        "reference_error_m": 5.938759751436713e-19,
+        "solve_seconds": 0.00007583200000027546
+      },
+      "reject_capacity": true,
+      "reject_halo": true,
+      "reject_nan": true,
+      "reject_negative": true,
+      "reject_negative_K": true,
+      "reject_negative_dt": true,
+      "saturated": {
+        "global_res": 0,
+        "infiltration_m3": 0,
+        "local_res": 0,
+        "reference_error_m": 0,
+        "solve_seconds": 0.00007164699999862023
+      }
+    },
+    "G": {
+      "K0": {
+        "global_res": 0,
+        "infiltration_m3": 0,
+        "local_res": 0,
+        "reference_error_m": 0,
+        "solve_seconds": 0.00007634400000000596
+      },
+      "dry_continuity": 9.999998761998571e-11,
+      "dry_pore": {
+        "global_res": 0,
+        "infiltration_m3": 0.00043499680835275983,
+        "local_res": 0,
+        "reference_error_m": 1.0570971181733668e-18,
+        "solve_seconds": 0.00014282200000081957
+      },
+      "dt0": {
+        "global_res": 0,
+        "infiltration_m3": 0,
+        "local_res": 0,
+        "reference_error_m": 0,
+        "solve_seconds": 0.00007662400000185698
+      },
+      "film": {
+        "global_res": 0,
+        "infiltration_m3": 0,
+        "local_res": 0,
+        "reference_error_m": 0,
+        "solve_seconds": 0.00007008400000074744
+      },
+      "no_soil": {
+        "global_res": 0,
+        "infiltration_m3": 0,
+        "local_res": 0,
+        "reference_error_m": 0,
+        "solve_seconds": 0.0000747919999994906
+      },
+      "no_surface": {
+        "global_res": 0,
+        "infiltration_m3": 0,
+        "local_res": 0,
+        "reference_error_m": 0,
+        "solve_seconds": 0.00007397000000253229
+      },
+      "old_threshold": 1.304512053934559e-15,
+      "partial": {
+        "global_res": 0,
+        "infiltration_m3": 0.0000011809476788693374,
+        "local_res": 0,
+        "reference_error_m": 7.731293226063626e-19,
+        "solve_seconds": 0.0001359019999966904
+      },
+      "reject_capacity": true,
+      "reject_halo": true,
+      "reject_nan": true,
+      "reject_negative": true,
+      "reject_negative_K": true,
+      "reject_negative_dt": true,
+      "saturated": {
+        "global_res": 0,
+        "infiltration_m3": 0,
+        "local_res": 0,
+        "reference_error_m": 0,
+        "solve_seconds": 0.00008291299999996227
+      },
+      "zero_head_limit": true
+    }
+  },
+  "instrument_errors": [],
+  "outputs": {
+    "seed26061107_frozen-B.npz": "6d8e20633b6e65b41be5bb1a9407a2d6b5624ecfcb2f5e1eb7d90f0820f8f2ac",
+    "seed26061107_frozen-G.npz": "a57bac05f57055c738727dd87359dcf16001ba29adfd081452c797ca9a48975e",
+    "seed26061107_live-B.npz": "056dd957aad67064447b78e2fdd1f2bb4e6b60eb04b852f2cbf2d1e1e3a111f6",
+    "seed26061107_live-G.npz": "09ee96255e94b78b787360748a1e2886101751cd2ebeac60d5cfdf7fbabe7e99",
+    "seed26061107_outlet-B.npz": "76691f730981723377273073abd53e8e33522b45ef8b98e9c05e0b562f59cacc",
+    "seed26061107_outlet-G.npz": "177805a4ace3880b24a5fddd46eab9bcc10a3ba72c5b761d01649e848e5f90d2",
+    "seed26061108_frozen-B.npz": "3de60d4a7f212af4ac1e492d204e675d6594553243094b0c1ac77a19b6581869",
+    "seed26061108_frozen-G.npz": "d1e3ea6ed7d9c1dca862c13616efe7bfeecbd2892da9f62ee33b6d229336fd7c",
+    "seed26061108_live-B.npz": "71577d91e6541504b6d0123d88a603d3767432f72cfae025f4e2fdc939740039",
+    "seed26061108_live-G.npz": "a974efaf22eb9fdec1d30f21fe7e3dcf1a2b71d55c6685fe9f387cc18fc43912",
+    "seed26061108_outlet-B.npz": "cb541509e3d3db33afceddd5f72311836c1d847961555b7cc3d137541eb82055",
+    "seed26061108_outlet-G.npz": "51da2f652f6f1ca86b88c6e255488b50dfa7f98b5f4a95dbc8a85c72e0cd25f8"
+  },
+  "peak_rss_kib": 209568,
+  "psi_m": 0.10764864104967198,
+  "wall_seconds": 0.18613231299999455
+}

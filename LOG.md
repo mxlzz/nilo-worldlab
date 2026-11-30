@@ -223,3 +223,5 @@ CI45633814018 SUCCESS ya concluida antes de ARCH; log/JSON recuperados. Dos hori
 - 2026-11-30 P7.2D CI46431004348 SUCCESS, D1 6/6 y D2 positiva, .548s. F inválida en nodos25/26 por depósito bruto seco, agua/sólido conservados. Recuperado antecedente P3.2b. Archivo15384713497 pendiente. GO evaluación de contrato infiltración; E8 suspendida.
 
 - 2026-11-30 P7.2D archive46433748611 SUCCESS, 18 miembros. Revisión externa dirigida de GA, déficit-constante, GAR/capas y Richards; GO P7.2I dos cierres aislados B/G, sin dependencias nuevas, gates prospectivos. E8 suspendida.
+
+- 2026-11-30 P7.2I CI46435337786 SUCCESS, B/G ambos gates positivos, 6/6 muestras y controles, .186s. G ~2.47× transferencia B, mayor costo aislado; no elegir por éxito numérico. Archivo15387201941 pendiente; siguiente benchmark físico nominal fijo y revisión historia.
