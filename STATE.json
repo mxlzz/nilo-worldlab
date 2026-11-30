@@ -4,13 +4,13 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "E8.1D-retry-readback",
-  "next_action": "Recuperar retry E8.1D 46504945207; cotejar control121 y fallo235 con protocolo intacto, retener datos y logs, archivar antes de dictamen. Si nueva falla instrumental no repetir, E8.2 base900 tras dictamen.",
-  "scientific_next": "E8.1D-readback",
+  "current_task": "E8.1D-archive",
+  "next_action": "Verificar archivo E8.1D por workflow worldlab-archive-e81d.yml, ZIP/manifiesto, sin escrituras mientras activo. Después E8.2 base900, prerregistro de contrato no mutante y transferencia conservativa/restart. Corrección roundtrip hidráulico diferida hasta bloqueo real; conservar negativo2025.",
+  "scientific_next": "E8.2-preparation",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited",
-    "E8": "E81_partial_archived_E81D_first_archived_single_retry_launched",
+    "E8": "E81_partial_archived_E81D_cause_confirmed_archive_pending",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
     "P1_A_R": "passed_ci_readback",
@@ -210,13 +210,18 @@
     "experiments/archive_e81d_first.py",
     ".github/workflows/worldlab-archive-e81d-first.yml",
     "evidence/E8/E81D-first/archive-job-142132047951.log",
-    "evidence/E8/E81D-first/archive_manifest.json"
+    "evidence/E8/E81D-first/archive_manifest.json",
+    "research/E8/E8.1D_READBACK.md",
+    "evidence/E8/E81D/readback.json",
+    "evidence/E8/E81D/job-142152588710.log",
+    "experiments/archive_e81d.py",
+    ".github/workflows/worldlab-archive-e81d.yml"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "f21fced38f5c8bd504b9b17c18ec5dfb751268bb",
+  "last_confirmed_non_state_write": "c7a7a5fae3e789570681e005f31a9822de7bfc20",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
