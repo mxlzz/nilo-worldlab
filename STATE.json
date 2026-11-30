@@ -4,13 +4,13 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "E8.1D-first-archive-recovery",
-  "next_action": "Comprobar rerun de archive job142132047951/run46499149331; ZIP verificado en primer intento pero push rechazado por escrituras concurrentes propias. No escribir main mientras archivador activo. Confirmar ZIP/manifiesto remotos y sólo entonces corregir acceso por clave de inspector y lanzar único retry diagnóstico. No repetir E8.1.",
-  "scientific_next": "E8.1D-instrument-retry",
+  "current_task": "E8.1D-retry-readback",
+  "next_action": "Recuperar retry E8.1D 46504945207; cotejar control121 y fallo235 con protocolo intacto, retener datos y logs, archivar antes de dictamen. Si nueva falla instrumental no repetir, E8.2 base900 tras dictamen.",
+  "scientific_next": "E8.1D-readback",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited",
-    "E8": "E81_partial_archived_E81D_instrument_failure_archive_push_conflict",
+    "E8": "E81_partial_archived_E81D_first_archived_single_retry_launched",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
     "P1_A_R": "passed_ci_readback",
@@ -209,13 +209,14 @@
     "evidence/E8/E81D-first/job-142126050378.log",
     "experiments/archive_e81d_first.py",
     ".github/workflows/worldlab-archive-e81d-first.yml",
-    "evidence/E8/E81D-first/archive-job-142132047951.log"
+    "evidence/E8/E81D-first/archive-job-142132047951.log",
+    "evidence/E8/E81D-first/archive_manifest.json"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "785a85b94e8d8152552faec8fad5e88b7107a8f4",
+  "last_confirmed_non_state_write": "f21fced38f5c8bd504b9b17c18ec5dfb751268bb",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
