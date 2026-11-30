@@ -337,3 +337,5 @@ Forced T media 300→300.0072448708K a12s→300.0044255013K a24s. Dark final299.
 - E8.1D autoverificación: falla atribuible al inspector propio por nombre de variable tail que coincide con método Dataset, no a física. Cotejo de archivo E8.1 pasó al alcanzar control121, exacto sin/con instrumentación; no hay evidencia de causa del paso235. Preservar primer resultado inconcluso y corregir acceso explícito por clave sólo tras archivo. Un retry instrumental, sin alterar criterio. Sin auditor independiente.
 
 - E8.1D-first archivo: conflicto de escritura causado por actualizaciones propias concurrentes con el archivador, no pérdida del artefacto ni fallo de integridad. Registrar y actualizar estado antes de rerun; evitar toda escritura en main mientras job de archivo activo. No force push ni repetir diagnóstico. Autoverificación.
+
+- E8.1D recuperación: éxito archivo intento2, tamaño remoto y manifiesto cotejados; no rehash independiente en esta lectura. Diff inspector limitado a acceso explícito tail/head/active/x/y; no modificar física ni captura/criterios. Un retry, no repetir E8.1. Sin auditor independiente; no escrituras concurrentes con futuros archivadores.
