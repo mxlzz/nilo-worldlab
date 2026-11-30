@@ -319,3 +319,5 @@ Forced T media 300→300.0072448708K a12s→300.0044255013K a24s. Dark final299.
 - P7.2J autoverificación de diseño: referencia de ecuaciones no valida naturaleza, historial idéntico en stocks implica limitación no resoluble sin representación adicional. G provisional sólo si pasa, B control, sin elección por P7.2. Búsqueda acotada sin serie compatible verificada; no afirmar inexistencia. Sin auditor independiente.
 
 - P7.2J autoverificación: gates positivos, sólo referencia matemática/numérica, no calibración. Ratio costo aislado ~67, no costo de mundo; limitación de historia retenida. G seleccionado provisionalmente para prueba integrada acotada, no adopción; cerrar brecha y retomar E8 si pasa. Prioridad computacional ratificada, sin cambio de objetivos. Sin auditor independiente.
+
+- P7.2K autoverificación de diseño: funciones validate/advance derivadas de P6.1R, cambio explícito de dominio físico y operador, frontera sólida intacta; control pre-infiltración exacto, estrés artificial no calibrado. Nuevas semillas, restart y metadatos; G sigue candidato. No inferir aprobación P7.2/E7 ni adopción definitiva. Sin auditor independiente.

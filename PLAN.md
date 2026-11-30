@@ -86,3 +86,5 @@ P7.2I [ambos cierres pasan aislados](research/P7/P7.2I_READBACK.md), sin adopci�
 P7.2I archivo46437852301 verificado. [P7.2J](research/P7/P7.2J_PROTOCOLO_TRANSITORIO.md) benchmark nominal de columna fija: cabeza constante, pulso finito, GA nativo, referencia independiente, historia y costo; no datos empíricos compatibles verificados. No integrar hasta dictamen.
 
 P7.2J [benchmark positivo limitado](research/P7/P7.2J_READBACK.md), G candidato provisional a P7.2K acople integrado y restart, B baseline, no calibración empírica. Archivo pendiente; E8 tras dictamen de compatibilidad. Prioridad computacional ratificada por usuario: medir costo, diferir optimización intensiva a E8 o bloqueo real.
+
+P7.2J archivo46482879616 verificado. [P7.2K](research/P7/P7.2K_PROTOCOLO_ACOPLE.md): G candidato integrado reversible, 4 controles legado/4 nuevos pasos de estrés, 2×480 live nuevas semillas y restart240, no cambiar otros operadores ni repetir retención. E8 tras dictamen, costo medido sin optimización.
