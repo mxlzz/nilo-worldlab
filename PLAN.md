@@ -112,3 +112,5 @@ E8.1D [dictamen causal](research/E8/E8.1D_READBACK.md): retry46504945207 SUCCESS
 E8.1D archive46511779429 SUCCESS, 16 miembros, ZIP1243265 bytes. Cierre causal limitado; E8.1 negativo2025 intacto. [E8.2 prerregistro](research/E8/E8.2_PROTOCOLO_CONTRATO.md) y [arnés](experiments/e82_contract.py) con cuatro trayectorias de 8 pasos desde scale32/120, consulta/rechazos, transferencia1L con energía, restart4 pasos en proceso fresco. CI activado f0408b0a3538cbce098a5de2be010f62a46253c1. Sin nuevo motor ni física.
 
 E8.2 [resultado parcial/incidencia](research/E8/E8.2_INCIDENCIA_1.md): cuatro trayectorias 8 pasos, consultas no mutantes, A/B idénticos, efecto físico y rechazos pasan; consumidor falla por cwd compartido de RBD antes de avanzar. Archivo primero, único retry con cwd separado mismo host, sin modificar leyes/gates.
+
+E8.2-first archivo46512642861 SUCCESS, 31 miembros, ZIP durable05aaf5f42251f290ab09178e52304581999e4483. Retry único con cwd consumidor independiente (sólo workflow modificado), commit37b2361d99a939799b879c2c7d0ce7451aaf9af7. Mantener mismos gates, no nuevo retry.
