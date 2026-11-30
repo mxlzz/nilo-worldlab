@@ -1,0 +1,141 @@
+{
+  "cases": {
+    "121": {
+      "archive_owner121_exact": true,
+      "diagnostic": {
+        "minimum_h_m": 1e-8,
+        "nodes": [],
+        "violations": {
+          "active_hl": [],
+          "halo_h": [],
+          "inactive_q": [],
+          "negative_h": [],
+          "nonfinite_h": [],
+          "nonfinite_hl": [],
+          "nonfinite_q": []
+        }
+      },
+      "instrumentation_exact": true,
+      "observed_error": null,
+      "observed_owner": "819515f5b45c31db880e0f94ce09a218b111d6b81876e1168a388ca2b74444ce",
+      "parent_owner": "a058c031671982f533372df5b1373ab45b0639dcad4c8882cad29d3fcf7aa8a3",
+      "plain_error": null,
+      "plain_owner": "819515f5b45c31db880e0f94ce09a218b111d6b81876e1168a388ca2b74444ce"
+    },
+    "235": {
+      "diagnostic": {
+        "minimum_h_m": -4.421718300208356e-75,
+        "nodes": [
+          {
+            "H_m3": 1.3891123940922187e-58,
+            "Hn_m3": -1.7686873200833423e-74,
+            "gross_m3": 1.389112394092219e-58,
+            "hh_m": -4.421718300208356e-75,
+            "incoming_m3": 0,
+            "native_h_m": -0.000013386424335585926,
+            "node": 609,
+            "scale": 2.5942558656224926e-54,
+            "stages": {
+              "accepted": {
+                "balance": {
+                  "approx": 0,
+                  "rational": "0",
+                  "sign": 0
+                },
+                "incoming": {
+                  "approx": 0,
+                  "rational": "0",
+                  "sign": 0
+                },
+                "outgoing": {
+                  "approx": 1.3891123940922187e-58,
+                  "rational": "7853917299677155/56539106072908298546665520023773392506479484700019806659891398441363832832",
+                  "sign": 1
+                },
+                "stock_minus_outgoing": {
+                  "approx": 0,
+                  "rational": "0",
+                  "sign": 0
+                }
+              },
+              "f": {
+                "balance": {
+                  "approx": -0.000053545697342343703,
+                  "rational": "-3027425861786614626668732323677943993198612047399039689399838846347293/56539106072908298546665520023773392506479484700019806659891398441363832832",
+                  "sign": -1
+                },
+                "incoming": {
+                  "approx": 0,
+                  "rational": "0",
+                  "sign": 0
+                },
+                "outgoing": {
+                  "approx": 0.000053545697342343703,
+                  "rational": "246935943780631/4611686018427387904",
+                  "sign": 1
+                },
+                "stock_minus_outgoing": {
+                  "approx": -0.000053545697342343703,
+                  "rational": "-3027425861786614626668732323677943993198612047399039689399838846347293/56539106072908298546665520023773392506479484700019806659891398441363832832",
+                  "sign": -1
+                }
+              },
+              "ff": {
+                "balance": {
+                  "approx": -1.7686873200833423e-74,
+                  "rational": "-1/56539106072908298546665520023773392506479484700019806659891398441363832832",
+                  "sign": -1
+                },
+                "incoming": {
+                  "approx": 0,
+                  "rational": "0",
+                  "sign": 0
+                },
+                "outgoing": {
+                  "approx": 1.389112394092219e-58,
+                  "rational": "1963479324919289/14134776518227074636666380005943348126619871175004951664972849610340958208",
+                  "sign": 1
+                },
+                "stock_minus_outgoing": {
+                  "approx": -1.7686873200833423e-74,
+                  "rational": "-1/56539106072908298546665520023773392506479484700019806659891398441363832832",
+                  "sign": -1
+                }
+              }
+            },
+            "x_m": 90,
+            "y_m": 24
+          }
+        ],
+        "violations": {
+          "active_hl": [],
+          "halo_h": [],
+          "inactive_q": [],
+          "negative_h": [
+            609
+          ],
+          "nonfinite_h": [],
+          "nonfinite_hl": [],
+          "nonfinite_q": []
+        }
+      },
+      "instrumentation_exact": true,
+      "observed_error": {
+        "message": "hydraulic bounds",
+        "type": "ValueError"
+      },
+      "observed_owner": "4cc8e3110c826a1a222e0659a828e9bcd271acb28fae1b748016ef1320196e8a",
+      "parent_owner": "4cc8e3110c826a1a222e0659a828e9bcd271acb28fae1b748016ef1320196e8a",
+      "plain_error": {
+        "message": "hydraulic bounds",
+        "type": "ValueError"
+      },
+      "plain_owner": "4cc8e3110c826a1a222e0659a828e9bcd271acb28fae1b748016ef1320196e8a"
+    }
+  },
+  "experiment": "E8.1D",
+  "failed_gates": [],
+  "peak_rss_kib": 218424,
+  "status": "diagnosis_passed_limited",
+  "wall_s": 0.611544901000002
+}
