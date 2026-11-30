@@ -301,3 +301,5 @@ Forced T media 300→300.0072448708K a12s→300.0044255013K a24s. Dark final299.
 - P7.2R autoverificación documental: archivo original confirmado, enmienda previa a respuesta seca, máscara disjunta; prefijo exacto archivado y checkpoint original, no extrapolar exactitud interhost. Gates y forcing intactos. Sin auditor independiente; no retry adicional.
 
 - P7.2R autoverificación: recuperación y ROI positivas, control frozen inválido, guard compuesto sin operandos registrados; posible dominio GA, no causa aislada. Live/outlet completos pero contraste parcial inferior a gates; no dictamen negativo válido ni nuevo restart. No relajar guards/tercer intento. Auditoría provisional P7 y cierre condicionado a archivo; E7 abierta. Sin auditor independiente.
+
+- P7.2R archivo verificado; P7.2F excepción explícita a decisión anterior por solicitud del usuario, repetición técnica no independiente, corrección ROI anterior, diagnóstico de sólo lectura, sin cambiar guard ni física. Preservar fallos y no insistir automáticamente. Autoverificación.

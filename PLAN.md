@@ -70,3 +70,5 @@ P7.2 [incidencia instrumental](research/P7/P7.2_INCIDENCIA_1.md): padres válido
 P7.2 original archivada; [P7.2R preparada](research/P7/P7.2R_PREPARACION.md), recuperación exacta de padres y prefijos, 6×240 nuevos, consumidor 240. No replay ni cambio de umbrales. Dictamen pendiente.
 
 P7.2R [inconclusa](research/P7/P7.2R_READBACK.md): recuperación exacta, live/outlet completos, frozen falla guard preGA, sin restart nuevo. No tercer intento. [Auditoría provisional P7](research/P7/P7_AUDITORIA_PROVISIONAL.md): cerrar línea territorial tras archivo; E7 abierta, siguiente evaluación E8 y brechas de representación, sin arquitectura definitiva.
+
+P7.2R archivo46350053611 verificado, inconclusa intacta. Por solicitud explícita del usuario, [P7.2F](research/P7/P7.2F_PROTOCOLO_REPETICION.md) repetición íntegra desde0 con mismas semillas, ROI120 y guards; diagnóstico de sólo lectura. E8 en espera de dictamen, sin retry automático.
