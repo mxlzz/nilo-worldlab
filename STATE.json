@@ -4,12 +4,12 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "P7",
-  "current_task": "P7.2F",
-  "next_action": "Consultar run46417070492; verificar generación desde0, comparar hashes de padres, gates y restart si íntegro; archivar resultado. Guard_diag seco no se vuelca en stops: no afirmar causa aislada sin evidencia. No retry automático. E8 pendiente.",
-  "scientific_next": "P7.2F",
+  "current_task": "P7.2F-archive",
+  "next_action": "Consultar worldlab-archive-p72f.yml; verificar ZIP y comparación retrospectiva. Cerrar línea territorial P7 negativa/inconclusa, E7 abierta. Retomar E8 diseño mínimo de viabilidad/contrato y evaluación de brechas multiescala. No repetir P7.2.",
+  "scientific_next": "E8-design",
   "scientific_state": {
     "E0_E6": "provisional_limited",
-    "E7": "open_E71b_negative_P71_negative_archived_P72R_inconclusive_archived_P72F_preregistered",
+    "E7": "open_E71b_negative_P71_negative_archived_P72R_inconclusive_archived_P72F_replicated_inconclusive_archive_pending",
     "E8": "not_started",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
@@ -167,13 +167,16 @@
     "research/P7/P7_AUDITORIA_PROVISIONAL.md",
     "evidence/P7/P72R/readback.json",
     "research/P7/P7.2F_PROTOCOLO_REPETICION.md",
-    "evidence/P7/P72R/archive_manifest.json"
+    "evidence/P7/P72R/archive_manifest.json",
+    "research/P7/P7.2F_READBACK.md",
+    "evidence/P7/P72F/readback.json",
+    "evidence/P7/P72F/comparison.json"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "52226a6fa872858e15c74cfc928911a0dc28d287",
+  "last_confirmed_non_state_write": "15b0cd500f6bda47f1d2dc578be98fd08abdc09e",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
