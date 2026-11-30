@@ -1,0 +1,31 @@
+{
+  "controls": {
+    "E": true,
+    "capacity": true,
+    "clock": true,
+    "duplicate": true,
+    "file": true,
+    "negative_class": true,
+    "q": true
+  },
+  "final": {
+    "owner_sha": "c2cb6c12dfd77dfbb00bb167727cfa1a2fc4beeddc510474806e9d3721a95ac7",
+    "sha256": "cf69b4645f20679c64759860d90e2ada01cd0b4d328a9756ddece53ee96d21bf"
+  },
+  "first_step": 241,
+  "input_owner_sha": "f9145811f1ba774d2f46a12d822ce0f0eede9bee962abee5ff0abb68c4cee68c",
+  "outputs": {
+    "series.npz": "cb088456e5eb3e0b5be6370c4fcfeace6651b6e980abd207c9a2df0c3a2e439b",
+    "source_archive_manifest.json": "e15758cb3f4b980791e3c2eabd816c8ddcc2d23ff8c0d5ef4ada7fe437f95769",
+    "source_manifest.json": "3fcbffe5ae899b183cf97a6bddda11796596da895c4bc13cfd1e574fc1a10d7f",
+    "step0480.nc": "cf69b4645f20679c64759860d90e2ada01cd0b4d328a9756ddece53ee96d21bf",
+    "upstream_license.md": "c9583c11b4c5130b9a7ce5f9432b3a8881ffff0507afaba40b0fd758759196f0"
+  },
+  "snapshots": {
+    "480": {
+      "owner_sha": "c2cb6c12dfd77dfbb00bb167727cfa1a2fc4beeddc510474806e9d3721a95ac7",
+      "sha256": "cf69b4645f20679c64759860d90e2ada01cd0b4d328a9756ddece53ee96d21bf"
+    }
+  },
+  "steps": 240
+}

@@ -231,3 +231,5 @@ CI45633814018 SUCCESS ya concluida antes de ARCH; log/JSON recuperados. Dos hori
 - 2026-11-30 P7.2J CI46438561891 SUCCESS, gates vacíos, G/B nominales y referencia nativa convergen, historia no identificable; G candidato provisional, B baseline. Artefacto15389001242 archivo pendiente. Usuario ratifica capacidad primero y medir costo sin optimización prematura. P7.2K después de archivo.
 
 - 2026-11-30 P7.2J archive46482879616 SUCCESS 23 miembros; GO P7.2K, nuevo esquema G, migración exacta de stocks y control legado, 2×480 pasos live + restart240, prueba causal y guards. No optimización prematura.
+
+- 2026-11-30 P7.2K CI46484213915 SUCCESS, gates vacíos, regresión G4/4 exacta preinfiltración, 960 live, 423 pasos con dominio legado inválido bajo G, restart240 exacto. Artefacto15409307143 pendiente de archivo. GO E8 tras retención. Registrar potencial reutilizable sin reclamar novedad ni desviar objetivo.
