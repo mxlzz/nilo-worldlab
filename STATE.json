@@ -4,13 +4,13 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "E8.1D-first-archive",
-  "next_action": "Verificar archive46499149331 y ZIP/manifiesto E81D-first. Después corregir exclusivamente ds.tail/head/active/x/y a acceso por clave en experiments/e81d_diagnose.py conforme incidencia; activar único retry, conservar gates. Control121 exacto, 235 no intentado. No repetir E8.1. Si nueva falla instrumental, dictamen inconcluso y evaluar E8.2 base900.",
+  "current_task": "E8.1D-first-archive-recovery",
+  "next_action": "Comprobar rerun de archive job142132047951/run46499149331; ZIP verificado en primer intento pero push rechazado por escrituras concurrentes propias. No escribir main mientras archivador activo. Confirmar ZIP/manifiesto remotos y sólo entonces corregir acceso por clave de inspector y lanzar único retry diagnóstico. No repetir E8.1.",
   "scientific_next": "E8.1D-instrument-retry",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited",
-    "E8": "E81_partial_archived_E81D_instrument_failure_archive_pending",
+    "E8": "E81_partial_archived_E81D_instrument_failure_archive_push_conflict",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
     "P1_A_R": "passed_ci_readback",
@@ -208,13 +208,14 @@
     "evidence/E8/E81D-first/readback.json",
     "evidence/E8/E81D-first/job-142126050378.log",
     "experiments/archive_e81d_first.py",
-    ".github/workflows/worldlab-archive-e81d-first.yml"
+    ".github/workflows/worldlab-archive-e81d-first.yml",
+    "evidence/E8/E81D-first/archive-job-142132047951.log"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "037019d6dcb2059069651f63774be2a32eea38a1",
+  "last_confirmed_non_state_write": "785a85b94e8d8152552faec8fad5e88b7107a8f4",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
