@@ -4,12 +4,12 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "P7",
-  "current_task": "P7.2D",
-  "next_action": "Consultar worldlab-p72d-diagnosis.yml; cotejar D1/D2, operandos, nodos, identidad causal e instrumentación; archivar datos y decidir si dominio exige corrección física o sólo registrar límite. No E8 hasta dictamen, no repetir P7.2.",
-  "scientific_next": "P7.2D",
+  "current_task": "P7.2D-archive",
+  "next_action": "Consultar worldlab-archive-p72d.yml; cotejar ZIP, padres y D1/D2. Evaluar alternativas de cierre infiltración/remap (P3.2b antecedente) antes de implementar; decidir necesidad de prueba natural y corrección conservativa. No E8 hasta dictamen; no repetir P7.2.",
+  "scientific_next": "P7.2D-infiltration-review",
   "scientific_state": {
     "E0_E6": "provisional_limited",
-    "E7": "open_P71_negative_P72R_P72F_inconclusive_archived_P72D_preregistered",
+    "E7": "open_E71b_P71_negative_P72R_P72F_inconclusive_archived_P72D_cause_confirmed_archive_pending",
     "E8": "not_started",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
@@ -172,13 +172,15 @@
     "evidence/P7/P72F/readback.json",
     "evidence/P7/P72F/comparison.json",
     "research/P7/P7.2D_PROTOCOLO_CAUSAL.md",
-    "evidence/P7/P72F/archive_manifest.json"
+    "evidence/P7/P72F/archive_manifest.json",
+    "research/P7/P7.2D_READBACK.md",
+    "evidence/P7/P72D/readback.json"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "7548765fa8c3bc3e8d958b9d3d96427eeebccad4",
+  "last_confirmed_non_state_write": "f59d63f7c91f16b01eaff704ab98f698a5d14d58",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
