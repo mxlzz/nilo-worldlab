@@ -303,3 +303,5 @@ Forced T media 300→300.0072448708K a12s→300.0044255013K a24s. Dark final299.
 - P7.2R autoverificación: recuperación y ROI positivas, control frozen inválido, guard compuesto sin operandos registrados; posible dominio GA, no causa aislada. Live/outlet completos pero contraste parcial inferior a gates; no dictamen negativo válido ni nuevo restart. No relajar guards/tercer intento. Auditoría provisional P7 y cierre condicionado a archivo; E7 abierta. Sin auditor independiente.
 
 - P7.2R archivo verificado; P7.2F excepción explícita a decisión anterior por solicitud del usuario, repetición técnica no independiente, corrección ROI anterior, diagnóstico de sólo lectura, sin cambiar guard ni física. Preservar fallos y no insistir automáticamente. Autoverificación.
+
+- P7.2F defecto propio de retención de diagnóstico seco detectado postlanzamiento; no afirmar causa aislada, no cancelar ni duplicar corrida autorizada. Gates intactos.
