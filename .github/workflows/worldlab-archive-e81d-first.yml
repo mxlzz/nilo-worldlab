@@ -1,0 +1,28 @@
+name: WorldLab archive E8.1D instrumental failure
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/worldlab-archive-e81d-first.yml]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Archive and verify
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          d=evidence/E8/E81D-first
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15413649227/zip > "$d/e81d-diagnosis.zip"
+          python experiments/archive_e81d_first.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$d/e81d-diagnosis.zip" "$d/archive_manifest.json"
+          git commit -m "evidence: retain E8.1D first instrumental failure"
+          git pull --rebase origin main
+          git push origin HEAD:main
