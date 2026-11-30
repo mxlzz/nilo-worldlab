@@ -98,3 +98,5 @@ E8.1 [prerregistro técnico](research/E8/E8.1_PROTOCOLO_ESCALA.md), [arnés](exp
 E8.1 workflow activado por solicitud del usuario (20ede0a712cd09a8c1fcd949458f09c28cad2103), disparador push de ruta única. Run no confirmado desde conector; consultar Actions, recuperar ID/jobs/logs/artefacto y cotejar gates antes de repetir o avanzar. Sin gastos pagos autorizados.
 
 E8.1 [lectura parcial](research/E8/E8.1_READBACK.md): regresiones exactas, 225/900 core 240/240, 2025 core 234/240 y hydraulic bounds al235. No límite de cómputo; 28.52/44.83/72.78 ms mediana. Archivo en run46495770949. Tras archivo, diagnóstico localizado desde último válido sin cambiar guards; base 900 para E8.2, sin campaña repetida.
+
+E8.1 archivo46495770949 SUCCESS, 55 miembros, ZIP durable d1a566839643745d9d37eec84d98e2620eb32813. [E8.1D prerregistro](research/E8/E8.1D_PROTOCOLO_DIAGNOSTICO.md), cuatro intentos de un paso desde120/234 scale47, captura no mutante, desglose de guard y aritmética exacta. CI activado a7a4fe1dc3c2cceecf9aeaed1556720296deabd2. Sin cambio de leyes, no repetir escala; E8.2 base900 tras dictamen.
