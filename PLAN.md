@@ -108,3 +108,5 @@ E8.1D-first retención: verificación11 miembros positiva, push rechazado por co
 E8.1D-first archivo recuperado en 9630b97bcbe7f7ffc1c4595d6da2f82c3c95d8e9, 11 miembros. Corrección instrumental exacta 87c37f74ef8b8c8cab6be01563a031faff12762a; retry único activado 91e616e5e8c988d6e2873764ca5781636335529b. No física modificada ni nuevo retry permitido.
 
 E8.1D [dictamen causal](research/E8/E8.1D_READBACK.md): retry46504945207 SUCCESS, guard235 reproducido, nodo609, roundtrip volumen→caudal→volumen introduce exceso 1.77e-74m³. Archivo pendiente. Conservar negativo 2025, base900 para E8.2; diferir corrección hidráulica hasta necesidad, no relajar guard.
+
+E8.1D archive46511779429 SUCCESS, 16 miembros, ZIP1243265 bytes. Cierre causal limitado; E8.1 negativo2025 intacto. [E8.2 prerregistro](research/E8/E8.2_PROTOCOLO_CONTRATO.md) y [arnés](experiments/e82_contract.py) con cuatro trayectorias de 8 pasos desde scale32/120, consulta/rechazos, transferencia1L con energía, restart4 pasos en proceso fresco. CI activado f0408b0a3538cbce098a5de2be010f62a46253c1. Sin nuevo motor ni física.
