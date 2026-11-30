@@ -102,13 +102,15 @@ def load_checkpoint(k,b,folder,expected):
     d=b.read(folder/"owner.nc",m,124);return d,events
 def evolve(model,k,b,events,folder,first,last,observe=False,save_checkpoint=False):
     folder.mkdir();rows=[];traces=[]
-    for step in range(first,last+1):
-        if observe:queries(model,b,events)
-        row,trace=model.advance(step);rows.append(row);traces.append(trace)
-        if save_checkpoint and step==124:checkpoint(model,b,events,folder/"checkpoint")
-    b.series(rows,folder/"series.npz")
-    np.savez_compressed(folder/"trace.npz",**{n:np.stack([v[n] for v in traces]) for n in traces[0]})
-    write(folder/"events.json",events);b.snap(model.ds,folder/"final.nc")
+    try:
+        for step in range(first,last+1):
+            if observe:queries(model,b,events)
+            row,trace=model.advance(step);rows.append(row);traces.append(trace)
+            if save_checkpoint and step==124:checkpoint(model,b,events,folder/"checkpoint")
+    finally:
+        b.series(rows,folder/"series.npz")
+        if traces:np.savez_compressed(folder/"trace.npz",**{n:np.stack([v[n] for v in traces]) for n in traces[0]})
+        write(folder/"events.json",events);b.snap(model.ds,folder/"final.nc" if len(rows)==last-first+1 else folder/"last_valid.nc")
     return rows,traces
 def producer(out):
     out.mkdir();rep={"experiment":"E8.2","gates":{},"cases":{}}
