@@ -4,13 +4,13 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "E8.2-run-readback",
-  "next_action": "Recuperar E8.2 run 46512261006; verificar query no mutante, rechazos, transferencia A/B, efecto causal y restart exacto según protocolo. Retener log/artefacto durable, dictamen antes de E8.3. Si fallo instrumental un retry máximo, si fallo físico conservar negativo. No modificar hidráulica salvo bloqueo real.",
-  "scientific_next": "E8.2-readback",
+  "current_task": "E8.2-first-archive",
+  "next_action": "Verificar archivo E82-first por workflow worldlab-archive-e82-first.yml sin escrituras mientras activo. Luego corregir únicamente cwd consumidor conforme E8.2_INCIDENCIA_1.md y lanzar retry único mismo host, retener evidencia y dictamen antes E8.3. No cambiar leyes ni gates.",
+  "scientific_next": "E8.2-instrument-retry",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited",
-    "E8": "E81_partial_E81D_cause_archived_E82_launched",
+    "E8": "E81D_archived_E82_producer_passed_consumer_instrument_failure_archive_pending",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
     "P1_A_R": "passed_ci_readback",
@@ -219,13 +219,18 @@
     "evidence/E8/E81D/archive_manifest.json",
     "research/E8/E8.2_PROTOCOLO_CONTRATO.md",
     "experiments/e82_contract.py",
-    ".github/workflows/worldlab-e82-contract.yml"
+    ".github/workflows/worldlab-e82-contract.yml",
+    "research/E8/E8.2_INCIDENCIA_1.md",
+    "evidence/E8/E82-first/readback.json",
+    "evidence/E8/E82-first/job-142178409187.log",
+    "experiments/archive_e82_first.py",
+    ".github/workflows/worldlab-archive-e82-first.yml"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "6eaaa5960c3a3db29117afecb99c2a280cb94e30",
+  "last_confirmed_non_state_write": "c4acd98bc1c9ce2d27fae889144884ec6ddc7dc4",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
