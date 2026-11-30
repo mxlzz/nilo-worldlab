@@ -4,13 +4,13 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "E8.1D-archive",
-  "next_action": "Verificar archivo E8.1D por workflow worldlab-archive-e81d.yml, ZIP/manifiesto, sin escrituras mientras activo. Después E8.2 base900, prerregistro de contrato no mutante y transferencia conservativa/restart. Corrección roundtrip hidráulico diferida hasta bloqueo real; conservar negativo2025.",
-  "scientific_next": "E8.2-preparation",
+  "current_task": "E8.2-run-readback",
+  "next_action": "Recuperar E8.2 run 46512261006; verificar query no mutante, rechazos, transferencia A/B, efecto causal y restart exacto según protocolo. Retener log/artefacto durable, dictamen antes de E8.3. Si fallo instrumental un retry máximo, si fallo físico conservar negativo. No modificar hidráulica salvo bloqueo real.",
+  "scientific_next": "E8.2-readback",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited",
-    "E8": "E81_partial_archived_E81D_cause_confirmed_archive_pending",
+    "E8": "E81_partial_E81D_cause_archived_E82_launched",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
     "P1_A_R": "passed_ci_readback",
@@ -215,13 +215,17 @@
     "evidence/E8/E81D/readback.json",
     "evidence/E8/E81D/job-142152588710.log",
     "experiments/archive_e81d.py",
-    ".github/workflows/worldlab-archive-e81d.yml"
+    ".github/workflows/worldlab-archive-e81d.yml",
+    "evidence/E8/E81D/archive_manifest.json",
+    "research/E8/E8.2_PROTOCOLO_CONTRATO.md",
+    "experiments/e82_contract.py",
+    ".github/workflows/worldlab-e82-contract.yml"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "c7a7a5fae3e789570681e005f31a9822de7bfc20",
+  "last_confirmed_non_state_write": "6eaaa5960c3a3db29117afecb99c2a280cb94e30",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
