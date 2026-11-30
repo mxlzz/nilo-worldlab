@@ -2,15 +2,15 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-worldlab",
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
-  "status": "running",
+  "status": "blocked",
   "stage": "E8",
-  "current_task": "E8.1-preparation",
-  "next_action": "Leer research/E8/E8_DISENO_Y_SECUENCIA.md; preparar y prerregistrar E8.1 escala territorial DX fijo con regresión G archivada, controles de geometría/forcing, auditoría de hardcodes, costos y límites. Antes de activar CI comprobar Actions activos y ejecución gratuita. E8.2 contrato físico y E8.3 revisión multiescala después; no repetir P7.2 ni adoptar motor.",
-  "scientific_next": "E8.1-preparation",
+  "current_task": "E8.1-launch-preconditions",
+  "next_action": "Confirmar cola Actions sin ejecución científica conflictiva y disponibilidad del runner estándar gratuito de repositorio público (usuario o acceso directo verificado). Después verificar HEAD, activar exclusivamente research/E8/worldlab-e81-scale.yml en .github/workflows/ y comprobar compilación/CI, gates y archivo durable. No repetir si existe run. Si bloqueado por facturación no gastar ni cambiar configuración. E8.2 sólo tras dictamen E8.1.",
+  "scientific_next": "E8.1-execution",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited",
-    "E8": "design_complete_E81_preparation_pending",
+    "E8": "E81_protocol_and_harness_prepared_static_launch_blocked",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
     "P1_A_R": "passed_ci_readback",
@@ -25,7 +25,9 @@
     "P6": "complete_limited_integrated_territorial_archive_verified",
     "ARCH": "provisional_retain_A_ARCH03_deferred_BMI_inconclusive_no_jobs"
   },
-  "blockers": [],
+  "blockers": [
+    "No se pudo verificar cola de GitHub Actions ni disponibilidad del runner gratuito con las herramientas actuales; workflow inactivo."
+  ],
   "evidence_refs": [
     "evidence/P1-A-R_READBACK.md",
     "evidence/P1-A-R_LOG_RESULT.json",
@@ -190,13 +192,16 @@
     "evidence/P7/P72K/readback.json",
     "evidence/P7/P72K/comparison.json",
     "evidence/P7/P72K/archive_manifest.json",
-    "research/E8/E8_DISENO_Y_SECUENCIA.md"
+    "research/E8/E8_DISENO_Y_SECUENCIA.md",
+    "research/E8/E8.1_PROTOCOLO_ESCALA.md",
+    "experiments/e81_scale.py",
+    "research/E8/worldlab-e81-scale.yml"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "51171a770539b5999705bcee486a7f57e5dd888a",
+  "last_confirmed_non_state_write": "2ee6fe600bfcae9d94708e7be3d879bb38b94a28",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
