@@ -1,0 +1,19 @@
+{
+  "cases": {
+    "121": {
+      "instrumentation_exact": true,
+      "observed_error": null,
+      "observed_owner": "819515f5b45c31db880e0f94ce09a218b111d6b81876e1168a388ca2b74444ce",
+      "parent_owner": "a058c031671982f533372df5b1373ab45b0639dcad4c8882cad29d3fcf7aa8a3",
+      "plain_error": null,
+      "plain_owner": "819515f5b45c31db880e0f94ce09a218b111d6b81876e1168a388ca2b74444ce"
+    }
+  },
+  "experiment": "E8.1D",
+  "failed_gates": [
+    "instrument: AttributeError(\"'function' object has no attribute 'values'\")"
+  ],
+  "peak_rss_kib": 220140,
+  "status": "inconclusive",
+  "wall_s": 0.4012553270000012
+}
