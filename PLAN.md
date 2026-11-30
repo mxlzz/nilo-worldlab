@@ -76,3 +76,5 @@ P7.2R archivo46350053611 verificado, inconclusa intacta. Por solicitud explícit
 P7.2F [inconclusa reproducida desde0](research/P7/P7.2F_READBACK.md): padres/estados y respuesta parcial coinciden, frozen falla mismo guard al481; sin restart nuevo. No insistir. E8 tras archivo.
 
 P7.2F archivo46418105054 verificado. Usuario autoriza diagnóstico causal antes de E8: [P7.2D](research/P7/P7.2D_PROTOCOLO_CAUSAL.md), un intervalo desde padres archivados con captura completa y controles, fixture de dominio remap. No repetir P7.2 ni cambiar leyes. E8 suspendida.
+
+P7.2D [diagnóstico positivo](research/P7/P7.2D_READBACK.md): dominio GA equivalente incompatible tras remap, frontera sólida válida, D2 contraejemplo conservativo (antecedente P3.2b). No demuestra alcanzabilidad live. E8 suspendida; después de archivo evaluar alternativas de infiltración antes de implementar; no repetir P7.2.

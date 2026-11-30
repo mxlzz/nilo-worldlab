@@ -309,3 +309,5 @@ Forced T media 300→300.0072448708K a12s→300.0044255013K a24s. Dark final299.
 - P7.2F autoverificación: repetición desde0 reproduce estados y fallo; recuperación no es condición necesaria. stops vacío, causa de guard compuesto no aislada, no cambio de criterios ni dictamen. No tercer diseño ni nueva repetición; cierre de línea condicionado a archivo. Sin auditor independiente.
 
 - P7.2D autoverificación de diseño: reutilización exacta de operadores y padres, comparación instrumentada/no instrumentada; identidad algebraica de remap y contraejemplo sintético no prueban alcanzabilidad natural. No modificar dictamen P7.2 ni adoptar corrección; E8 suspendida hasta diagnóstico. Sin auditor independiente.
+
+- P7.2D autoverificación: causa guard aislada, comparación exacta, contraejemplo algebraico/fixture no implica alcanzabilidad natural; P3.2b ya había previsto esta limitación, omisión de antecedente en decisión previa. No reinterpretar P7.2 ni invalidar resultados limitados P3–P6. Evaluar alternativas tras archivo sin clipear F/crear agua. Sin auditor independiente.
