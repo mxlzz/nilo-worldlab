@@ -317,3 +317,5 @@ Forced T media 300→300.0072448708K a12s→300.0044255013K a24s. Dark final299.
 - P7.2I autoverificación: contrato aislado válido, referencias numéricas independientes no validan física, fuerte transitorio seco G y diferencia histórica explícitos; costo aislado no benchmark mundo. No integración/adopción. Preservar P7.2 inconclusa. Sin auditor independiente.
 
 - P7.2J autoverificación de diseño: referencia de ecuaciones no valida naturaleza, historial idéntico en stocks implica limitación no resoluble sin representación adicional. G provisional sólo si pasa, B control, sin elección por P7.2. Búsqueda acotada sin serie compatible verificada; no afirmar inexistencia. Sin auditor independiente.
+
+- P7.2J autoverificación: gates positivos, sólo referencia matemática/numérica, no calibración. Ratio costo aislado ~67, no costo de mundo; limitación de historia retenida. G seleccionado provisionalmente para prueba integrada acotada, no adopción; cerrar brecha y retomar E8 si pasa. Prioridad computacional ratificada, sin cambio de objetivos. Sin auditor independiente.
