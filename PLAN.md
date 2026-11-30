@@ -104,3 +104,5 @@ E8.1 archivo46495770949 SUCCESS, 55 miembros, ZIP durable d1a566839643745d9d37ee
 E8.1D [incidencia instrumental](research/E8/E8.1D_INCIDENCIA_1.md): control121 exacto, inspector falla por colisión ds.tail con método xarray, paso235 no intentado. Retención primer artefacto en curso; única corrección de acceso explícito por clave tras archivo, sin cambiar leyes/gates. E8.2 base900 permanece.
 
 E8.1D-first retención: verificación11 miembros positiva, push rechazado por concurrencia. Recuperar archivo con rerun del mismo job, sin escrituras concurrentes; sólo después corregir inspector y reejecutar diagnóstico.
+
+E8.1D-first archivo recuperado en 9630b97bcbe7f7ffc1c4595d6da2f82c3c95d8e9, 11 miembros. Corrección instrumental exacta 87c37f74ef8b8c8cab6be01563a031faff12762a; retry único activado 91e616e5e8c988d6e2873764ca5781636335529b. No física modificada ni nuevo retry permitido.
