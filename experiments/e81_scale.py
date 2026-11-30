@@ -123,7 +123,7 @@ def archived_prefix():
     p=ARCH/"p72k-integration.zip";manifest=json.loads((ARCH/"archive_manifest.json").read_text())
     req(p.stat().st_size==925119 and hashlib.sha256(p.read_bytes()).hexdigest()==ARCH_SHA and manifest["zip_sha256"]==ARCH_SHA,"archive")
     with zipfile.ZipFile(p) as z:
-        names=z.namelist()
+        names=[i.filename for i in z.infolist() if not i.is_dir()]
         req(z.testzip() is None and len(names)==len(set(names))==43 and set(names)==set(manifest["members"]),"archive members")
         for name,meta in manifest["members"].items():
             raw=z.read(name);req(len(raw)==meta["bytes"] and hashlib.sha256(raw).hexdigest()==meta["sha256"],"archive member "+name)
@@ -141,10 +141,10 @@ def compare_series(path,prefix):
     import numpy as np
     with np.load(path,allow_pickle=False) as a:
         return set(a.files)==set(prefix) and all(np.array_equal(a[x],prefix[x]) for x in a.files)
-def run(out):
+def run(out,budget=240.):
     import numpy as np
-    out.mkdir();start=time.monotonic();soft=start+220;hard=start+240
-    rep={"experiment":"E8.1","cases":{},"status":"instrument_error","archive_sha256":ARCH_SHA}
+    out.mkdir();start=time.monotonic();budget=min(240.,max(0.,budget));hard=start+budget;soft=hard-20
+    rep={"experiment":"E8.1","cases":{},"status":"instrument_error","archive_sha256":ARCH_SHA,"budget_s":budget}
     try:
         prefix=archived_prefix();rep["archive_verified"]=True
         for kind,n,seed in CASES:
@@ -154,13 +154,14 @@ def run(out):
             for name in ("research","evidence"):(work/name).symlink_to(ROOT/name,target_is_directory=True)
             dest=out/kind
             cmd=[sys.executable,str(pathlib.Path(__file__).resolve()),"worker",kind,str(n),str(seed),str(dest),str(soft)]
+            started=time.monotonic()
             with (out/(kind+".log")).open("w") as log:
                 try:proc=subprocess.run(cmd,cwd=work,stdout=log,stderr=subprocess.STDOUT,timeout=max(.01,hard-time.monotonic()))
                 except subprocess.TimeoutExpired:
                     rep["status"]="budget_hard_timeout";rep["timeout_case"]=kind;break
             if not (dest/"result.json").exists():
                 rep["status"]="instrument_error";rep["missing_report"]=kind;break
-            r=json.loads((dest/"result.json").read_text());rep["cases"][kind]=r
+            r=json.loads((dest/"result.json").read_text());r["process_wall_s"]=time.monotonic()-started;rep["cases"][kind]=r
             if proc.returncode!=0 or r["status"]!="passed":
                 rep["status"]=r["status"];break
             if kind=="legacy":
@@ -184,5 +185,5 @@ if __name__=="__main__":
     if sys.argv[1]=="worker":
         _,_,kind,n,seed,dest,deadline=sys.argv
         raise SystemExit(worker(kind,int(n),int(seed),pathlib.Path(dest),float(deadline)))
-    if sys.argv[1]=="run":raise SystemExit(run(pathlib.Path(sys.argv[2]).resolve()))
+    if sys.argv[1]=="run":raise SystemExit(run(pathlib.Path(sys.argv[2]).resolve(),float(sys.argv[3]) if len(sys.argv)>3 else 240.))
     raise SystemExit("unknown command")
