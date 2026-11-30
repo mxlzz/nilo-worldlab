@@ -4,13 +4,13 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "E8.2-first-archive",
-  "next_action": "Verificar archivo E82-first por workflow worldlab-archive-e82-first.yml sin escrituras mientras activo. Luego corregir únicamente cwd consumidor conforme E8.2_INCIDENCIA_1.md y lanzar retry único mismo host, retener evidencia y dictamen antes E8.3. No cambiar leyes ni gates.",
-  "scientific_next": "E8.2-instrument-retry",
+  "current_task": "E8.2-retry-readback",
+  "next_action": "Recuperar retry E8.2 46518523066; cotejar todos gates originales y sufijo125..128, retener log/datos/archivo antes de dictamen. Si nuevo fallo instrumental no repetir, evaluar E8.3.",
+  "scientific_next": "E8.2-readback",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited",
-    "E8": "E81D_archived_E82_producer_passed_consumer_instrument_failure_archive_pending",
+    "E8": "E81D_archived_E82_first_archived_single_retry_launched",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
     "P1_A_R": "passed_ci_readback",
@@ -224,13 +224,14 @@
     "evidence/E8/E82-first/readback.json",
     "evidence/E8/E82-first/job-142178409187.log",
     "experiments/archive_e82_first.py",
-    ".github/workflows/worldlab-archive-e82-first.yml"
+    ".github/workflows/worldlab-archive-e82-first.yml",
+    "evidence/E8/E82-first/archive_manifest.json"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "c4acd98bc1c9ce2d27fae889144884ec6ddc7dc4",
+  "last_confirmed_non_state_write": "30ee33788c0031e5a8e7ead3b160c96063b5de66",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
