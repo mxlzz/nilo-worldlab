@@ -4,13 +4,13 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "E8.1D-run-readback",
-  "next_action": "Recuperar run E8.1D 46497451336; verificar control121 y reproducción235, descomposición de guard y aritmética racional, guardar readback/log y archivo durable antes de dictamen. No repetir campaña E8.1 ni modificar guards. E8.2 base900 tras dictamen.",
-  "scientific_next": "E8.1D-readback",
+  "current_task": "E8.1D-first-archive",
+  "next_action": "Verificar archive46499149331 y ZIP/manifiesto E81D-first. Después corregir exclusivamente ds.tail/head/active/x/y a acceso por clave en experiments/e81d_diagnose.py conforme incidencia; activar único retry, conservar gates. Control121 exacto, 235 no intentado. No repetir E8.1. Si nueva falla instrumental, dictamen inconcluso y evaluar E8.2 base900.",
+  "scientific_next": "E8.1D-instrument-retry",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited",
-    "E8": "E81_partial_archived_E81D_launched",
+    "E8": "E81_partial_archived_E81D_instrument_failure_archive_pending",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
     "P1_A_R": "passed_ci_readback",
@@ -203,13 +203,18 @@
     "evidence/E8/E81/archive_manifest.json",
     "research/E8/E8.1D_PROTOCOLO_DIAGNOSTICO.md",
     "experiments/e81d_diagnose.py",
-    ".github/workflows/worldlab-e81d-diagnosis.yml"
+    ".github/workflows/worldlab-e81d-diagnosis.yml",
+    "research/E8/E8.1D_INCIDENCIA_1.md",
+    "evidence/E8/E81D-first/readback.json",
+    "evidence/E8/E81D-first/job-142126050378.log",
+    "experiments/archive_e81d_first.py",
+    ".github/workflows/worldlab-archive-e81d-first.yml"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "52beca562335228dd30d69cf8c9d16a29c09553c",
+  "last_confirmed_non_state_write": "037019d6dcb2059069651f63774be2a32eea38a1",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
