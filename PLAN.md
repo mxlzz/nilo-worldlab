@@ -126,3 +126,5 @@ E8.3 M1-first archivo46550660248 SUCCESS, 5 miembros, ZIP durable0486bef85f9a2d2
 E8.3 M1 [dictamen](research/E8/E8.3_M1_READBACK.md): retry46559177660 SUCCESS, seis solves, 14/14 gates; referencia elástica limitada, graduada comparable a gruesa, no superioridad. Retención pendiente; evaluar siguiente prueba de transferencia lateral con intervalos y referencia FEM, no adoptar arquitectura.
 
 E8.3 M1 archive46559409882 SUCCESS, 11 miembros, ZIP durable333ad0657a8f0887803f775785ec467c46dc4e49. [M2 prerregistro](research/E8/E8.3_M2_PROTOCOLO_INTERFAZ.md): transmisión de esfuerzos por interfaz P2 con particiones anidadas/no anidadas, patch analítico y ablación desconectada, 4 solves, sin ley constitutiva nueva. CI activado b31280caa5723111df1b221299b7a481416e330f.
+
+E8.3 M2 [dictamen](research/E8/E8.3_M2_READBACK.md): run46559954453 SUCCESS, 4 solves/45 gates, continuidad P2 anidada/no anidada, patch axial y ablación. Retención pendiente. Evaluar M3 activación y cambio de representación conservativo, no adoptar acople fuerte definitivo ni reclamar fractura.
