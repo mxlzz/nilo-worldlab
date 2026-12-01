@@ -1,0 +1,56 @@
+{
+  "artifact_id": 15453166668,
+  "job_id": 142402279292,
+  "job_log_sha256": "af7f679f51e262ae65dded0caab2df7a409ae2ace74b2770df0d8a576b940aa2",
+  "members": {
+    "e83m4a-env/head.txt": {
+      "bytes": 41,
+      "sha256": "79dc38e8d8aa3032ae0feadf297b12662cbfdf404d5f3acdf4bdecb8c3f344db"
+    },
+    "e83m4a-env/lmp-help.txt": {
+      "bytes": 26721,
+      "sha256": "b2bb3cbd518437ab1eeb4018e039916023ebbaa0b9a51e7518d7bed0ce8d6f93"
+    },
+    "e83m4a-env/lscpu.txt": {
+      "bytes": 3427,
+      "sha256": "3d9601a374bc3faf0c92865c7dfdd07f45e654ae6742304cea818ce3e5a7bdb4"
+    },
+    "e83m4a-env/pip-freeze.txt": {
+      "bytes": 253,
+      "sha256": "105d5db932a290de0db6a856053f795999b13dd7a8e758882bb8913e771cacc6"
+    },
+    "e83m4a-env/python.txt": {
+      "bytes": 58,
+      "sha256": "22dd6c021d59a35274ef430188eaae413dac583674ce79dc5771b2ad3752c7c6"
+    },
+    "e83m4a-env/wheel.sha256": {
+      "bytes": 159,
+      "sha256": "1971fc2b6a8ee70f695c1486742a022cceafba98200f4784639637492bc271d3"
+    },
+    "e83m4a-producer/result.json": {
+      "bytes": 210,
+      "sha256": "7bea14e7fad4c0c77785ce161399913404c44f6c30470c75bf895f7af2de9774"
+    },
+    "e83m4a-producer/weak_high/in.lmp": {
+      "bytes": 755,
+      "sha256": "7d11d7ce227962f8552c91382fe2394c545fcc8e3567ee5f4363195d7bd361b1"
+    },
+    "e83m4a-producer/weak_high/log.lammps": {
+      "bytes": 2427,
+      "sha256": "5c652b2a0cb086e2c1d5a8074fc923839e22b08c1cfc4b29b1975d2e38752fe6"
+    },
+    "e83m4a-producer/weak_high/material.data": {
+      "bytes": 188,
+      "sha256": "c222ea37221ce86c8167e175b02b92d79cca8972332e94f11f7fbac5c62056c9"
+    },
+    "e83m4a-producer/weak_high/screen.log": {
+      "bytes": 1481,
+      "sha256": "d2c9e207126990660b9c8a0c3e0303f5be8f0b5cdd254df0f232312b101d7f75"
+    }
+  },
+  "reports_equal": true,
+  "run_id": 46577117814,
+  "scope": "M4a initial external runtime failure, no completed physical cases",
+  "zip_bytes": 13112,
+  "zip_sha256": "7fcf6e756e83d752311f5018948ad521756532afd1d084ef8b4911a4981b72d5"
+}
