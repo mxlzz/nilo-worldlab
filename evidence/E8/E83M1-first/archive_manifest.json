@@ -1,0 +1,31 @@
+{
+  "artifact_id": 15441385633,
+  "job_id": 142311921426,
+  "job_log_sha256": "a2a7036fbbfb5ff0d0b3bdaaaac27e1e6a05df47fcb72c9dd3cc17d846405b40",
+  "members": {
+    "e83m1-env/head.txt": {
+      "bytes": 41,
+      "sha256": "db07fb5191370817a51d3e39ae7ca04b07627ee3ff0b7f5711243d1e9c0f4c4c"
+    },
+    "e83m1-env/lscpu.txt": {
+      "bytes": 3339,
+      "sha256": "e2df535c811efa12c233d27957938e328c559882432955ed0a31588554b3338b"
+    },
+    "e83m1-env/pip-freeze.txt": {
+      "bytes": 46,
+      "sha256": "0ebec1234f42b7d147a89ef73b8bac3a969085a1c1575f7977a894d4d37f63b7"
+    },
+    "e83m1-env/python.txt": {
+      "bytes": 58,
+      "sha256": "22dd6c021d59a35274ef430188eaae413dac583674ce79dc5771b2ad3752c7c6"
+    },
+    "e83m1/coarse.npz": {
+      "bytes": 166237,
+      "sha256": "d8981810fa3081aac181fb34d8e892c21c6a94773306f3811809b15d726d2e73"
+    }
+  },
+  "run_id": 46550392104,
+  "scope": "M1 first instrumental failure, coarse NPZ only, no gates evaluated",
+  "zip_bytes": 156737,
+  "zip_sha256": "8136784ff107caf4fa6021b23516572caeb98e0d7d5f9b7b48de2affe11dcb93"
+}
