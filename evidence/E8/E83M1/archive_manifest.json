@@ -1,0 +1,56 @@
+{
+  "artifact_id": 15444079919,
+  "job_id": 142341899384,
+  "job_log_sha256": "b2c2b3e706cffa6f2603ae7c729d6a3cac9d548e13eaa187c8166fd36e17231c",
+  "members": {
+    "e83m1-env/head.txt": {
+      "bytes": 41,
+      "sha256": "0a90bfeee009c2d57a3b50b96ab20422abfcf65c5383ba819f6515dc22d2dfb6"
+    },
+    "e83m1-env/lscpu.txt": {
+      "bytes": 3189,
+      "sha256": "4476e601951bb5e5dc85ca4b9d2e3bc795bb83c0d4e62b8d9f2bdec6659b0e7a"
+    },
+    "e83m1-env/pip-freeze.txt": {
+      "bytes": 46,
+      "sha256": "0ebec1234f42b7d147a89ef73b8bac3a969085a1c1575f7977a894d4d37f63b7"
+    },
+    "e83m1-env/python.txt": {
+      "bytes": 58,
+      "sha256": "22dd6c021d59a35274ef430188eaae413dac583674ce79dc5771b2ad3752c7c6"
+    },
+    "e83m1/coarse.npz": {
+      "bytes": 166672,
+      "sha256": "bbfc2241b9e6252bb2b388fd7c4631449d7614f4950958ac7e1b713399ae4320"
+    },
+    "e83m1/double_E.npz": {
+      "bytes": 654389,
+      "sha256": "c98ae724023a59dcb10bbaa853d4b927aac3b997ebdddeccf55553099ca6f3dd"
+    },
+    "e83m1/fine.npz": {
+      "bytes": 654360,
+      "sha256": "51f5be43489858cbbcaa1c4d8b7a98d7ce83955650e047bf771b28b098ecb26f"
+    },
+    "e83m1/graded.npz": {
+      "bytes": 168484,
+      "sha256": "389fcf531f8e8c41e817021b47d7af9aa1572ac02a3f8adba77c7f752d9a66c0"
+    },
+    "e83m1/one_support.npz": {
+      "bytes": 665855,
+      "sha256": "daa147d0af5dd8d31a04626dc7e9416ef7d03be9a480763bc84cd58728bb56d0"
+    },
+    "e83m1/result.json": {
+      "bytes": 7327,
+      "sha256": "008922edb99d6e9e530727854b3593d1b536cb8e4817fe057dc4713cd70f5ea2"
+    },
+    "e83m1/zero.npz": {
+      "bytes": 203831,
+      "sha256": "210255203f8b72409d8d40d872d4e0f4bd71abbc6df9d6974ec8bde730fee323"
+    }
+  },
+  "reports_equal": true,
+  "run_id": 46559177660,
+  "scope": "M1 isolated nominal linear-elastic reference; not fracture or integrated mechanics",
+  "zip_bytes": 2231325,
+  "zip_sha256": "72bdd5e390f9026e95f613004c0f98052798faa053dd15cf1da1a8122d7362c1"
+}
