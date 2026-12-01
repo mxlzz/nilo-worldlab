@@ -4,13 +4,13 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "E8.3-M4b-readback",
-  "next_action": "Recuperar M4b run 46636378638; cotejar gates, grafo, caída y controles, energía/impulso y restart antes/después. Retener datos/log/archivo antes de dictamen. Único retry instrumental máximo; no cambiar gates ni adoptar arquitectura.",
-  "scientific_next": "E8.3-M4b-readback",
+  "current_task": "E8.3-M4b-first-archive",
+  "next_action": "Verificar archivo M4b-first por workflow worldlab-archive-e83m4b-first.yml sin escrituras mientras activo. Confirmar ZIP/manifiesto, aplicar único retry instrumental (UCX_TLS=self,sm,tcp y mpich==5.0.2 en workflow) según incidencia. No modificar física/gates; si vuelve a fallar instrumentalmente no repetir.",
+  "scientific_next": "E8.3-M4b-instrument-retry",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited",
-    "E8": "E82_archived_E83M1_M2_M3_M4a_passed_archived_E83M4b_launched",
+    "E8": "E82_archived_E83M1_M2_M3_M4a_archived_E83M4b_MPI_failure_archive_pending",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
     "P1_A_R": "passed_ci_readback",
@@ -281,13 +281,17 @@
     "evidence/E8/E83M4A/archive_manifest.json",
     "research/E8/E8.3_M4B_PROTOCOLO_RED.md",
     "experiments/e83_m4b_network.py",
-    ".github/workflows/worldlab-e83-m4b.yml"
+    ".github/workflows/worldlab-e83-m4b.yml",
+    "research/E8/E8.3_M4B_INCIDENCIA_1.md",
+    "evidence/E8/E83M4B-first/job-142603835764.log",
+    "experiments/archive_e83m4b_first.py",
+    ".github/workflows/worldlab-archive-e83m4b-first.yml"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "957b9da454cf98cfde3fa208323aac4e1881d614",
+  "last_confirmed_non_state_write": "1e2a8426ab431f8145e0547092464bd665bf5c0a",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
