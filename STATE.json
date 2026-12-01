@@ -4,13 +4,13 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "E8.3-M5-readback",
-  "next_action": "Recuperar run del workflow worldlab-e83-m5.yml (commit de activación de STATE); verificar gates, separación binaria, rechazos, equilibrio y restart contra monolítico. Retener datos/log/archivo antes de dictamen; máximo un retry instrumental, no cambiar criterios por pérdida de referencia.",
-  "scientific_next": "E8.3-M5-readback",
+  "current_task": "E8.3-M5-archive",
+  "next_action": "Verificar archivo M5 por workflow worldlab-archive-e83m5.yml sin escrituras mientras activo. Confirmar ZIP/manifiesto y cerrar M5 limitado. Auditar E8.3 completo y brechas IDEA-WL-001; evaluar contacto bidireccional de fragmento con terreno y reintegración conservativa frente a evidencia H7/H8/P6, revisar proveedores antes de implementar. No adoptar arquitectura/licencia ni repetir M1–M5.",
+  "scientific_next": "E8.3-M1-M5-audit",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited",
-    "E8": "E82_archived_E83M1_M2_M3_M4a_M4b_archived_E83M5_launched",
+    "E8": "E82_archived_E83M1_M2_M3_M4a_M4b_archived_E83M5_passed_archive_pending",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
     "P1_A_R": "passed_ci_readback",
@@ -295,13 +295,18 @@
     "evidence/E8/E83M4B/archive_manifest.json",
     "research/E8/E8.3_M5_PROTOCOLO_TRANSFERENCIA.md",
     "experiments/e83_m5_split.py",
-    ".github/workflows/worldlab-e83-m5.yml"
+    ".github/workflows/worldlab-e83-m5.yml",
+    "research/E8/E8.3_M5_READBACK.md",
+    "evidence/E8/E83M5/readback.json",
+    "evidence/E8/E83M5/job-142615934303.log",
+    "experiments/archive_e83m5.py",
+    ".github/workflows/worldlab-archive-e83m5.yml"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "94481630e77b25544dae73879be7a6f8c3eab734",
+  "last_confirmed_non_state_write": "709df3c51571a1d7ee810582154d18ba70535cea",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
