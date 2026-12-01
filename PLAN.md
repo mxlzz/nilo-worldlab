@@ -144,3 +144,5 @@ M4a [dictamen](research/E8/E8.3_M4A_READBACK.md): retry46634823838 SUCCESS, 28/2
 M4a archive46635160667 SUCCESS, 48 miembros, cierre limitado. [M4b prerregistro](research/E8/E8.3_M4B_PROTOCOLO_RED.md): cadena cohesiva homogénea bajo gravedad, referencia modal y controles, grafo nativo, caída COM, impulso/ledger y restart. CI e0593216e2dae66df728df6359456a50eb5d7deb; no arquitectura definitiva.
 
 M4b [incidencia](research/E8/E8.3_M4B_INCIDENCIA_1.md): run46636378638 FAILURE antes de física, MPI_Init/UCX. Archivar evidencia; único retry con UCX_TLS=self,sm,tcp, mpich5.0.2 fijado. Sin cambio de arnés ni gates.
+
+M4b-first archive46636697629 SUCCESS, 6 miembros, cierre instrumental. Retry único UCX local y MPICH fijado en workflow907249e2f1bce39d684e57ce765c2e0e299915d3; mismos gates.

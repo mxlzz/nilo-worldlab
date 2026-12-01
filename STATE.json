@@ -4,13 +4,13 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "E8.3-M4b-first-archive",
-  "next_action": "Verificar archivo M4b-first por workflow worldlab-archive-e83m4b-first.yml sin escrituras mientras activo. Confirmar ZIP/manifiesto, aplicar único retry instrumental (UCX_TLS=self,sm,tcp y mpich==5.0.2 en workflow) según incidencia. No modificar física/gates; si vuelve a fallar instrumentalmente no repetir.",
-  "scientific_next": "E8.3-M4b-instrument-retry",
+  "current_task": "E8.3-M4b-retry-readback",
+  "next_action": "Recuperar M4b retry 46637187828; cotejar gates, grafo, caída, balances, reinicios; retener antes de dictamen. Si nuevo fallo instrumental no repetir. No cambiar gates.",
+  "scientific_next": "E8.3-M4b-readback",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited",
-    "E8": "E82_archived_E83M1_M2_M3_M4a_archived_E83M4b_MPI_failure_archive_pending",
+    "E8": "E82_archived_E83M1_M2_M3_M4a_archived_E83M4b_first_archived_single_retry_launched",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
     "P1_A_R": "passed_ci_readback",
@@ -285,13 +285,14 @@
     "research/E8/E8.3_M4B_INCIDENCIA_1.md",
     "evidence/E8/E83M4B-first/job-142603835764.log",
     "experiments/archive_e83m4b_first.py",
-    ".github/workflows/worldlab-archive-e83m4b-first.yml"
+    ".github/workflows/worldlab-archive-e83m4b-first.yml",
+    "evidence/E8/E83M4B-first/archive_manifest.json"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "1e2a8426ab431f8145e0547092464bd665bf5c0a",
+  "last_confirmed_non_state_write": "907249e2f1bce39d684e57ce765c2e0e299915d3",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",

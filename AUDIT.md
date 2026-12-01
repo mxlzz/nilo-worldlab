@@ -377,3 +377,5 @@ Forced T media 300→300.0072448708K a12s→300.0044255013K a24s. Dark final299.
 - M4a archivo confirmado por CI/listado/manifiesto; M4b rehash exigido en ejecución. M4b autoverificación prospectiva: misma ley nativa sin rotura prescrita, gravedad y soporte ideal, referencia modal antes de falla, impulso externo y caída COM, aristas reales y controles. No prueba contacto, techo, transición de owner ni roca calibrada; ledger no calor. Código revisado estáticamente, ejecución pendiente. Sin auditor independiente.
 
 - M4b primera ejecución: falla de entorno previa a integración; raíz UCX no comprobada. Corrección prospectiva restringe transporte para rank único, pin MPICH observado, sin alterar física. No atribuir fallo al material ni deducir gates. Archivo antes de retry. Sin auditor independiente.
+
+- M4b recuperación autoverificada: archivo confirmado por CI/listado/manifiesto (digest por archivador), diff exclusivo de workflow de entorno, arnés y física intactos. Causa raíz UCX no establecida. Único retry permitido; sin auditor independiente.
