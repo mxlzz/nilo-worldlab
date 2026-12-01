@@ -136,3 +136,5 @@ E8.3 M3 [dictamen](research/E8/E8.3_M3_READBACK.md): run46564031722 SUCCESS, 19/
 E8.3 M3 archive46564282105 SUCCESS, 16 miembros, cierre limitado. [M4a auditoría/prerregistro](research/E8/E8.3_M4A_PROTOCOLO_ROTURA.md): priorizar falla irreversible y referencia persistente; LAMMPS BPM externo, dos masas, tres condiciones y restart antes/después, no adoptar arquitectura ni licencia. CI activado e9c7d74a6a89ee448c678536413d08d20e326e6f.
 
 M4a run46577117814 FAILURE en primera invocación LAMMPS, instalación/BPM positivos; no caso físico completo. Retener ZIP y extraer screen.log para diagnóstico nativo, no adivinar causa. Único retry instrumental sólo tras verificación y dictamen.
+
+M4a-first archive46577339767 SUCCESS, 11 miembros. [Incidencia](research/E8/E8.3_M4A_INCIDENCIA_1.md): requisito vel yes omitido. Corrección de comunicación y observabilidad9289ff3091215936804df096bab8ba80bd6ca4cb; retry único activado6b83175a45ff1a62faf5eecf2b3e34ba0eb6a556.
