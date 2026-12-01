@@ -1,0 +1,37 @@
+name: WorldLab archive E8.3 M7R and correct evaluation
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/worldlab-archive-e83m7r.yml]
+permissions:
+  contents: write
+  actions: read
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Archive and re-evaluate original weak data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1
+          d=evidence/E8/E83M7R
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15514103750/zip > "$d/e83m7r-restart.zip"
+          python experiments/archive_e83m7r.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$d/e83m7r-restart.zip" "$d/archive_manifest.json" "$d/corrected_evaluation.json"
+          git commit -m "evidence: retain M7R and corrected evaluation without new dynamics"
+          git pull --rebase origin main
+          git push origin HEAD:main
