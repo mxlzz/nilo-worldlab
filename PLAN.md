@@ -138,3 +138,5 @@ E8.3 M3 archive46564282105 SUCCESS, 16 miembros, cierre limitado. [M4a auditorí
 M4a run46577117814 FAILURE en primera invocación LAMMPS, instalación/BPM positivos; no caso físico completo. Retener ZIP y extraer screen.log para diagnóstico nativo, no adivinar causa. Único retry instrumental sólo tras verificación y dictamen.
 
 M4a-first archive46577339767 SUCCESS, 11 miembros. [Incidencia](research/E8/E8.3_M4A_INCIDENCIA_1.md): requisito vel yes omitido. Corrección de comunicación y observabilidad9289ff3091215936804df096bab8ba80bd6ca4cb; retry único activado6b83175a45ff1a62faf5eecf2b3e34ba0eb6a556.
+
+M4a [dictamen](research/E8/E8.3_M4A_READBACK.md): retry46634823838 SUCCESS, 28/28 gates y 800 pasos de restart exacto. Rotura de enlace nativa, controles intactos; archivo pendiente. Siguiente: red cohesiva mínima y transición a materia libre, no arquitectura definitiva.
