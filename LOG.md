@@ -289,3 +289,5 @@ CI45633814018 SUCCESS ya concluida antes de ARCH; log/JSON recuperados. Dos hori
 - M4b run46636378638 FAILURE instrumental, job142603835764, artefacto15481254673 2678 bytes/6 miembros, wheel correcto y MPICH5.0.2 instalado, lmp -h abortó MPI_Init UCX worker I/O, exit143; productor omitido. Log65e05887460911a8d6985e67b11494b618a0ac37, incidencia3eebd97c4fb8c8633e3180c4a04c42db0d974433, archivador35cdbf3fb5c79c00f2f494a9fe97538e08b52200. Retener antes de retry único; sin gasto pago.
 
 - M4b-first archive46636697629 SUCCESS, commit78f86cf691352b3eee15e97718ad94fd98c39c31, blob e2c09e36baf9b0903deb838bde1207c1b9bb2820, 2678 bytes/6 miembros. Cola0, retry único 46637187828 activado907249e2f1bce39d684e57ce765c2e0e299915d3. Sólo configuración UCX_TLS=self,sm,tcp y mpich5.0.2 fijado, registro UCX. Sin gasto pago.
+
+- M4b retry46637187828 SUCCESS, job142606665713, artefacto15482655658 1320306 bytes/57 miembros. 4200 pasos, 33/33 gates, corte[1,2] paso941, COM cae .15569595 LJ; controles intactos, restart500/1100 exactos 1200 pasos. Productor .996120s RSS hijo48928KiB. Readback/log/dictamen/archivador guardados juntos. Sin gasto pago.

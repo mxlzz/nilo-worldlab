@@ -379,3 +379,5 @@ Forced T media 300→300.0072448708K a12s→300.0044255013K a24s. Dark final299.
 - M4b primera ejecución: falla de entorno previa a integración; raíz UCX no comprobada. Corrección prospectiva restringe transporte para rank único, pin MPICH observado, sin alterar física. No atribuir fallo al material ni deducir gates. Archivo antes de retry. Sin auditor independiente.
 
 - M4b recuperación autoverificada: archivo confirmado por CI/listado/manifiesto (digest por archivador), diff exclusivo de workflow de entorno, arnés y física intactos. Causa raíz UCX no establecida. Único retry permitido; sin auditor independiente.
+
+- M4b autoverificación: M4a hash/48 miembros verificados en ejecución, 33 gates originales positivos, referencia modal/controles discriminantes, impulso y ledger nominal, reinicio exacto mismo host. No prueba cavidad, contacto, roca, transferencia de propiedad, rigidez del componente ni termodinámica. Recuperación UCX exitosa sin diagnóstico raíz; no cambiar criterios. Sin auditor independiente.

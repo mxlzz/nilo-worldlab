@@ -1,0 +1,166 @@
+{
+  "consumer": {
+    "cases": {
+      "500": {
+        "corruption_rejected": true,
+        "digest": "580f2fcbc593cdf542ffcb63ded51b182186c16b0d158eb4959d171d5a039ca7",
+        "steps": 900,
+        "wall_s": 0.26443704600001183
+      },
+      "1100": {
+        "corruption_rejected": true,
+        "digest": "325f7adfdd24753522e1a9450d44b28112dc199d353c5b5949bcc5630ee554ea",
+        "steps": 300,
+        "wall_s": 0.2143612630000007
+      }
+    },
+    "status": "passed"
+  },
+  "producer": {
+    "cases": {
+      "strong_high": {
+        "case": "strong_high",
+        "critical_strain": 0.5,
+        "detached_mass": 0,
+        "final_components": [
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "first_break_step": null,
+        "first_broken_edges": [],
+        "g": 0.4,
+        "gates": {
+          "analytic_prefix": true,
+          "anchor": true,
+          "axis": true,
+          "component_partition": true,
+          "degree_exact": true,
+          "energy_ledger": true,
+          "identity_mass": true,
+          "impulse": true,
+          "no_break": true,
+          "topology_monotone": true
+        },
+        "max_energy_ledger_error": 5.912069056535074e-8,
+        "max_impulse_error": 1.5543122344752192e-15,
+        "max_prefix_error": 6.472984814820393e-8,
+        "predicted_edge": null,
+        "predicted_first_step": null,
+        "wall_s": 0.2643379969999984
+      },
+      "weak_high": {
+        "case": "weak_high",
+        "com_drop": 0.15569595243272527,
+        "com_position_error": 1.3322676295501878e-15,
+        "com_velocity_error": 7.216449660063518e-16,
+        "critical_strain": 0.1,
+        "detached_mass": 3,
+        "final_components": [
+          [
+            1
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        "first_break_step": 941,
+        "first_broken_edges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "g": 0.4,
+        "gates": {
+          "analytic_prefix": true,
+          "anchor": true,
+          "axis": true,
+          "ballistic_com": true,
+          "checkpoint_states": true,
+          "component_partition": true,
+          "degree_exact": true,
+          "detach": true,
+          "energy_ledger": true,
+          "identity_mass": true,
+          "impulse": true,
+          "native_break": true,
+          "topology_monotone": true
+        },
+        "max_energy_ledger_error": 0.00005850108053850889,
+        "max_impulse_error": 1.8207657603852567e-14,
+        "max_prefix_error": 3.1090235719233306e-8,
+        "predicted_edge": [
+          1,
+          2
+        ],
+        "predicted_first_step": 941,
+        "wall_s": 0.26450761299999215
+      },
+      "weak_low": {
+        "case": "weak_low",
+        "critical_strain": 0.1,
+        "detached_mass": 0,
+        "final_components": [
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "first_break_step": null,
+        "first_broken_edges": [],
+        "g": 0.04,
+        "gates": {
+          "analytic_prefix": true,
+          "anchor": true,
+          "axis": true,
+          "component_partition": true,
+          "degree_exact": true,
+          "energy_ledger": true,
+          "identity_mass": true,
+          "impulse": true,
+          "no_break": true,
+          "topology_monotone": true
+        },
+        "max_energy_ledger_error": 5.912070277780401e-10,
+        "max_impulse_error": 1.5265566588595902e-16,
+        "max_prefix_error": 6.4729857029988125e-9,
+        "predicted_edge": null,
+        "predicted_first_step": null,
+        "wall_s": 0.2643701660000062
+      }
+    },
+    "checkpoints": {
+      "500": "580f2fcbc593cdf542ffcb63ded51b182186c16b0d158eb4959d171d5a039ca7",
+      "1100": "325f7adfdd24753522e1a9450d44b28112dc199d353c5b5949bcc5630ee554ea"
+    },
+    "experiment": "E8.3-M4b",
+    "peak_child_rss_kib": 48928,
+    "status": "passed_limited",
+    "wall_s": 0.9961202300000025
+  },
+  "restart": {
+    "500": {
+      "all_arrays_exact": true,
+      "max_force_error": 0,
+      "max_position_velocity_error": 0,
+      "passed": true,
+      "topology_identity_exact": true
+    },
+    "1100": {
+      "all_arrays_exact": true,
+      "max_force_error": 0,
+      "max_position_velocity_error": 0,
+      "passed": true,
+      "topology_identity_exact": true
+    }
+  },
+  "status": "passed_limited"
+}
