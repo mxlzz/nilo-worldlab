@@ -1,0 +1,118 @@
+{
+  "consumer": {
+    "cases": {
+      "100": {
+        "corruption_rejected": true,
+        "digest": "f1656b5b9d4e5bb007f241124fcd2c90b06d05b313fd5521398267bd52a8bde6",
+        "steps": 500,
+        "wall_s": 0.21423412499999017
+      },
+      "300": {
+        "corruption_rejected": true,
+        "digest": "a367ec0b410e31996c4d518a8da20fbbe029598c7123ffdfec378490a33fd4b2",
+        "steps": 300,
+        "wall_s": 0.2142736640000038
+      }
+    },
+    "status": "passed"
+  },
+  "producer": {
+    "cases": {
+      "strong_high": {
+        "case": "strong_high",
+        "critical_strain": 0.3,
+        "final_distance": 1.0791448595092505,
+        "first_break_step": null,
+        "gates": {
+          "analytic_intact": true,
+          "center": true,
+          "energy_balance": true,
+          "identity_mass": true,
+          "momentum": true,
+          "no_break": true,
+          "no_reconnection": true,
+          "symmetric_bonds": true
+        },
+        "max_center": 0,
+        "max_energy_ledger_error": 8.000030774502065e-7,
+        "max_intact_extension_error": 4.832387086040058e-7,
+        "max_momentum": 0,
+        "v": 0.4,
+        "wall_s": 0.21418780499999457
+      },
+      "weak_high": {
+        "case": "weak_high",
+        "critical_strain": 0.1,
+        "extension_at_break": 0.10023667061575714,
+        "final_distance": 1.4101440651869976,
+        "first_break_step": 133,
+        "gates": {
+          "analytic_intact": true,
+          "break_extension": true,
+          "break_time": true,
+          "center": true,
+          "checkpoint_states": true,
+          "energy_ledger": true,
+          "final_separation": true,
+          "free_motion": true,
+          "identity_mass": true,
+          "momentum": true,
+          "no_reconnection": true,
+          "symmetric_bonds": true
+        },
+        "max_center": 0,
+        "max_energy_ledger_error": 0.00009564124044431077,
+        "max_intact_extension_error": 3.2204012080649935e-7,
+        "max_momentum": 0,
+        "reference_break_time": 0.13264350237082284,
+        "v": 0.4,
+        "wall_s": 0.21426326899999992
+      },
+      "weak_low": {
+        "case": "weak_low",
+        "critical_strain": 0.1,
+        "final_distance": 1.0395724297546247,
+        "first_break_step": null,
+        "gates": {
+          "analytic_intact": true,
+          "center": true,
+          "energy_balance": true,
+          "identity_mass": true,
+          "momentum": true,
+          "no_break": true,
+          "no_reconnection": true,
+          "symmetric_bonds": true
+        },
+        "max_center": 0,
+        "max_energy_ledger_error": 2.0000076906417918e-7,
+        "max_intact_extension_error": 2.4161935374689136e-7,
+        "max_momentum": 0,
+        "v": 0.2,
+        "wall_s": 0.21417427499999064
+      }
+    },
+    "checkpoints": {
+      "100": "f1656b5b9d4e5bb007f241124fcd2c90b06d05b313fd5521398267bd52a8bde6",
+      "300": "a367ec0b410e31996c4d518a8da20fbbe029598c7123ffdfec378490a33fd4b2"
+    },
+    "experiment": "E8.3-M4a",
+    "peak_child_rss_kib": 48908,
+    "status": "passed_limited",
+    "wall_s": 0.6676905150000039
+  },
+  "restart": {
+    "100": {
+      "all_arrays_exact": true,
+      "max_abs_position_velocity": 0,
+      "passed": true,
+      "topology_identity_exact": true
+    },
+    "300": {
+      "all_arrays_exact": true,
+      "max_abs_position_velocity": 0,
+      "passed": true,
+      "topology_identity_exact": true
+    }
+  },
+  "status": "passed_limited"
+}
