@@ -4,13 +4,13 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "E8.2-archive",
-  "next_action": "Verificar archivo E82 por workflow worldlab-archive-e82.yml sin escrituras mientras activo. Confirmar ZIP/manifiesto y cerrar E8.2 limitado. E8.3 revisión comparativa de columnas segmentadas, voxel/AMR, FEM/MPM y DEM cohesivo con antecedentes H4–H8 y ADR-0004/0005; no adoptar arquitectura ni repetir pruebas geométricas.",
-  "scientific_next": "E8.3-documentary-review",
+  "current_task": "E8.3-M1-readback",
+  "next_action": "Recuperar M1 run 46550392104; verificar gates, reacción, elasticidad, error y costo de mallas, retener logs/NPZ/archivo antes de dictamen. Si falla instrumental, único retry. No declarar fractura ni adoptar arquitectura. Evaluar siguiente unidad discreta/daño sólo por valor marginal.",
+  "scientific_next": "E8.3-M1-readback",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited",
-    "E8": "E81D_archived_E82_contract_restart_passed_archive_pending",
+    "E8": "E81_partial_E81D_archived_E82_passed_archived_E83M1_launched",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
     "P1_A_R": "passed_ci_readback",
@@ -230,13 +230,17 @@
     "evidence/E8/E82/readback.json",
     "evidence/E8/E82/job-142200621473.log",
     "experiments/archive_e82.py",
-    ".github/workflows/worldlab-archive-e82.yml"
+    ".github/workflows/worldlab-archive-e82.yml",
+    "evidence/E8/E82/archive_manifest.json",
+    "research/E8/E8.3_REVISION_Y_PROTOCOLO_M1.md",
+    "experiments/e83_m1_roof.py",
+    ".github/workflows/worldlab-e83-m1.yml"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "302dc0962d31367c047c16116cfa4df50b282dff",
+  "last_confirmed_non_state_write": "7dc49b5c4b872f2266a78604b4afa2e6a468e5fe",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
