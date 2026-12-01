@@ -4,13 +4,13 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "E8.3-M4a-archive",
-  "next_action": "Verificar archivo M4a por workflow worldlab-archive-e83m4a.yml sin escrituras mientras activo. Confirmar ZIP/manifiesto, cerrar M4a limitado. Evaluar red cohesiva mínima con gravedad y control de resistencia/soporte y topología de componentes; distinguir grafo desconectado de cuerpo rígido. No repetir M4a ni adoptar arquitectura/licencia; no transferir stock sin contrato.",
-  "scientific_next": "E8.3-M4b-design",
+  "current_task": "E8.3-M4b-readback",
+  "next_action": "Recuperar M4b run 46636378638; cotejar gates, grafo, caída y controles, energía/impulso y restart antes/después. Retener datos/log/archivo antes de dictamen. Único retry instrumental máximo; no cambiar gates ni adoptar arquitectura.",
+  "scientific_next": "E8.3-M4b-readback",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited",
-    "E8": "E82_archived_E83M1_M2_M3_archived_E83M4a_passed_archive_pending",
+    "E8": "E82_archived_E83M1_M2_M3_M4a_passed_archived_E83M4b_launched",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
     "P1_A_R": "passed_ci_readback",
@@ -277,13 +277,17 @@
     "evidence/E8/E83M4A/readback.json",
     "evidence/E8/E83M4A/job-142598437630.log",
     "experiments/archive_e83m4a.py",
-    ".github/workflows/worldlab-archive-e83m4a.yml"
+    ".github/workflows/worldlab-archive-e83m4a.yml",
+    "evidence/E8/E83M4A/archive_manifest.json",
+    "research/E8/E8.3_M4B_PROTOCOLO_RED.md",
+    "experiments/e83_m4b_network.py",
+    ".github/workflows/worldlab-e83-m4b.yml"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "01c9183f6e5933eaed75ad865554facc0c13c137",
+  "last_confirmed_non_state_write": "957b9da454cf98cfde3fa208323aac4e1881d614",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
