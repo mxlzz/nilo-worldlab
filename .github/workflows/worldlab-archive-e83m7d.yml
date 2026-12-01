@@ -1,0 +1,32 @@
+name: WorldLab archive E8.3 M7D reference diagnosis
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/worldlab-archive-e83m7d.yml]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Archive and analyze reference mismatches
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python -m pip install --only-binary=:all: numpy==2.5.5
+          d=evidence/E8/E83M7D
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15498280393/zip > "$d/e83m7d-restart.zip"
+          python experiments/archive_e83m7d.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$d/e83m7d-restart.zip" "$d/archive_manifest.json" "$d/reference_diagnostic.json"
+          git commit -m "evidence: retain E8.3 M7D reference diagnosis"
+          git pull --rebase origin main
+          git push origin HEAD:main
