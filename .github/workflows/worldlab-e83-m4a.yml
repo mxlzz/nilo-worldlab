@@ -1,0 +1,64 @@
+name: WorldLab E8.3 M4a native bond failure
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/worldlab-e83-m4a.yml]
+permissions:
+  contents: read
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  fracture:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/e83_m4a_bpm.py
+            /research/E8/E8.3_M4A_PROTOCOLO_ROTURA.md
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Install and verify external provider
+        run: |
+          set -euo pipefail
+          mkdir e83m4a-env wheelhouse
+          python -m pip download --no-deps --only-binary=:all: lammps==2025.7.22.4.0 -d wheelhouse
+          wheel=$(find wheelhouse -name '*.whl' -print -quit)
+          printf '%s  %s\n' d41e4a016cfcf23031af507b0bddaa21e72c5b9a8516e3e9c73d9ad6dfadd6f1 "$wheel" | sha256sum -c -
+          sha256sum "$wheel" > e83m4a-env/wheel.sha256
+          python -m pip install --only-binary=:all: "${wheel}[mpi]" numpy==2.5.5
+          python -m pip freeze > e83m4a-env/pip-freeze.txt
+          lscpu > e83m4a-env/lscpu.txt
+          python -VV > e83m4a-env/python.txt
+          git rev-parse HEAD > e83m4a-env/head.txt
+          lmp -h > e83m4a-env/lmp-help.txt
+          grep -q 'bpm/spring' e83m4a-env/lmp-help.txt
+          python -m py_compile experiments/e83_m4a_bpm.py
+      - name: Native bond failure and controls
+        run: python experiments/e83_m4a_bpm.py produce e83m4a-producer
+      - name: Restart before and after native break
+        run: |
+          mkdir e83m4a-input
+          cp e83m4a-producer/weak_high/step{100,300}.restart e83m4a-input/
+          cp e83m4a-producer/checkpoints.json e83m4a-input/
+          python experiments/e83_m4a_bpm.py consume e83m4a-input e83m4a-consumer
+      - name: Compare causal suffixes
+        run: python experiments/e83_m4a_bpm.py compare e83m4a-producer e83m4a-consumer e83m4a-comparison.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: e83m4a-bpm
+          path: |
+            e83m4a-env/
+            e83m4a-producer/
+            e83m4a-input/
+            e83m4a-consumer/
+            e83m4a-comparison.json
+          retention-days: 30
