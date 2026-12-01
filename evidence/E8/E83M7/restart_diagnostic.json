@@ -1,0 +1,173 @@
+{
+  "first_nonzero": {
+    "degree": 3240,
+    "edge_count": 3240,
+    "force": 3000,
+    "id_mass": null,
+    "position": 3240,
+    "velocity": 3240
+  },
+  "first_position_velocity_over_gate": 3240,
+  "frames": [
+    {
+      "consumer_bonds": 259,
+      "different_degree_ids": [],
+      "max_errors": {
+        "degree": 0.0,
+        "edge_count": 0.0,
+        "force": 6.938893903907228e-18,
+        "id_mass": 0.0,
+        "position": 0.0,
+        "velocity": 0.0
+      },
+      "only_consumer_edges": [],
+      "only_producer_edges": [],
+      "producer_bonds": 259,
+      "step": 3000
+    },
+    {
+      "consumer_bonds": 259,
+      "different_degree_ids": [],
+      "max_errors": {
+        "degree": 0.0,
+        "edge_count": 0.0,
+        "force": 0.0,
+        "id_mass": 0.0,
+        "position": 0.0,
+        "velocity": 0.0
+      },
+      "only_consumer_edges": [],
+      "only_producer_edges": [],
+      "producer_bonds": 259,
+      "step": 3010
+    },
+    {
+      "consumer_bonds": 255,
+      "different_degree_ids": [
+        26,
+        28,
+        34,
+        36
+      ],
+      "max_errors": {
+        "degree": 1.0,
+        "edge_count": 2.0,
+        "force": 0.014610057329211286,
+        "id_mass": 0.0,
+        "position": 4.4069202710661504e-08,
+        "velocity": 3.666867467413048e-05
+      },
+      "only_consumer_edges": [],
+      "only_producer_edges": [
+        [
+          26,
+          34
+        ],
+        [
+          28,
+          36
+        ]
+      ],
+      "producer_bonds": 257,
+      "step": 3240
+    },
+    {
+      "consumer_bonds": 235,
+      "different_degree_ids": [
+        20,
+        22,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "max_errors": {
+        "degree": 6.0,
+        "edge_count": 16.0,
+        "force": 0.05534158640632693,
+        "id_mass": 0.0,
+        "position": 0.014987667437924124,
+        "velocity": 0.014807674989544894
+      },
+      "only_consumer_edges": [],
+      "only_producer_edges": [
+        [
+          20,
+          27
+        ],
+        [
+          20,
+          28
+        ],
+        [
+          22,
+          29
+        ],
+        [
+          22,
+          30
+        ],
+        [
+          26,
+          31
+        ],
+        [
+          26,
+          33
+        ],
+        [
+          26,
+          34
+        ],
+        [
+          28,
+          31
+        ],
+        [
+          28,
+          32
+        ],
+        [
+          28,
+          33
+        ],
+        [
+          28,
+          35
+        ],
+        [
+          28,
+          36
+        ],
+        [
+          29,
+          30
+        ],
+        [
+          29,
+          33
+        ],
+        [
+          29,
+          34
+        ],
+        [
+          29,
+          36
+        ]
+      ],
+      "producer_bonds": 251,
+      "step": 6000
+    }
+  ],
+  "max_force_error": 0.08333894456831127,
+  "max_position_velocity_error": 0.021412132193026956,
+  "scope": "retrospective archived observation, no causal root proof"
+}

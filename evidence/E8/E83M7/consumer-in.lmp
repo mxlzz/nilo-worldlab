@@ -1,0 +1,18 @@
+read_restart /home/runner/work/nilo-worldlab/nilo-worldlab/e83m7-input/step3000.restart
+neighbor 0.3 bin
+neigh_modify every 1 delay 0 check yes
+comm_modify cutoff 10.0 vel yes
+timestep 0.001
+group anchor id 1 2 3 4 5 6 49 50 51 52 53 54
+group mobile subtract all anchor
+fix integrator mobile nve
+fix gravity mobile addforce 0.0 0.0 -0.2
+compute live all nbond/atom
+compute edges all property/local batom1 batom2 btype
+thermo 500
+thermo_style custom step atoms ke pe ebond
+thermo_modify norm no format float %.17g
+dump state all custom 10 state.dump id mass x y z vx vy vz fx fy fz c_live
+dump_modify state sort id format float %.17g
+dump topology all local 10 bonds.dump c_edges[1] c_edges[2] c_edges[3]
+run 3000
