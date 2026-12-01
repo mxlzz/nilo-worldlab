@@ -120,3 +120,5 @@ E8.2 [dictamen](research/E8/E8.2_READBACK.md): retry46518523066 SUCCESS, consult
 E8.2 archive46518934577 SUCCESS, 48 miembros, ZIP8140699 bytes, cierre limitado. E8.3 [revisión y prerregistro M1](research/E8/E8.3_REVISION_Y_PROTOCOLO_M1.md): H4–H8 no se repiten; oráculo elástico nominal de techo aislado, mallas uniformes/graduada, gravedad/rigidez/apoyo, 6 solves scikit-fem. No fractura ni integración. CI activado4459774dbff40cb0099c3ce07d1fc4ea34c3ff4e.
 
 E8.3 M1 [incidencia](research/E8/E8.3_M1_INCIDENCIA_1.md): solve grueso produjo NPZ, serialización int32 falló antes de otros casos. Archivar evidencia; único retry con conversiones de conteo a int Python, sin cambios físicos ni gates.
+
+E8.3 M1-first archivo46550660248 SUCCESS, 5 miembros, ZIP durable0486bef85f9a2d252b90cdfbe0c35dca64e40ad3. Corrección exclusiva de conteos a int73fa0cceb28c3eb045be0e1a436d988c6daf7662; retry único activado cfe084d6bfaac4afa6cf8f2a4d53cc3d1034dd68.
