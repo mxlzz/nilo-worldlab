@@ -1,0 +1,259 @@
+﻿2026-12-01T11:26:07.0654276Z Current runner version: '2.338.2'
+2026-12-01T11:26:07.0679106Z ##[group]Runner Image Provisioner
+2026-12-01T11:26:07.0679970Z Hosted Compute Agent
+2026-12-01T11:26:07.0680532Z Version: 20261111.635
+2026-12-01T11:26:07.0681210Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-01T11:26:07.0681925Z Build Date: 2026-11-11T01:49:01Z
+2026-12-01T11:26:07.0682561Z Worker ID: {f06081aa-3cab-4e90-b72e-c517a53f329a}
+2026-12-01T11:26:07.0683587Z Region: westus2
+2026-12-01T11:26:07.0684147Z Cloud: Azure
+2026-12-01T11:26:07.0684704Z ##[endgroup]
+2026-12-01T11:26:07.0686051Z ##[group]Operating System
+2026-12-01T11:26:07.0686619Z Ubuntu
+2026-12-01T11:26:07.0687152Z 24.04.5
+2026-12-01T11:26:07.0687637Z LTS
+2026-12-01T11:26:07.0688146Z ##[endgroup]
+2026-12-01T11:26:07.0688676Z ##[group]Runner Image
+2026-12-01T11:26:07.0689249Z Image: ubuntu-24.04
+2026-12-01T11:26:07.0689834Z Version: 20261122.23.1
+2026-12-01T11:26:07.0691028Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261122.23/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-01T11:26:07.0693026Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261122.23
+2026-12-01T11:26:07.0694170Z ##[endgroup]
+2026-12-01T11:26:07.0695330Z ##[group]GITHUB_TOKEN Permissions
+2026-12-01T11:26:07.0697441Z Contents: read
+2026-12-01T11:26:07.0698053Z Metadata: read
+2026-12-01T11:26:07.0698582Z ##[endgroup]
+2026-12-01T11:26:07.0700654Z Secret source: Actions
+2026-12-01T11:26:07.0701562Z Cache mode: write
+2026-12-01T11:26:07.0702226Z Prepare workflow directory
+2026-12-01T11:26:07.1092550Z Prepare all required actions
+2026-12-01T11:26:07.1144126Z Getting action download info
+2026-12-01T11:26:07.6033230Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-01T11:26:07.7237404Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-12-01T11:26:07.8435590Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-01T11:26:08.1204206Z Complete job name: fracture
+2026-12-01T11:26:08.2127815Z ##[group]Run actions/checkout@v4
+2026-12-01T11:26:08.2129038Z with:
+2026-12-01T11:26:08.2129618Z   persist-credentials: false
+2026-12-01T11:26:08.2130313Z   sparse-checkout-cone-mode: false
+2026-12-01T11:26:08.2131632Z   sparse-checkout: /experiments/e83_m4b_network.py
+/experiments/e83_m4a_bpm.py
+/evidence/E8/E83M4A/
+/research/E8/E8.3_M4B_PROTOCOLO_RED.md
+
+2026-12-01T11:26:08.2133001Z   repository: mxlzz/nilo-worldlab
+2026-12-01T11:26:08.2137844Z   token: ***
+2026-12-01T11:26:08.2138410Z   ssh-strict: true
+2026-12-01T11:26:08.2139060Z   ssh-user: git
+2026-12-01T11:26:08.2139634Z   clean: true
+2026-12-01T11:26:08.2140182Z   fetch-depth: 1
+2026-12-01T11:26:08.2140829Z   fetch-tags: false
+2026-12-01T11:26:08.2141406Z   show-progress: true
+2026-12-01T11:26:08.2142005Z   lfs: false
+2026-12-01T11:26:08.2142575Z   submodules: false
+2026-12-01T11:26:08.2143161Z   set-safe-directory: true
+2026-12-01T11:26:08.2144004Z   allow-unsafe-pr-checkout: false
+2026-12-01T11:26:08.2145346Z env:
+2026-12-01T11:26:08.2146236Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-01T11:26:08.2147077Z   OPENBLAS_NUM_THREADS: 1
+2026-12-01T11:26:08.2147707Z   OMP_NUM_THREADS: 1
+2026-12-01T11:26:08.2148311Z   MKL_NUM_THREADS: 1
+2026-12-01T11:26:08.2148881Z ##[endgroup]
+2026-12-01T11:26:08.5130741Z Syncing repository: mxlzz/nilo-worldlab
+2026-12-01T11:26:08.5134158Z ##[group]Getting Git version info
+2026-12-01T11:26:08.5135302Z Working directory is '/home/runner/work/nilo-worldlab/nilo-worldlab'
+2026-12-01T11:26:08.5137349Z [command]/usr/bin/git version
+2026-12-01T11:26:08.5230275Z git version 2.56.1
+2026-12-01T11:26:08.5251854Z ##[endgroup]
+2026-12-01T11:26:08.5269725Z Temporarily overriding HOME='/home/runner/work/_temp/5f7a7ea1-c7a1-4d8e-aca5-8e80b38d414a' before making global git config changes
+2026-12-01T11:26:08.5272266Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-01T11:26:08.5277652Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nilo-worldlab/nilo-worldlab
+2026-12-01T11:26:08.5335629Z Deleting the contents of '/home/runner/work/nilo-worldlab/nilo-worldlab'
+2026-12-01T11:26:08.5342308Z ##[group]Initializing the repository
+2026-12-01T11:26:08.5347818Z [command]/usr/bin/git init /home/runner/work/nilo-worldlab/nilo-worldlab
+2026-12-01T11:26:08.5496553Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-01T11:26:08.5499921Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-01T11:26:08.5501783Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-01T11:26:08.5503609Z hint: call:
+2026-12-01T11:26:08.5504508Z hint:
+2026-12-01T11:26:08.5505494Z hint: 	git config --global init.defaultBranch <name>
+2026-12-01T11:26:08.5506921Z hint:
+2026-12-01T11:26:08.5508043Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-01T11:26:08.5510679Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-01T11:26:08.5512176Z hint:
+2026-12-01T11:26:08.5513221Z hint: 	git branch -m <name>
+2026-12-01T11:26:08.5514742Z hint:
+2026-12-01T11:26:08.5516530Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-01T11:26:08.5518461Z Initialized empty Git repository in /home/runner/work/nilo-worldlab/nilo-worldlab/.git/
+2026-12-01T11:26:08.5522271Z [command]/usr/bin/git remote add origin https://github.com/mxlzz/nilo-worldlab
+2026-12-01T11:26:08.5595160Z ##[endgroup]
+2026-12-01T11:26:08.5597162Z ##[group]Disabling automatic garbage collection
+2026-12-01T11:26:08.5598833Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-01T11:26:08.5646843Z ##[endgroup]
+2026-12-01T11:26:08.5648759Z ##[group]Setting up auth
+2026-12-01T11:26:08.5654581Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T11:26:08.5721438Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T11:26:08.6149003Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T11:26:08.6186990Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-01T11:26:08.6497890Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-01T11:26:08.6539948Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-01T11:26:08.6757749Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-01T11:26:08.6807242Z ##[endgroup]
+2026-12-01T11:26:08.6808417Z ##[group]Fetching the repository
+2026-12-01T11:26:08.6822712Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --filter=blob:none --depth=1 origin +e0593216e2dae66df728df6359456a50eb5d7deb:refs/remotes/origin/main
+2026-12-01T11:26:09.0063935Z From https://github.com/mxlzz/nilo-worldlab
+2026-12-01T11:26:09.0066854Z  * [new ref]         e0593216e2dae66df728df6359456a50eb5d7deb -> origin/main
+2026-12-01T11:26:09.0071584Z ##[endgroup]
+2026-12-01T11:26:09.0073781Z ##[group]Determining the checkout info
+2026-12-01T11:26:09.0076387Z ##[endgroup]
+2026-12-01T11:26:09.0078316Z ##[group]Setting up sparse checkout
+2026-12-01T11:26:09.0079983Z [command]/usr/bin/git config core.sparseCheckout true
+2026-12-01T11:26:09.0120943Z [command]/usr/bin/git rev-parse --git-path info/sparse-checkout
+2026-12-01T11:26:09.0146835Z .git/info/sparse-checkout
+2026-12-01T11:26:09.0164821Z ##[endgroup]
+2026-12-01T11:26:09.0167361Z ##[group]Checking out the ref
+2026-12-01T11:26:09.0169921Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-01T11:26:09.2379409Z Switched to a new branch 'main'
+2026-12-01T11:26:09.2384003Z branch 'main' set up to track 'origin/main'.
+2026-12-01T11:26:09.2392178Z ##[endgroup]
+2026-12-01T11:26:09.2438807Z [command]/usr/bin/git log -1 --format=%H
+2026-12-01T11:26:09.2465791Z e0593216e2dae66df728df6359456a50eb5d7deb
+2026-12-01T11:26:09.2475047Z ##[group]Removing auth
+2026-12-01T11:26:09.2478394Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T11:26:09.2511918Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T11:26:09.2721880Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T11:26:09.2750850Z http.https://github.com/.extraheader
+2026-12-01T11:26:09.2760799Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-01T11:26:09.2800547Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-01T11:26:09.3001916Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-01T11:26:09.3038271Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-01T11:26:09.3237920Z ##[endgroup]
+2026-12-01T11:26:09.3616839Z ##[group]Run actions/setup-python@v5
+2026-12-01T11:26:09.3618154Z with:
+2026-12-01T11:26:09.3619134Z   python-version: 3.13.18
+2026-12-01T11:26:09.3620268Z   check-latest: false
+2026-12-01T11:26:09.3630553Z   token: ***
+2026-12-01T11:26:09.3631613Z   update-environment: true
+2026-12-01T11:26:09.3632788Z   allow-prereleases: false
+2026-12-01T11:26:09.3634352Z   freethreaded: false
+2026-12-01T11:26:09.3635414Z env:
+2026-12-01T11:26:09.3636639Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-01T11:26:09.3638261Z   OPENBLAS_NUM_THREADS: 1
+2026-12-01T11:26:09.3639339Z   OMP_NUM_THREADS: 1
+2026-12-01T11:26:09.3640426Z   MKL_NUM_THREADS: 1
+2026-12-01T11:26:09.3641475Z ##[endgroup]
+2026-12-01T11:26:09.5131074Z ##[group]Installed versions
+2026-12-01T11:26:09.5197149Z (node:2404) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-01T11:26:09.5201064Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-01T11:26:09.5203672Z Successfully set up CPython (3.13.18)
+2026-12-01T11:26:09.5206813Z ##[endgroup]
+2026-12-01T11:26:09.5444327Z ##[group]Run set -euo pipefail
+2026-12-01T11:26:09.5446482Z [36;1mset -euo pipefail[0m
+2026-12-01T11:26:09.5448221Z [36;1mmkdir e83m4b-env wheelhouse[0m
+2026-12-01T11:26:09.5451149Z [36;1mpython -m pip download --no-deps --only-binary=:all: lammps==2025.7.22.4.0 -d wheelhouse[0m
+2026-12-01T11:26:09.5454633Z [36;1mwheel=$(find wheelhouse -name '*.whl' -print -quit)[0m
+2026-12-01T11:26:09.5458374Z [36;1mprintf '%s  %s\n' d41e4a016cfcf23031af507b0bddaa21e72c5b9a8516e3e9c73d9ad6dfadd6f1 "$wheel" | sha256sum -c -[0m
+2026-12-01T11:26:09.5462023Z [36;1msha256sum "$wheel" > e83m4b-env/wheel.sha256[0m
+2026-12-01T11:26:09.5465053Z [36;1mpython -m pip install --only-binary=:all: "${wheel}[mpi]" numpy==2.5.5[0m
+2026-12-01T11:26:09.5468010Z [36;1mpython -m pip freeze > e83m4b-env/pip-freeze.txt[0m
+2026-12-01T11:26:09.5470199Z [36;1mlscpu > e83m4b-env/lscpu.txt[0m
+2026-12-01T11:26:09.5471895Z [36;1mpython -VV > e83m4b-env/python.txt[0m
+2026-12-01T11:26:09.5474477Z [36;1mgit rev-parse HEAD > e83m4b-env/head.txt[0m
+2026-12-01T11:26:09.5476365Z [36;1mlmp -h > e83m4b-env/lmp-help.txt[0m
+2026-12-01T11:26:09.5478347Z [36;1mgrep -q 'bpm/spring' e83m4b-env/lmp-help.txt[0m
+2026-12-01T11:26:09.5480482Z [36;1mpython -m py_compile experiments/e83_m4b_network.py[0m
+2026-12-01T11:26:09.5721545Z shell: /usr/bin/bash -e {0}
+2026-12-01T11:26:09.5724411Z env:
+2026-12-01T11:26:09.5726215Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-01T11:26:09.5728470Z   OPENBLAS_NUM_THREADS: 1
+2026-12-01T11:26:09.5730009Z   OMP_NUM_THREADS: 1
+2026-12-01T11:26:09.5731430Z   MKL_NUM_THREADS: 1
+2026-12-01T11:26:09.5733454Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-01T11:26:09.5736207Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-12-01T11:26:09.5738940Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-01T11:26:09.5741543Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-01T11:26:09.5744241Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-01T11:26:09.5746764Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-12-01T11:26:09.5748907Z ##[endgroup]
+2026-12-01T11:26:11.9105683Z Collecting lammps==2025.7.22.4.0
+2026-12-01T11:26:11.9812648Z   Downloading lammps-2025.7.22.4.0-py2.py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (23 kB)
+2026-12-01T11:26:12.1067836Z Downloading lammps-2025.7.22.4.0-py2.py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (85.8 MB)
+2026-12-01T11:26:13.3666664Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 85.8/85.8 MB 69.9 MB/s  0:00:01
+2026-12-01T11:26:13.4876748Z Saved ./wheelhouse/lammps-2025.7.22.4.0-py2.py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+2026-12-01T11:26:13.4878139Z Successfully downloaded lammps
+2026-12-01T11:26:13.6158338Z wheelhouse/lammps-2025.7.22.4.0-py2.py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl: OK
+2026-12-01T11:26:13.9932860Z Processing ./wheelhouse/lammps-2025.7.22.4.0-py2.py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (from lammps==2025.7.22.4.0)
+2026-12-01T11:26:14.3343994Z Collecting numpy==2.5.5
+2026-12-01T11:26:14.3956218Z   Downloading numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+2026-12-01T11:26:14.4154082Z Collecting mpich (from lammps==2025.7.22.4.0->lammps==2025.7.22.4.0)
+2026-12-01T11:26:14.4241425Z   Downloading mpich-5.0.2-py3-none-manylinux_2_28_x86_64.whl.metadata (1.2 kB)
+2026-12-01T11:26:14.4354209Z Downloading numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+2026-12-01T11:26:14.7966489Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 46.3 MB/s  0:00:00
+2026-12-01T11:26:14.8059310Z Downloading mpich-5.0.2-py3-none-manylinux_2_28_x86_64.whl (13.3 MB)
+2026-12-01T11:26:14.9422318Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 13.3/13.3 MB 97.8 MB/s  0:00:00
+2026-12-01T11:26:15.1153460Z Installing collected packages: mpich, numpy, lammps
+2026-12-01T11:26:18.4254405Z 
+2026-12-01T11:26:18.4266084Z Successfully installed lammps-2025.7.22.4.0 mpich-5.0.2 numpy-2.5.5
+2026-12-01T11:26:18.8988778Z Abort(740443279): Fatal error in internal_Init: Other MPI error, error stack:
+2026-12-01T11:26:18.8989737Z internal_Init(70)........: MPI_Init(argc=0x7ffc0e59855c, argv=0x7ffc0e598550) failed
+2026-12-01T11:26:18.8990460Z MPII_Init_thread(289)....: 
+2026-12-01T11:26:18.8990930Z MPID_Init(549)...........: 
+2026-12-01T11:26:18.8991413Z MPIDI_UCX_init_local(245): 
+2026-12-01T11:26:18.8992186Z MPIDI_UCX_init_worker(86):  ucx function returned with failed status(ucx_init.c 86 MPIDI_UCX_init_worker Input/output error)
+2026-12-01T11:26:18.9131876Z ##[error]Process completed with exit code 143.
+2026-12-01T11:26:18.9249985Z ##[group]Run actions/upload-artifact@v4
+2026-12-01T11:26:18.9250357Z with:
+2026-12-01T11:26:18.9250695Z   name: e83m4b-network
+2026-12-01T11:26:18.9251197Z   path: e83m4b-env/
+e83m4b-producer/
+e83m4b-input/
+e83m4b-consumer/
+e83m4b-comparison.json
+
+2026-12-01T11:26:18.9251813Z   retention-days: 30
+2026-12-01T11:26:18.9252166Z   if-no-files-found: warn
+2026-12-01T11:26:18.9252482Z   compression-level: 6
+2026-12-01T11:26:18.9252821Z   overwrite: false
+2026-12-01T11:26:18.9253134Z   include-hidden-files: false
+2026-12-01T11:26:18.9253754Z env:
+2026-12-01T11:26:18.9254314Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-01T11:26:18.9254745Z   OPENBLAS_NUM_THREADS: 1
+2026-12-01T11:26:18.9255553Z   OMP_NUM_THREADS: 1
+2026-12-01T11:26:18.9255905Z   MKL_NUM_THREADS: 1
+2026-12-01T11:26:18.9256303Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-01T11:26:18.9256813Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-12-01T11:26:18.9257451Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-01T11:26:18.9257940Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-01T11:26:18.9258416Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-01T11:26:18.9258874Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-12-01T11:26:18.9259264Z ##[endgroup]
+2026-12-01T11:26:19.1123880Z (node:2487) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-01T11:26:19.1125007Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-01T11:26:19.1220434Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-01T11:26:19.1224252Z The least common ancestor is /home/runner/work/nilo-worldlab/nilo-worldlab. This will be the root directory of the artifact
+2026-12-01T11:26:19.1225235Z With the provided path, there will be 6 files uploaded
+2026-12-01T11:26:19.1234098Z Artifact name is valid!
+2026-12-01T11:26:19.1234984Z Root directory input is valid!
+2026-12-01T11:26:19.5223845Z Beginning upload of artifact content to blob storage
+2026-12-01T11:26:19.5494294Z (node:2487) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-01T11:26:19.8584819Z Uploaded bytes 2678
+2026-12-01T11:26:19.9403005Z Finished uploading artifact content to blob storage!
+2026-12-01T11:26:19.9404311Z SHA256 digest of uploaded artifact zip is d50a333478dd388b53147ba3980ee0d29d0027cedb76032742b260480d0357ee
+2026-12-01T11:26:19.9408024Z Finalizing artifact upload
+2026-12-01T11:26:20.3537033Z Artifact e83m4b-network.zip successfully finalized. Artifact ID 15481254673
+2026-12-01T11:26:20.3538222Z Artifact e83m4b-network has been successfully uploaded! Final size is 2678 bytes. Artifact ID is 15481254673
+2026-12-01T11:26:20.3545473Z Artifact download URL: https://github.com/mxlzz/nilo-worldlab/actions/runs/46636378638/artifacts/15481254673
+2026-12-01T11:26:20.3772007Z Post job cleanup.
+2026-12-01T11:26:20.4714994Z [command]/usr/bin/git version
+2026-12-01T11:26:20.4743638Z git version 2.56.1
+2026-12-01T11:26:20.4783526Z Temporarily overriding HOME='/home/runner/work/_temp/bc459850-df6d-411d-9025-2b47c61146fb' before making global git config changes
+2026-12-01T11:26:20.4784833Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-01T11:26:20.4789629Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nilo-worldlab/nilo-worldlab
+2026-12-01T11:26:20.4865437Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T11:26:20.4910036Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T11:26:20.5169158Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T11:26:20.5219463Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-01T11:26:20.5474060Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-01T11:26:20.5510905Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-01T11:26:20.5910445Z Cleaning up orphan processes
+2026-12-01T11:26:20.6240430Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
