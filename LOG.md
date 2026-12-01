@@ -291,3 +291,5 @@ CI45633814018 SUCCESS ya concluida antes de ARCH; log/JSON recuperados. Dos hori
 - M4b-first archive46636697629 SUCCESS, commit78f86cf691352b3eee15e97718ad94fd98c39c31, blob e2c09e36baf9b0903deb838bde1207c1b9bb2820, 2678 bytes/6 miembros. Cola0, retry único 46637187828 activado907249e2f1bce39d684e57ce765c2e0e299915d3. Sólo configuración UCX_TLS=self,sm,tcp y mpich5.0.2 fijado, registro UCX. Sin gasto pago.
 
 - M4b retry46637187828 SUCCESS, job142606665713, artefacto15482655658 1320306 bytes/57 miembros. 4200 pasos, 33/33 gates, corte[1,2] paso941, COM cae .15569595 LJ; controles intactos, restart500/1100 exactos 1200 pasos. Productor .996120s RSS hijo48928KiB. Readback/log/dictamen/archivador guardados juntos. Sin gasto pago.
+
+- M4b archive46637491669 SUCCESS, commit48b59b570d24e7a20b2a096e6341c54ed3576248, blob f1d9b3b945ef50273466c61cf69bf83d9921f538, 1320306 bytes/57 miembros. M5 protocolo38eb2be8bc0f60c2360690115b204ad4556d2dda, arnés94481630e77b25544dae73879be7a6f8c3eab734; cola0, lanzamiento M5 en commit atómico siguiente. Reutiliza CLI y restart BPM con delete_atoms nativo; no arquitectura/licencia definitiva ni gasto pago.

@@ -148,3 +148,5 @@ M4b [incidencia](research/E8/E8.3_M4B_INCIDENCIA_1.md): run46636378638 FAILURE a
 M4b-first archive46636697629 SUCCESS, 6 miembros, cierre instrumental. Retry único UCX local y MPICH fijado en workflow907249e2f1bce39d684e57ce765c2e0e299915d3; mismos gates.
 
 M4b [dictamen](research/E8/E8.3_M4B_READBACK.md): retry46637187828 SUCCESS, 33/33 gates, corte941 y 1200 pasos restart exactos. Archivo pendiente; evaluar transición de propiedad de materia libre sin confundir etiqueta con conversión de representación.
+
+M4b archive46637491669 SUCCESS, 57 miembros, cierre limitado. [M5 prerregistro](research/E8/E8.3_M5_PROTOCOLO_TRANSFERENCIA.md): separación binaria nativa por conectividad, dos propietarios ejecutables, control monolítico y rechazo de partición cruzada; sin cambio de solver/ley ni acople a G.

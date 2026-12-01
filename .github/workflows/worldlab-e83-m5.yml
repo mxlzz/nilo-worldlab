@@ -1,0 +1,72 @@
+name: WorldLab E8.3 M5 exclusive owner split
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/worldlab-e83-m5.yml]
+permissions:
+  contents: read
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+  UCX_TLS: self,sm,tcp
+jobs:
+  fracture:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/e83_m4b_network.py
+            /experiments/e83_m4a_bpm.py
+            /evidence/E8/E83M4A/
+            /experiments/e83_m5_split.py
+            /evidence/E8/E83M4B/
+            /research/E8/E8.3_M5_PROTOCOLO_TRANSFERENCIA.md
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Install and verify external provider
+        run: |
+          set -euo pipefail
+          mkdir e83m5-env wheelhouse
+          python -m pip download --no-deps --only-binary=:all: lammps==2025.7.22.4.0 -d wheelhouse
+          wheel=$(find wheelhouse -name '*.whl' -print -quit)
+          printf '%s  %s\n' d41e4a016cfcf23031af507b0bddaa21e72c5b9a8516e3e9c73d9ad6dfadd6f1 "$wheel" | sha256sum -c -
+          sha256sum "$wheel" > e83m5-env/wheel.sha256
+          python -m pip install --only-binary=:all: "${wheel}[mpi]" numpy==2.5.5 mpich==5.0.2
+          python -m pip freeze > e83m5-env/pip-freeze.txt
+          lscpu > e83m5-env/lscpu.txt
+          python -VV > e83m5-env/python.txt
+          git rev-parse HEAD > e83m5-env/head.txt
+          printf 'UCX_TLS=%s\n' "$UCX_TLS" > e83m5-env/ucx.txt
+          lmp -h > e83m5-env/lmp-help.txt
+          grep -q 'bpm/spring' e83m5-env/lmp-help.txt
+          python -m py_compile experiments/e83_m5_split.py
+      - name: Stage and validate exclusive owners
+        run: python experiments/e83_m5_split.py produce e83m5-producer
+      - name: Independent consumers
+        run: |
+          mkdir e83m5-input
+          cp -r e83m5-producer/committed/source e83m5-input/
+          cp -r e83m5-producer/committed/destination e83m5-input/
+          python experiments/e83_m5_split.py consume e83m5-input/source e83m5-source source
+          python experiments/e83_m5_split.py consume e83m5-input/destination e83m5-destination destination
+      - name: Compare partition with monolithic evolution
+        run: python experiments/e83_m5_split.py compare e83m5-producer e83m5-source e83m5-destination e83m5-comparison.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: e83m5-split
+          path: |
+            e83m5-env/
+            e83m5-producer/
+            e83m5-input/
+            e83m5-source/
+            e83m5-destination/
+            e83m5-comparison.json
+          retention-days: 30
