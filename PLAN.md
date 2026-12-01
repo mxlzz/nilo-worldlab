@@ -122,3 +122,5 @@ E8.2 archive46518934577 SUCCESS, 48 miembros, ZIP8140699 bytes, cierre limitado.
 E8.3 M1 [incidencia](research/E8/E8.3_M1_INCIDENCIA_1.md): solve grueso produjo NPZ, serialización int32 falló antes de otros casos. Archivar evidencia; único retry con conversiones de conteo a int Python, sin cambios físicos ni gates.
 
 E8.3 M1-first archivo46550660248 SUCCESS, 5 miembros, ZIP durable0486bef85f9a2d252b90cdfbe0c35dca64e40ad3. Corrección exclusiva de conteos a int73fa0cceb28c3eb045be0e1a436d988c6daf7662; retry único activado cfe084d6bfaac4afa6cf8f2a4d53cc3d1034dd68.
+
+E8.3 M1 [dictamen](research/E8/E8.3_M1_READBACK.md): retry46559177660 SUCCESS, seis solves, 14/14 gates; referencia elástica limitada, graduada comparable a gruesa, no superioridad. Retención pendiente; evaluar siguiente prueba de transferencia lateral con intervalos y referencia FEM, no adoptar arquitectura.
