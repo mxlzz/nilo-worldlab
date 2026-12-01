@@ -1,3 +1,4 @@
+# Single instrumental retry, MPI local transports; no changes to physics or gates.
 name: WorldLab E8.3 M4b native bond failure
 on:
   push:
@@ -10,6 +11,7 @@ env:
   OPENBLAS_NUM_THREADS: '1'
   OMP_NUM_THREADS: '1'
   MKL_NUM_THREADS: '1'
+  UCX_TLS: self,sm,tcp
 jobs:
   fracture:
     runs-on: ubuntu-24.04
@@ -35,11 +37,12 @@ jobs:
           wheel=$(find wheelhouse -name '*.whl' -print -quit)
           printf '%s  %s\n' d41e4a016cfcf23031af507b0bddaa21e72c5b9a8516e3e9c73d9ad6dfadd6f1 "$wheel" | sha256sum -c -
           sha256sum "$wheel" > e83m4b-env/wheel.sha256
-          python -m pip install --only-binary=:all: "${wheel}[mpi]" numpy==2.5.5
+          python -m pip install --only-binary=:all: "${wheel}[mpi]" numpy==2.5.5 mpich==5.0.2
           python -m pip freeze > e83m4b-env/pip-freeze.txt
           lscpu > e83m4b-env/lscpu.txt
           python -VV > e83m4b-env/python.txt
           git rev-parse HEAD > e83m4b-env/head.txt
+          printf 'UCX_TLS=%s\n' "$UCX_TLS" > e83m4b-env/ucx.txt
           lmp -h > e83m4b-env/lmp-help.txt
           grep -q 'bpm/spring' e83m4b-env/lmp-help.txt
           python -m py_compile experiments/e83_m4b_network.py
