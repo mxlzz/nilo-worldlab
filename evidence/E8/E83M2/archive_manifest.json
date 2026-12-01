@@ -1,0 +1,48 @@
+{
+  "artifact_id": 15444393326,
+  "job_id": 142344567609,
+  "job_log_sha256": "81dedd3af6b07a6660653c39c495fc7f07723e02526da16a145b98ed2d59ce53",
+  "members": {
+    "e83m2-env/head.txt": {
+      "bytes": 41,
+      "sha256": "e1e9e920776368c8c35b7105e95f50fd99d5d3abb452aacb46098fe7139d3bfb"
+    },
+    "e83m2-env/lscpu.txt": {
+      "bytes": 3189,
+      "sha256": "4476e601951bb5e5dc85ca4b9d2e3bc795bb83c0d4e62b8d9f2bdec6659b0e7a"
+    },
+    "e83m2-env/pip-freeze.txt": {
+      "bytes": 46,
+      "sha256": "0ebec1234f42b7d147a89ef73b8bac3a969085a1c1575f7977a894d4d37f63b7"
+    },
+    "e83m2-env/python.txt": {
+      "bytes": 58,
+      "sha256": "22dd6c021d59a35274ef430188eaae413dac583674ce79dc5771b2ad3752c7c6"
+    },
+    "e83m2/disconnected.npz": {
+      "bytes": 346955,
+      "sha256": "2099ec4925de625749eee9c1e8a2d8715c3d539235850c40211878f782919b9c"
+    },
+    "e83m2/nested.npz": {
+      "bytes": 518347,
+      "sha256": "3c47979682b99c95d3d983925dd41aae8f68d2625efeb68e85148364310000b3"
+    },
+    "e83m2/nonnested.npz": {
+      "bytes": 347427,
+      "sha256": "0a236dde676dbdb0cd0eac5cad4582fca3e3cc600829d41e922777c2eaa986d0"
+    },
+    "e83m2/patch.npz": {
+      "bytes": 232409,
+      "sha256": "17417e10ebd1afe823b9d7290e44d107aa0932608fb4fe8e840f09a4579c8f40"
+    },
+    "e83m2/result.json": {
+      "bytes": 7027,
+      "sha256": "5154ed05388bd8370ebe25d7041de03779c0002273829adcb90336f07f53423e"
+    }
+  },
+  "reports_equal": true,
+  "run_id": 46559954453,
+  "scope": "M2 isolated static elastic nonmatching interface; no dynamic adaptivity or fracture",
+  "zip_bytes": 1324501,
+  "zip_sha256": "8e3c9d717c959bb9df02cdc05fd6a8caf9d233adbb405e7bf022aa2c6fe72d05"
+}
