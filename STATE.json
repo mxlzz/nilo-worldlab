@@ -4,13 +4,13 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "E8.3-M4a-retry-readback",
-  "next_action": "Recuperar M4a retry 46634823838; cotejar gates, rotura y controles, ledger, restart antes/después; retener archivo y dictamen. Si nuevo fallo instrumental no repetir, evaluar valor marginal de otra línea. No alterar criterios ni adoptar licencia/arquitectura.",
-  "scientific_next": "E8.3-M4a-readback",
+  "current_task": "E8.3-M4a-archive",
+  "next_action": "Verificar archivo M4a por workflow worldlab-archive-e83m4a.yml sin escrituras mientras activo. Confirmar ZIP/manifiesto, cerrar M4a limitado. Evaluar red cohesiva mínima con gravedad y control de resistencia/soporte y topología de componentes; distinguir grafo desconectado de cuerpo rígido. No repetir M4a ni adoptar arquitectura/licencia; no transferir stock sin contrato.",
+  "scientific_next": "E8.3-M4b-design",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited",
-    "E8": "E82_archived_E83M1_M2_M3_archived_E83M4a_first_archived_single_retry_launched",
+    "E8": "E82_archived_E83M1_M2_M3_archived_E83M4a_passed_archive_pending",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
     "P1_A_R": "passed_ci_readback",
@@ -272,13 +272,18 @@
     "experiments/archive_e83m4a_first.py",
     ".github/workflows/worldlab-archive-e83m4a-first.yml",
     "evidence/E8/E83M4A-first/archive_manifest.json",
-    "research/E8/E8.3_M4A_INCIDENCIA_1.md"
+    "research/E8/E8.3_M4A_INCIDENCIA_1.md",
+    "research/E8/E8.3_M4A_READBACK.md",
+    "evidence/E8/E83M4A/readback.json",
+    "evidence/E8/E83M4A/job-142598437630.log",
+    "experiments/archive_e83m4a.py",
+    ".github/workflows/worldlab-archive-e83m4a.yml"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "8cddc8825190620549cb74f2dfb30cc832f661ac",
+  "last_confirmed_non_state_write": "01c9183f6e5933eaed75ad865554facc0c13c137",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
