@@ -1,3 +1,4 @@
+# Single instrumental retry: report counts as Python integers; gates unchanged.
 name: WorldLab E8.3 M1 elastic roof
 on:
   push:
