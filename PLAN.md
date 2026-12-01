@@ -118,3 +118,5 @@ E8.2-first archivo46512642861 SUCCESS, 31 miembros, ZIP durable05aaf5f42251f290a
 E8.2 [dictamen](research/E8/E8.2_READBACK.md): retry46518523066 SUCCESS, consulta/control y A/B exactos, 32 pasos productor+4 restart, sufijo exacto y 3 corrupciones+duplicate rechazados. Retención pendiente. GO E8.3 revisión documental después de archivo, no arquitectura definitiva.
 
 E8.2 archive46518934577 SUCCESS, 48 miembros, ZIP8140699 bytes, cierre limitado. E8.3 [revisión y prerregistro M1](research/E8/E8.3_REVISION_Y_PROTOCOLO_M1.md): H4–H8 no se repiten; oráculo elástico nominal de techo aislado, mallas uniformes/graduada, gravedad/rigidez/apoyo, 6 solves scikit-fem. No fractura ni integración. CI activado4459774dbff40cb0099c3ce07d1fc4ea34c3ff4e.
+
+E8.3 M1 [incidencia](research/E8/E8.3_M1_INCIDENCIA_1.md): solve grueso produjo NPZ, serialización int32 falló antes de otros casos. Archivar evidencia; único retry con conversiones de conteo a int Python, sin cambios físicos ni gates.
