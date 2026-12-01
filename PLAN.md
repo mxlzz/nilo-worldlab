@@ -142,3 +142,5 @@ M4a-first archive46577339767 SUCCESS, 11 miembros. [Incidencia](research/E8/E8.3
 M4a [dictamen](research/E8/E8.3_M4A_READBACK.md): retry46634823838 SUCCESS, 28/28 gates y 800 pasos de restart exacto. Rotura de enlace nativa, controles intactos; archivo pendiente. Siguiente: red cohesiva mínima y transición a materia libre, no arquitectura definitiva.
 
 M4a archive46635160667 SUCCESS, 48 miembros, cierre limitado. [M4b prerregistro](research/E8/E8.3_M4B_PROTOCOLO_RED.md): cadena cohesiva homogénea bajo gravedad, referencia modal y controles, grafo nativo, caída COM, impulso/ledger y restart. CI e0593216e2dae66df728df6359456a50eb5d7deb; no arquitectura definitiva.
+
+M4b [incidencia](research/E8/E8.3_M4B_INCIDENCIA_1.md): run46636378638 FAILURE antes de física, MPI_Init/UCX. Archivar evidencia; único retry con UCX_TLS=self,sm,tcp, mpich5.0.2 fijado. Sin cambio de arnés ni gates.
