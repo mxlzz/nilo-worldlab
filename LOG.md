@@ -267,3 +267,5 @@ CI45633814018 SUCCESS ya concluida antes de ARCH; log/JSON recuperados. Dos hori
 - E8.3 M1-first archive46550660248 SUCCESS, blob f9a5a40a6f6c20868a13a90df8f0917c5f7359b8, 156737 bytes/5 miembros, manifiesto cotejado. Conteos convertidos a int Python en una línea, commit73fa0cceb28c3eb045be0e1a436d988c6daf7662. Cola0, retry único 46559177660 activado cfe084d6bfaac4afa6cf8f2a4d53cc3d1034dd68. Sin nueva física ni gasto pago.
 
 - M1 retry46559177660 SUCCESS, job142341899384, artefacto15444079919 2231325 bytes/11 miembros, 14/14 gates, arnés .821922s, RSS105224 KiB. Readback/log persistidos; dictamen3164367de0e819a195c11fdc9ce3fb3df4924234, archivador ca21ae15aa5ee4d4a87f1e465585d9cff23e3283. Retener antes de avance. Sin gasto pago.
+
+- M1 archive46559409882 SUCCESS, blob aabe79044165b7dc94684e7dc3437934d34deec9, 2231325 bytes/11 miembros, manifiesto cotejado. M2 prerregistro246cc86ebf4549dc15aac97c3e2b5a98fe940787, arnés dbfc034ba7f870359e0b8a49949bd7307eed46a5. Cola0, run 46559954453 activado b31280caa5723111df1b221299b7a481416e330f. Reutiliza scikit-fem y SciPy, 4 solves, timeout5min público, sin pago.
