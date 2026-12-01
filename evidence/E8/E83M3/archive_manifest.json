@@ -1,0 +1,77 @@
+{
+  "artifact_id": 15447231920,
+  "job_id": 142358374199,
+  "job_log_sha256": "663b535142753d178c630abbc871fd73b7a800e9b90add0611850a3b88a017ab",
+  "members": {
+    "e83m3-comparison.json": {
+      "bytes": 3437,
+      "sha256": "4ab2ae46018d3ca432aa73df68240c26e79d4148e89a90008fd6dccf1824a90f"
+    },
+    "e83m3-consumer/corrupt.json": {
+      "bytes": 3241,
+      "sha256": "478124433ecc054df6dc7a59ae8b49498decc042e6422a074c641d00c7ca4e9a"
+    },
+    "e83m3-consumer/result.json": {
+      "bytes": 162,
+      "sha256": "560ad113a5a339fbe3a644ab79b960f3cc1afea67695701a763cae16b8953eb1"
+    },
+    "e83m3-consumer/suffix.json": {
+      "bytes": 129736,
+      "sha256": "f4eba51e76c28cb6143b745520b6112bd74a398888461b68dfeedcb1c7434651"
+    },
+    "e83m3-env/head.txt": {
+      "bytes": 41,
+      "sha256": "4c09dc4aaa486fbb52952350ac336f6e97786b80497abc35dc44a04697a5366e"
+    },
+    "e83m3-env/lscpu.txt": {
+      "bytes": 3427,
+      "sha256": "3d9601a374bc3faf0c92865c7dfdd07f45e654ae6742304cea818ce3e5a7bdb4"
+    },
+    "e83m3-env/pip-freeze.txt": {
+      "bytes": 27,
+      "sha256": "7f25d6435e8b664fe179e4cc57ec7c36b61c9f32ad9c7285a1723e3612b4cd2d"
+    },
+    "e83m3-env/python.txt": {
+      "bytes": 58,
+      "sha256": "22dd6c021d59a35274ef430188eaae413dac583674ce79dc5771b2ad3752c7c6"
+    },
+    "e83m3-input.json": {
+      "bytes": 3241,
+      "sha256": "3cdf7ba4bc12cd266665389122927c097469e44e152d4127ed089562468b057e"
+    },
+    "e83m3-producer/adaptive.json": {
+      "bytes": 232429,
+      "sha256": "23a84f8f16102612b304a8757ab98d1759ec6cbd88bae6758b58a3af3b3f96e5"
+    },
+    "e83m3-producer/checkpoint.json": {
+      "bytes": 3241,
+      "sha256": "3cdf7ba4bc12cd266665389122927c097469e44e152d4127ed089562468b057e"
+    },
+    "e83m3-producer/coarse.json": {
+      "bytes": 140167,
+      "sha256": "9612151d1e7e5421945e891d4f49e858a87ae1623feb9c9d6eae53808ac45ef2"
+    },
+    "e83m3-producer/controls.json": {
+      "bytes": 7638,
+      "sha256": "8fead5abbb89af8bdbbe03cb70dfe1176c036af9235878cc94ed832eeeff644c"
+    },
+    "e83m3-producer/fine.json": {
+      "bytes": 538311,
+      "sha256": "f5a11247374e5073dbdfc58eefbfb09131826b0652af527a1dab81dd8dd04cce"
+    },
+    "e83m3-producer/observed.json": {
+      "bytes": 232429,
+      "sha256": "23a84f8f16102612b304a8757ab98d1759ec6cbd88bae6758b58a3af3b3f96e5"
+    },
+    "e83m3-producer/result.json": {
+      "bytes": 2951,
+      "sha256": "d821cfe29c55af9190ab49cac14c4ba086518e873870e034289c4ed135a597a0"
+    }
+  },
+  "reports_equal": true,
+  "restart_exact": true,
+  "run_id": 46564031722,
+  "scope": "M3 limited 1D thermal adaptation; no mechanical adaptivity or general coarsening",
+  "zip_bytes": 123110,
+  "zip_sha256": "103622cf658c267c0593fc95778d296698cf71a928d4f283b08e4649794661fe"
+}
