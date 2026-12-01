@@ -1,0 +1,91 @@
+{
+  "consumer": {
+    "corruption_rejected": true,
+    "sha256": "6e19471d972e51bb59b94458c9f4b34132850714a5b94cd8041a5bdbc06627b1",
+    "status": "passed",
+    "steps": 500,
+    "wall_s": 0.26453062000000216
+  },
+  "producer": {
+    "cases": {
+      "contact": {
+        "A": 0.05,
+        "errors": {
+          "energy": 8.42728714589569e-8,
+          "force": 2.220446049250313e-16,
+          "momentum": 1.1102230246251565e-15,
+          "receiver_impulse": 9.71445146547012e-17,
+          "reciprocal_impulse": 1.1102230246251565e-15,
+          "reference": 6.789120161054818e-7
+        },
+        "fragment_final_momentum": -0.8500642567616481,
+        "gates": {
+          "axis": true,
+          "contact": true,
+          "energy": true,
+          "force": true,
+          "identity_mass": true,
+          "independent_partition_rejected": true,
+          "initial_continuity": true,
+          "initial_receiver": true,
+          "momentum": true,
+          "receiver_response": true,
+          "reciprocal_impulse": true,
+          "reference": true,
+          "topology": true
+        },
+        "max_cross_force": 0.14735204571318672,
+        "max_receiver_speed": 0.0829563473738146,
+        "min_distance": 0.4858244545002668,
+        "receiver_final_z": -3.9090046347181553,
+        "wall_s": 0.26435666400000457
+      },
+      "sham": {
+        "A": 0,
+        "errors": {
+          "energy": 7.093274506653202e-8,
+          "force": 1.6653345369377348e-16,
+          "momentum": 2.3314683517128287e-15,
+          "receiver_impulse": 0,
+          "reciprocal_impulse": 2.3314683517128287e-15,
+          "reference": 6.631897422337829e-7
+        },
+        "fragment_final_momentum": -0.9330206041354635,
+        "gates": {
+          "axis": true,
+          "energy": true,
+          "force": true,
+          "identity_mass": true,
+          "initial_continuity": true,
+          "initial_receiver": true,
+          "momentum": true,
+          "reference": true,
+          "sham_receiver_static": true,
+          "topology": true
+        },
+        "max_cross_force": 0,
+        "max_receiver_speed": 0,
+        "min_distance": 0.4384748943331971,
+        "receiver_final_z": -3.88103109015992,
+        "wall_s": 0.26437243599999505
+      }
+    },
+    "checkpoint_sha256": "6e19471d972e51bb59b94458c9f4b34132850714a5b94cd8041a5bdbc06627b1",
+    "cross_gates": {
+      "fragment_momentum_difference": true,
+      "receiver_displacement_difference": true
+    },
+    "experiment": "E8.3-M6",
+    "peak_child_rss_kib": 89712,
+    "receiver_initial_z": -3.88103109015992,
+    "status": "passed_limited",
+    "wall_s": 0.9143957649999948
+  },
+  "restart": {
+    "all_arrays_exact": true,
+    "max_force_error": 0,
+    "max_position_velocity_error": 0,
+    "topology_identity_exact": true
+  },
+  "status": "passed_limited"
+}
