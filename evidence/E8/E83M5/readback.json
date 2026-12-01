@@ -1,0 +1,76 @@
+{
+  "comparison": {
+    "all_arrays_exact": true,
+    "historical_position_velocity_error": 0,
+    "historical_topology_exact": true,
+    "max_energy_error": 0,
+    "max_momentum_error": 0,
+    "max_position_velocity_force_error": [
+      0,
+      0,
+      0
+    ],
+    "steps": 300
+  },
+  "consumers": {
+    "destination": {
+      "digest": "9040c7f7397dffe548213855dbf5cf5c1648fec11fb44643e1c3e65ff67e93f4",
+      "invalid_manifest_rejected": true,
+      "missing_manifest_rejected": true,
+      "role": "destination",
+      "status": "passed",
+      "steps": 300,
+      "wall_s": 0.16410916699999945
+    },
+    "source": {
+      "digest": "a64158edd0e83a9bf6572ce6be2d2eb00433eca4ad139fba5607ad6568feff10",
+      "invalid_manifest_rejected": true,
+      "missing_manifest_rejected": true,
+      "role": "source",
+      "status": "passed",
+      "steps": 300,
+      "wall_s": 0.16424942199999748
+    }
+  },
+  "producer": {
+    "control_wall_s": 0.16410144099999968,
+    "experiment": "E8.3-M5",
+    "gates": {
+      "attached_rejected": true,
+      "corrupt_parent_rejected": true,
+      "invalid_partitions_rejected": true,
+      "observation_nonmutating": true,
+      "partition_valid": true,
+      "stage_state": true
+    },
+    "manifest": {
+      "epoch": 1100,
+      "gravity": 0.4,
+      "owners": {
+        "destination": {
+          "ids": [
+            2,
+            3,
+            4
+          ],
+          "sha256": "9040c7f7397dffe548213855dbf5cf5c1648fec11fb44643e1c3e65ff67e93f4",
+          "wall_s": 0.16428092099999958
+        },
+        "source": {
+          "ids": [
+            1
+          ],
+          "sha256": "a64158edd0e83a9bf6572ce6be2d2eb00433eca4ad139fba5607ad6568feff10",
+          "wall_s": 0.164120779000001
+        }
+      },
+      "parent_active": false,
+      "parent_sha256": "325f7adfdd24753522e1a9450d44b28112dc199d353c5b5949bcc5630ee554ea",
+      "units": "lj"
+    },
+    "peak_child_rss_kib": 48016,
+    "status": "passed_limited",
+    "wall_s": 0.8536170920000004
+  },
+  "status": "passed_limited"
+}

@@ -150,3 +150,5 @@ M4b-first archive46636697629 SUCCESS, 6 miembros, cierre instrumental. Retry ún
 M4b [dictamen](research/E8/E8.3_M4B_READBACK.md): retry46637187828 SUCCESS, 33/33 gates, corte941 y 1200 pasos restart exactos. Archivo pendiente; evaluar transición de propiedad de materia libre sin confundir etiqueta con conversión de representación.
 
 M4b archive46637491669 SUCCESS, 57 miembros, cierre limitado. [M5 prerregistro](research/E8/E8.3_M5_PROTOCOLO_TRANSFERENCIA.md): separación binaria nativa por conectividad, dos propietarios ejecutables, control monolítico y rechazo de partición cruzada; sin cambio de solver/ley ni acople a G.
+
+M5 [dictamen](research/E8/E8.3_M5_READBACK.md): run46639879896 SUCCESS, separación binaria real en1100, dos consumidores300 pasos y control exacto. Archivo pendiente; auditar E8.3, evaluar interacción posterior y reintegración conservativa antes de nuevos ensayos. No arquitectura definitiva.

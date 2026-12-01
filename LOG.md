@@ -293,3 +293,5 @@ CI45633814018 SUCCESS ya concluida antes de ARCH; log/JSON recuperados. Dos hori
 - M4b retry46637187828 SUCCESS, job142606665713, artefacto15482655658 1320306 bytes/57 miembros. 4200 pasos, 33/33 gates, corte[1,2] paso941, COM cae .15569595 LJ; controles intactos, restart500/1100 exactos 1200 pasos. Productor .996120s RSS hijo48928KiB. Readback/log/dictamen/archivador guardados juntos. Sin gasto pago.
 
 - M4b archive46637491669 SUCCESS, commit48b59b570d24e7a20b2a096e6341c54ed3576248, blob f1d9b3b945ef50273466c61cf69bf83d9921f538, 1320306 bytes/57 miembros. M5 protocolo38eb2be8bc0f60c2360690115b204ad4556d2dda, arnés94481630e77b25544dae73879be7a6f8c3eab734; cola0, lanzamiento M5 en commit atómico siguiente. Reutiliza CLI y restart BPM con delete_atoms nativo; no arquitectura/licencia definitiva ni gasto pago.
+
+- M5 run46639879896 SUCCESS, job142615934303, artefacto15485065659 116081 bytes/68 miembros. 6/6 gates productor, rechazos de manifests, 900 pasos totales, separación 1/3 masas, 301 estados exactos contra monolítico y regresión M4b. Productor .853617s RSS hijo48016KiB. Readback/log/dictamen/archivador guardados juntos. Sin gasto pago.
