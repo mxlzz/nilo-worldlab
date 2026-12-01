@@ -1,0 +1,374 @@
+{
+  "A": {
+    "first_reference_mismatch_step": null,
+    "frames": [
+      {
+        "max_force_formula_error": 2.7755575615628914e-17,
+        "step": 3000,
+        "wrong_count": 0,
+        "wrong_edges": []
+      },
+      {
+        "max_force_formula_error": 2.7755575615628914e-17,
+        "step": 3237,
+        "wrong_count": 0,
+        "wrong_edges": []
+      },
+      {
+        "max_force_formula_error": 5.551115123125783e-17,
+        "step": 3238,
+        "wrong_count": 0,
+        "wrong_edges": []
+      },
+      {
+        "max_force_formula_error": 2.7755575615628914e-17,
+        "step": 3300,
+        "wrong_count": 0,
+        "wrong_edges": []
+      }
+    ],
+    "max_wrong_count": 0
+  },
+  "B": {
+    "first_reference_mismatch_step": 3030,
+    "frames": [
+      {
+        "max_force_formula_error": 2.7755575615628914e-17,
+        "step": 3000,
+        "wrong_count": 0,
+        "wrong_edges": []
+      },
+      {
+        "max_force_formula_error": 5.551115123125783e-17,
+        "step": 3030,
+        "wrong_count": 2,
+        "wrong_edges": [
+          {
+            "edge": [
+              26,
+              34
+            ],
+            "r0_observed": 1.0,
+            "r0_original": 1.4142135623730951
+          },
+          {
+            "edge": [
+              28,
+              36
+            ],
+            "r0_observed": 1.0,
+            "r0_original": 1.4142135623730951
+          }
+        ]
+      },
+      {
+        "max_force_formula_error": 2.7755575615628914e-17,
+        "step": 3237,
+        "wrong_count": 2,
+        "wrong_edges": [
+          {
+            "edge": [
+              26,
+              34
+            ],
+            "r0_observed": 1.0,
+            "r0_original": 1.4142135623730951
+          },
+          {
+            "edge": [
+              28,
+              36
+            ],
+            "r0_observed": 1.0,
+            "r0_original": 1.4142135623730951
+          }
+        ]
+      },
+      {
+        "max_force_formula_error": 5.551115123125783e-17,
+        "step": 3238,
+        "wrong_count": 2,
+        "wrong_edges": [
+          {
+            "edge": [
+              26,
+              33
+            ],
+            "r0_observed": 1.0,
+            "r0_original": 1.7320508075688772
+          },
+          {
+            "edge": [
+              28,
+              35
+            ],
+            "r0_observed": 1.0,
+            "r0_original": 1.7320508075688772
+          }
+        ]
+      },
+      {
+        "max_force_formula_error": 2.7755575615628914e-17,
+        "step": 3300,
+        "wrong_count": 2,
+        "wrong_edges": [
+          {
+            "edge": [
+              26,
+              33
+            ],
+            "r0_observed": 1.0,
+            "r0_original": 1.7320508075688772
+          },
+          {
+            "edge": [
+              28,
+              35
+            ],
+            "r0_observed": 1.0,
+            "r0_original": 1.7320508075688772
+          }
+        ]
+      }
+    ],
+    "max_wrong_count": 2
+  },
+  "C": {
+    "first_reference_mismatch_step": 3030,
+    "frames": [
+      {
+        "max_force_formula_error": 2.7755575615628914e-17,
+        "step": 3000,
+        "wrong_count": 0,
+        "wrong_edges": []
+      },
+      {
+        "max_force_formula_error": 5.551115123125783e-17,
+        "step": 3030,
+        "wrong_count": 2,
+        "wrong_edges": [
+          {
+            "edge": [
+              26,
+              34
+            ],
+            "r0_observed": 1.0,
+            "r0_original": 1.4142135623730951
+          },
+          {
+            "edge": [
+              28,
+              36
+            ],
+            "r0_observed": 1.0,
+            "r0_original": 1.4142135623730951
+          }
+        ]
+      },
+      {
+        "max_force_formula_error": 2.7755575615628914e-17,
+        "step": 3237,
+        "wrong_count": 2,
+        "wrong_edges": [
+          {
+            "edge": [
+              26,
+              34
+            ],
+            "r0_observed": 1.0,
+            "r0_original": 1.4142135623730951
+          },
+          {
+            "edge": [
+              28,
+              36
+            ],
+            "r0_observed": 1.0,
+            "r0_original": 1.4142135623730951
+          }
+        ]
+      },
+      {
+        "max_force_formula_error": 5.551115123125783e-17,
+        "step": 3238,
+        "wrong_count": 2,
+        "wrong_edges": [
+          {
+            "edge": [
+              26,
+              33
+            ],
+            "r0_observed": 1.0,
+            "r0_original": 1.7320508075688772
+          },
+          {
+            "edge": [
+              28,
+              35
+            ],
+            "r0_observed": 1.0,
+            "r0_original": 1.7320508075688772
+          }
+        ]
+      },
+      {
+        "max_force_formula_error": 2.7755575615628914e-17,
+        "step": 3300,
+        "wrong_count": 2,
+        "wrong_edges": [
+          {
+            "edge": [
+              26,
+              33
+            ],
+            "r0_observed": 1.0,
+            "r0_original": 1.7320508075688772
+          },
+          {
+            "edge": [
+              28,
+              35
+            ],
+            "r0_observed": 1.0,
+            "r0_original": 1.7320508075688772
+          }
+        ]
+      }
+    ],
+    "max_wrong_count": 2
+  },
+  "D": {
+    "first_reference_mismatch_step": null,
+    "frames": [
+      {
+        "max_force_formula_error": 5.551115123125783e-17,
+        "step": 3000,
+        "wrong_count": 0,
+        "wrong_edges": []
+      },
+      {
+        "max_force_formula_error": 5.551115123125783e-17,
+        "step": 3237,
+        "wrong_count": 0,
+        "wrong_edges": []
+      },
+      {
+        "max_force_formula_error": 5.551115123125783e-17,
+        "step": 3238,
+        "wrong_count": 0,
+        "wrong_edges": []
+      },
+      {
+        "max_force_formula_error": 2.7755575615628914e-17,
+        "step": 3300,
+        "wrong_count": 0,
+        "wrong_edges": []
+      }
+    ],
+    "max_wrong_count": 0
+  },
+  "E": {
+    "first_reference_mismatch_step": 3030,
+    "frames": [
+      {
+        "max_force_formula_error": 5.551115123125783e-17,
+        "step": 3000,
+        "wrong_count": 0,
+        "wrong_edges": []
+      },
+      {
+        "max_force_formula_error": 5.551115123125783e-17,
+        "step": 3030,
+        "wrong_count": 2,
+        "wrong_edges": [
+          {
+            "edge": [
+              26,
+              34
+            ],
+            "r0_observed": 1.0,
+            "r0_original": 1.4142135623730951
+          },
+          {
+            "edge": [
+              28,
+              36
+            ],
+            "r0_observed": 1.0,
+            "r0_original": 1.4142135623730951
+          }
+        ]
+      },
+      {
+        "max_force_formula_error": 5.551115123125783e-17,
+        "step": 3237,
+        "wrong_count": 2,
+        "wrong_edges": [
+          {
+            "edge": [
+              26,
+              34
+            ],
+            "r0_observed": 1.0,
+            "r0_original": 1.4142135623730951
+          },
+          {
+            "edge": [
+              28,
+              36
+            ],
+            "r0_observed": 1.0,
+            "r0_original": 1.4142135623730951
+          }
+        ]
+      },
+      {
+        "max_force_formula_error": 5.551115123125783e-17,
+        "step": 3238,
+        "wrong_count": 2,
+        "wrong_edges": [
+          {
+            "edge": [
+              26,
+              33
+            ],
+            "r0_observed": 1.0,
+            "r0_original": 1.7320508075688772
+          },
+          {
+            "edge": [
+              28,
+              35
+            ],
+            "r0_observed": 1.0,
+            "r0_original": 1.7320508075688772
+          }
+        ]
+      },
+      {
+        "max_force_formula_error": 3.469446951953614e-17,
+        "step": 3300,
+        "wrong_count": 2,
+        "wrong_edges": [
+          {
+            "edge": [
+              26,
+              33
+            ],
+            "r0_observed": 1.0,
+            "r0_original": 1.7320508075688772
+          },
+          {
+            "edge": [
+              28,
+              35
+            ],
+            "r0_observed": 1.0,
+            "r0_original": 1.7320508075688772
+          }
+        ]
+      }
+    ],
+    "max_wrong_count": 2
+  }
+}
