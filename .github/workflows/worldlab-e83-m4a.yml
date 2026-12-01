@@ -1,3 +1,4 @@
+# Single instrumental retry: required ghost velocity communication, unchanged physics and gates.
 name: WorldLab E8.3 M4a native bond failure
 on:
   push:
