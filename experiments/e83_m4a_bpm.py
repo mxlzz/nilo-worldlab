@@ -45,6 +45,7 @@ def execute(folder,script):
     t=time.perf_counter()
     with (folder/"screen.log").open("w") as f:
         cp=subprocess.run(["lmp","-in","in.lmp","-log","log.lammps"],cwd=folder,stdout=f,stderr=subprocess.STDOUT,timeout=60)
+    if cp.returncode!=0:print((folder/"screen.log").read_text(),flush=True)
     req(cp.returncode==0,"LAMMPS execution "+folder.name)
     return time.perf_counter()-t
 def parse(p):
@@ -93,7 +94,7 @@ bond_style bpm/spring smooth no overlay/pair yes
 bond_coeff 1 {K} {crit} 0.0
 neighbor 0.3 bin
 neigh_modify every 1 delay 0 check yes
-comm_modify cutoff 10.0
+comm_modify cutoff 10.0 vel yes
 group left id 1
 group right id 2
 velocity left set {-v} 0 0 units box
@@ -123,7 +124,7 @@ def consume(inp,out):
             script=f"""read_restart {f.resolve()}
 neighbor 0.3 bin
 neigh_modify every 1 delay 0 check yes
-comm_modify cutoff 10.0
+comm_modify cutoff 10.0 vel yes
 timestep {DT}
 """+output_commands()+f"run {N-i}\n"
             elapsed=execute(p,script);steps,a=parse(p/"state.dump");req(np.array_equal(steps,np.arange(i,N+1)),"restart timeline")
