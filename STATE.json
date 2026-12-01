@@ -4,13 +4,13 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "E8.3-M7D-archive",
-  "next_action": "Verificar archivo M7D por workflow worldlab-archive-e83m7d.yml sin escrituras mientras activo; leer reference_diagnostic.json. Revisar fuente fijada fix_property_atom pack/unpack_restart, stride y fix_bond_history post_neighbor y cambios/release proveedor para explicar discrepancia r0 visible vs caché. Evaluar reparación existente con protocolo prospectivo y controles antes de ejecutar; no declarar M7 recuperado ni repetir sorting, no relajar gates. Si requiere parche/arquitectura/licencia definitiva, evaluar y solicitar autorización si corresponde.",
-  "scientific_next": "E8.3-M7D-serialization-diagnosis",
+  "current_task": "E8.3-M7R-readback",
+  "next_action": "Recuperar run worldlab-e83-m7r.yml por commit de activación; comprobar A y B regresión histórica, run0 de C sin avance, r0/grafo/posvel/energía y gates weak, retener antes de dictamen. No borrar M7 negativo. Si positivo validar checkpoints adicionales; si negativo evaluar versión corregida, sin alterar gates.",
+  "scientific_next": "E8.3-M7R-readback",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited",
-    "E8": "E82_archived_E83M1_M2_M3_M4a_M4b_M5_M6_archived_E83M7_physics_pass_restart_negative_archived_E83M7D_diagnostic_complete_archive_pending",
+    "E8": "E82_archived_E83M1_M2_M3_M4a_M4b_M5_M6_archived_E83M7_physics_pass_restart_negative_archived_E83M7D_archived_E83M7R_launched",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
     "P1_A_R": "passed_ci_readback",
@@ -328,13 +328,18 @@
     "evidence/E8/E83M7D/readback.json",
     "evidence/E8/E83M7D/job-142710059048.log",
     "experiments/archive_e83m7d.py",
-    ".github/workflows/worldlab-archive-e83m7d.yml"
+    ".github/workflows/worldlab-archive-e83m7d.yml",
+    "evidence/E8/E83M7D/archive_manifest.json",
+    "evidence/E8/E83M7D/reference_diagnostic.json",
+    "research/E8/E8.3_M7R_PROTOCOLO_RECUPERACION.md",
+    "experiments/e83_m7r_recovery.py",
+    ".github/workflows/worldlab-e83-m7r.yml"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "029d4d12c3ba19ea1136d9e14c17f7d7ed2d0316",
+  "last_confirmed_non_state_write": "9d9299b420c9da2708ad7278d6a89d74f6819fd6",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
