@@ -4,13 +4,13 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "E8.3-M7-archive",
-  "next_action": "Verificar archivo M7 por workflow worldlab-archive-e83m7.yml sin escrituras mientras activo. Confirmar ZIP/manifiesto, leer restart_diagnostic.json y logs nativos. M7 negativo/inconcluso global por reinicio, controles físicos positivos. Diagnosticar primera divergencia y distinguir error de arnés de estado causal incompleto/proveedor antes de decidir; no repetir salvo defecto instrumental probado, no variar gates.",
-  "scientific_next": "E8.3-M7-restart-diagnosis",
+  "current_task": "E8.3-M7D-readback",
+  "next_action": "Recuperar run worldlab-e83-m7d.yml por commit de activación; verificar validez, reproducción histórica, r0/orden/strain de primera rotura, comparar sorting off; retener evidencia antes de dictamen. M7 negativo preservado; sin relajación de gates. No declarar causa por correlación.",
+  "scientific_next": "E8.3-M7D-readback",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited",
-    "E8": "E82_archived_E83M1_M2_M3_M4a_M4b_M5_M6_archived_E83M7_physics_pass_restart_negative_archive_pending",
+    "E8": "E82_archived_E83M1_M2_M3_M4a_M4b_M5_M6_archived_E83M7_physics_pass_restart_negative_archived_E83M7D_launched",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
     "P1_A_R": "passed_ci_readback",
@@ -318,13 +318,18 @@
     "evidence/E8/E83M7/readback.json",
     "evidence/E8/E83M7/job-142627682516.log",
     "experiments/archive_e83m7.py",
-    ".github/workflows/worldlab-archive-e83m7.yml"
+    ".github/workflows/worldlab-archive-e83m7.yml",
+    "evidence/E8/E83M7/archive_manifest.json",
+    "evidence/E8/E83M7/restart_diagnostic.json",
+    "research/E8/E8.3_M7D_PROTOCOLO_DIAGNOSTICO.md",
+    "experiments/e83_m7d_restart.py",
+    ".github/workflows/worldlab-e83-m7d.yml"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "43d1f411fab17587140ec9218c4e0dfe704dcc31",
+  "last_confirmed_non_state_write": "9caeb28dea5372a112996d78c1d83b08147b47ba",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",

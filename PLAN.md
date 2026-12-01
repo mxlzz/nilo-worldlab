@@ -160,3 +160,5 @@ M6 [dictamen](research/E8/E8.3_M6_READBACK.md): run46641704953 SUCCESS, 25/25 ga
 M6 archive46642029395 SUCCESS, 45 miembros, cierre limitado. [M7 prerregistro](research/E8/E8.3_M7_PROTOCOLO_TECHO.md): techo 3D sobre vacío con BPM nativo, resistencia/gravedad/soporte como controles, referencia ODE, balances y restart. No cavidad cerrada, calibración ni arquitectura definitiva.
 
 M7 [dictamen](research/E8/E8.3_M7_READBACK.md): run46643258869 FAILURE en comparación, 47/47 gates físicos positivos, 72 enlaces rotos y42 masas libres, controles intactos. Reinicio negativo (error .0214121 y topología discordante). Retención y diagnóstico retrospectivo antes de decidir; no repetir por conveniencia ni aprobar M7.
+
+M7 archive46643637048 SUCCESS, 53 miembros, negativo global preservado. [M7D prerregistro](research/E8/E8.3_M7D_PROTOCOLO_DIAGNOSTICO.md): diagnóstico de r0, orden interno y rotura por paso; pares default y sin sorting, consumidor histórico, no retry ni cambio de gates M7.
