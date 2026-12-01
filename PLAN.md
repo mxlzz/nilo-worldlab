@@ -134,3 +134,5 @@ E8.3 M2 archive46560203610 SUCCESS, 9 miembros, cierre limitado. [M3 prerregistr
 E8.3 M3 [dictamen](research/E8/E8.3_M3_READBACK.md): run46564031722 SUCCESS, 19/19 gates, 160 pasos+restart20 exacto; refinamiento térmico localizado, fusión exacta limitada, historia/hueco protegidos. Retención pendiente; auditar M1–M3 y elegir brecha de falla material/transición móvil o acople térmico lateral por valor marginal, antes de adoptar proveedor. No arquitectura definitiva.
 
 E8.3 M3 archive46564282105 SUCCESS, 16 miembros, cierre limitado. [M4a auditoría/prerregistro](research/E8/E8.3_M4A_PROTOCOLO_ROTURA.md): priorizar falla irreversible y referencia persistente; LAMMPS BPM externo, dos masas, tres condiciones y restart antes/después, no adoptar arquitectura ni licencia. CI activado e9c7d74a6a89ee448c678536413d08d20e326e6f.
+
+M4a run46577117814 FAILURE en primera invocación LAMMPS, instalación/BPM positivos; no caso físico completo. Retener ZIP y extraer screen.log para diagnóstico nativo, no adivinar causa. Único retry instrumental sólo tras verificación y dictamen.
