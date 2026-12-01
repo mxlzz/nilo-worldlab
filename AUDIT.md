@@ -357,3 +357,5 @@ Forced T media 300→300.0072448708K a12s→300.0044255013K a24s. Dark final299.
 - M1 recuperación autoverificada: archivo primero confirmado por CI, tamaño y manifiesto (hash verificado por archivador, no rehash independiente). Diff exclusivamente 5 conversiones int en reporte, sin variar cálculo/criterios. Único retry según protocolo. Sin auditor independiente.
 
 - M1 autoverificación: gates originales positivos, seis casos nominales, equilibrio y sensibilidad corroborados con viga analítica. Grilla graduada no prueba ventaja vs gruesa ni activación adaptativa; no inferir fractura o estabilidad global. Archivo antes de nueva unidad, no repetir M1. Sin auditor independiente.
+
+- M1 cierre limitado confirmado por CI/listado/manifiesto (no rehash independiente; M2 exige rehash). M2 autoverificación prospectiva: comparación de alternativas hanging nodes/MPC/mortar, usa restricción fuerte de trazas P2 con QR de redundancias, posible locking declarado. Patch analítico y ablación, referencia archivada M1; no prueba fractura, adaptatividad, owner dinámico ni arquitectura definitiva. Código revisado estáticamente, ejecución pendiente. Sin auditor independiente.
