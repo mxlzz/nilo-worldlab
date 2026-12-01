@@ -1,0 +1,229 @@
+{
+  "cases": {
+    "A": {
+      "checkpoint_sha256": "d6a6931b51e4b0efa91f5fe2d70c97cc94d069073d6ba8da1aaa071f64eb92dc",
+      "final_bonds": 257,
+      "initial_bonds": 259,
+      "max_force_formula_error": 5.551115123125783e-17,
+      "native_distance_error": 0,
+      "order_changes": 0,
+      "reference_length_error": 0,
+      "wall_s": 0.46502790499999946
+    },
+    "B": {
+      "final_bonds": 255,
+      "initial_bonds": 259,
+      "input_sha256": "d6a6931b51e4b0efa91f5fe2d70c97cc94d069073d6ba8da1aaa071f64eb92dc",
+      "max_force_formula_error": 5.551115123125783e-17,
+      "native_distance_error": 0,
+      "order_changes": 0,
+      "reference_length_error": 0.7320508075688772,
+      "wall_s": 0.36471999300000135
+    },
+    "C": {
+      "final_bonds": 255,
+      "initial_bonds": 259,
+      "input_sha256": "d6a6931b51e4b0efa91f5fe2d70c97cc94d069073d6ba8da1aaa071f64eb92dc",
+      "max_force_formula_error": 5.551115123125783e-17,
+      "native_distance_error": 0,
+      "order_changes": 0,
+      "reference_length_error": 0.7320508075688772,
+      "wall_s": 0.36471323299999625
+    },
+    "D": {
+      "checkpoint_sha256": "fcbac921cf117c30dc9b183574823dec7eea5a3659deb828b2629d3f4d257613",
+      "final_bonds": 257,
+      "initial_bonds": 259,
+      "max_force_formula_error": 1.1102230246251565e-16,
+      "native_distance_error": 0,
+      "order_changes": 0,
+      "reference_length_error": 0,
+      "wall_s": 0.4650183850000005
+    },
+    "E": {
+      "final_bonds": 255,
+      "initial_bonds": 259,
+      "input_sha256": "fcbac921cf117c30dc9b183574823dec7eea5a3659deb828b2629d3f4d257613",
+      "max_force_formula_error": 1.1102230246251565e-16,
+      "native_distance_error": 0,
+      "order_changes": 0,
+      "reference_length_error": 0.7320508075688772,
+      "wall_s": 0.3647597279999957
+    }
+  },
+  "comparisons": {
+    "AB": {
+      "first_divergent_bonds": [
+        {
+          "edge": [
+            26,
+            34
+          ],
+          "left": {
+            "absolute_margin": -0.0035367950559188543,
+            "live": true,
+            "prior_r0": 1.4142135623730951,
+            "prior_strain": 0.0014678820976028388,
+            "strain": 0.0014632049440811456
+          },
+          "right": {
+            "absolute_margin": 0.41128284664954606,
+            "live": false,
+            "prior_r0": 1,
+            "prior_strain": 0.41628946114348975,
+            "strain": 0.41628284664954607
+          }
+        },
+        {
+          "edge": [
+            28,
+            36
+          ],
+          "left": {
+            "absolute_margin": -0.00498855481478154,
+            "live": true,
+            "prior_r0": 1.4142135623730951,
+            "prior_strain": 0.00001393644012292959,
+            "strain": 0.000011445185218460013
+          },
+          "right": {
+            "absolute_margin": 0.40922974830925496,
+            "live": false,
+            "prior_r0": 1,
+            "prior_strain": 0.4142332714757282,
+            "strain": 0.41422974830925496
+          }
+        }
+      ],
+      "first_force_nonzero": 3000,
+      "first_graph_difference": 3238,
+      "first_posvel_nonzero": 3238,
+      "first_posvel_over_gate": 3238,
+      "first_raw_atom_order_difference": null,
+      "first_raw_edge_order_difference": 3238,
+      "max_common_r0_error": 0.7320508075688772,
+      "max_force_error": 0.01470555670144378,
+      "max_posvel_error": 0.0008076716479328201
+    },
+    "AC": {
+      "first_divergent_bonds": [
+        {
+          "edge": [
+            26,
+            34
+          ],
+          "left": {
+            "absolute_margin": -0.0035367950559188543,
+            "live": true,
+            "prior_r0": 1.4142135623730951,
+            "prior_strain": 0.0014678820976028388,
+            "strain": 0.0014632049440811456
+          },
+          "right": {
+            "absolute_margin": 0.41128284664954606,
+            "live": false,
+            "prior_r0": 1,
+            "prior_strain": 0.41628946114348975,
+            "strain": 0.41628284664954607
+          }
+        },
+        {
+          "edge": [
+            28,
+            36
+          ],
+          "left": {
+            "absolute_margin": -0.00498855481478154,
+            "live": true,
+            "prior_r0": 1.4142135623730951,
+            "prior_strain": 0.00001393644012292959,
+            "strain": 0.000011445185218460013
+          },
+          "right": {
+            "absolute_margin": 0.40922974830925496,
+            "live": false,
+            "prior_r0": 1,
+            "prior_strain": 0.4142332714757282,
+            "strain": 0.41422974830925496
+          }
+        }
+      ],
+      "first_force_nonzero": 3000,
+      "first_graph_difference": 3238,
+      "first_posvel_nonzero": 3238,
+      "first_posvel_over_gate": 3238,
+      "first_raw_atom_order_difference": null,
+      "first_raw_edge_order_difference": 3238,
+      "max_common_r0_error": 0.7320508075688772,
+      "max_force_error": 0.01470555670144378,
+      "max_posvel_error": 0.0008076716479328201
+    },
+    "DE": {
+      "first_divergent_bonds": [
+        {
+          "edge": [
+            26,
+            34
+          ],
+          "left": {
+            "absolute_margin": -0.0035367950559190113,
+            "live": true,
+            "prior_r0": 1.4142135623730951,
+            "prior_strain": 0.0014678820976026818,
+            "strain": 0.0014632049440809886
+          },
+          "right": {
+            "absolute_margin": 0.41128284664954584,
+            "live": false,
+            "prior_r0": 1,
+            "prior_strain": 0.4162894611434895,
+            "strain": 0.41628284664954585
+          }
+        },
+        {
+          "edge": [
+            28,
+            36
+          ],
+          "left": {
+            "absolute_margin": -0.004988554814781854,
+            "live": true,
+            "prior_r0": 1.4142135623730951,
+            "prior_strain": 0.000013936440122615572,
+            "strain": 0.000011445185218145994
+          },
+          "right": {
+            "absolute_margin": 0.4092297483092545,
+            "live": false,
+            "prior_r0": 1,
+            "prior_strain": 0.41423327147572775,
+            "strain": 0.4142297483092545
+          }
+        }
+      ],
+      "first_force_nonzero": 3238,
+      "first_graph_difference": 3238,
+      "first_posvel_nonzero": 3238,
+      "first_posvel_over_gate": 3238,
+      "first_raw_atom_order_difference": null,
+      "first_raw_edge_order_difference": 3238,
+      "max_common_r0_error": 0.7320508075688772,
+      "max_force_error": 0.014705556701442208,
+      "max_posvel_error": 0.0008076716479330531
+    }
+  },
+  "experiment": "E8.3-M7D",
+  "historical": {
+    "A": {
+      "max_posvel_error": 0,
+      "topology_exact": true
+    },
+    "C": {
+      "max_posvel_error": 0,
+      "topology_exact": true
+    }
+  },
+  "peak_child_rss_kib": 128368,
+  "status": "diagnostic_complete",
+  "wall_s": 5.430249857999996
+}

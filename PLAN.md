@@ -162,3 +162,5 @@ M6 archive46642029395 SUCCESS, 45 miembros, cierre limitado. [M7 prerregistro](r
 M7 [dictamen](research/E8/E8.3_M7_READBACK.md): run46643258869 FAILURE en comparación, 47/47 gates físicos positivos, 72 enlaces rotos y42 masas libres, controles intactos. Reinicio negativo (error .0214121 y topología discordante). Retención y diagnóstico retrospectivo antes de decidir; no repetir por conveniencia ni aprobar M7.
 
 M7 archive46643637048 SUCCESS, 53 miembros, negativo global preservado. [M7D prerregistro](research/E8/E8.3_M7D_PROTOCOLO_DIAGNOSTICO.md): diagnóstico de r0, orden interno y rotura por paso; pares default y sin sorting, consumidor histórico, no retry ni cambio de gates M7.
+
+M7D [dictamen](research/E8/E8.3_M7D_READBACK.md): diagnóstico reproducido exactamente, r0 visible alterado, sorting off no corrige, primera divergencia3238. M7 negativo; archivo y análisis de referencias por arista antes de prueba causal de serialización/proveedor.
