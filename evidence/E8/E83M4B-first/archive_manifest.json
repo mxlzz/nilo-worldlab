@@ -1,0 +1,35 @@
+{
+  "artifact_id": 15481254673,
+  "job_id": 142603835764,
+  "job_log_sha256": "f0b73b70787a41bc141225ad34e3eb26520204f043cb3c785a2890358e9b5b65",
+  "members": {
+    "e83m4b-env/head.txt": {
+      "bytes": 41,
+      "sha256": "7f4733eb28079dde487ca143e48bc9b01f878e7ca20a853d0606400dfb79345d"
+    },
+    "e83m4b-env/lmp-help.txt": {
+      "bytes": 351,
+      "sha256": "66f3a40639a80eb0d532328a7521b15d38e9347ba63d03b0a4e41a311a67124b"
+    },
+    "e83m4b-env/lscpu.txt": {
+      "bytes": 3394,
+      "sha256": "2c07ad71204c8f7dff53c567af63cc6ba600407b86f300412b749c1e253b0ec3"
+    },
+    "e83m4b-env/pip-freeze.txt": {
+      "bytes": 253,
+      "sha256": "105d5db932a290de0db6a856053f795999b13dd7a8e758882bb8913e771cacc6"
+    },
+    "e83m4b-env/python.txt": {
+      "bytes": 58,
+      "sha256": "22dd6c021d59a35274ef430188eaae413dac583674ce79dc5771b2ad3752c7c6"
+    },
+    "e83m4b-env/wheel.sha256": {
+      "bytes": 159,
+      "sha256": "1971fc2b6a8ee70f695c1486742a022cceafba98200f4784639637492bc271d3"
+    }
+  },
+  "run_id": 46636378638,
+  "scope": "M4b MPI initialization failure before any physical solve",
+  "zip_bytes": 2678,
+  "zip_sha256": "d50a333478dd388b53147ba3980ee0d29d0027cedb76032742b260480d0357ee"
+}
