@@ -1,0 +1,8 @@
+{
+  "cases": {},
+  "error": "ValueError('LAMMPS execution weak_high')",
+  "experiment": "E8.3-M4a",
+  "peak_child_rss_kib": 50320,
+  "status": "instrument_or_runtime_failure",
+  "wall_s": 0.16539870199994766
+}
