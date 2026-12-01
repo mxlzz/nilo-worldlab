@@ -265,3 +265,5 @@ CI45633814018 SUCCESS ya concluida antes de ARCH; log/JSON recuperados. Dos hori
 - E8.3 M1 run46550392104 FAILURE instrumental, job142311921426, artefacto15441385633 156737 bytes/5 miembros; error JSON int32 después de solve grueso, sin informe ni gates. Log persistido e3d8b3bc9422f17a4b5ec243433760f770c12d79, incidencia c798a6b0986ad717fce06f07198be2ca2bbe8e4b, archivador a6d18c283bf9a95a08964ec48a4069b482265912. Retener antes de retry único. No gasto pago.
 
 - E8.3 M1-first archive46550660248 SUCCESS, blob f9a5a40a6f6c20868a13a90df8f0917c5f7359b8, 156737 bytes/5 miembros, manifiesto cotejado. Conteos convertidos a int Python en una línea, commit73fa0cceb28c3eb045be0e1a436d988c6daf7662. Cola0, retry único 46559177660 activado cfe084d6bfaac4afa6cf8f2a4d53cc3d1034dd68. Sin nueva física ni gasto pago.
+
+- M1 retry46559177660 SUCCESS, job142341899384, artefacto15444079919 2231325 bytes/11 miembros, 14/14 gates, arnés .821922s, RSS105224 KiB. Readback/log persistidos; dictamen3164367de0e819a195c11fdc9ce3fb3df4924234, archivador ca21ae15aa5ee4d4a87f1e465585d9cff23e3283. Retener antes de avance. Sin gasto pago.
