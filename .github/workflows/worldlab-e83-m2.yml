@@ -1,0 +1,47 @@
+name: WorldLab E8.3 M2 nonmatching elastic interface
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/worldlab-e83-m2.yml]
+permissions:
+  contents: read
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  interface:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/e83_m2_interface.py
+            /research/E8/E8.3_M2_PROTOCOLO_INTERFAZ.md
+            /evidence/E8/E83M1/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Install pinned reference environment
+        run: |
+          python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 scikit-fem==12.0.2
+          mkdir e83m2-env
+          python -m pip freeze > e83m2-env/pip-freeze.txt
+          lscpu > e83m2-env/lscpu.txt
+          python -VV > e83m2-env/python.txt
+          git rev-parse HEAD > e83m2-env/head.txt
+          python -m py_compile experiments/e83_m2_interface.py
+      - name: Solve four preregistered cases
+        run: python experiments/e83_m2_interface.py e83m2
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: e83m2-interface
+          path: |
+            e83m2/
+            e83m2-env/
+          retention-days: 30
