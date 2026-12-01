@@ -4,13 +4,13 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "E8.3-M1-first-archive",
-  "next_action": "Verificar archivo M1-first por workflow worldlab-archive-e83m1-first.yml sin escrituras mientras activo. Confirmar ZIP/manifiesto, corregir sólo métricas de conteo a int Python según E8.3_M1_INCIDENCIA_1.md, lanzar retry único; no modificar malla/física/gates. Si nuevo fallo instrumental, dictamen inconcluso.",
-  "scientific_next": "E8.3-M1-instrument-retry",
+  "current_task": "E8.3-M1-retry-readback",
+  "next_action": "Recuperar M1 retry 46559177660; cotejar todos gates originales, retener logs/NPZ/archivo antes de dictamen. Si nuevo fallo instrumental no repetir; si negativo, conservar y evaluar causas, no ajustar gates. Sin adopción definitiva.",
+  "scientific_next": "E8.3-M1-readback",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited",
-    "E8": "E82_passed_archived_E83M1_instrument_failure_archive_pending",
+    "E8": "E82_passed_archived_E83M1_first_archived_single_retry_launched",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
     "P1_A_R": "passed_ci_readback",
@@ -238,13 +238,14 @@
     "research/E8/E8.3_M1_INCIDENCIA_1.md",
     "evidence/E8/E83M1-first/job-142311921426.log",
     "experiments/archive_e83m1_first.py",
-    ".github/workflows/worldlab-archive-e83m1-first.yml"
+    ".github/workflows/worldlab-archive-e83m1-first.yml",
+    "evidence/E8/E83M1-first/archive_manifest.json"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "cc4172e0904391a972b1d53d9395500e4029cf3a",
+  "last_confirmed_non_state_write": "c6fdf0968bc905b207ffb5a9dedccbb49e852621",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
