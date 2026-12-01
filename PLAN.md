@@ -156,3 +156,5 @@ M5 [dictamen](research/E8/E8.3_M5_READBACK.md): run46639879896 SUCCESS, separaci
 M5 archive46640155977 SUCCESS, 68 miembros, cierre limitado. [Auditoría M1–M5 y protocolo M6](research/E8/E8.3_M6_PROTOCOLO_CONTACTO.md): contacto recíproco con receptor móvil, sham, referencia DOP853 y restart. No reintegración ni conversión de representaciones; no acople a G.
 
 M6 [dictamen](research/E8/E8.3_M6_READBACK.md): run46641704953 SUCCESS, 25/25 gates, 500 pasos restart exacto, contacto recíproco con referencia DOP853. Archivo pendiente; evaluar brecha de cavidad volumétrica o deposición disipativa, no repetir contacto. No rejoin ni arquitectura definitiva.
+
+M6 archive46642029395 SUCCESS, 45 miembros, cierre limitado. [M7 prerregistro](research/E8/E8.3_M7_PROTOCOLO_TECHO.md): techo 3D sobre vacío con BPM nativo, resistencia/gravedad/soporte como controles, referencia ODE, balances y restart. No cavidad cerrada, calibración ni arquitectura definitiva.
