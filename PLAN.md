@@ -166,3 +166,5 @@ M7 archive46643637048 SUCCESS, 53 miembros, negativo global preservado. [M7D pre
 M7D [dictamen](research/E8/E8.3_M7D_READBACK.md): diagnóstico reproducido exactamente, r0 visible alterado, sorting off no corrige, primera divergencia3238. M7 negativo; archivo y análisis de referencias por arista antes de prueba causal de serialización/proveedor.
 
 M7D archive46667195400 SUCCESS, 56 miembros. [M7R prerregistro](research/E8/E8.3_M7R_PROTOCOLO_RECUPERACION.md): corrección upstream c62aab0e (histories después de crear fix), candidato run0+run pre yes en wheel anterior; A continuo, B negativo, C intervención, sufijo completo. No cambio de física ni gates, M7 negativo preservado.
+
+M7R [dictamen](research/E8/E8.3_M7R_READBACK.md): run46697887814 FAILURE de evaluación A_physics por nombre carpeta; recuperación C exacta pos/vel/grafo/energía/momento, negativo B reproducido. Archivar original y reevaluar dumps con analyze original en carpeta weak, no repetir dinámica ni cambiar criterios.

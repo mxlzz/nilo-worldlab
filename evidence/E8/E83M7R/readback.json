@@ -1,0 +1,170 @@
+{
+  "A_physics": {
+    "broken_final": 72,
+    "critical_strain": 0.005,
+    "detached_final": 42,
+    "final_components": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ]
+    ],
+    "first_break_sample_step": 350,
+    "g": 0.2,
+    "gates": {
+      "anchor": true,
+      "component_partition": true,
+      "connected": false,
+      "degree_exact": true,
+      "energy_ledger": true,
+      "identity_mass": true,
+      "impulse": false,
+      "limited_intrusion": false,
+      "min_distance": true,
+      "no_break": false,
+      "reference_prefix": true,
+      "topology_monotone": true
+    },
+    "max_energy_ledger_error": 0.00000995766528255615,
+    "max_impulse_error": 0.0025575169315850133,
+    "max_reference_error": 6.273635989872961e-8,
+    "minimum_distance": 0.9902649836235646,
+    "minimum_z_mobile": -3.5735609187140502,
+    "predicted_first_sample_step": 350,
+    "supported": true,
+    "wall_s": 0.4146725740000008
+  },
+  "cases": {
+    "A": {
+      "distance_error": 0,
+      "final_bonds": 251,
+      "first_r0_error_step": null,
+      "initial_bonds": 259,
+      "max_r0_error": 0,
+      "max_wrong_references": 0,
+      "wall_s": 0.4146725740000008
+    },
+    "B": {
+      "distance_error": 0,
+      "final_bonds": 235,
+      "first_r0_error_step": 3030,
+      "initial_bonds": 259,
+      "max_r0_error": 0.7320508075688772,
+      "max_wrong_references": 4,
+      "wall_s": 0.31443530399999986
+    },
+    "C": {
+      "distance_error": 0,
+      "final_bonds": 251,
+      "first_r0_error_step": null,
+      "initial_bonds": 259,
+      "max_r0_error": 0,
+      "max_wrong_references": 0,
+      "wall_s": 0.3144953139999984
+    }
+  },
+  "comparisons": {
+    "AB": {
+      "all_arrays_exact": false,
+      "first_graph_difference": 3240,
+      "max_energy_error": 0.003947067141473859,
+      "max_force_error": 0.08333894456831127,
+      "max_momentum_error": 5.684341886080802e-14,
+      "max_position_velocity_error": 0.021412132193026956,
+      "topology_exact": false
+    },
+    "AC": {
+      "all_arrays_exact": false,
+      "first_graph_difference": null,
+      "max_energy_error": 0,
+      "max_force_error": 6.938893903907228e-18,
+      "max_momentum_error": 0,
+      "max_position_velocity_error": 0,
+      "topology_exact": true
+    }
+  },
+  "experiment": "E8.3-M7R",
+  "gates": {
+    "A_checkpoint_exact": true,
+    "A_physics": false,
+    "A_reference": true,
+    "C_energy_momentum": true,
+    "C_reference": true,
+    "C_topology": true,
+    "C_trajectory": true,
+    "corrupt_rejected": true,
+    "historical_A": true,
+    "historical_B": true,
+    "negative_reproduced": true,
+    "zero_step_state": true
+  },
+  "historical": {
+    "A": {
+      "max_posvel_error": 0,
+      "topology_exact": true
+    },
+    "B": {
+      "max_posvel_error": 0,
+      "topology_exact": true
+    }
+  },
+  "peak_child_rss_kib": 173964,
+  "status": "negative_or_inconclusive",
+  "wall_s": 3.500171805000001
+}
