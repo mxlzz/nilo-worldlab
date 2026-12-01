@@ -128,3 +128,5 @@ E8.3 M1 [dictamen](research/E8/E8.3_M1_READBACK.md): retry46559177660 SUCCESS, s
 E8.3 M1 archive46559409882 SUCCESS, 11 miembros, ZIP durable333ad0657a8f0887803f775785ec467c46dc4e49. [M2 prerregistro](research/E8/E8.3_M2_PROTOCOLO_INTERFAZ.md): transmisión de esfuerzos por interfaz P2 con particiones anidadas/no anidadas, patch analítico y ablación desconectada, 4 solves, sin ley constitutiva nueva. CI activado b31280caa5723111df1b221299b7a481416e330f.
 
 E8.3 M2 [dictamen](research/E8/E8.3_M2_READBACK.md): run46559954453 SUCCESS, 4 solves/45 gates, continuidad P2 anidada/no anidada, patch axial y ablación. Retención pendiente. Evaluar M3 activación y cambio de representación conservativo, no adoptar acople fuerte definitivo ni reclamar fractura.
+
+E8.3 M2 archive46560203610 SUCCESS, 9 miembros, cierre limitado. [M3 prerregistro](research/E8/E8.3_M3_PROTOCOLO_ADAPTACION.md): conducción vertical 1D, refinamiento por salto térmico, fusión sólo sin pérdida, fijo8/fijo64/observado, contraejemplo de historia, hueco, restart; no fractura ni integración. CI activado071b75aa8a9122196cd8608ab83e585a920c4394.
