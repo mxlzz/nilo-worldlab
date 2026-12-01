@@ -1,0 +1,234 @@
+{
+  "cases": {
+    "disconnected": {
+      "case": "disconnected",
+      "connected": false,
+      "dofs": 5796,
+      "elastic_twice_J": 18.739940473340955,
+      "external_residual_N": [
+        -0.0000015995610738173127,
+        0.000008997536497190595
+      ],
+      "file_bytes": 346955,
+      "free_residual_N": 0.0000010994430257082452,
+      "gap_m": 0.00007838860895850651,
+      "gates": {
+        "external_equilibrium": true,
+        "finite": true,
+        "free_residual": true,
+        "greater_deflection": true,
+        "interface_force_balance": true,
+        "interface_moment_balance": true,
+        "mass": true,
+        "no_interface_force": true,
+        "work": true
+      },
+      "interface_force_residual_N": [
+        4.849260717695847e-8,
+        -4.684568549611482e-9
+      ],
+      "interface_moment_residual_Nm": 1.4197441008043754e-9,
+      "interface_work_J": 2.6214845539143984e-12,
+      "left_interface_force_N": [
+        3.5390257835388184e-8,
+        3.725285291356073e-8
+      ],
+      "left_interface_moment_Nm": 1.1175870895385746e-9,
+      "mass_kg": 8000.000000000016,
+      "mid_left_m": 0.0005933467093353614,
+      "mid_m": 0.0005933667735357486,
+      "mid_right_m": 0.0005933868377361358,
+      "patch": false,
+      "patch_max_error_m": null,
+      "patch_stress_error_Pa": null,
+      "payload_bytes": 3111180,
+      "rank": 26,
+      "right_interface_force_N": [
+        1.3102349341570287e-8,
+        -4.193742146317222e-8
+      ],
+      "trace_dofs": 36,
+      "trace_modes_remaining": 10,
+      "trace_rows": 26,
+      "wall_s": 0.11561558199999666,
+      "work_J": 18.739940473348724
+    },
+    "nested": {
+      "case": "nested",
+      "connected": true,
+      "dofs": 8372,
+      "elastic_twice_J": 8.49552410275465,
+      "external_residual_N": [
+        -0.0000015964324120432138,
+        0.0000014625111361965537
+      ],
+      "file_bytes": 518347,
+      "free_residual_N": 6.28323120761264e-7,
+      "gap_m": 9.738712714195331e-20,
+      "gates": {
+        "external_equilibrium": true,
+        "finite": true,
+        "free_residual": true,
+        "interface_force_balance": true,
+        "interface_moment_balance": true,
+        "interface_work": true,
+        "mass": true,
+        "mid_reference": true,
+        "moment_reference": true,
+        "nonzero_transfer": true,
+        "trace_continuity": true,
+        "work": true
+      },
+      "interface_force_residual_N": [
+        7.210473995655775e-9,
+        -6.421227993769207e-10
+      ],
+      "interface_moment_residual_Nm": 1.3642420526593924e-10,
+      "interface_work_J": 1.300251139396691e-13,
+      "left_interface_force_N": [
+        0.7515038861893117,
+        -0.7130544912070542
+      ],
+      "left_interface_moment_Nm": 26140.377181876265,
+      "mass_kg": 8000.000000000016,
+      "mid_left_m": 0.00020168990891197039,
+      "mid_m": 0.00020168990891197039,
+      "mid_right_m": 0.00020168990891197039,
+      "patch": false,
+      "patch_max_error_m": null,
+      "patch_stress_error_Pa": null,
+      "payload_bytes": 5080428,
+      "rank": 34,
+      "right_interface_force_N": [
+        -0.7515038789933897,
+        0.7130544905649305
+      ],
+      "trace_dofs": 52,
+      "trace_modes_remaining": 18,
+      "trace_rows": 34,
+      "wall_s": 0.19007657299999892,
+      "work_J": 8.495524103414436
+    },
+    "nonnested": {
+      "case": "nonnested",
+      "connected": true,
+      "dofs": 5796,
+      "elastic_twice_J": 8.494924083759058,
+      "external_residual_N": [
+        -7.618946256116033e-7,
+        0.0000038949219742789865
+      ],
+      "file_bytes": 347427,
+      "free_residual_N": 4.845789349451941e-7,
+      "gap_m": 2.168404344971009e-19,
+      "gates": {
+        "external_equilibrium": true,
+        "finite": true,
+        "free_residual": true,
+        "interface_force_balance": true,
+        "interface_moment_balance": true,
+        "interface_work": true,
+        "mass": true,
+        "mid_reference": true,
+        "moment_reference": true,
+        "nonzero_transfer": true,
+        "trace_continuity": true,
+        "work": true
+      },
+      "interface_force_residual_N": [
+        -7.566995918750763e-10,
+        -2.5933934111321832e-8
+      ],
+      "interface_moment_residual_Nm": -3.269633452873677e-9,
+      "interface_work_J": 5.232915663289095e-12,
+      "left_interface_force_N": [
+        0.3477424210868776,
+        -0.32934311497961133
+      ],
+      "left_interface_moment_Nm": 26140.09923110642,
+      "mass_kg": 8000.000000000016,
+      "mid_left_m": 0.00020167851951539186,
+      "mid_m": 0.00020167851951539186,
+      "mid_right_m": 0.0002016785195153919,
+      "patch": false,
+      "patch_max_error_m": null,
+      "patch_stress_error_Pa": null,
+      "payload_bytes": 3111180,
+      "rank": 26,
+      "right_interface_force_N": [
+        -0.34774242184721516,
+        0.3293430890456843
+      ],
+      "trace_dofs": 36,
+      "trace_modes_remaining": 10,
+      "trace_rows": 26,
+      "wall_s": 0.11870634699999982,
+      "work_J": 8.494924083836581
+    },
+    "patch": {
+      "case": "patch",
+      "connected": true,
+      "dofs": 5796,
+      "elastic_twice_J": 31.999999999972026,
+      "external_residual_N": [
+        6.600021151825786e-7,
+        8.457353387469765e-8
+      ],
+      "file_bytes": 232409,
+      "free_residual_N": 2.876978246833029e-7,
+      "gap_m": 5.251604272976662e-20,
+      "gates": {
+        "affine_displacement": true,
+        "axial_transfer": true,
+        "external_equilibrium": true,
+        "finite": true,
+        "free_residual": true,
+        "interface_force_balance": true,
+        "interface_moment_balance": true,
+        "interface_work": true,
+        "mass": true,
+        "trace_continuity": true,
+        "uniform_stress": true,
+        "work": true
+      },
+      "interface_force_residual_N": [
+        -6.410118658095598e-9,
+        -3.1782225937009915e-10
+      ],
+      "interface_moment_residual_Nm": 1.0059011401608586e-9,
+      "interface_work_J": -2.5526649835134996e-13,
+      "left_interface_force_N": [
+        399999.99999973003,
+        1.2637428881134838e-8
+      ],
+      "left_interface_moment_Nm": -7.1922841016203165e-9,
+      "mass_kg": 8000.000000000016,
+      "mid_left_m": 3.589603724779733e-17,
+      "mid_m": 3.5898236652373e-17,
+      "mid_right_m": 3.590043605694866e-17,
+      "patch": true,
+      "patch_max_error_m": 6.772234877579024e-17,
+      "patch_stress_error_Pa": 0.0000028709182515740395,
+      "payload_bytes": 3111180,
+      "rank": 26,
+      "right_interface_force_N": [
+        -399999.99999973655,
+        -1.2955251140504937e-8
+      ],
+      "trace_dofs": 36,
+      "trace_modes_remaining": 10,
+      "trace_rows": 26,
+      "wall_s": 0.12448586400000039,
+      "work_J": 32.00000000005117
+    }
+  },
+  "experiment": "E8.3-M2",
+  "peak_rss_kib": 103716,
+  "reference": {
+    "dofs": 10914,
+    "mid_m": 0.00020170637708440085,
+    "mid_moment_Nm": 26124.844456449326
+  },
+  "status": "passed_limited",
+  "wall_s": 0.5705089920000006
+}
