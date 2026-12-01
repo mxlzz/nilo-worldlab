@@ -130,3 +130,5 @@ E8.3 M1 archive46559409882 SUCCESS, 11 miembros, ZIP durable333ad0657a8f0887803f
 E8.3 M2 [dictamen](research/E8/E8.3_M2_READBACK.md): run46559954453 SUCCESS, 4 solves/45 gates, continuidad P2 anidada/no anidada, patch axial y ablación. Retención pendiente. Evaluar M3 activación y cambio de representación conservativo, no adoptar acople fuerte definitivo ni reclamar fractura.
 
 E8.3 M2 archive46560203610 SUCCESS, 9 miembros, cierre limitado. [M3 prerregistro](research/E8/E8.3_M3_PROTOCOLO_ADAPTACION.md): conducción vertical 1D, refinamiento por salto térmico, fusión sólo sin pérdida, fijo8/fijo64/observado, contraejemplo de historia, hueco, restart; no fractura ni integración. CI activado071b75aa8a9122196cd8608ab83e585a920c4394.
+
+E8.3 M3 [dictamen](research/E8/E8.3_M3_READBACK.md): run46564031722 SUCCESS, 19/19 gates, 160 pasos+restart20 exacto; refinamiento térmico localizado, fusión exacta limitada, historia/hueco protegidos. Retención pendiente; auditar M1–M3 y elegir brecha de falla material/transición móvil o acople térmico lateral por valor marginal, antes de adoptar proveedor. No arquitectura definitiva.
