@@ -4,13 +4,13 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "E8.3-M7R-archive-retry",
-  "next_action": "Verificar workflow de retención retry: ZIP y manifiesto originales, archive_retry_diagnostic.json, corrected_evaluation.json si igualdad estricta. Si discrepancia, diagnosticar exclusivamente archivo ya retenido; no cambiar gates ni repetir dinámica. Sólo si 12/12 M7R corregidos y métricas exactas, cerrar recuperación limitada y prerregistrar checkpoints adicionales.",
-  "scientific_next": "E8.3-M7R-corrected-readback",
+  "current_task": "E8.3-M7V-preparation",
+  "next_action": "Implementar M7V conforme protocolo prerregistrado, revisar arnés y activar CI público con cola vacía. Verificar resultado y archivo antes de avanzar.",
+  "scientific_next": "E8.3-M7V",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited",
-    "E8": "E82_archived_E83M1_M2_M3_M4a_M4b_M5_M6_archived_E83M7_negative_archived_E83M7D_archived_E83M7R_archive_first_failed_strict_metric_comparison_retry_pending",
+    "E8": "E82_archived_E83M1_M2_M3_M4a_M4b_M5_M6_archived_E83M7_negative_archived_E83M7D_archived_E83M7R_passed_limited_archived_M7V_preregistered",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
     "P1_A_R": "passed_ci_readback",
@@ -340,13 +340,18 @@
     "experiments/archive_e83m7r.py",
     ".github/workflows/worldlab-archive-e83m7r.yml",
     "research/E8/E8.3_M7R_INCIDENCIA_ARCHIVO.md",
-    "evidence/E8/E83M7R/archive-job-142824739671.log"
+    "evidence/E8/E83M7R/archive-job-142824739671.log",
+    "evidence/E8/E83M7R/archive_manifest.json",
+    "evidence/E8/E83M7R/archive_retry_diagnostic.json",
+    "evidence/E8/E83M7R/corrected_evaluation.json",
+    "research/E8/E8.3_M7R_DICTAMEN.md",
+    "research/E8/E8.3_M7V_PROTOCOLO_CHECKPOINTS.md"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "45d34672483e800b8831071835b0c02fab7caaef",
+  "last_confirmed_non_state_write": "9b071481beda3164b2255958ae23b21b52109ec5",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",

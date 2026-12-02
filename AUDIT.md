@@ -403,3 +403,5 @@ Forced T media 300→300.0072448708K a12s→300.0044255013K a24s. Dark final299.
 - M7R autoverificación: evidencia positiva de intervención run0 y control negativo, pero arnés usa nombre A y evaluator selecciona strong. Defecto instrumental propio; conservar reporte negativo, reevaluar con selector weak original y cotejar métricas/arrays. No ajustar gates ni reivindicar recuperación global antes de cotejo. Sin auditor independiente.
 
 - M7R archivador autoverificado: fallo exacto de igualdad no-gates tras validaciones previas; causa del campo desconocida. Se conserva evidencia original independientemente del resultado de evaluación, sin alterar criterios; diagnóstico explícito. Sin auditor independiente.
+
+- M7R cierre limitado confirmado por CI/listado/manifiesto, no rehash independiente; igualdad estricta de métricas retrospectivas y 12/12 gates, sin nueva dinámica. Primera discrepancia del archivador no explicada. M7V prospectivo: checkpoints fijos antes/durante rotura, no exigir fallo directo en ambos, gate de regresión y fase, sin adopción. Sin auditor independiente.
