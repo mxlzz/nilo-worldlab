@@ -317,3 +317,5 @@ CI45633814018 SUCCESS ya concluida antes de ARCH; log/JSON recuperados. Dos hori
 - 2026-12-02 — M7R archivada 46881398271 SUCCESS; 12/12 criterios corregidos y métricas estrictamente iguales, 0 nueva física; primera discrepancia archivador no explicada. [Dictamen](research/E8/E8.3_M7R_DICTAMEN.md). [M7V prerregistro](research/E8/E8.3_M7V_PROTOCOLO_CHECKPOINTS.md): epochs200/350, controles directos y run0, regresión histórica y gates intactos, 28900 pasos, sin adopción.
 
 - M7V activada conforme prerregistro1fd7e6db68018ba497e7e16b6e8685584a7e7b17; arnés reutiliza parser, sufijo, métricas y ejecución M7R, START explícito; 16 gates, 2 controles directos descriptivos, 28900 pasos presupuestados. No nueva ley ni versión. Código revisado estáticamente, sin ejecución previa; autoverificación.
+
+- M7V run46885941951 SUCCESS, 16/16 gates, 28900 pasos; C200/C350 grafo exacto, errores posvel1.07e-14/8.67e-19, B ambos negativos; SHA3000 diferente descriptivo. [Readback](research/E8/E8.3_M7V_READBACK.md). Archivo pendiente; sin nueva física hasta retención.

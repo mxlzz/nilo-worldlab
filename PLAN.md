@@ -172,3 +172,5 @@ M7R [dictamen](research/E8/E8.3_M7R_READBACK.md): run46697887814 FAILURE de eval
 - 2026-12-02 — M7R archivo46698399478 falló igualdad exacta de métricas no-gates después de 12 gates weak y arrays exactos. Artefacto vigente. Retry de retención independiente de reevaluación; imprimir diferencias, conservar assert original y negativo, cero física. [Incidencia](research/E8/E8.3_M7R_INCIDENCIA_ARCHIVO.md).
 
 - 2026-12-02 — M7R archivada 46881398271 SUCCESS; 12/12 criterios corregidos y métricas estrictamente iguales, 0 nueva física; primera discrepancia archivador no explicada. [Dictamen](research/E8/E8.3_M7R_DICTAMEN.md). [M7V prerregistro](research/E8/E8.3_M7V_PROTOCOLO_CHECKPOINTS.md): epochs200/350, controles directos y run0, regresión histórica y gates intactos, 28900 pasos, sin adopción.
+
+- M7V run46885941951 SUCCESS, 16/16 gates, 28900 pasos; C200/C350 grafo exacto, errores posvel1.07e-14/8.67e-19, B ambos negativos; SHA3000 diferente descriptivo. [Readback](research/E8/E8.3_M7V_READBACK.md). Archivo pendiente; sin nueva física hasta retención.

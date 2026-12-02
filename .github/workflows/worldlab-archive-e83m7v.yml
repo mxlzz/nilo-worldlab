@@ -1,0 +1,32 @@
+name: WorldLab archive E8.3 M7V phase checkpoints
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/worldlab-archive-e83m7v.yml]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Verify and retain original evidence
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python -m pip install --only-binary=:all: numpy==2.5.5
+          d=evidence/E8/E83M7V
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15604543431/zip > "$d/e83m7v-checkpoints.zip"
+          python experiments/archive_e83m7v.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$d/e83m7v-checkpoints.zip" "$d/archive_manifest.json"
+          git commit -m "evidence: retain M7V phase checkpoints and controls"
+          git pull --rebase origin main
+          git push origin HEAD:main

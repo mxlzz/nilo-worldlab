@@ -1,0 +1,336 @@
+﻿2026-12-02T12:55:04.6780112Z Current runner version: '2.338.2'
+2026-12-02T12:55:04.6806264Z ##[group]Runner Image Provisioner
+2026-12-02T12:55:04.6807069Z Hosted Compute Agent
+2026-12-02T12:55:04.6807614Z Version: 20261111.635
+2026-12-02T12:55:04.6808302Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-02T12:55:04.6809242Z Build Date: 2026-11-11T01:49:01Z
+2026-12-02T12:55:04.6809911Z Worker ID: {9f958e33-69c5-4b3e-8d13-80324837bde8}
+2026-12-02T12:55:04.6810599Z Region: us-east-1
+2026-12-02T12:55:04.6811099Z Cloud: AWS
+2026-12-02T12:55:04.6811653Z ##[endgroup]
+2026-12-02T12:55:04.6813144Z ##[group]Operating System
+2026-12-02T12:55:04.6813812Z Ubuntu
+2026-12-02T12:55:04.6814307Z 24.04.5
+2026-12-02T12:55:04.6814771Z LTS
+2026-12-02T12:55:04.6815298Z ##[endgroup]
+2026-12-02T12:55:04.6815864Z ##[group]Runner Image
+2026-12-02T12:55:04.6816451Z Image: ubuntu-24.04
+2026-12-02T12:55:04.6816972Z Version: 20261122.23.1
+2026-12-02T12:55:04.6818571Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261122.23/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-02T12:55:04.6820346Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261122.23
+2026-12-02T12:55:04.6821347Z ##[endgroup]
+2026-12-02T12:55:04.6822400Z ##[group]GITHUB_TOKEN Permissions
+2026-12-02T12:55:04.6824859Z Contents: read
+2026-12-02T12:55:04.6825396Z Metadata: read
+2026-12-02T12:55:04.6825957Z ##[endgroup]
+2026-12-02T12:55:04.6828127Z Secret source: Actions
+2026-12-02T12:55:04.6829304Z Cache mode: write
+2026-12-02T12:55:04.6830181Z Prepare workflow directory
+2026-12-02T12:55:04.7238364Z Prepare all required actions
+2026-12-02T12:55:04.7293015Z Getting action download info
+2026-12-02T12:55:05.0389161Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-02T12:55:06.2207251Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-12-02T12:55:06.4150024Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-02T12:55:06.8054595Z Complete job name: fracture
+2026-12-02T12:55:06.8820119Z ##[group]Run actions/checkout@v4
+2026-12-02T12:55:06.8821300Z with:
+2026-12-02T12:55:06.8822124Z   persist-credentials: false
+2026-12-02T12:55:06.8822997Z   sparse-checkout-cone-mode: false
+2026-12-02T12:55:06.8827133Z   sparse-checkout: /experiments/e83_m4b_network.py
+/experiments/e83_m4a_bpm.py
+/evidence/E8/E83M4A/
+/experiments/e83_m5_split.py
+/evidence/E8/E83M4B/
+/experiments/e83_m6_contact.py
+/evidence/E8/E83M5/
+/experiments/e83_m7_roof3d.py
+/evidence/E8/E83M6/
+/experiments/e83_m7r_recovery.py
+/evidence/E8/E83M7D/
+/evidence/E8/E83M7/
+/research/E8/E8.3_M7V_PROTOCOLO_CHECKPOINTS.md
+/experiments/e83_m7v_checkpoints.py
+/evidence/E8/E83M7R/
+
+2026-12-02T12:55:06.8831624Z   repository: mxlzz/nilo-worldlab
+2026-12-02T12:55:06.8837819Z   token: ***
+2026-12-02T12:55:06.8838551Z   ssh-strict: true
+2026-12-02T12:55:06.8839442Z   ssh-user: git
+2026-12-02T12:55:06.8840134Z   clean: true
+2026-12-02T12:55:06.8840866Z   fetch-depth: 1
+2026-12-02T12:55:06.8841623Z   fetch-tags: false
+2026-12-02T12:55:06.8842484Z   show-progress: true
+2026-12-02T12:55:06.8843207Z   lfs: false
+2026-12-02T12:55:06.8843888Z   submodules: false
+2026-12-02T12:55:06.8844644Z   set-safe-directory: true
+2026-12-02T12:55:06.8845633Z   allow-unsafe-pr-checkout: false
+2026-12-02T12:55:06.8846984Z env:
+2026-12-02T12:55:06.8847815Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-02T12:55:06.8849102Z   OPENBLAS_NUM_THREADS: 1
+2026-12-02T12:55:06.8849938Z   OMP_NUM_THREADS: 1
+2026-12-02T12:55:06.8850674Z   MKL_NUM_THREADS: 1
+2026-12-02T12:55:06.8851404Z   UCX_TLS: self,sm,tcp
+2026-12-02T12:55:06.8852142Z ##[endgroup]
+2026-12-02T12:55:10.2779760Z Syncing repository: mxlzz/nilo-worldlab
+2026-12-02T12:55:10.2781484Z ##[group]Getting Git version info
+2026-12-02T12:55:10.2782039Z Working directory is '/home/runner/work/nilo-worldlab/nilo-worldlab'
+2026-12-02T12:55:10.2782660Z [command]/usr/bin/git version
+2026-12-02T12:55:10.5345583Z git version 2.56.1
+2026-12-02T12:55:10.5357579Z ##[endgroup]
+2026-12-02T12:55:10.5368798Z Temporarily overriding HOME='/home/runner/work/_temp/8b432e12-1f6f-4b8e-a993-f9a0dd871094' before making global git config changes
+2026-12-02T12:55:10.5369489Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-02T12:55:10.5373519Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nilo-worldlab/nilo-worldlab
+2026-12-02T12:55:10.5783804Z Deleting the contents of '/home/runner/work/nilo-worldlab/nilo-worldlab'
+2026-12-02T12:55:10.5786449Z ##[group]Initializing the repository
+2026-12-02T12:55:10.5790393Z [command]/usr/bin/git init /home/runner/work/nilo-worldlab/nilo-worldlab
+2026-12-02T12:55:10.5949382Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-02T12:55:10.5950236Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-02T12:55:10.5950752Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-02T12:55:10.5951222Z hint: call:
+2026-12-02T12:55:10.5951471Z hint:
+2026-12-02T12:55:10.5951830Z hint: 	git config --global init.defaultBranch <name>
+2026-12-02T12:55:10.5952131Z hint:
+2026-12-02T12:55:10.5952527Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-02T12:55:10.5952976Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-02T12:55:10.5953759Z hint:
+2026-12-02T12:55:10.5954011Z hint: 	git branch -m <name>
+2026-12-02T12:55:10.5954276Z hint:
+2026-12-02T12:55:10.5954665Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-02T12:55:10.5961949Z Initialized empty Git repository in /home/runner/work/nilo-worldlab/nilo-worldlab/.git/
+2026-12-02T12:55:10.5979692Z [command]/usr/bin/git remote add origin https://github.com/mxlzz/nilo-worldlab
+2026-12-02T12:55:10.6026347Z ##[endgroup]
+2026-12-02T12:55:10.6027155Z ##[group]Disabling automatic garbage collection
+2026-12-02T12:55:10.6030714Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-02T12:55:10.6055436Z ##[endgroup]
+2026-12-02T12:55:10.6055887Z ##[group]Setting up auth
+2026-12-02T12:55:10.6060293Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-02T12:55:10.6087499Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-02T12:55:10.9733453Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-02T12:55:10.9763158Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-02T12:55:10.9925712Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-02T12:55:10.9952592Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-02T12:55:11.0109871Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-02T12:55:11.0140852Z ##[endgroup]
+2026-12-02T12:55:11.0141487Z ##[group]Fetching the repository
+2026-12-02T12:55:11.0155850Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --filter=blob:none --depth=1 origin +3e9d87515b690ae63e287a82aaf26b6c1ed9b3f2:refs/remotes/origin/main
+2026-12-02T12:55:11.3241123Z From https://github.com/mxlzz/nilo-worldlab
+2026-12-02T12:55:11.3241768Z  * [new ref]         3e9d87515b690ae63e287a82aaf26b6c1ed9b3f2 -> origin/main
+2026-12-02T12:55:11.3244550Z ##[endgroup]
+2026-12-02T12:55:11.3245107Z ##[group]Determining the checkout info
+2026-12-02T12:55:11.3247173Z ##[endgroup]
+2026-12-02T12:55:11.3247651Z ##[group]Setting up sparse checkout
+2026-12-02T12:55:11.3252324Z [command]/usr/bin/git config core.sparseCheckout true
+2026-12-02T12:55:11.3280897Z [command]/usr/bin/git rev-parse --git-path info/sparse-checkout
+2026-12-02T12:55:11.3299825Z .git/info/sparse-checkout
+2026-12-02T12:55:11.3311418Z ##[endgroup]
+2026-12-02T12:55:11.3311990Z ##[group]Checking out the ref
+2026-12-02T12:55:11.3314995Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-02T12:55:13.0885256Z Updating files:   2% (1/44)
+2026-12-02T12:55:13.0886429Z Updating files:   4% (2/44)
+2026-12-02T12:55:13.0900905Z Updating files:   6% (3/44)
+2026-12-02T12:55:13.0901174Z Updating files:   9% (4/44)
+2026-12-02T12:55:13.0932114Z Updating files:  11% (5/44)
+2026-12-02T12:55:13.0932623Z Updating files:  13% (6/44)
+2026-12-02T12:55:13.0932894Z Updating files:  15% (7/44)
+2026-12-02T12:55:13.0937926Z Updating files:  18% (8/44)
+2026-12-02T12:55:13.0938214Z Updating files:  20% (9/44)
+2026-12-02T12:55:13.0939067Z Updating files:  22% (10/44)
+2026-12-02T12:55:13.0939709Z Updating files:  25% (11/44)
+2026-12-02T12:55:13.0941373Z Updating files:  27% (12/44)
+2026-12-02T12:55:13.0959962Z Updating files:  29% (13/44)
+2026-12-02T12:55:13.0960718Z Updating files:  31% (14/44)
+2026-12-02T12:55:13.0961217Z Updating files:  34% (15/44)
+2026-12-02T12:55:13.0962181Z Updating files:  36% (16/44)
+2026-12-02T12:55:13.0962627Z Updating files:  38% (17/44)
+2026-12-02T12:55:13.0963066Z Updating files:  40% (18/44)
+2026-12-02T12:55:13.1215934Z Updating files:  43% (19/44)
+2026-12-02T12:55:13.1216944Z Updating files:  45% (20/44)
+2026-12-02T12:55:13.1217572Z Updating files:  47% (21/44)
+2026-12-02T12:55:13.1218078Z Updating files:  50% (22/44)
+2026-12-02T12:55:13.1219377Z Updating files:  52% (23/44)
+2026-12-02T12:55:13.1220101Z Updating files:  54% (24/44)
+2026-12-02T12:55:13.1527719Z Updating files:  56% (25/44)
+2026-12-02T12:55:13.1528425Z Updating files:  59% (26/44)
+2026-12-02T12:55:13.1528914Z Updating files:  61% (27/44)
+2026-12-02T12:55:13.1529191Z Updating files:  63% (28/44)
+2026-12-02T12:55:13.1529486Z Updating files:  65% (29/44)
+2026-12-02T12:55:13.1529894Z Updating files:  68% (30/44)
+2026-12-02T12:55:13.1530508Z Updating files:  70% (31/44)
+2026-12-02T12:55:13.1530842Z Updating files:  72% (32/44)
+2026-12-02T12:55:13.1854835Z Updating files:  75% (33/44)
+2026-12-02T12:55:13.1855269Z Updating files:  77% (34/44)
+2026-12-02T12:55:13.1855723Z Updating files:  79% (35/44)
+2026-12-02T12:55:13.1855963Z Updating files:  81% (36/44)
+2026-12-02T12:55:13.1856190Z Updating files:  84% (37/44)
+2026-12-02T12:55:13.1856498Z Updating files:  86% (38/44)
+2026-12-02T12:55:13.1856772Z Updating files:  88% (39/44)
+2026-12-02T12:55:13.1857020Z Updating files:  90% (40/44)
+2026-12-02T12:55:13.1857248Z Updating files:  93% (41/44)
+2026-12-02T12:55:13.1857462Z Updating files:  95% (42/44)
+2026-12-02T12:55:13.1859861Z Updating files:  97% (43/44)
+2026-12-02T12:55:13.1860130Z Updating files: 100% (44/44)
+2026-12-02T12:55:13.1860429Z Updating files: 100% (44/44), done.
+2026-12-02T12:55:13.1886869Z Switched to a new branch 'main'
+2026-12-02T12:55:13.1897843Z branch 'main' set up to track 'origin/main'.
+2026-12-02T12:55:13.1914364Z ##[endgroup]
+2026-12-02T12:55:13.1957726Z [command]/usr/bin/git log -1 --format=%H
+2026-12-02T12:55:13.1979331Z 3e9d87515b690ae63e287a82aaf26b6c1ed9b3f2
+2026-12-02T12:55:13.1990318Z ##[group]Removing auth
+2026-12-02T12:55:13.1990744Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-02T12:55:13.2013432Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-02T12:55:13.2182473Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-02T12:55:13.2208753Z http.https://github.com/.extraheader
+2026-12-02T12:55:13.2216050Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-02T12:55:13.2250086Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-02T12:55:13.2403716Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-02T12:55:13.2426642Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-02T12:55:13.2585336Z ##[endgroup]
+2026-12-02T12:55:13.2779885Z ##[group]Run actions/setup-python@v5
+2026-12-02T12:55:13.2780177Z with:
+2026-12-02T12:55:13.2780433Z   python-version: 3.13.18
+2026-12-02T12:55:13.2780814Z   check-latest: false
+2026-12-02T12:55:13.2782599Z   token: ***
+2026-12-02T12:55:13.2782882Z   update-environment: true
+2026-12-02T12:55:13.2783208Z   allow-prereleases: false
+2026-12-02T12:55:13.2783435Z   freethreaded: false
+2026-12-02T12:55:13.2783650Z env:
+2026-12-02T12:55:13.2783895Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-02T12:55:13.2784201Z   OPENBLAS_NUM_THREADS: 1
+2026-12-02T12:55:13.2784458Z   OMP_NUM_THREADS: 1
+2026-12-02T12:55:13.2784666Z   MKL_NUM_THREADS: 1
+2026-12-02T12:55:13.2784880Z   UCX_TLS: self,sm,tcp
+2026-12-02T12:55:13.2785102Z ##[endgroup]
+2026-12-02T12:55:13.3841117Z ##[group]Installed versions
+2026-12-02T12:55:13.4957503Z (node:2236) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-02T12:55:13.4958469Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-02T12:55:13.4959041Z Successfully set up CPython (3.13.18)
+2026-12-02T12:55:13.4959724Z ##[endgroup]
+2026-12-02T12:55:13.5115606Z ##[group]Run set -euo pipefail
+2026-12-02T12:55:13.5116213Z [36;1mset -euo pipefail[0m
+2026-12-02T12:55:13.5116627Z [36;1mmkdir e83m7v-env wheelhouse[0m
+2026-12-02T12:55:13.5117252Z [36;1mpython -m pip download --no-deps --only-binary=:all: lammps==2025.7.22.4.0 -d wheelhouse[0m
+2026-12-02T12:55:13.5117915Z [36;1mwheel=$(find wheelhouse -name '*.whl' -print -quit)[0m
+2026-12-02T12:55:13.5118930Z [36;1mprintf '%s  %s\n' d41e4a016cfcf23031af507b0bddaa21e72c5b9a8516e3e9c73d9ad6dfadd6f1 "$wheel" | sha256sum -c -[0m
+2026-12-02T12:55:13.5119701Z [36;1msha256sum "$wheel" > e83m7v-env/wheel.sha256[0m
+2026-12-02T12:55:13.5120353Z [36;1mpython -m pip install --only-binary=:all: "${wheel}[mpi]" numpy==2.5.5 scipy==1.18.1 mpich==5.0.2[0m
+2026-12-02T12:55:13.5121038Z [36;1mpython -m pip freeze > e83m7v-env/pip-freeze.txt[0m
+2026-12-02T12:55:13.5121483Z [36;1mlscpu > e83m7v-env/lscpu.txt[0m
+2026-12-02T12:55:13.5121868Z [36;1mpython -VV > e83m7v-env/python.txt[0m
+2026-12-02T12:55:13.5122441Z [36;1mgit rev-parse HEAD > e83m7v-env/head.txt[0m
+2026-12-02T12:55:13.5122920Z [36;1mprintf 'UCX_TLS=%s\n' "$UCX_TLS" > e83m7v-env/ucx.txt[0m
+2026-12-02T12:55:13.5123390Z [36;1mlmp -h > e83m7v-env/lmp-help.txt[0m
+2026-12-02T12:55:13.5123806Z [36;1mgrep -q 'bpm/spring' e83m7v-env/lmp-help.txt[0m
+2026-12-02T12:55:13.5124295Z [36;1mpython -m py_compile experiments/e83_m7v_checkpoints.py[0m
+2026-12-02T12:55:14.0770784Z shell: /usr/bin/bash -e {0}
+2026-12-02T12:55:14.0771108Z env:
+2026-12-02T12:55:14.0771456Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-02T12:55:14.0771804Z   OPENBLAS_NUM_THREADS: 1
+2026-12-02T12:55:14.0772027Z   OMP_NUM_THREADS: 1
+2026-12-02T12:55:14.0772285Z   MKL_NUM_THREADS: 1
+2026-12-02T12:55:14.0772501Z   UCX_TLS: self,sm,tcp
+2026-12-02T12:55:14.0772777Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-02T12:55:14.0773160Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-12-02T12:55:14.0773564Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-02T12:55:14.0773931Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-02T12:55:14.0774252Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-02T12:55:14.0774575Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-12-02T12:55:14.0774873Z ##[endgroup]
+2026-12-02T12:55:17.9008331Z Collecting lammps==2025.7.22.4.0
+2026-12-02T12:55:17.9406630Z   Downloading lammps-2025.7.22.4.0-py2.py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (23 kB)
+2026-12-02T12:55:17.9547383Z Downloading lammps-2025.7.22.4.0-py2.py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (85.8 MB)
+2026-12-02T12:55:18.3448429Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 85.8/85.8 MB 249.5 MB/s  0:00:00
+2026-12-02T12:55:18.4745869Z Saved ./wheelhouse/lammps-2025.7.22.4.0-py2.py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+2026-12-02T12:55:18.4746436Z Successfully downloaded lammps
+2026-12-02T12:55:18.6215640Z wheelhouse/lammps-2025.7.22.4.0-py2.py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl: OK
+2026-12-02T12:55:19.4079241Z Processing ./wheelhouse/lammps-2025.7.22.4.0-py2.py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (from lammps==2025.7.22.4.0)
+2026-12-02T12:55:19.6414700Z Collecting numpy==2.5.5
+2026-12-02T12:55:19.6791745Z   Downloading numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+2026-12-02T12:55:19.7493752Z Collecting scipy==1.18.1
+2026-12-02T12:55:19.7532234Z   Downloading scipy-1.18.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+2026-12-02T12:55:19.8664552Z Collecting mpich==5.0.2
+2026-12-02T12:55:19.8709322Z   Downloading mpich-5.0.2-py3-none-manylinux_2_28_x86_64.whl.metadata (1.2 kB)
+2026-12-02T12:55:19.8781450Z Downloading numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+2026-12-02T12:55:19.9421509Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 276.2 MB/s  0:00:00
+2026-12-02T12:55:19.9454506Z Downloading scipy-1.18.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+2026-12-02T12:55:20.0427702Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 369.7 MB/s  0:00:00
+2026-12-02T12:55:20.0480680Z Downloading mpich-5.0.2-py3-none-manylinux_2_28_x86_64.whl (13.3 MB)
+2026-12-02T12:55:20.1099514Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 13.3/13.3 MB 217.3 MB/s  0:00:00
+2026-12-02T12:55:20.3229813Z Installing collected packages: mpich, numpy, lammps, scipy
+2026-12-02T12:55:25.9596453Z 
+2026-12-02T12:55:25.9607739Z Successfully installed lammps-2025.7.22.4.0 mpich-5.0.2 numpy-2.5.5 scipy-1.18.1
+2026-12-02T12:55:26.6385199Z ##[group]Run python experiments/e83_m7v_checkpoints.py e83m7v
+2026-12-02T12:55:26.6385613Z [36;1mpython experiments/e83_m7v_checkpoints.py e83m7v[0m
+2026-12-02T12:55:26.6411223Z shell: /usr/bin/bash -e {0}
+2026-12-02T12:55:26.6411504Z env:
+2026-12-02T12:55:26.6411880Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-02T12:55:26.6412212Z   OPENBLAS_NUM_THREADS: 1
+2026-12-02T12:55:26.6412526Z   OMP_NUM_THREADS: 1
+2026-12-02T12:55:26.6412750Z   MKL_NUM_THREADS: 1
+2026-12-02T12:55:26.6412949Z   UCX_TLS: self,sm,tcp
+2026-12-02T12:55:26.6413245Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-02T12:55:26.6413608Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-12-02T12:55:26.6414002Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-02T12:55:26.6414359Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-02T12:55:26.6414813Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-02T12:55:26.6415150Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-12-02T12:55:26.6415448Z ##[endgroup]
+2026-12-02T12:55:33.5402312Z WORLD_E83M7V_JSON {"cases": {"200": {"B": {"comparison": {"all_arrays_exact": false, "first_graph_difference": 1240, "max_energy_error": 0.006649507442896052, "max_force_error": 0.14000323875042553, "max_momentum_error": 0.009297527763543739, "max_position_velocity_error": 0.026227148558773283, "topology_exact": false}, "summary": {"distance_error": 0.0, "final_bonds": 235, "first_r0_error_step": 350, "initial_bonds": 323, "max_r0_error": 0.7320508075688772, "max_wrong_references": 8}, "wall_s": 0.3656682470000021}, "C": {"comparison": {"all_arrays_exact": false, "first_graph_difference": null, "max_energy_error": 7.105427357601002e-15, "max_force_error": 8.40846489658098e-14, "max_momentum_error": 2.842170943040401e-14, "max_position_velocity_error": 1.0658141036401503e-14, "topology_exact": true}, "summary": {"distance_error": 0.0, "final_bonds": 251, "first_r0_error_step": null, "initial_bonds": 323, "max_r0_error": 0.0, "max_wrong_references": 0}, "wall_s": 0.3651111320000098}, "checkpoint_sha256": "822e98d694c0f9414c6fdd740bdbc6a8d3b05e201c5876e98f82a740d46ed6f4", "final_producer_bonds": 251, "initial_bonds": 323}, "350": {"B": {"comparison": {"all_arrays_exact": false, "first_graph_difference": 1270, "max_energy_error": 0.006462649100763329, "max_force_error": 0.13913613982015438, "max_momentum_error": 0.0105841138545286, "max_position_velocity_error": 0.026407199897014566, "topology_exact": false}, "summary": {"distance_error": 0.0, "final_bonds": 235, "first_r0_error_step": 360, "initial_bonds": 315, "max_r0_error": 0.7320508075688772, "max_wrong_references": 10}, "wall_s": 0.36551828400000375}, "C": {"comparison": {"all_arrays_exact": false, "first_graph_difference": null, "max_energy_error": 0.0, "max_force_error": 6.938893903907228e-18, "max_momentum_error": 6.938893903907228e-18, "max_position_velocity_error": 8.673617379884035e-19, "topology_exact": true}, "summary": {"distance_error": 0.0, "final_bonds": 251, "first_r0_error_step": null, "initial_bonds": 315, "max_r0_error": 0.0, "max_wrong_references": 0}, "wall_s": 0.36522919899999806}, "checkpoint_sha256": "55b6624c14c31a36d30f18ea0e2958d7cb3df50da43d52d075dd6286cd981a5a", "final_producer_bonds": 251, "initial_bonds": 315}}, "checkpoint3000_matches_original": false, "checkpoint3000_sha256": "821d86f6a9a1aae70e3d4c669b181c806af714daf4c80c42970d1834c76f6270", "experiment": "E8.3-M7V", "gates": {"200_corrupt_rejected": true, "200_energy_momentum": true, "200_reference": true, "200_topology": true, "200_trajectory": true, "200_zero_step": true, "350_corrupt_rejected": true, "350_energy_momentum": true, "350_reference": true, "350_topology": true, "350_trajectory": true, "350_zero_step": true, "historical": true, "phase_coverage": true, "producer_physics": true, "producer_reference": true}, "historical": {"max_posvel_error": 3.3084646133829665e-14, "topology_exact": true}, "peak_child_rss_kib": 186836, "producer": {"broken_final": 72, "critical_strain": 0.005, "detached_final": 42, "final_components": [[1, 2, 3, 4, 5, 6], [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48], [49, 50, 51, 52, 53, 54]], "first_break_sample_step": 350, "g": 0.2, "gates": {"anchor": true, "component_partition": true, "degree_exact": true, "detached_fraction": true, "energy_ledger": true, "identity_mass": true, "impulse": true, "min_distance": true, "native_break": true, "reference_prefix": true, "topology_monotone": true, "void_intrusion": true}, "max_energy_ledger_error": 9.95766528255615e-06, "max_impulse_error": 0.002557516931574355, "max_reference_error": 6.273635989872961e-08, "minimum_distance": 0.9902649836235646, "minimum_z_mobile": -3.5735609187140533, "predicted_first_sample_step": 350, "supported": true, "wall_s": 0.3654216620000028}, "producer_reference": {"distance_error": 0.0, "final_bonds": 251, "first_r0_error_step": null, "initial_bonds": 323, "max_r0_error": 0.0, "max_wrong_references": 0}, "status": "passed_limited", "wall_s": 6.0803022430000055}
+2026-12-02T12:55:33.5938287Z ##[group]Run actions/upload-artifact@v4
+2026-12-02T12:55:33.5938593Z with:
+2026-12-02T12:55:33.5939352Z   name: e83m7v-checkpoints
+2026-12-02T12:55:33.5939648Z   path: e83m7v-env/
+e83m7v/
+
+2026-12-02T12:55:33.5939903Z   retention-days: 30
+2026-12-02T12:55:33.5940134Z   if-no-files-found: warn
+2026-12-02T12:55:33.5940382Z   compression-level: 6
+2026-12-02T12:55:33.5940622Z   overwrite: false
+2026-12-02T12:55:33.5940842Z   include-hidden-files: false
+2026-12-02T12:55:33.5941132Z env:
+2026-12-02T12:55:33.5941429Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-02T12:55:33.5941931Z   OPENBLAS_NUM_THREADS: 1
+2026-12-02T12:55:33.5942180Z   OMP_NUM_THREADS: 1
+2026-12-02T12:55:33.5942386Z   MKL_NUM_THREADS: 1
+2026-12-02T12:55:33.5942626Z   UCX_TLS: self,sm,tcp
+2026-12-02T12:55:33.5942900Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-02T12:55:33.5943274Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-12-02T12:55:33.5943755Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-02T12:55:33.5944098Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-02T12:55:33.5944465Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-02T12:55:33.5944796Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-12-02T12:55:33.5945127Z ##[endgroup]
+2026-12-02T12:55:33.7273357Z (node:2335) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-02T12:55:33.7273984Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-02T12:55:33.7403901Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-02T12:55:33.7405275Z The least common ancestor is /home/runner/work/nilo-worldlab/nilo-worldlab. This will be the root directory of the artifact
+2026-12-02T12:55:33.7406155Z With the provided path, there will be 60 files uploaded
+2026-12-02T12:55:33.7407024Z Artifact name is valid!
+2026-12-02T12:55:33.7408409Z Root directory input is valid!
+2026-12-02T12:55:34.1450759Z Beginning upload of artifact content to blob storage
+2026-12-02T12:55:34.9019890Z (node:2335) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-02T12:55:35.1234495Z Uploaded bytes 8388608
+2026-12-02T12:55:35.7449725Z Uploaded bytes 16777216
+2026-12-02T12:55:36.0899670Z Uploaded bytes 24355040
+2026-12-02T12:55:36.1083612Z Finished uploading artifact content to blob storage!
+2026-12-02T12:55:36.1091364Z SHA256 digest of uploaded artifact zip is c0368ddf24d01ea851bb16f49532aa482b97be76c582cc806d4ff2c7d4b9bb3f
+2026-12-02T12:55:36.1102462Z Finalizing artifact upload
+2026-12-02T12:55:36.4825395Z Artifact e83m7v-checkpoints.zip successfully finalized. Artifact ID 15604543431
+2026-12-02T12:55:36.4826032Z Artifact e83m7v-checkpoints has been successfully uploaded! Final size is 24355040 bytes. Artifact ID is 15604543431
+2026-12-02T12:55:36.4831627Z Artifact download URL: https://github.com/mxlzz/nilo-worldlab/actions/runs/46885941951/artifacts/15604543431
+2026-12-02T12:55:36.5004495Z Post job cleanup.
+2026-12-02T12:55:36.5958563Z (node:2347) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-02T12:55:36.5959627Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-02T12:55:36.6064920Z Post job cleanup.
+2026-12-02T12:55:36.6815800Z [command]/usr/bin/git version
+2026-12-02T12:55:36.6848078Z git version 2.56.1
+2026-12-02T12:55:36.6875153Z Temporarily overriding HOME='/home/runner/work/_temp/b15a9eb9-eaea-4994-8439-fb1f36c40677' before making global git config changes
+2026-12-02T12:55:36.6876166Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-02T12:55:36.6878894Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nilo-worldlab/nilo-worldlab
+2026-12-02T12:55:36.6913799Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-02T12:55:36.6942834Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-02T12:55:36.7209621Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-02T12:55:36.7263733Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-02T12:55:36.7502077Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-02T12:55:36.7524206Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-02T12:55:36.7871864Z Cleaning up orphan processes
+2026-12-02T12:55:36.8175762Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
