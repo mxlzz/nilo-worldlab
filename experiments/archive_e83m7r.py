@@ -19,6 +19,10 @@ with zipfile.ZipFile(z) as f:
     ac=r["comparisons"]["AC"];assert ac["topology_exact"] and ac["max_position_velocity_error"]==ac["max_energy_error"]==ac["max_momentum_error"]==0
     for n in ("A/step3000.restart","B/input.restart","C/input.restart"):
         assert f.read("e83m7r/"+n)==f.read("e83m7r/archived.restart")
+    manifest={"run_id":46697887814,"job_id":142822914542,"artifact_id":15514103750,"zip_sha256":expected,"zip_bytes":z.stat().st_size,"members":members,"reports_equal":True,"scope":"M7R original evaluation failure retained; corrected weak evaluator separately","job_log_sha256":sha((p/"job-142822914542.log").read_bytes())}
+    (p/"archive_manifest.json").write_text(json.dumps(manifest,indent=2,sort_keys=True)+"\n")
+    print("VERIFIED",len(members),"members; M7R original")
+    
     # Correct only the instrumental case selector by using the ORIGINAL evaluator,
     # its original weak folder name, archived input and unchanged parameters.
     with tempfile.TemporaryDirectory() as td:
@@ -30,11 +34,14 @@ with zipfile.ZipFile(z) as f:
         with np.load(d/"series.npz",allow_pickle=False) as a,np.load(io.BytesIO(f.read("e83m7r/A/series.npz")),allow_pickle=False) as b:
             assert np.array_equal(a["atoms"],b["atoms"]) and np.array_equal(a["edges"],b["edges"]) and np.array_equal(a["step"],b["step"])
         # All measured physical values, not just pass labels, unchanged.
-        assert {k:v for k,v in q.items() if k!="gates"}=={k:v for k,v in r["A_physics"].items() if k!="gates"}
+        actual={k:v for k,v in q.items() if k!="gates"}
+        prior={k:v for k,v in r["A_physics"].items() if k!="gates"}
+        differences={k:{"recomputed":actual.get(k),"original":prior.get(k)} for k in sorted(set(actual)|set(prior)) if actual.get(k)!=prior.get(k)}
+        diagnostic={"original_weak_gates":historical["gates"],"recomputed_weak_gates":q["gates"],"raw_arrays_equal":True,"metric_differences":differences,"strict_metrics_equal":actual==prior,"new_physics_steps":0}
+        (p/"archive_retry_diagnostic.json").write_text(json.dumps(diagnostic,indent=2,sort_keys=True)+"\n")
+        print("METRIC_DIFFERENCES",json.dumps(differences,sort_keys=True),flush=True)
+        assert actual==prior, "strict retrospective metric equality failed; original evidence retained"
     gates=dict(r["gates"],A_physics=all(q["gates"].values()))
     result={"status":"passed_limited" if all(gates.values()) else "negative_or_inconclusive","original_status":r["status"],"gates":gates,"A_physics_corrected":q,"comparisons":r["comparisons"],"scope":"retrospective correction of case selection, no new physical integration; M7 original negative preserved"}
     (p/"corrected_evaluation.json").write_text(json.dumps(result,indent=2,sort_keys=True)+"\n")
     print("M7R_CORRECTED",json.dumps(result,sort_keys=True))
-manifest={"run_id":46697887814,"job_id":142822914542,"artifact_id":15514103750,"zip_sha256":expected,"zip_bytes":z.stat().st_size,"members":members,"reports_equal":True,"scope":"M7R original evaluation failure retained; corrected weak evaluator separately","job_log_sha256":sha((p/"job-142822914542.log").read_bytes())}
-(p/"archive_manifest.json").write_text(json.dumps(manifest,indent=2,sort_keys=True)+"\n")
-print("VERIFIED",len(members),"members; M7R")

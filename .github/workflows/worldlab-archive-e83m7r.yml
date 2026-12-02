@@ -1,4 +1,4 @@
-name: WorldLab archive E8.3 M7R and correct evaluation
+name: WorldLab archive E8.3 M7R and correct evaluation (retention retry)
 on:
   push:
     branches: [main]
@@ -28,10 +28,17 @@ jobs:
           python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1
           d=evidence/E8/E83M7R
           gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15514103750/zip > "$d/e83m7r-restart.zip"
-          python experiments/archive_e83m7r.py
+          rc=0
+          python experiments/archive_e83m7r.py || rc=$?
+          test -f "$d/archive_manifest.json"
+          # Retain verified original even if retrospective comparison fails.
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "$d/e83m7r-restart.zip" "$d/archive_manifest.json" "$d/corrected_evaluation.json"
+          git add "$d/e83m7r-restart.zip" "$d/archive_manifest.json"
+          for f in archive_retry_diagnostic.json corrected_evaluation.json; do
+            if test -f "$d/$f"; then git add "$d/$f"; fi
+          done
           git commit -m "evidence: retain M7R and corrected evaluation without new dynamics"
           git pull --rebase origin main
           git push origin HEAD:main
+          exit "$rc"

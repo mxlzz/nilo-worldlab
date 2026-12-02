@@ -4,13 +4,13 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "E8.3-M7R-archive",
-  "next_action": "Verificar archivo M7R por workflow worldlab-archive-e83m7r.yml sin escrituras mientras activo. Confirmar ZIP/manifiesto y corrected_evaluation.json: original negativo por selector A, reevaluación weak original sin nueva dinámica. Si 12 gates positivos, cerrar recuperación limitada y prerregistrar validación de checkpoints adicionales (prefractura y durante fractura), sin modificar M7 negativo. Si archivador falla, recuperar sólo archivo/evaluación, no repetir física. Sin arquitectura definitiva.",
+  "current_task": "E8.3-M7R-archive-retry",
+  "next_action": "Verificar workflow de retención retry: ZIP y manifiesto originales, archive_retry_diagnostic.json, corrected_evaluation.json si igualdad estricta. Si discrepancia, diagnosticar exclusivamente archivo ya retenido; no cambiar gates ni repetir dinámica. Sólo si 12/12 M7R corregidos y métricas exactas, cerrar recuperación limitada y prerregistrar checkpoints adicionales.",
   "scientific_next": "E8.3-M7R-corrected-readback",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited",
-    "E8": "E82_archived_E83M1_M2_M3_M4a_M4b_M5_M6_archived_E83M7_negative_archived_E83M7D_archived_E83M7R_recovery_observed_evaluator_failure_archive_pending",
+    "E8": "E82_archived_E83M1_M2_M3_M4a_M4b_M5_M6_archived_E83M7_negative_archived_E83M7D_archived_E83M7R_archive_first_failed_strict_metric_comparison_retry_pending",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
     "P1_A_R": "passed_ci_readback",
@@ -338,13 +338,15 @@
     "evidence/E8/E83M7R/readback.json",
     "evidence/E8/E83M7R/job-142822914542.log",
     "experiments/archive_e83m7r.py",
-    ".github/workflows/worldlab-archive-e83m7r.yml"
+    ".github/workflows/worldlab-archive-e83m7r.yml",
+    "research/E8/E8.3_M7R_INCIDENCIA_ARCHIVO.md",
+    "evidence/E8/E83M7R/archive-job-142824739671.log"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "7d0dd43215f4840d42fa0fa04f546a646ef7abc0",
+  "last_confirmed_non_state_write": "45d34672483e800b8831071835b0c02fab7caaef",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -367,5 +369,5 @@
     "simulation": "documentary_pass",
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
-  "updated_at": "2026-11-30"
+  "updated_at": "2026-12-02"
 }

@@ -168,3 +168,5 @@ M7D [dictamen](research/E8/E8.3_M7D_READBACK.md): diagnóstico reproducido exact
 M7D archive46667195400 SUCCESS, 56 miembros. [M7R prerregistro](research/E8/E8.3_M7R_PROTOCOLO_RECUPERACION.md): corrección upstream c62aab0e (histories después de crear fix), candidato run0+run pre yes en wheel anterior; A continuo, B negativo, C intervención, sufijo completo. No cambio de física ni gates, M7 negativo preservado.
 
 M7R [dictamen](research/E8/E8.3_M7R_READBACK.md): run46697887814 FAILURE de evaluación A_physics por nombre carpeta; recuperación C exacta pos/vel/grafo/energía/momento, negativo B reproducido. Archivar original y reevaluar dumps con analyze original en carpeta weak, no repetir dinámica ni cambiar criterios.
+
+- 2026-12-02 — M7R archivo46698399478 falló igualdad exacta de métricas no-gates después de 12 gates weak y arrays exactos. Artefacto vigente. Retry de retención independiente de reevaluación; imprimir diferencias, conservar assert original y negativo, cero física. [Incidencia](research/E8/E8.3_M7R_INCIDENCIA_ARCHIVO.md).

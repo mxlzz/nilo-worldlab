@@ -401,3 +401,5 @@ Forced T media 300→300.0072448708K a12s→300.0044255013K a24s. Dark final299.
 - M7D archivo confirmado por CI/manifiesto, M7R rehash exigido. Evidencia retrospectiva y fuente upstream convergen en hipótesis de inicialización de lista de historiales; run0 nativo candidato causal, no confirmado. M7R negativo y control continuo discriminan; preservar referencias, reloj y gates físicos originales. No generalizar a otros checkpoints, proveedores ni versiones. Sin auditor independiente.
 
 - M7R autoverificación: evidencia positiva de intervención run0 y control negativo, pero arnés usa nombre A y evaluator selecciona strong. Defecto instrumental propio; conservar reporte negativo, reevaluar con selector weak original y cotejar métricas/arrays. No ajustar gates ni reivindicar recuperación global antes de cotejo. Sin auditor independiente.
+
+- M7R archivador autoverificado: fallo exacto de igualdad no-gates tras validaciones previas; causa del campo desconocida. Se conserva evidencia original independientemente del resultado de evaluación, sin alterar criterios; diagnóstico explícito. Sin auditor independiente.

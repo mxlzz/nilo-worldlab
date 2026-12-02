@@ -1,0 +1,190 @@
+﻿2026-12-01T17:02:28.3459571Z Current runner version: '2.338.2'
+2026-12-01T17:02:28.3487425Z ##[group]Runner Image Provisioner
+2026-12-01T17:02:28.3488343Z Hosted Compute Agent
+2026-12-01T17:02:28.3488985Z Version: 20261111.635
+2026-12-01T17:02:28.3489686Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-01T17:02:28.3490429Z Build Date: 2026-11-11T01:49:01Z
+2026-12-01T17:02:28.3491095Z Worker ID: {30d47d03-b003-46f6-970a-9c5b0ba1f492}
+2026-12-01T17:02:28.3491878Z Region: westcentralus
+2026-12-01T17:02:28.3492839Z Cloud: Azure
+2026-12-01T17:02:28.3493613Z ##[endgroup]
+2026-12-01T17:02:28.3495505Z ##[group]Operating System
+2026-12-01T17:02:28.3496152Z Ubuntu
+2026-12-01T17:02:28.3496775Z 24.04.5
+2026-12-01T17:02:28.3497336Z LTS
+2026-12-01T17:02:28.3497889Z ##[endgroup]
+2026-12-01T17:02:28.3498464Z ##[group]Runner Image
+2026-12-01T17:02:28.3499067Z Image: ubuntu-24.04
+2026-12-01T17:02:28.3499677Z Version: 20261122.23.1
+2026-12-01T17:02:28.3501003Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261122.23/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-01T17:02:28.3503026Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261122.23
+2026-12-01T17:02:28.3504044Z ##[endgroup]
+2026-12-01T17:02:28.3505825Z ##[group]GITHUB_TOKEN Permissions
+2026-12-01T17:02:28.3508106Z Actions: read
+2026-12-01T17:02:28.3508852Z Contents: write
+2026-12-01T17:02:28.3509477Z Metadata: read
+2026-12-01T17:02:28.3510087Z ##[endgroup]
+2026-12-01T17:02:28.3512422Z Secret source: Actions
+2026-12-01T17:02:28.3513862Z Cache mode: write
+2026-12-01T17:02:28.3514867Z Prepare workflow directory
+2026-12-01T17:02:28.3944840Z Prepare all required actions
+2026-12-01T17:02:28.3994223Z Getting action download info
+2026-12-01T17:02:28.8859454Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-01T17:02:29.0154347Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-12-01T17:02:29.2035145Z Complete job name: archive
+2026-12-01T17:02:29.2961332Z ##[group]Run actions/checkout@v4
+2026-12-01T17:02:29.2962299Z with:
+2026-12-01T17:02:29.2962982Z   repository: mxlzz/nilo-worldlab
+2026-12-01T17:02:29.2967306Z   token: ***
+2026-12-01T17:02:29.2967790Z   ssh-strict: true
+2026-12-01T17:02:29.2968269Z   ssh-user: git
+2026-12-01T17:02:29.2968757Z   persist-credentials: true
+2026-12-01T17:02:29.2969288Z   clean: true
+2026-12-01T17:02:29.2969776Z   sparse-checkout-cone-mode: true
+2026-12-01T17:02:29.2970345Z   fetch-depth: 1
+2026-12-01T17:02:29.2970837Z   fetch-tags: false
+2026-12-01T17:02:29.2971326Z   show-progress: true
+2026-12-01T17:02:29.2971839Z   lfs: false
+2026-12-01T17:02:29.2972292Z   submodules: false
+2026-12-01T17:02:29.2972905Z   set-safe-directory: true
+2026-12-01T17:02:29.2973470Z   allow-unsafe-pr-checkout: false
+2026-12-01T17:02:29.2974326Z env:
+2026-12-01T17:02:29.2974941Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-01T17:02:29.2975689Z   OPENBLAS_NUM_THREADS: 1
+2026-12-01T17:02:29.2976266Z   OMP_NUM_THREADS: 1
+2026-12-01T17:02:29.2976764Z   MKL_NUM_THREADS: 1
+2026-12-01T17:02:29.2977241Z ##[endgroup]
+2026-12-01T17:02:29.6162723Z Syncing repository: mxlzz/nilo-worldlab
+2026-12-01T17:02:29.6164948Z ##[group]Getting Git version info
+2026-12-01T17:02:29.6165816Z Working directory is '/home/runner/work/nilo-worldlab/nilo-worldlab'
+2026-12-01T17:02:29.6167004Z [command]/usr/bin/git version
+2026-12-01T17:02:29.6304442Z git version 2.56.1
+2026-12-01T17:02:29.6329612Z ##[endgroup]
+2026-12-01T17:02:29.6348445Z Temporarily overriding HOME='/home/runner/work/_temp/cbc9c7cf-ad75-47a9-ba42-0fd39731cc10' before making global git config changes
+2026-12-01T17:02:29.6351227Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-01T17:02:29.6355641Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nilo-worldlab/nilo-worldlab
+2026-12-01T17:02:29.6420383Z Deleting the contents of '/home/runner/work/nilo-worldlab/nilo-worldlab'
+2026-12-01T17:02:29.6426162Z ##[group]Initializing the repository
+2026-12-01T17:02:29.6431632Z [command]/usr/bin/git init /home/runner/work/nilo-worldlab/nilo-worldlab
+2026-12-01T17:02:29.6583403Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-01T17:02:29.6585746Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-01T17:02:29.6587827Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-01T17:02:29.6589877Z hint: call:
+2026-12-01T17:02:29.6590796Z hint:
+2026-12-01T17:02:29.6591860Z hint: 	git config --global init.defaultBranch <name>
+2026-12-01T17:02:29.6593316Z hint:
+2026-12-01T17:02:29.6594392Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-01T17:02:29.6596120Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-01T17:02:29.6597156Z hint:
+2026-12-01T17:02:29.6597632Z hint: 	git branch -m <name>
+2026-12-01T17:02:29.6598309Z hint:
+2026-12-01T17:02:29.6599128Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-01T17:02:29.6600325Z Initialized empty Git repository in /home/runner/work/nilo-worldlab/nilo-worldlab/.git/
+2026-12-01T17:02:29.6620392Z [command]/usr/bin/git remote add origin https://github.com/mxlzz/nilo-worldlab
+2026-12-01T17:02:29.6679158Z ##[endgroup]
+2026-12-01T17:02:29.6680688Z ##[group]Disabling automatic garbage collection
+2026-12-01T17:02:29.6685966Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-01T17:02:29.6743887Z ##[endgroup]
+2026-12-01T17:02:29.6745282Z ##[group]Setting up auth
+2026-12-01T17:02:29.6746402Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T17:02:29.6822422Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T17:02:29.7325642Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T17:02:29.7376650Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-01T17:02:29.7652003Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-01T17:02:29.7701925Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-01T17:02:29.7954681Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-01T17:02:29.8007847Z ##[endgroup]
+2026-12-01T17:02:29.8009578Z ##[group]Fetching the repository
+2026-12-01T17:02:29.8023665Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +45d34672483e800b8831071835b0c02fab7caaef:refs/remotes/origin/main
+2026-12-01T17:02:33.3890887Z From https://github.com/mxlzz/nilo-worldlab
+2026-12-01T17:02:33.3893775Z  * [new ref]         45d34672483e800b8831071835b0c02fab7caaef -> origin/main
+2026-12-01T17:02:33.3897015Z ##[endgroup]
+2026-12-01T17:02:33.3897730Z ##[group]Determining the checkout info
+2026-12-01T17:02:33.3899346Z ##[endgroup]
+2026-12-01T17:02:33.3905916Z [command]/usr/bin/git sparse-checkout disable
+2026-12-01T17:02:33.3983031Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-01T17:02:33.4024161Z ##[group]Checking out the ref
+2026-12-01T17:02:33.4036737Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-01T17:02:33.7144377Z Switched to a new branch 'main'
+2026-12-01T17:02:33.7149118Z branch 'main' set up to track 'origin/main'.
+2026-12-01T17:02:33.7192928Z ##[endgroup]
+2026-12-01T17:02:33.7250895Z [command]/usr/bin/git log -1 --format=%H
+2026-12-01T17:02:33.7287434Z 45d34672483e800b8831071835b0c02fab7caaef
+2026-12-01T17:02:33.7570107Z ##[group]Run actions/setup-python@v5
+2026-12-01T17:02:33.7570721Z with:
+2026-12-01T17:02:33.7570942Z   python-version: 3.13.18
+2026-12-01T17:02:33.7571191Z   check-latest: false
+2026-12-01T17:02:33.7574263Z   token: ***
+2026-12-01T17:02:33.7574522Z   update-environment: true
+2026-12-01T17:02:33.7574776Z   allow-prereleases: false
+2026-12-01T17:02:33.7575015Z   freethreaded: false
+2026-12-01T17:02:33.7575230Z env:
+2026-12-01T17:02:33.7575500Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-01T17:02:33.7575854Z   OPENBLAS_NUM_THREADS: 1
+2026-12-01T17:02:33.7576084Z   OMP_NUM_THREADS: 1
+2026-12-01T17:02:33.7576297Z   MKL_NUM_THREADS: 1
+2026-12-01T17:02:33.7576512Z ##[endgroup]
+2026-12-01T17:02:33.9010128Z ##[group]Installed versions
+2026-12-01T17:02:33.9055326Z (node:2407) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-01T17:02:33.9056348Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-01T17:02:33.9057193Z Successfully set up CPython (3.13.18)
+2026-12-01T17:02:33.9058168Z ##[endgroup]
+2026-12-01T17:02:33.9255463Z ##[group]Run set -euo pipefail
+2026-12-01T17:02:33.9255872Z [36;1mset -euo pipefail[0m
+2026-12-01T17:02:33.9256321Z [36;1mpython -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1[0m
+2026-12-01T17:02:33.9256747Z [36;1md=evidence/E8/E83M7R[0m
+2026-12-01T17:02:33.9257219Z [36;1mgh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15514103750/zip > "$d/e83m7r-restart.zip"[0m
+2026-12-01T17:02:33.9257740Z [36;1mpython experiments/archive_e83m7r.py[0m
+2026-12-01T17:02:33.9258084Z [36;1mgit config user.name "github-actions[bot]"[0m
+2026-12-01T17:02:33.9258543Z [36;1mgit config user.email "41898282+github-actions[bot]@users.noreply.github.com"[0m
+2026-12-01T17:02:33.9259153Z [36;1mgit add "$d/e83m7r-restart.zip" "$d/archive_manifest.json" "$d/corrected_evaluation.json"[0m
+2026-12-01T17:02:33.9259780Z [36;1mgit commit -m "evidence: retain M7R and corrected evaluation without new dynamics"[0m
+2026-12-01T17:02:33.9260261Z [36;1mgit pull --rebase origin main[0m
+2026-12-01T17:02:33.9260582Z [36;1mgit push origin HEAD:main[0m
+2026-12-01T17:02:33.9345481Z shell: /usr/bin/bash -e {0}
+2026-12-01T17:02:33.9452884Z env:
+2026-12-01T17:02:33.9453740Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-01T17:02:33.9454500Z   OPENBLAS_NUM_THREADS: 1
+2026-12-01T17:02:33.9454966Z   OMP_NUM_THREADS: 1
+2026-12-01T17:02:33.9455356Z   MKL_NUM_THREADS: 1
+2026-12-01T17:02:33.9455849Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-01T17:02:33.9456615Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-12-01T17:02:33.9457401Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-01T17:02:33.9458079Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-01T17:02:33.9458774Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-01T17:02:33.9459490Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-12-01T17:02:33.9465715Z   GH_TOKEN: ***
+2026-12-01T17:02:33.9466128Z ##[endgroup]
+2026-12-01T17:02:37.2515371Z Collecting numpy==2.5.5
+2026-12-01T17:02:37.3634209Z   Downloading numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+2026-12-01T17:02:37.4995485Z Collecting scipy==1.18.1
+2026-12-01T17:02:37.5189789Z   Downloading scipy-1.18.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+2026-12-01T17:02:37.5833363Z Downloading numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+2026-12-01T17:02:37.7279530Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 133.7 MB/s  0:00:00
+2026-12-01T17:02:37.7473657Z Downloading scipy-1.18.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+2026-12-01T17:02:37.8521675Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 344.0 MB/s  0:00:00
+2026-12-01T17:02:38.1514461Z Installing collected packages: numpy, scipy
+2026-12-01T17:02:44.4696521Z 
+2026-12-01T17:02:44.4707626Z Successfully installed numpy-2.5.5 scipy-1.18.1
+2026-12-01T17:02:48.1935410Z Traceback (most recent call last):
+2026-12-01T17:02:48.1947764Z   File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/archive_e83m7r.py", line 33, in <module>
+2026-12-01T17:02:48.1948620Z     assert {k:v for k,v in q.items() if k!="gates"}=={k:v for k,v in r["A_physics"].items() if k!="gates"}
+2026-12-01T17:02:48.1949172Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-01T17:02:48.1949561Z AssertionError
+2026-12-01T17:02:48.2451835Z ##[error]Process completed with exit code 1.
+2026-12-01T17:02:48.2597497Z Post job cleanup.
+2026-12-01T17:02:48.3534450Z [command]/usr/bin/git version
+2026-12-01T17:02:48.3583913Z git version 2.56.1
+2026-12-01T17:02:48.3628937Z Temporarily overriding HOME='/home/runner/work/_temp/da2d72e3-2065-4354-bea5-e3843d2e5fd8' before making global git config changes
+2026-12-01T17:02:48.3630047Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-01T17:02:48.3635232Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nilo-worldlab/nilo-worldlab
+2026-12-01T17:02:48.3680655Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T17:02:48.3719780Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T17:02:48.3998552Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T17:02:48.4029811Z http.https://github.com/.extraheader
+2026-12-01T17:02:48.4054929Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-01T17:02:48.4097886Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-01T17:02:48.4400033Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-01T17:02:48.4449137Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-01T17:02:48.4889451Z Cleaning up orphan processes
+2026-12-01T17:02:48.5260555Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
