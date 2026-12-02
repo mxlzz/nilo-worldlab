@@ -174,3 +174,5 @@ M7R [dictamen](research/E8/E8.3_M7R_READBACK.md): run46697887814 FAILURE de eval
 - 2026-12-02 — M7R archivada 46881398271 SUCCESS; 12/12 criterios corregidos y métricas estrictamente iguales, 0 nueva física; primera discrepancia archivador no explicada. [Dictamen](research/E8/E8.3_M7R_DICTAMEN.md). [M7V prerregistro](research/E8/E8.3_M7V_PROTOCOLO_CHECKPOINTS.md): epochs200/350, controles directos y run0, regresión histórica y gates intactos, 28900 pasos, sin adopción.
 
 - M7V run46885941951 SUCCESS, 16/16 gates, 28900 pasos; C200/C350 grafo exacto, errores posvel1.07e-14/8.67e-19, B ambos negativos; SHA3000 diferente descriptivo. [Readback](research/E8/E8.3_M7V_READBACK.md). Archivo pendiente; sin nueva física hasta retención.
+
+- 2026-12-02 — M7V archivo46887864865 SUCCESS, 60 miembros/24355040 bytes, cierre limitado. [Auditoría de brechas](research/E8/E8.3_AUDITORIA_M1_M7V.md) y [M8A prerregistro](research/E8/E8.3_M8A_PROTOCOLO_SUFFICiencia.md): suficiencia causal, contraejemplos hídrico y mecánico, owner E82 real, sin integración ni nueva dinámica.

@@ -409,3 +409,5 @@ Forced T media 300→300.0072448708K a12s→300.0044255013K a24s. Dark final299.
 - M7V activada conforme prerregistro1fd7e6db68018ba497e7e16b6e8685584a7e7b17; arnés reutiliza parser, sufijo, métricas y ejecución M7R, START explícito; 16 gates, 2 controles directos descriptivos, 28900 pasos presupuestados. No nueva ley ni versión. Código revisado estáticamente, sin ejecución previa; autoverificación.
 
 - M7V autoverificación: 16/16 gates, controles directos discriminantes en ambas fases, tres checkpoints con recuperación limitada. No bit exact, SHA3000 diferente descriptivo, no inferir causa ni portabilidad, no calibración ni acople territorial. Archivo antes de avance. Sin auditor independiente.
+
+- M7V archivo confirmado por CI/listado/manifiesto, sin rehash independiente. Auditoría M1–M7V: cierre mecánico limitado, brecha causal/constitutiva SI-LJ no resuelta; M8A testigos analíticos separados del estado real, no duplicar H6 ni M3. Revisión específica ALE/FEM-DEM/CG; no adopción. Sin auditor independiente.

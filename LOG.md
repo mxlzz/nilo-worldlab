@@ -319,3 +319,5 @@ CI45633814018 SUCCESS ya concluida antes de ARCH; log/JSON recuperados. Dos hori
 - M7V activada conforme prerregistro1fd7e6db68018ba497e7e16b6e8685584a7e7b17; arnés reutiliza parser, sufijo, métricas y ejecución M7R, START explícito; 16 gates, 2 controles directos descriptivos, 28900 pasos presupuestados. No nueva ley ni versión. Código revisado estáticamente, sin ejecución previa; autoverificación.
 
 - M7V run46885941951 SUCCESS, 16/16 gates, 28900 pasos; C200/C350 grafo exacto, errores posvel1.07e-14/8.67e-19, B ambos negativos; SHA3000 diferente descriptivo. [Readback](research/E8/E8.3_M7V_READBACK.md). Archivo pendiente; sin nueva física hasta retención.
+
+- 2026-12-02 — M7V archivo46887864865 SUCCESS, 60 miembros/24355040 bytes, cierre limitado. [Auditoría de brechas](research/E8/E8.3_AUDITORIA_M1_M7V.md) y [M8A prerregistro](research/E8/E8.3_M8A_PROTOCOLO_SUFFICiencia.md): suficiencia causal, contraejemplos hídrico y mecánico, owner E82 real, sin integración ni nueva dinámica.

@@ -4,13 +4,13 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "E8.3-M7V-archive",
-  "next_action": "Verificar workflow archive-e83m7v, ZIP/hash/manifiesto y cotejo NPZ. Si positivo cerrar M7V limitada, auditar E8.3 y definir brecha territorial concreta antes de implementar; no adopción definitiva. Si falla archivar/diagnosticar exclusivamente evidencia.",
-  "scientific_next": "E8.3-M7V-closure",
+  "current_task": "E8.3-M8A-preparation",
+  "next_action": "Implementar M8A conforme prerregistro y activar ensayo de diagnóstico en CI público con cola vacía. Verificar evidencia y archivo antes de diseñar conversión.",
+  "scientific_next": "E8.3-M8A",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited",
-    "E8": "E82_archived_E83M1_M2_M3_M4a_M4b_M5_M6_archived_E83M7_negative_archived_E83M7D_archived_E83M7R_passed_limited_archived_M7V_passed_limited_archive_pending",
+    "E8": "E82_archived_E83M1_M2_M3_M4a_M4b_M5_M6_archived_E83M7_negative_archived_E83M7D_archived_E83M7R_passed_limited_archived_M7V_passed_limited_archived_M8A_preregistered",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
     "P1_A_R": "passed_ci_readback",
@@ -352,13 +352,16 @@
     "evidence/E8/E83M7V/readback.json",
     "evidence/E8/E83M7V/job-143477017522.log",
     "experiments/archive_e83m7v.py",
-    ".github/workflows/worldlab-archive-e83m7v.yml"
+    ".github/workflows/worldlab-archive-e83m7v.yml",
+    "evidence/E8/E83M7V/archive_manifest.json",
+    "research/E8/E8.3_AUDITORIA_M1_M7V.md",
+    "research/E8/E8.3_M8A_PROTOCOLO_SUFFICiencia.md"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "3e9d87515b690ae63e287a82aaf26b6c1ed9b3f2",
+  "last_confirmed_non_state_write": "e257440f92228690aa1d052286ad45d422c8609f",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
