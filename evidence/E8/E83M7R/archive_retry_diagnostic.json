@@ -1,0 +1,34 @@
+{
+  "metric_differences": {},
+  "new_physics_steps": 0,
+  "original_weak_gates": {
+    "anchor": true,
+    "component_partition": true,
+    "degree_exact": true,
+    "detached_fraction": true,
+    "energy_ledger": true,
+    "identity_mass": true,
+    "impulse": true,
+    "min_distance": true,
+    "native_break": true,
+    "reference_prefix": true,
+    "topology_monotone": true,
+    "void_intrusion": true
+  },
+  "raw_arrays_equal": true,
+  "recomputed_weak_gates": {
+    "anchor": true,
+    "component_partition": true,
+    "degree_exact": true,
+    "detached_fraction": true,
+    "energy_ledger": true,
+    "identity_mass": true,
+    "impulse": true,
+    "min_distance": true,
+    "native_break": true,
+    "reference_prefix": true,
+    "topology_monotone": true,
+    "void_intrusion": true
+  },
+  "strict_metrics_equal": true
+}
