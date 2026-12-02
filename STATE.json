@@ -4,13 +4,13 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "E8.3-M7V-preparation",
-  "next_action": "Implementar M7V conforme protocolo prerregistrado, revisar arnés y activar CI público con cola vacía. Verificar resultado y archivo antes de avanzar.",
+  "current_task": "E8.3-M7V-run",
+  "next_action": "Consultar workflow M7V sin escrituras concurrentes. Verificar 16 gates, cobertura fases y regresión histórica, controles directos descriptivos, cotejo de sufijos y coste. Retener todos los datos y logs aun si negativo; no pasar a nueva unidad antes del archivo.",
   "scientific_next": "E8.3-M7V",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited",
-    "E8": "E82_archived_E83M1_M2_M3_M4a_M4b_M5_M6_archived_E83M7_negative_archived_E83M7D_archived_E83M7R_passed_limited_archived_M7V_preregistered",
+    "E8": "E82_archived_E83M1_M2_M3_M4a_M4b_M5_M6_archived_E83M7_negative_archived_E83M7D_archived_E83M7R_passed_limited_archived_M7V_active",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
     "P1_A_R": "passed_ci_readback",
@@ -345,13 +345,15 @@
     "evidence/E8/E83M7R/archive_retry_diagnostic.json",
     "evidence/E8/E83M7R/corrected_evaluation.json",
     "research/E8/E8.3_M7R_DICTAMEN.md",
-    "research/E8/E8.3_M7V_PROTOCOLO_CHECKPOINTS.md"
+    "research/E8/E8.3_M7V_PROTOCOLO_CHECKPOINTS.md",
+    "experiments/e83_m7v_checkpoints.py",
+    ".github/workflows/worldlab-e83-m7v.yml"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "9b071481beda3164b2255958ae23b21b52109ec5",
+  "last_confirmed_non_state_write": "1fd7e6db68018ba497e7e16b6e8685584a7e7b17",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",

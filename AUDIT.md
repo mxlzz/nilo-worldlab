@@ -405,3 +405,5 @@ Forced T media 300→300.0072448708K a12s→300.0044255013K a24s. Dark final299.
 - M7R archivador autoverificado: fallo exacto de igualdad no-gates tras validaciones previas; causa del campo desconocida. Se conserva evidencia original independientemente del resultado de evaluación, sin alterar criterios; diagnóstico explícito. Sin auditor independiente.
 
 - M7R cierre limitado confirmado por CI/listado/manifiesto, no rehash independiente; igualdad estricta de métricas retrospectivas y 12/12 gates, sin nueva dinámica. Primera discrepancia del archivador no explicada. M7V prospectivo: checkpoints fijos antes/durante rotura, no exigir fallo directo en ambos, gate de regresión y fase, sin adopción. Sin auditor independiente.
+
+- M7V activada conforme prerregistro1fd7e6db68018ba497e7e16b6e8685584a7e7b17; arnés reutiliza parser, sufijo, métricas y ejecución M7R, START explícito; 16 gates, 2 controles directos descriptivos, 28900 pasos presupuestados. No nueva ley ni versión. Código revisado estáticamente, sin ejecución previa; autoverificación.
