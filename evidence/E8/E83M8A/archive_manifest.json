@@ -1,0 +1,36 @@
+{
+  "artifact_id": 15616626625,
+  "job_id": 143542382045,
+  "job_log_sha256": "6c1ae4e930bbbd3a3dcffcfa66ea825b7c0987b41ccef83e3eb0a7294a9d240e",
+  "members": {
+    "e83m8a-env/head.txt": {
+      "bytes": 41,
+      "sha256": "51ed4f27ebfcf533ceffadee9f8aad6a21d68f99de99ab59a0b5759a639f8601"
+    },
+    "e83m8a-env/lscpu.txt": {
+      "bytes": 3189,
+      "sha256": "4476e601951bb5e5dc85ca4b9d2e3bc795bb83c0d4e62b8d9f2bdec6659b0e7a"
+    },
+    "e83m8a-env/pip-freeze.txt": {
+      "bytes": 738,
+      "sha256": "e843bfd70979c3a690ed97ffb9c0d5a0dded08c157d7d8c936455125f066d707"
+    },
+    "e83m8a-env/python.txt": {
+      "bytes": 58,
+      "sha256": "22dd6c021d59a35274ef430188eaae413dac583674ce79dc5771b2ad3752c7c6"
+    },
+    "e83m8a/result.json": {
+      "bytes": 5609,
+      "sha256": "089c53cb5902dc57156b1d0bfd0f9e909992d38285cb04e392d1be3d8784f09b"
+    },
+    "e83m8a/source_owner.nc": {
+      "bytes": 152072,
+      "sha256": "f1b6e24673d574473298cebb8383904d5a85acfe026a286bcd43066fd8321d23"
+    }
+  },
+  "reports_equal": true,
+  "run_id": 46904372114,
+  "scope": "M8A analytic witnesses and real owner read-only; no new physical integration",
+  "zip_bytes": 85888,
+  "zip_sha256": "b244da32470e8ca18e2b8ffa87189975705f4929b343e0c73374f6e12dda6673"
+}
