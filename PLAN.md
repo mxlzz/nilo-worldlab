@@ -176,3 +176,5 @@ M7R [dictamen](research/E8/E8.3_M7R_READBACK.md): run46697887814 FAILURE de eval
 - M7V run46885941951 SUCCESS, 16/16 gates, 28900 pasos; C200/C350 grafo exacto, errores posvel1.07e-14/8.67e-19, B ambos negativos; SHA3000 diferente descriptivo. [Readback](research/E8/E8.3_M7V_READBACK.md). Archivo pendiente; sin nueva física hasta retención.
 
 - 2026-12-02 — M7V archivo46887864865 SUCCESS, 60 miembros/24355040 bytes, cierre limitado. [Auditoría de brechas](research/E8/E8.3_AUDITORIA_M1_M7V.md) y [M8A prerregistro](research/E8/E8.3_M8A_PROTOCOLO_SUFFICiencia.md): suficiencia causal, contraejemplos hídrico y mecánico, owner E82 real, sin integración ni nueva dinámica.
+
+- M8A run46904372114 SUCCESS, 15/15 gates, cero dinámica; owner real y dos testigos no identificables, preflight rechaza activación exacta. [Readback](research/E8/E8.3_M8A_READBACK.md). Archivo pendiente; no conversión ni nueva física hasta retención.

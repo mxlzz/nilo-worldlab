@@ -323,3 +323,5 @@ CI45633814018 SUCCESS ya concluida antes de ARCH; log/JSON recuperados. Dos hori
 - 2026-12-02 — M7V archivo46887864865 SUCCESS, 60 miembros/24355040 bytes, cierre limitado. [Auditoría de brechas](research/E8/E8.3_AUDITORIA_M1_M7V.md) y [M8A prerregistro](research/E8/E8.3_M8A_PROTOCOLO_SUFFICiencia.md): suficiencia causal, contraejemplos hídrico y mecánico, owner E82 real, sin integración ni nueva dinámica.
 
 - M8A arnés y workflow activados conforme prerregistro8b2a415546b0b433c76c7f5ba2f4e275f6137d6e; 15 gates de diagnóstico, cero pasos físicos; perfil heredado, lectura sólo de E82/M7V. Revisión estática, sin ejecución previa ni auditor independiente.
+
+- M8A run46904372114 SUCCESS, 15/15 gates, cero dinámica; owner real y dos testigos no identificables, preflight rechaza activación exacta. [Readback](research/E8/E8.3_M8A_READBACK.md). Archivo pendiente; no conversión ni nueva física hasta retención.

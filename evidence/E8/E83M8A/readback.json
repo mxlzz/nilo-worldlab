@@ -1,0 +1,303 @@
+{
+  "experiment": "E8.3-M8A",
+  "gates": {
+    "E82_archive": true,
+    "M7V_archive": true,
+    "hydraulic_balance": true,
+    "hydraulic_contrast": true,
+    "hydraulic_sham": true,
+    "mechanical_contrast": true,
+    "mechanical_projection": true,
+    "mechanical_reference": true,
+    "mechanical_sham": true,
+    "owner_digest": true,
+    "phase_coverage": true,
+    "preflight": true,
+    "schema": true,
+    "selection": true,
+    "source_unchanged": true
+  },
+  "hydraulic": {
+    "lower": {
+      "T_K": 300.00354348986366,
+      "classes": [
+        [
+          0.17513889740457492,
+          0.058257326425860546
+        ],
+        [
+          0.17513889740457492,
+          0.058257326425860546
+        ]
+      ],
+      "pore_water": [
+        0,
+        0.15544420301445905
+      ],
+      "sensible_energy": [
+        13287133.17164119,
+        30735404.81508638
+      ],
+      "surface_energy": 93632145.86926089,
+      "surface_water": 0.8341556452468784,
+      "surface_z": 1.037823695377426,
+      "upper_free_capacity": 0.15559748255362366
+    },
+    "node": 33,
+    "source": {
+      "E": 137654683.85598844,
+      "H": 0.8341556452468784,
+      "V_class": [
+        0.35027779480914983,
+        0.11651465285172109
+      ],
+      "W": 0.15544420301445905,
+      "cap": 0.3111949651072473
+    },
+    "uniform": {
+      "T_K": 300.00354348986366,
+      "classes": [
+        [
+          0.17513889740457492,
+          0.058257326425860546
+        ],
+        [
+          0.17513889740457492,
+          0.058257326425860546
+        ]
+      ],
+      "pore_water": [
+        0.07772210150722952,
+        0.07772210150722952
+      ],
+      "sensible_energy": [
+        22011268.993363783,
+        22011268.993363783
+      ],
+      "surface_energy": 93632145.86926089,
+      "surface_water": 0.8341556452468784,
+      "surface_z": 1.037823695377426,
+      "upper_free_capacity": 0.07787538104639413
+    },
+    "upper": {
+      "T_K": 300.00354348986366,
+      "classes": [
+        [
+          0.17513889740457492,
+          0.058257326425860546
+        ],
+        [
+          0.17513889740457492,
+          0.058257326425860546
+        ]
+      ],
+      "pore_water": [
+        0.15544420301445905,
+        0
+      ],
+      "sensible_energy": [
+        30735404.81508638,
+        13287133.17164119
+      ],
+      "surface_energy": 93632145.86926089,
+      "surface_water": 0.8341556452468784,
+      "surface_z": 1.037823695377426,
+      "upper_free_capacity": 0.00015327953916460801
+    }
+  },
+  "mechanical": {
+    "coarse_A": {
+      "COM": 1,
+      "bond_count": 1,
+      "elastic": 0,
+      "kinetic": 0,
+      "mass": 3,
+      "momentum": 0,
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "coarse_B": {
+      "COM": 1,
+      "bond_count": 1,
+      "elastic": 0,
+      "kinetic": 0,
+      "mass": 3,
+      "momentum": 0,
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "energies": [
+      0.000004999999999998898,
+      0
+    ],
+    "finite_difference": [
+      0.009999999994736442,
+      0
+    ],
+    "forces": [
+      0.009999999999998899,
+      0
+    ],
+    "perturbed_positions": [
+      -0.001,
+      1,
+      2
+    ]
+  },
+  "new_physics_steps": 0,
+  "peak_rss_kib": 231684,
+  "preflight": {
+    "fixture_structural_pass": true,
+    "missing_reference_rejected": true,
+    "missing_units_rejected": true,
+    "real_mechanical_rejected": true,
+    "real_vertical_rejected": true
+  },
+  "schema": {
+    "E_sensible_J": {
+      "dims": [
+        "node"
+      ],
+      "dtype": "float64",
+      "units": "J"
+    },
+    "H": {
+      "dims": [
+        "node"
+      ],
+      "dtype": "float64",
+      "units": null
+    },
+    "V_class": {
+      "dims": [
+        "node",
+        "grain"
+      ],
+      "dtype": "float64",
+      "units": "m3 solid"
+    },
+    "W": {
+      "dims": [
+        "node"
+      ],
+      "dtype": "float64",
+      "units": null
+    },
+    "active": {
+      "dims": [
+        "link"
+      ],
+      "dtype": "int32",
+      "units": null
+    },
+    "bedrock": {
+      "dims": [
+        "node"
+      ],
+      "dtype": "float64",
+      "units": null
+    },
+    "core": {
+      "dims": [
+        "node"
+      ],
+      "dtype": "int32",
+      "units": null
+    },
+    "grain": {
+      "dims": [
+        "grain"
+      ],
+      "dtype": "int32",
+      "units": null
+    },
+    "head": {
+      "dims": [
+        "link"
+      ],
+      "dtype": "int32",
+      "units": null
+    },
+    "hl": {
+      "dims": [
+        "link"
+      ],
+      "dtype": "float64",
+      "units": null
+    },
+    "link": {
+      "dims": [
+        "link"
+      ],
+      "dtype": "int32",
+      "units": null
+    },
+    "node": {
+      "dims": [
+        "node"
+      ],
+      "dtype": "int32",
+      "units": null
+    },
+    "q": {
+      "dims": [
+        "link"
+      ],
+      "dtype": "float64",
+      "units": null
+    },
+    "status": {
+      "dims": [
+        "node"
+      ],
+      "dtype": "int32",
+      "units": null
+    },
+    "tail": {
+      "dims": [
+        "link"
+      ],
+      "dtype": "int32",
+      "units": null
+    },
+    "x": {
+      "dims": [
+        "node"
+      ],
+      "dtype": "float64",
+      "units": null
+    },
+    "y": {
+      "dims": [
+        "node"
+      ],
+      "dtype": "float64",
+      "units": null
+    },
+    "z0": {
+      "dims": [
+        "node"
+      ],
+      "dtype": "float64",
+      "units": null
+    }
+  },
+  "status": "passed_limited",
+  "wall_s": 0.5240283869999871
+}
