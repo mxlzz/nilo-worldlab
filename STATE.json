@@ -4,13 +4,13 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "E8.3-M8A-archive",
-  "next_action": "Verificar workflow archive-e83m8a, ZIP/hash/manifiesto y cotejo testigos. Si positivo cerrar M8A limitada y decidir contrato parcial causalmente suficiente o rechazo, revisando H5/H6/M3/M5; no integración ni adopción definitiva. Si falla recuperar evidencia únicamente.",
-  "scientific_next": "E8.3-M8A-closure",
+  "current_task": "E8.3-M8B-preparation",
+  "next_action": "Implementar M8B conforme prerregistro y activar CI público; verificar resultados y retención antes de avance.",
+  "scientific_next": "E8.3-M8B",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited",
-    "E8": "E82_archived_E83M1_M2_M3_M4a_M4b_M5_M6_archived_E83M7_negative_archived_E83M7D_archived_E83M7R_passed_limited_archived_M7V_passed_limited_archived_M8A_passed_limited_archive_pending",
+    "E8": "E82_archived_E83M1_M2_M3_M4a_M4b_M5_M6_archived_E83M7_negative_archived_E83M7D_archived_E83M7R_passed_limited_archived_M7V_passed_limited_archived_M8A_passed_limited_archived_M8B_preregistered",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
     "P1_A_R": "passed_ci_readback",
@@ -362,13 +362,15 @@
     "evidence/E8/E83M8A/readback.json",
     "evidence/E8/E83M8A/job-143542382045.log",
     "experiments/archive_e83m8a.py",
-    ".github/workflows/worldlab-archive-e83m8a.yml"
+    ".github/workflows/worldlab-archive-e83m8a.yml",
+    "evidence/E8/E83M8A/archive_manifest.json",
+    "research/E8/E8.3_M8B_PROTOCOLO_TRANSFERENCIA_TERMICA.md"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "7fbce45ba9eae4d71f9a2efd162cae8e1a413332",
+  "last_confirmed_non_state_write": "fefaee82d36df876ad9e6a30ede39e792d5d7193",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
