@@ -411,3 +411,5 @@ Forced T media 300→300.0072448708K a12s→300.0044255013K a24s. Dark final299.
 - M7V autoverificación: 16/16 gates, controles directos discriminantes en ambas fases, tres checkpoints con recuperación limitada. No bit exact, SHA3000 diferente descriptivo, no inferir causa ni portabilidad, no calibración ni acople territorial. Archivo antes de avance. Sin auditor independiente.
 
 - M7V archivo confirmado por CI/listado/manifiesto, sin rehash independiente. Auditoría M1–M7V: cierre mecánico limitado, brecha causal/constitutiva SI-LJ no resuelta; M8A testigos analíticos separados del estado real, no duplicar H6 ni M3. Revisión específica ALE/FEM-DEM/CG; no adopción. Sin auditor independiente.
+
+- M8A arnés y workflow activados conforme prerregistro8b2a415546b0b433c76c7f5ba2f4e275f6137d6e; 15 gates de diagnóstico, cero pasos físicos; perfil heredado, lectura sólo de E82/M7V. Revisión estática, sin ejecución previa ni auditor independiente.

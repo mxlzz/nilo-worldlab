@@ -1,0 +1,48 @@
+name: WorldLab E8.3 M8A causal state sufficiency
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/worldlab-e83-m8a.yml]
+permissions:
+  contents: read
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  diagnostic:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /evidence/E8/E82/
+            /evidence/E8/E83M7V/
+            /research/E8/E8.3_M8A_PROTOCOLO_SUFFICiencia.md
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Install inherited profile and record environment
+        run: |
+          python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0
+          mkdir e83m8a-env
+          python -m pip freeze > e83m8a-env/pip-freeze.txt
+          lscpu > e83m8a-env/lscpu.txt
+          python -VV > e83m8a-env/python.txt
+          git rev-parse HEAD > e83m8a-env/head.txt
+          python -m py_compile experiments/e83_m8a_sufficiency.py
+      - name: State sufficiency diagnostic
+        run: python experiments/e83_m8a_sufficiency.py e83m8a
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: e83m8a-sufficiency
+          path: |
+            e83m8a-env/
+            e83m8a/
+          retention-days: 30
