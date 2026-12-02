@@ -1,0 +1,61 @@
+name: WorldLab E8.3 M8B mixed resolution thermal transfer
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/worldlab-e83-m8b.yml]
+permissions:
+  contents: read
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  thermal:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/e83_m3_adapt.py
+            /experiments/e83_m8b_thermal_transfer.py
+            /evidence/E8/E83M3/
+            /evidence/E8/E83M8A/
+            /research/E8/E8.3_M8B_PROTOCOLO_TRANSFERENCIA_TERMICA.md
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Install inherited thermal profile
+        run: |
+          python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1
+          mkdir e83m8b-env
+          python -m pip freeze > e83m8b-env/pip-freeze.txt
+          lscpu > e83m8b-env/lscpu.txt
+          python -VV > e83m8b-env/python.txt
+          git rev-parse HEAD > e83m8b-env/head.txt
+          python -m py_compile experiments/e83_m8b_thermal_transfer.py
+      - name: Controlled mixed resolution trajectories
+        run: python experiments/e83_m8b_thermal_transfer.py produce e83m8b-producer
+      - name: Fresh consumer from checkpoint only
+        run: |
+          cp e83m8b-producer/checkpoint.json e83m8b-input.json
+          root="$PWD"
+          mkdir e83m8b-consumer-work
+          cd e83m8b-consumer-work
+          python "$root/experiments/e83_m8b_thermal_transfer.py" consume "$root/e83m8b-input.json" "$root/e83m8b-consumer"
+      - name: Compare causal suffix
+        run: python experiments/e83_m8b_thermal_transfer.py compare e83m8b-producer e83m8b-consumer e83m8b-comparison.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: e83m8b-thermal-transfer
+          path: |
+            e83m8b-env/
+            e83m8b-producer/
+            e83m8b-input.json
+            e83m8b-consumer/
+            e83m8b-comparison.json
+          retention-days: 30

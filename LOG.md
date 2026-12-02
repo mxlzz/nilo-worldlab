@@ -327,3 +327,5 @@ CI45633814018 SUCCESS ya concluida antes de ARCH; log/JSON recuperados. Dos hori
 - M8A run46904372114 SUCCESS, 15/15 gates, cero dinámica; owner real y dos testigos no identificables, preflight rechaza activación exacta. [Readback](research/E8/E8.3_M8A_READBACK.md). Archivo pendiente; no conversión ni nueva física hasta retención.
 
 - 2026-12-02 — M8A archivo46918993740 SUCCESS, 6 miembros/85888 bytes, cierre limitado. [M8B prerregistro](research/E8/E8.3_M8B_PROTOCOLO_TRANSFERENCIA_TERMICA.md): transferencia coarse/local exclusiva con perfil conocido y conducción lateral FV recíproca; referencia fina, sham, restart, sin G/BPM ni reloj nuevo.
+
+- M8B arnés y workflow activados conforme prerregistro4b9a0a0ec0c3459e2976086c29099d1cd852ca1c; SciPy FV, owner exclusivo, promoción exacta B, perfiles completos A, controles y consumidor nuevo. Revisión estática, sin ejecución previa; sin gasto pago ni auditor independiente.

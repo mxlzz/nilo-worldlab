@@ -417,3 +417,5 @@ Forced T media 300→300.0072448708K a12s→300.0044255013K a24s. Dark final299.
 - M8A autoverificación: 15/15 gates; testigo hídrico basado en inventario real pero perfiles hipotéticos, mecánico analítico LJ independiente; no inferir tasa, alcanzabilidad, historia verdadera, validación constitutiva ni conversión. Rehash positivos, fuente inmutable. Archivo antes de avance. Sin auditor independiente.
 
 - M8A archivo confirmado por CI/manifiesto/listado, sin rehash independiente. M8B prioriza una nueva interacción térmica lateral con transferencia real de autoridad sobre perfil conocido, no inferencia de microestado ni repetición de H6/M3/M5; reutiliza FV y solape de caras. Sin arquitectura definitiva ni auditor independiente.
+
+- M8B arnés y workflow activados conforme prerregistro4b9a0a0ec0c3459e2976086c29099d1cd852ca1c; SciPy FV, owner exclusivo, promoción exacta B, perfiles completos A, controles y consumidor nuevo. Revisión estática, sin ejecución previa; sin gasto pago ni auditor independiente.
