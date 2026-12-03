@@ -180,3 +180,5 @@ M7R [dictamen](research/E8/E8.3_M7R_READBACK.md): run46697887814 FAILURE de eval
 - M8A run46904372114 SUCCESS, 15/15 gates, cero dinámica; owner real y dos testigos no identificables, preflight rechaza activación exacta. [Readback](research/E8/E8.3_M8A_READBACK.md). Archivo pendiente; no conversión ni nueva física hasta retención.
 
 - 2026-12-02 — M8A archivo46918993740 SUCCESS, 6 miembros/85888 bytes, cierre limitado. [M8B prerregistro](research/E8/E8.3_M8B_PROTOCOLO_TRANSFERENCIA_TERMICA.md): transferencia coarse/local exclusiva con perfil conocido y conducción lateral FV recíproca; referencia fina, sham, restart, sin G/BPM ni reloj nuevo.
+
+- 2026-12-03 — M8B run46936392637 SUCCESS, 15/15 productor, restart10 exacto, transferencia B exacta, intercambio absoluto35026.29J y neto casi cero, 12.42% menos celdas pero tiempo mayor. [Readback](research/E8/E8.3_M8B_READBACK.md). Archivo pendiente; auditar siguiente brecha antes de nueva física.

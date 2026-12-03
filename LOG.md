@@ -329,3 +329,5 @@ CI45633814018 SUCCESS ya concluida antes de ARCH; log/JSON recuperados. Dos hori
 - 2026-12-02 — M8A archivo46918993740 SUCCESS, 6 miembros/85888 bytes, cierre limitado. [M8B prerregistro](research/E8/E8.3_M8B_PROTOCOLO_TRANSFERENCIA_TERMICA.md): transferencia coarse/local exclusiva con perfil conocido y conducción lateral FV recíproca; referencia fina, sham, restart, sin G/BPM ni reloj nuevo.
 
 - M8B arnés y workflow activados conforme prerregistro4b9a0a0ec0c3459e2976086c29099d1cd852ca1c; SciPy FV, owner exclusivo, promoción exacta B, perfiles completos A, controles y consumidor nuevo. Revisión estática, sin ejecución previa; sin gasto pago ni auditor independiente.
+
+- 2026-12-03 — M8B run46936392637 SUCCESS, 15/15 productor, restart10 exacto, transferencia B exacta, intercambio absoluto35026.29J y neto casi cero, 12.42% menos celdas pero tiempo mayor. [Readback](research/E8/E8.3_M8B_READBACK.md). Archivo pendiente; auditar siguiente brecha antes de nueva física.

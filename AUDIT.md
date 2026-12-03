@@ -419,3 +419,5 @@ Forced T media 300→300.0072448708K a12s→300.0044255013K a24s. Dark final299.
 - M8A archivo confirmado por CI/manifiesto/listado, sin rehash independiente. M8B prioriza una nueva interacción térmica lateral con transferencia real de autoridad sobre perfil conocido, no inferencia de microestado ni repetición de H6/M3/M5; reutiliza FV y solape de caras. Sin arquitectura definitiva ni auditor independiente.
 
 - M8B arnés y workflow activados conforme prerregistro4b9a0a0ec0c3459e2976086c29099d1cd852ca1c; SciPy FV, owner exclusivo, promoción exacta B, perfiles completos A, controles y consumidor nuevo. Revisión estática, sin ejecución previa; sin gasto pago ni auditor independiente.
+
+- M8B autoverificación: 15/15 productor y restart10 exacto; transferencia exclusiva y recíproca limitada, no ahorro de tiempo, flujo neto casi cero. 91 avances principales más20 regresión M3; no ocultar costo. Referencia fina mismo operador; no acople G/BPM ni calibración, no inferir emergencia. Retención antes de avance. Sin auditor independiente.
