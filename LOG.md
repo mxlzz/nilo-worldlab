@@ -331,3 +331,5 @@ CI45633814018 SUCCESS ya concluida antes de ARCH; log/JSON recuperados. Dos hori
 - M8B arnés y workflow activados conforme prerregistro4b9a0a0ec0c3459e2976086c29099d1cd852ca1c; SciPy FV, owner exclusivo, promoción exacta B, perfiles completos A, controles y consumidor nuevo. Revisión estática, sin ejecución previa; sin gasto pago ni auditor independiente.
 
 - 2026-12-03 — M8B run46936392637 SUCCESS, 15/15 productor, restart10 exacto, transferencia B exacta, intercambio absoluto35026.29J y neto casi cero, 12.42% menos celdas pero tiempo mayor. [Readback](research/E8/E8.3_M8B_READBACK.md). Archivo pendiente; auditar siguiente brecha antes de nueva física.
+
+- 2026-12-03 — M8B archive47096431203 SUCCESS, cierre limitado. [Auditoría E7/E8](research/E8/E7_E8_AUDITORIA_DIRECCION.md): pausar ensayos locales, volver a robustez/horizonte integrado G; E7/E8 abiertas, no adopción. [E8.1R-A prerregistro](research/E8/E8.1R_A_PROTOCOLO_CAUDAL.md): corregir roundtrip sólo en donantes ya limitados, oráculo racional, control121/fallo235 y fixtures, cero dinámica.

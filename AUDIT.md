@@ -421,3 +421,5 @@ Forced T media 300→300.0072448708K a12s→300.0044255013K a24s. Dark final299.
 - M8B arnés y workflow activados conforme prerregistro4b9a0a0ec0c3459e2976086c29099d1cd852ca1c; SciPy FV, owner exclusivo, promoción exacta B, perfiles completos A, controles y consumidor nuevo. Revisión estática, sin ejecución previa; sin gasto pago ni auditor independiente.
 
 - M8B autoverificación: 15/15 productor y restart10 exacto; transferencia exclusiva y recíproca limitada, no ahorro de tiempo, flujo neto casi cero. 91 avances principales más20 regresión M3; no ocultar costo. Referencia fina mismo operador; no acople G/BPM ni calibración, no inferir emergencia. Retención antes de avance. Sin auditor independiente.
+
+- M8B archivada y cierre limitado; E7/E8 auditoría de dirección, E83 pausa reversible, robustez G prioridad por contraejemplo E81D. Corrección representable aislada preregistrada, no nueva ley ni tolerancia. Sin auditor independiente.
