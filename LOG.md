@@ -333,3 +333,5 @@ CI45633814018 SUCCESS ya concluida antes de ARCH; log/JSON recuperados. Dos hori
 - 2026-12-03 — M8B run46936392637 SUCCESS, 15/15 productor, restart10 exacto, transferencia B exacta, intercambio absoluto35026.29J y neto casi cero, 12.42% menos celdas pero tiempo mayor. [Readback](research/E8/E8.3_M8B_READBACK.md). Archivo pendiente; auditar siguiente brecha antes de nueva física.
 
 - 2026-12-03 — M8B archive47096431203 SUCCESS, cierre limitado. [Auditoría E7/E8](research/E8/E7_E8_AUDITORIA_DIRECCION.md): pausar ensayos locales, volver a robustez/horizonte integrado G; E7/E8 abiertas, no adopción. [E8.1R-A prerregistro](research/E8/E8.1R_A_PROTOCOLO_CAUDAL.md): corregir roundtrip sólo en donantes ya limitados, oráculo racional, control121/fallo235 y fixtures, cero dinámica.
+
+- E81RA arnés y workflow activados conforme prerregistro7010bd65f723b68ce8fd4ce86b6e4478e71ac52e; Fraction como oráculo, nextafter acotado, cero dinámica, entradas archivadas. M8B conteo de miembros corregido a 15 en auditoría. Revisión estática, sin ejecución previa ni auditor independiente.

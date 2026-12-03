@@ -1,0 +1,48 @@
+name: WorldLab E8.1R-A representable discharge acceptance
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/worldlab-e81ra.yml]
+permissions:
+  contents: read
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  diagnostic:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /evidence/E8/E81/
+            /evidence/E8/E81D/
+            /research/E8/E8.1R_A_PROTOCOLO_CAUDAL.md
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Install inherited profile and record environment
+        run: |
+          python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0
+          mkdir e81ra-env
+          python -m pip freeze > e81ra-env/pip-freeze.txt
+          lscpu > e81ra-env/lscpu.txt
+          python -VV > e81ra-env/python.txt
+          git rev-parse HEAD > e81ra-env/head.txt
+          python -m py_compile experiments/e81ra_discharge.py
+      - name: Verify archived counterexample and bounded correction
+        run: python experiments/e81ra_discharge.py e81ra
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: e81ra-discharge
+          path: |
+            e81ra-env/
+            e81ra/
+          retention-days: 30

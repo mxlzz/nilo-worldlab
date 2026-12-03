@@ -423,3 +423,5 @@ Forced T media 300→300.0072448708K a12s→300.0044255013K a24s. Dark final299.
 - M8B autoverificación: 15/15 productor y restart10 exacto; transferencia exclusiva y recíproca limitada, no ahorro de tiempo, flujo neto casi cero. 91 avances principales más20 regresión M3; no ocultar costo. Referencia fina mismo operador; no acople G/BPM ni calibración, no inferir emergencia. Retención antes de avance. Sin auditor independiente.
 
 - M8B archivada y cierre limitado; E7/E8 auditoría de dirección, E83 pausa reversible, robustez G prioridad por contraejemplo E81D. Corrección representable aislada preregistrada, no nueva ley ni tolerancia. Sin auditor independiente.
+
+- E81RA arnés y workflow activados conforme prerregistro7010bd65f723b68ce8fd4ce86b6e4478e71ac52e; Fraction como oráculo, nextafter acotado, cero dinámica, entradas archivadas. M8B conteo de miembros corregido a 15 en auditoría. Revisión estática, sin ejecución previa ni auditor independiente.
