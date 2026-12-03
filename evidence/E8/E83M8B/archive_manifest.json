@@ -1,0 +1,73 @@
+{
+  "artifact_id": 15638940028,
+  "job_id": 143659087593,
+  "job_log_sha256": "32069f2e646efb299323322ac41bef1fcd87129628d871269ead73a720b21aa2",
+  "members": {
+    "e83m8b-comparison.json": {
+      "bytes": 3467,
+      "sha256": "56b45a7ef16c1977682f2abe3738b5b4a57e49193ce70be61a10f6e29990f9ee"
+    },
+    "e83m8b-consumer/corrupt.json": {
+      "bytes": 22496,
+      "sha256": "6d1c35aa39c997f601f3dffb23567076e0081621246a4620739a167b4ee151ce"
+    },
+    "e83m8b-consumer/result.json": {
+      "bytes": 162,
+      "sha256": "f1eee8ef2808b0f91915518a6ee4c29d070265cce3524ce0a394f2bb84293953"
+    },
+    "e83m8b-consumer/suffix.json": {
+      "bytes": 311785,
+      "sha256": "41400f71ec6c303b6651e6f4837067677b065d9d59e627610728ff8f7298e9a2"
+    },
+    "e83m8b-env/head.txt": {
+      "bytes": 41,
+      "sha256": "0db8f54a7f69120738e49b861a070f6e38dfda0c65e4af45a4f5b4aad6efc122"
+    },
+    "e83m8b-env/lscpu.txt": {
+      "bytes": 3189,
+      "sha256": "7630af067e8703adb64f6501b9ec80e82044e70f37a3df588a41eedc86b6ca24"
+    },
+    "e83m8b-env/pip-freeze.txt": {
+      "bytes": 27,
+      "sha256": "7f25d6435e8b664fe179e4cc57ec7c36b61c9f32ad9c7285a1723e3612b4cd2d"
+    },
+    "e83m8b-env/python.txt": {
+      "bytes": 58,
+      "sha256": "22dd6c021d59a35274ef430188eaae413dac583674ce79dc5771b2ad3752c7c6"
+    },
+    "e83m8b-input.json": {
+      "bytes": 22496,
+      "sha256": "e79199f2e5acdc9aba8cb66aa38b00d9a4560fbf9077e8d7029181ad9a504dcc"
+    },
+    "e83m8b-producer/checkpoint.json": {
+      "bytes": 22496,
+      "sha256": "e79199f2e5acdc9aba8cb66aa38b00d9a4560fbf9077e8d7029181ad9a504dcc"
+    },
+    "e83m8b-producer/fine.json": {
+      "bytes": 595378,
+      "sha256": "9ac50b87265f70d4341e6fa46bd667d87fb748f13444719fd0af4e2c14a97fa7"
+    },
+    "e83m8b-producer/mixed.json": {
+      "bytes": 518442,
+      "sha256": "2dd79ed09712459e446237a8f7cfaa936a34077a6cd44ed9a90cdb31ffca5a41"
+    },
+    "e83m8b-producer/observed.json": {
+      "bytes": 518442,
+      "sha256": "2dd79ed09712459e446237a8f7cfaa936a34077a6cd44ed9a90cdb31ffca5a41"
+    },
+    "e83m8b-producer/result.json": {
+      "bytes": 2957,
+      "sha256": "467878be0f29e1a62058b89970333325e451a73e172f0d351ec990ab078c05b9"
+    },
+    "e83m8b-producer/sham.json": {
+      "bytes": 153982,
+      "sha256": "9a4e39026027aaf522a8eba4ea114ce709a56fe0fdbf33463c8df07aba139467"
+    }
+  },
+  "reports_equal": true,
+  "restart_exact": true,
+  "run_id": 46936392637,
+  "scope": "M8B limited thermal transfer and reciprocal conduction, no G/BPM integration",
+  "zip_bytes": 213891,
+  "zip_sha256": "572f24b745d26e29b60389858ffbea6a0de908ed6d11bfc94bc3fcd512b80883"
+}
