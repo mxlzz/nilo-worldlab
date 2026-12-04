@@ -5,8 +5,8 @@
   "status": "running",
   "stage": "E8",
   "current_task": "WL-parallel-coordination",
-  "next_action": "Verificar P4RB archive47433637716 y auditoría de diferencias firmadas, cerrar limitado si positivo; completar prerregistro P4RC conforme diseño documental y activar sólo tras archivo confirmado. No cambiar G legado ni reinterpretar historial. A/B pausadas, no merge ni gasto pago.",
-  "scientific_next": "P4RB_archive_then_P4RC_protocol",
+  "next_action": "Implementar y activar P4RC reversible en rama C conforme protocolo; preservar G legado y presupuestos, sin merge. A/B pausadas.",
+  "scientific_next": "P4RC_integration",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -20,7 +20,7 @@
     "P1": "complete_limited_unilateral_environmental_consequence",
     "P2": "complete_documentary_approved_direction",
     "P3": "complete_limited_reciprocal_hydromorphodynamics",
-    "P4": "complete_limited_live_energy_evaporation_external_atmosphere_P4RA_passed_limited_archived_P4RB_passed_limited_archive_pending",
+    "P4": "complete_limited_live_energy_evaporation_external_atmosphere_P4RA_passed_limited_archived_P4RB_passed_limited_archived_P4RC_preregistered",
     "P5": "complete_limited_grain_class_live_feedback",
     "P6": "complete_limited_integrated_territorial_archive_verified",
     "ARCH": "provisional_retain_A_ARCH03_deferred_BMI_inconclusive_no_jobs"
@@ -405,13 +405,15 @@
     "https://github.com/mxlzz/nilo-worldlab/blob/44eecc7931b2bad45cabcc6249865d39a818e68d/evidence/P4/P4RA/supplemental_audit.json",
     "https://github.com/mxlzz/nilo-worldlab/blob/9332485aacb78162f5a56ac5faf3ae7e1df37d16/experiments/p4rb_interface.py",
     "research/P4/P4R_C_DISENO_ACOPLE_REVERSIBLE.md",
-    "https://github.com/mxlzz/nilo-worldlab/blob/c6d13fed4a256de18f6822194e00f0abd4c39f97/evidence/P4/P4RB/READBACK.md"
+    "https://github.com/mxlzz/nilo-worldlab/blob/c6d13fed4a256de18f6822194e00f0abd4c39f97/evidence/P4/P4RB/READBACK.md",
+    "research/P4/P4R_C_PROTOCOLO_INTEGRACION.md",
+    "https://github.com/mxlzz/nilo-worldlab/blob/a3eefd26677aa203bdc5d9381d1f1825f31f681d/evidence/P4/P4RB/supplemental_audit.json"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "cf281e4ce6d126cabde93e6520e325dc7ba15154",
+  "last_confirmed_non_state_write": "1b8365e9d28428d9585e4d2b98ecdc02c0b4afda",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -437,24 +439,19 @@
   "updated_at": "2026-12-04",
   "active_units": [
     {
-      "id": "P4R-B",
+      "id": "P4R-C",
       "lane": "capacidades_locales",
       "branch": "research/p4r-moisture",
-      "base": "44eecc7931b2bad45cabcc6249865d39a818e68d",
-      "phase": "archive_and_supplemental_audit",
-      "previous_unit": "P4R-A",
+      "base": "a3eefd26677aa203bdc5d9381d1f1825f31f681d",
+      "phase": "preregistered",
+      "previous_unit": "P4R-B",
       "dependencies": [
-        "P4RA archived and supplemental audit passed",
+        "P4RB archived and supplemental audit passed",
+        "E81RB archived and supplemental audit passed",
         "P72K archived"
       ],
-      "protocol": "research/P4/P4R_B_PROTOCOLO_INTERFAZ_TERRITORIAL.md",
-      "budget": "0 G advances, public runner 5min, zero paid",
-      "run_id": 47432069791,
-      "launch_commit": "9332485aacb78162f5a56ac5faf3ae7e1df37d16",
-      "result": "passed_limited_pending_archive",
-      "archive_run_id": 47433637716,
-      "archive_launch_commit": "c6d13fed4a256de18f6822194e00f0abd4c39f97",
-      "readback_ref": "c6d13fed4a256de18f6822194e00f0abd4c39f97:evidence/P4/P4RB/READBACK.md"
+      "protocol": "research/P4/P4R_C_PROTOCOLO_INTEGRACION.md",
+      "budget": "91 attempts, public runner 5min, zero paid"
     }
   ]
 }

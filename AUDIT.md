@@ -481,3 +481,7 @@ Autoverificación: implementación revisada estáticamente, pendiente resultado.
 - 2026-12-04 — P4RB run47432069791 SUCCESS, 9/9, referencias P4RA exactas salvo2.84217e-14kg conversión, dry evap .00614573kg, mixed evap4.5754e-8kg/cond2.04785e-7kg, orden/sham exactos, cero G avances. Archivo47433637716 activado commitc6d13fed4a256de18f6822194e00f0abd4c39f97, auditoría diferencias firmadas. [P4RC preparación](research/P4/P4R_C_DISENO_ACOPLE_REVERSIBLE.md) documental, no ejecutar dependiente antes del archivo; owner compuesto, ledgers legados congelados y baseline conjunto. No merge.
 
 Autoverificación: global cero a resolución de suma, no conservación matemática exacta; señal mixed muy pequeña, no función. Auditoría adicional pendiente. P4RC sólo diseño sin nueva dinámica, conserva frontera exterior y nuevos parámetros experimentales explícitos.
+
+- 2026-12-04 — P4RB archive47433637716 SUCCESS, commit a3eefd26677aa203bdc5d9381d1f1825f31f681d,10 miembros y auditoría diferencias firmadas positiva (máx1.6563e-13kg/2.7008e-8J). Cierre limitado. [P4RC prerregistro](research/P4/P4R_C_PROTOCOLO_INTEGRACION.md): 225 core 241..260, sustitución sensible/evap, presupuesto compuesto, sham y restart250, 91 intentos, mismo G corregido fijado. No clima ni merge.
+
+Autoverificación: P4RB residuos firmados no cero pero bajo gates; P4RC horizonte mínimo para contrato, no prueba retorno seco ni función, no relajar dominio.
