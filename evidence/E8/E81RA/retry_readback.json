@@ -1,0 +1,112 @@
+{
+  "cases": {
+    "121": {
+      "changes": [],
+      "global_residual_m3": -3.5041414214731503e-16,
+      "identity": true,
+      "local_residual_m": 2.7755575615628914e-17,
+      "new_h609": 0.011990203476252318,
+      "new_min_h": 1e-8,
+      "old_exact_overdraw_nodes": [],
+      "old_float_overdraw_nodes": [],
+      "old_h609": 0.011990203476252318,
+      "old_min_h": 1e-8,
+      "out_m3": 0.011821723584317868,
+      "parent": "a058c031671982f533372df5b1373ab45b0639dcad4c8882cad29d3fcf7aa8a3",
+      "removed_proposal_m3": 0
+    },
+    "235": {
+      "changes": [
+        {
+          "decrements": 1,
+          "node": 609,
+          "old_excess_m3": 1.7686873200833423e-74
+        }
+      ],
+      "global_residual_m3": 9.26342336171615e-16,
+      "identity": false,
+      "local_residual_m": 0,
+      "new_h609": 4.421718300208356e-75,
+      "new_min_h": 0,
+      "old_exact_overdraw_nodes": [
+        609
+      ],
+      "old_float_overdraw_nodes": [
+        609
+      ],
+      "old_h609": -4.421718300208356e-75,
+      "old_min_h": -4.421718300208356e-75,
+      "out_m3": 0.016801082429185526,
+      "parent": "4cc8e3110c826a1a222e0659a828e9bcd271acb28fae1b748016ef1320196e8a",
+      "removed_proposal_m3": 3.5373746401666845e-74
+    }
+  },
+  "experiment": "E8.1R-A",
+  "fixtures": {
+    "dry": {
+      "changes": [],
+      "q": [
+        0
+      ],
+      "removed_m3": 0
+    },
+    "excess": {
+      "changes": [
+        {
+          "decrements": 1,
+          "node": 0,
+          "old_excess_m3": 2.220446049250313e-16
+        }
+      ],
+      "q": [
+        5
+      ],
+      "removed_m3": 2.220446049250313e-16
+    },
+    "nonlimited_rejected": true,
+    "subnormal": {
+      "changes": [
+        {
+          "decrements": 13,
+          "node": 0,
+          "old_excess_m3": 1.5e-323
+        }
+      ],
+      "q": [
+        3.5e-323
+      ],
+      "removed_m3": 1.5e-323
+    },
+    "two_signs": {
+      "changes": [],
+      "q": [
+        2.5,
+        -2.5
+      ],
+      "removed_m3": 0
+    },
+    "wet": {
+      "changes": [],
+      "q": [
+        0.5
+      ],
+      "removed_m3": 0
+    }
+  },
+  "gates": {
+    "121_conservation": true,
+    "121_identity_or_correction": true,
+    "121_repeat_immutable": true,
+    "235_conservation": true,
+    "235_identity_or_correction": true,
+    "235_repeat_immutable": true,
+    "archives": true,
+    "control_old_valid": true,
+    "fixtures": true,
+    "negative_reproduced": true
+  },
+  "new_physics_steps": 0,
+  "peak_rss_kib": 208064,
+  "status": "passed_limited",
+  "wall_s": 0.261283767000009
+}
