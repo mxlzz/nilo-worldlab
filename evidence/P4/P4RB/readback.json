@@ -1,0 +1,184 @@
+{
+  "G_steps": 0,
+  "cases": {
+    "dry": {
+      "air_final": {
+        "dry_kg": 135,
+        "enthalpy_J": 3793543.381173571,
+        "vapor_kg": 0.0061457303965342155
+      },
+      "air_initial": {
+        "dry_kg": 135,
+        "enthalpy_J": 3778775.4181792163,
+        "vapor_kg": 0
+      },
+      "baseline_enthalpy_J": 13983948517.607094,
+      "baseline_water_kg": 69788.39199909949,
+      "condensed_kg": 0,
+      "enthalpy_residual_J": 0,
+      "evaporated_kg": 0.0061457303965342155,
+      "final_enthalpy_J": 13983948517.607094,
+      "final_water_kg": 69788.39199909949,
+      "initial_air_T_K": 301.00167067019873,
+      "initial_q": 0,
+      "local_enthalpy_residual_J": 1.4844502516098146e-8,
+      "local_mass_residual_kg": 6.142637193709034e-14,
+      "mass_residual_kg": 0,
+      "repeat_and_reverse_exact": true
+    },
+    "mixed": {
+      "air_final": {
+        "dry_kg": 135,
+        "enthalpy_J": 11520888.74409042,
+        "vapor_kg": 3.0346609061055467
+      },
+      "air_initial": {
+        "dry_kg": 135,
+        "enthalpy_J": 11521790.785095789,
+        "vapor_kg": 3.034661065136064
+      },
+      "baseline_enthalpy_J": 13991691532.97401,
+      "baseline_water_kg": 69791.42666016462,
+      "condensed_kg": 2.0478477388612504e-7,
+      "enthalpy_residual_J": 0,
+      "evaporated_kg": 4.5754256878404066e-8,
+      "final_enthalpy_J": 13991691532.97401,
+      "final_water_kg": 69791.42666016462,
+      "initial_air_T_K": 301.00167067019873,
+      "initial_q": 0.021984775720237847,
+      "local_enthalpy_residual_J": 1.3754225314244195e-8,
+      "local_mass_residual_kg": 5.545527825840534e-14,
+      "mass_residual_kg": 0,
+      "repeat_and_reverse_exact": true
+    },
+    "sham": {
+      "air_final": {
+        "dry_kg": 135,
+        "enthalpy_J": 11521790.785095789,
+        "vapor_kg": 3.034661065136064
+      },
+      "air_initial": {
+        "dry_kg": 135,
+        "enthalpy_J": 11521790.785095789,
+        "vapor_kg": 3.034661065136064
+      },
+      "baseline_enthalpy_J": 13991691532.97401,
+      "baseline_water_kg": 69791.42666016462,
+      "condensed_kg": 0,
+      "enthalpy_residual_J": 0,
+      "evaporated_kg": 0,
+      "final_enthalpy_J": 13991691532.97401,
+      "final_water_kg": 69791.42666016462,
+      "initial_air_T_K": 301.00167067019873,
+      "initial_q": 0.021984775720237847,
+      "local_enthalpy_residual_J": 0,
+      "local_mass_residual_kg": 0,
+      "mass_residual_kg": 0,
+      "repeat_and_reverse_exact": true
+    }
+  },
+  "cpu_s": 0.08607889499999999,
+  "experiment": "P4RB",
+  "gates": {
+    "archives_and_G_validation": true,
+    "competition": true,
+    "dry": true,
+    "mixed": true,
+    "references": true,
+    "rejections": true,
+    "separate_history": true,
+    "sham": true,
+    "source_and_fixed_fields": true
+  },
+  "historical_ledger": {
+    "not_a_stock": true,
+    "source_epoch": 240,
+    "source_owner": "e9eb975439cee0dc77662f13580b58db3692dc411c58b0d6ef1dc0f32ae961fa",
+    "vapor_export_enthalpy_legacy_J": 2400407.16398101,
+    "vapor_export_kg": 0.9368380421005341,
+    "would_add_water_kg": 0.9368380421005341
+  },
+  "peak_rss_kib": 212872,
+  "references": {
+    "0": {
+      "differences": {
+        "air_J": 0,
+        "air_kg": 0,
+        "liquid_kg": 2.842170943040401e-14,
+        "mass_enthalpy_J": 0,
+        "mass_flux_kg": 0,
+        "sensible_J": 0,
+        "surface_J": 0
+      },
+      "exchange": {
+        "air_final": {
+          "dry_kg": 1.2,
+          "enthalpy_J": 32416.761903230166,
+          "vapor_kg": 0.00003274153355730817
+        },
+        "air_initial": {
+          "dry_kg": 1.2,
+          "enthalpy_J": 32381.100000000028,
+          "vapor_kg": 0
+        },
+        "baseline_enthalpy_J": 90318941.1000001,
+        "baseline_water_kg": 480,
+        "condensed_kg": 0,
+        "enthalpy_residual_J": 0,
+        "evaporated_kg": 0.00003274153355730817,
+        "final_enthalpy_J": 90318941.1000001,
+        "final_water_kg": 480.00000000000006,
+        "initial_air_T_K": 300,
+        "initial_q": 0,
+        "local_enthalpy_residual_J": 2.197168669226812e-9,
+        "local_mass_residual_kg": 1.0384657814655612e-14,
+        "mass_residual_kg": 5.684341886080802e-14
+      },
+      "passed": true
+    },
+    "385": {
+      "differences": {
+        "air_J": 0,
+        "air_kg": 0,
+        "liquid_kg": 0,
+        "mass_enthalpy_J": 0,
+        "mass_flux_kg": 0,
+        "sensible_J": 0,
+        "surface_J": 0
+      },
+      "exchange": {
+        "air_final": {
+          "dry_kg": 1.2,
+          "enthalpy_J": 52222.00100190962,
+          "vapor_kg": 0.010420766009136075
+        },
+        "air_initial": {
+          "dry_kg": 1.2,
+          "enthalpy_J": 52169.973123887146,
+          "vapor_kg": 0.010398795153473602
+        },
+        "baseline_enthalpy_J": 90318941.10000005,
+        "baseline_water_kg": 479.99999999999994,
+        "condensed_kg": 1.9874639514647572e-8,
+        "enthalpy_residual_J": 0,
+        "evaporated_kg": 0.00002199073030198655,
+        "final_enthalpy_J": 90318941.10000005,
+        "final_water_kg": 479.99999999999994,
+        "initial_air_T_K": 294.51155598444933,
+        "initial_q": 0.008591214065241265,
+        "local_enthalpy_residual_J": 2.7793305434897775e-9,
+        "local_mass_residual_kg": 9.68818327970987e-15,
+        "mass_residual_kg": 0
+      },
+      "passed": true
+    }
+  },
+  "rejected": [
+    "negative",
+    "supersaturated",
+    "nonfinite"
+  ],
+  "scope": "hypothetical frozen boundary, not G checkpoint",
+  "status": "passed_limited",
+  "wall_s": 0.08608159199999932
+}
