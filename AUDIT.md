@@ -429,3 +429,7 @@ Forced T media 300→300.0072448708K a12s→300.0044255013K a24s. Dark final299.
 - 2026-12-04 — usuario aprueba paralelismo selectivo máximo3. [WL-OP-002](research/WL_OP_002_PARALELISMO.md). E81RA run47195525856 instrumental: Dataset.tail método, padres/fixtures positivos; archivo+retry único en rama A. [E7S1](research/E7/E7S1_PROTOCOLO_CRIBADO_COMPOSICION.md) cribado retrospectivo independiente en rama B. Tercer cupo libre. Sin merge ni cambio de objetivo/gates.
 
 Autoverificación; no se ha medido aceleración. E7S1 retrospectiva, no gate confirmatorio E7.
+
+- Piloto paralelo activado desde 6c6c282cd723cbcd4b6b5d01dbaf65b6bcb99dd2: A research/e81ra-recovery commit3ad8366933df98af8e9fa6f854b799baf3e6e921 run47320199800 in_progress (archivo antes de retry); B research/e7s1-composition commit275fe279fd2abf800c5688ae8365964cfda518de run47320205128 queued. Ramas y runs comprobados; no solape efectivo medido todavía. Tercer cupo libre, sin gasto pago. Base científica original cfac7e19, base de ramas commit de coordinación.
+
+- Observación de auditoría estática E81RA: local_residual_m del caso reconstruido compara hh*A con Hn derivado de mismos flujos, no prueba independiente de continuidad. Preservar gate original, no alterar retry; antes de dictamen exigir cotejo independiente de divergencia por enlace con tolerancia heredada, documentar limitación si no procede. E7S1 cribado retrospectivo, no confirmatorio. Autoverificación.

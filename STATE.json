@@ -5,7 +5,7 @@
   "status": "running",
   "stage": "E8",
   "current_task": "WL-parallel-coordination",
-  "next_action": "Piloto paralelo: reconciliar ramas research/e81ra-recovery (archivo original antes de retry) y research/e7s1-composition (cribado retrospectivo independiente). Verificar run/artefactos/retención por rama; main sólo coordinador. No merge ni horizonte hasta evidencia.",
+  "next_action": "Reconciliar E81RA run47320199800 y E7S1 run47320205128 por rama: comprobar archivo original antes de retry, evaluar gates y auditar continuidad local con cálculo independiente desde flujos (no basta comparar reconstrucción Hn consigo misma); archivar resultados en sus ramas. Para E7S1 verificar integridad y dictamen retrospectivo, no afirmar E7. Medir solape real de jobs. Actualizar main sólo coordinador; sin merge ni dependencias nuevas hasta evidencia durable.",
   "scientific_next": "E8.1R-A-recovery_and_E7S1-screen",
   "scientific_state": {
     "E0_E6": "provisional_limited",
@@ -387,7 +387,7 @@
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "cfac7e19f391728af84e913a3086464bff994ddc",
+  "last_confirmed_non_state_write": "6c6c282cd723cbcd4b6b5d01dbaf65b6bcb99dd2",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -416,27 +416,33 @@
       "id": "E8.1R-A",
       "lane": "territorio",
       "branch": "research/e81ra-recovery",
-      "base": "cfac7e19f391728af84e913a3086464bff994ddc",
-      "phase": "prepared_archive_then_retry",
+      "base": "6c6c282cd723cbcd4b6b5d01dbaf65b6bcb99dd2",
+      "phase": "in_progress_archive_then_retry",
       "dependencies": [
         "E81",
         "E81D"
       ],
       "protocol": "research/E8/E8.1R_A_PROTOCOLO_CAUDAL.md",
       "budget": "public runner 5min per job, zero paid",
-      "prior_run": 47195525856
+      "prior_run": 47195525856,
+      "scientific_base": "cfac7e19f391728af84e913a3086464bff994ddc",
+      "run_id": 47320199800,
+      "launch_commit": "3ad8366933df98af8e9fa6f854b799baf3e6e921"
     },
     {
       "id": "E7S1",
       "lane": "emergencia",
       "branch": "research/e7s1-composition",
-      "base": "cfac7e19f391728af84e913a3086464bff994ddc",
-      "phase": "preregistered",
+      "base": "6c6c282cd723cbcd4b6b5d01dbaf65b6bcb99dd2",
+      "phase": "queued_screen",
       "dependencies": [
         "P72K archived"
       ],
       "protocol": "research/E7/E7S1_PROTOCOLO_CRIBADO_COMPOSICION.md",
-      "budget": "public runner 5min, zero paid"
+      "budget": "public runner 5min, zero paid",
+      "scientific_base": "cfac7e19f391728af84e913a3086464bff994ddc",
+      "run_id": 47320205128,
+      "launch_commit": "275fe279fd2abf800c5688ae8365964cfda518de"
     }
   ]
 }
