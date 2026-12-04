@@ -335,3 +335,5 @@ CI45633814018 SUCCESS ya concluida antes de ARCH; log/JSON recuperados. Dos hori
 - 2026-12-03 — M8B archive47096431203 SUCCESS, cierre limitado. [Auditoría E7/E8](research/E8/E7_E8_AUDITORIA_DIRECCION.md): pausar ensayos locales, volver a robustez/horizonte integrado G; E7/E8 abiertas, no adopción. [E8.1R-A prerregistro](research/E8/E8.1R_A_PROTOCOLO_CAUDAL.md): corregir roundtrip sólo en donantes ya limitados, oráculo racional, control121/fallo235 y fixtures, cero dinámica.
 
 - E81RA arnés y workflow activados conforme prerregistro7010bd65f723b68ce8fd4ce86b6e4478e71ac52e; Fraction como oráculo, nextafter acotado, cero dinámica, entradas archivadas. M8B conteo de miembros corregido a 15 en auditoría. Revisión estática, sin ejecución previa ni auditor independiente.
+
+- 2026-12-04 — usuario aprueba paralelismo selectivo máximo3. [WL-OP-002](research/WL_OP_002_PARALELISMO.md). E81RA run47195525856 instrumental: Dataset.tail método, padres/fixtures positivos; archivo+retry único en rama A. [E7S1](research/E7/E7S1_PROTOCOLO_CRIBADO_COMPOSICION.md) cribado retrospectivo independiente en rama B. Tercer cupo libre. Sin merge ni cambio de objetivo/gates.

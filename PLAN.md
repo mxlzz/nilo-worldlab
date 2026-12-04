@@ -184,3 +184,5 @@ M7R [dictamen](research/E8/E8.3_M7R_READBACK.md): run46697887814 FAILURE de eval
 - 2026-12-03 — M8B run46936392637 SUCCESS, 15/15 productor, restart10 exacto, transferencia B exacta, intercambio absoluto35026.29J y neto casi cero, 12.42% menos celdas pero tiempo mayor. [Readback](research/E8/E8.3_M8B_READBACK.md). Archivo pendiente; auditar siguiente brecha antes de nueva física.
 
 - 2026-12-03 — M8B archive47096431203 SUCCESS, cierre limitado. [Auditoría E7/E8](research/E8/E7_E8_AUDITORIA_DIRECCION.md): pausar ensayos locales, volver a robustez/horizonte integrado G; E7/E8 abiertas, no adopción. [E8.1R-A prerregistro](research/E8/E8.1R_A_PROTOCOLO_CAUDAL.md): corregir roundtrip sólo en donantes ya limitados, oráculo racional, control121/fallo235 y fixtures, cero dinámica.
+
+- 2026-12-04 — usuario aprueba paralelismo selectivo máximo3. [WL-OP-002](research/WL_OP_002_PARALELISMO.md). E81RA run47195525856 instrumental: Dataset.tail método, padres/fixtures positivos; archivo+retry único en rama A. [E7S1](research/E7/E7S1_PROTOCOLO_CRIBADO_COMPOSICION.md) cribado retrospectivo independiente en rama B. Tercer cupo libre. Sin merge ni cambio de objetivo/gates.

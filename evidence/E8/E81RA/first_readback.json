@@ -1,0 +1,64 @@
+{
+  "cases": {},
+  "error": "AttributeError(\"'function' object has no attribute 'values'\")",
+  "experiment": "E8.1R-A",
+  "fixtures": {
+    "dry": {
+      "changes": [],
+      "q": [
+        0
+      ],
+      "removed_m3": 0
+    },
+    "excess": {
+      "changes": [
+        {
+          "decrements": 1,
+          "node": 0,
+          "old_excess_m3": 2.220446049250313e-16
+        }
+      ],
+      "q": [
+        5
+      ],
+      "removed_m3": 2.220446049250313e-16
+    },
+    "nonlimited_rejected": true,
+    "subnormal": {
+      "changes": [
+        {
+          "decrements": 13,
+          "node": 0,
+          "old_excess_m3": 1.5e-323
+        }
+      ],
+      "q": [
+        3.5e-323
+      ],
+      "removed_m3": 1.5e-323
+    },
+    "two_signs": {
+      "changes": [],
+      "q": [
+        2.5,
+        -2.5
+      ],
+      "removed_m3": 0
+    },
+    "wet": {
+      "changes": [],
+      "q": [
+        0.5
+      ],
+      "removed_m3": 0
+    }
+  },
+  "gates": {
+    "archives": true,
+    "fixtures": true
+  },
+  "new_physics_steps": 0,
+  "peak_rss_kib": 207860,
+  "status": "instrument_or_runtime_failure",
+  "wall_s": 0.07407576699999652
+}

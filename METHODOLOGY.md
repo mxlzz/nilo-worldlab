@@ -25,3 +25,6 @@ El usuario confirma priorizar capacidades físicas y no optimizar prematuramente
 
 ## Contribuciones reutilizables potenciales (2026-11-30)
 A partir de la conversación sobre valor independiente de WorldLab, registrar en dictámenes hallazgos, contratos, contraejemplos y métodos transferibles cuando exista evidencia; distinguir antecedente conocido, adaptación y novedad comparativamente demostrada. No abrir línea comercial/publicación ni cambiar objetivos. P7.2D/I/J/K: caso reproducible de incompatibilidad de proyección de humedad ante transporte sólido y candidato conservativo nominal; no reclamar ley nueva, bug del proveedor ni validación empírica. Transiciones materiales multiescala con inventario exclusivo, activación física y continuidad causal siguen hipótesis prioritarias de interés técnico; contrastar antecedentes cuando corresponda. No crear entregables adicionales por inercia.
+
+## Paralelismo de investigación aprobado 2026-12-04
+Aplicar [WL-OP-002](research/WL_OP_002_PARALELISMO.md): hasta tres unidades independientes, ramas aisladas, main coordinador, dependencias verificadas, presupuesto cero, sin merge automático. No cambia la política de optimización de simulación.

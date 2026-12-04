@@ -13,3 +13,6 @@ No organismos, cognición, conducta, LLM, sociedad, GUI final ni habitantes. Obs
 Dirección aprobada: leer ADR-WL-0001 y P2–P7 en PLAN; E7.1 negativa no bloquea P3–P6. No repetir montículos ni precisión interhost por inercia. Investigar capacidades del mundo, aplicar representación multiescala con propiedad exclusiva y selección física independiente del observador. No afirmar conversión general demostrada.
 
 Preferencia operativa del usuario (2026-11-28): al terminar respuesta sin intervención necesaria y con próxima acción viable, incluir botón «Continúa» que envíe ese mensaje en el mismo chat, si la interfaz lo admite. No sustituye la verificación de GitHub ni implica ejecución de fondo.
+
+## Operación paralela aprobada 2026-12-04
+Aplicar research/WL_OP_002_PARALELISMO.md. Leer active_units en STATE, inspeccionar cada rama/CI y reconciliar resultados antes de nuevas unidades. Hasta tres unidades independientes, workers escriben sólo su rama, main único coordinador. Sustituye prohibición operativa de simultaneidad entre unidades independientes, no prohibición de modificar origen ni requisitos de merge.

@@ -425,3 +425,7 @@ Forced T media 300→300.0072448708K a12s→300.0044255013K a24s. Dark final299.
 - M8B archivada y cierre limitado; E7/E8 auditoría de dirección, E83 pausa reversible, robustez G prioridad por contraejemplo E81D. Corrección representable aislada preregistrada, no nueva ley ni tolerancia. Sin auditor independiente.
 
 - E81RA arnés y workflow activados conforme prerregistro7010bd65f723b68ce8fd4ce86b6e4478e71ac52e; Fraction como oráculo, nextafter acotado, cero dinámica, entradas archivadas. M8B conteo de miembros corregido a 15 en auditoría. Revisión estática, sin ejecución previa ni auditor independiente.
+
+- 2026-12-04 — usuario aprueba paralelismo selectivo máximo3. [WL-OP-002](research/WL_OP_002_PARALELISMO.md). E81RA run47195525856 instrumental: Dataset.tail método, padres/fixtures positivos; archivo+retry único en rama A. [E7S1](research/E7/E7S1_PROTOCOLO_CRIBADO_COMPOSICION.md) cribado retrospectivo independiente en rama B. Tercer cupo libre. Sin merge ni cambio de objetivo/gates.
+
+Autoverificación; no se ha medido aceleración. E7S1 retrospectiva, no gate confirmatorio E7.
