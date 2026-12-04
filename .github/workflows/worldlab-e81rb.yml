@@ -1,0 +1,59 @@
+name: WorldLab E81RB reversible integrated hydraulic correction
+on:
+  push:
+    branches: [research/e81ra-recovery]
+    paths: [.github/workflows/worldlab-e81rb.yml]
+permissions:
+  contents: read
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  integration:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /evidence/E8/E81/
+            /evidence/E8/E81RA/
+            /evidence/P3/RBD_SOURCE/
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /research/E8/E8.1R_B_PROTOCOLO_INTEGRACION.md
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Install inherited profile and record environment
+        run: |
+          python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0
+          mkdir e81rb-env
+          python -m pip freeze > e81rb-env/pip-freeze.txt
+          lscpu > e81rb-env/lscpu.txt
+          python -VV > e81rb-env/python.txt
+          git rev-parse HEAD > e81rb-env/head.txt
+          python -m py_compile experiments/e81rb_integration.py
+      - name: Integrated controls and continuation
+        run: python experiments/e81rb_integration.py produce e81rb-producer e81rb-checkpoint
+      - name: Fresh restart from checkpoint only
+        run: |
+          rm -rf rbd-upstream
+          python experiments/e81rb_integration.py consume e81rb-checkpoint e81rb-consumer
+      - name: Compare suffix
+        run: python experiments/e81rb_integration.py compare e81rb-producer e81rb-consumer e81rb-comparison.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: e81rb-integration
+          path: |
+            e81rb-env/
+            e81rb-producer/
+            e81rb-checkpoint/
+            e81rb-consumer/
+            e81rb-comparison.json
+          retention-days: 30
