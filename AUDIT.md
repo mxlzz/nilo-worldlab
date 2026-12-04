@@ -477,3 +477,7 @@ Autoverificación: contrato de interfaz distinto de integración; fuente G conge
 - 2026-12-04 — P4RB activado en rama research/p4r-moisture commit9332485aacb78162f5a56ac5faf3ae7e1df37d16, run47432069791 queued. 2 referencias de P4RA, 3 casos sobre G archivado225 core, repetición/orden, presupuesto conjunto y rehash; cero avances del territorio. Sin merge. A/B pausadas, no unidades independientes adicionales justificadas.
 
 Autoverificación: implementación revisada estáticamente, pendiente resultado. No owner integrado ni equivalencia de referencia de vapor legado; aire inicial declarado, acople futuro reemplaza operadores, no suma.
+
+- 2026-12-04 — P4RB run47432069791 SUCCESS, 9/9, referencias P4RA exactas salvo2.84217e-14kg conversión, dry evap .00614573kg, mixed evap4.5754e-8kg/cond2.04785e-7kg, orden/sham exactos, cero G avances. Archivo47433637716 activado commitc6d13fed4a256de18f6822194e00f0abd4c39f97, auditoría diferencias firmadas. [P4RC preparación](research/P4/P4R_C_DISENO_ACOPLE_REVERSIBLE.md) documental, no ejecutar dependiente antes del archivo; owner compuesto, ledgers legados congelados y baseline conjunto. No merge.
+
+Autoverificación: global cero a resolución de suma, no conservación matemática exacta; señal mixed muy pequeña, no función. Auditoría adicional pendiente. P4RC sólo diseño sin nueva dinámica, conserva frontera exterior y nuevos parámetros experimentales explícitos.

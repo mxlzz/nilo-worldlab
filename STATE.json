@@ -5,8 +5,8 @@
   "status": "running",
   "stage": "E8",
   "current_task": "WL-parallel-coordination",
-  "next_action": "Verificar P4RB run47432069791, referencias/gates/controles y presupuesto, conservar ZIP/log y auditoría antes de dictamen. Si positivo diseñar sustitución reversible de sensible/evap en G, nuevo baseline y ledger conjunto, sin reinterpretar histórico. Si negativo conservar y diagnosticar. A/B pausadas, sin merge ni gasto pago.",
-  "scientific_next": "P4RB_run_and_archive",
+  "next_action": "Verificar P4RB archive47433637716 y auditoría de diferencias firmadas, cerrar limitado si positivo; completar prerregistro P4RC conforme diseño documental y activar sólo tras archivo confirmado. No cambiar G legado ni reinterpretar historial. A/B pausadas, no merge ni gasto pago.",
+  "scientific_next": "P4RB_archive_then_P4RC_protocol",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -20,7 +20,7 @@
     "P1": "complete_limited_unilateral_environmental_consequence",
     "P2": "complete_documentary_approved_direction",
     "P3": "complete_limited_reciprocal_hydromorphodynamics",
-    "P4": "complete_limited_live_energy_evaporation_external_atmosphere_P4RA_passed_limited_archived_P4RB_active",
+    "P4": "complete_limited_live_energy_evaporation_external_atmosphere_P4RA_passed_limited_archived_P4RB_passed_limited_archive_pending",
     "P5": "complete_limited_grain_class_live_feedback",
     "P6": "complete_limited_integrated_territorial_archive_verified",
     "ARCH": "provisional_retain_A_ARCH03_deferred_BMI_inconclusive_no_jobs"
@@ -403,13 +403,15 @@
     "https://github.com/mxlzz/nilo-worldlab/blob/c7470171992d4b88c8d601c4ce578461eb9718d7/evidence/P4/P4RA/READBACK.md",
     "research/P4/P4R_B_PROTOCOLO_INTERFAZ_TERRITORIAL.md",
     "https://github.com/mxlzz/nilo-worldlab/blob/44eecc7931b2bad45cabcc6249865d39a818e68d/evidence/P4/P4RA/supplemental_audit.json",
-    "https://github.com/mxlzz/nilo-worldlab/blob/9332485aacb78162f5a56ac5faf3ae7e1df37d16/experiments/p4rb_interface.py"
+    "https://github.com/mxlzz/nilo-worldlab/blob/9332485aacb78162f5a56ac5faf3ae7e1df37d16/experiments/p4rb_interface.py",
+    "research/P4/P4R_C_DISENO_ACOPLE_REVERSIBLE.md",
+    "https://github.com/mxlzz/nilo-worldlab/blob/c6d13fed4a256de18f6822194e00f0abd4c39f97/evidence/P4/P4RB/READBACK.md"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "8277e545dbaa54a33906032e3cda21da8b08362d",
+  "last_confirmed_non_state_write": "cf281e4ce6d126cabde93e6520e325dc7ba15154",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -439,7 +441,7 @@
       "lane": "capacidades_locales",
       "branch": "research/p4r-moisture",
       "base": "44eecc7931b2bad45cabcc6249865d39a818e68d",
-      "phase": "interface_queued",
+      "phase": "archive_and_supplemental_audit",
       "previous_unit": "P4R-A",
       "dependencies": [
         "P4RA archived and supplemental audit passed",
@@ -448,7 +450,11 @@
       "protocol": "research/P4/P4R_B_PROTOCOLO_INTERFAZ_TERRITORIAL.md",
       "budget": "0 G advances, public runner 5min, zero paid",
       "run_id": 47432069791,
-      "launch_commit": "9332485aacb78162f5a56ac5faf3ae7e1df37d16"
+      "launch_commit": "9332485aacb78162f5a56ac5faf3ae7e1df37d16",
+      "result": "passed_limited_pending_archive",
+      "archive_run_id": 47433637716,
+      "archive_launch_commit": "c6d13fed4a256de18f6822194e00f0abd4c39f97",
+      "readback_ref": "c6d13fed4a256de18f6822194e00f0abd4c39f97:evidence/P4/P4RB/READBACK.md"
     }
   ]
 }
