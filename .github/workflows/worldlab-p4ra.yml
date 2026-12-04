@@ -1,0 +1,53 @@
+name: WorldLab P4RA finite atmospheric moisture exchange
+on:
+  push:
+    branches: [research/p4r-moisture]
+    paths: [.github/workflows/worldlab-p4ra.yml]
+permissions:
+  contents: read
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  exchange:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P4/P4R_A_PROTOCOLO_AIRE_FINITO.md
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Install inherited profile and record environment
+        run: |
+          python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0
+          mkdir p4ra-env
+          python -m pip freeze > p4ra-env/pip-freeze.txt
+          lscpu > p4ra-env/lscpu.txt
+          python -VV > p4ra-env/python.txt
+          git rev-parse HEAD > p4ra-env/head.txt
+          python -m py_compile experiments/p4ra_moisture.py
+      - name: Shared and disconnected finite-air controls
+        run: python experiments/p4ra_moisture.py produce p4ra-producer p4ra-checkpoint
+      - name: Restart from checkpoint
+        run: python experiments/p4ra_moisture.py consume p4ra-checkpoint p4ra-consumer
+      - name: Compare physical suffix
+        run: python experiments/p4ra_moisture.py compare p4ra-producer p4ra-consumer p4ra-comparison.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: p4ra-moisture
+          path: |
+            p4ra-env/
+            p4ra-producer/
+            p4ra-checkpoint/
+            p4ra-consumer/
+            p4ra-comparison.json
+          retention-days: 30
