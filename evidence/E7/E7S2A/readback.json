@@ -1,0 +1,377 @@
+{
+  "cases": {
+    "26061109-240": {
+      "controls": [
+        {
+          "I": -0.023953138288712917,
+          "gates": {
+            "bounds": true,
+            "global_stock": true,
+            "local_volume": true,
+            "offset": true,
+            "repeat": true,
+            "spatial_discrimination": true,
+            "stratum_stock": true,
+            "variance_global": true,
+            "variance_strata": true
+          },
+          "global_class_error_m3": 2.842170943040401e-14,
+          "local_V_error_m3": 5.551115123125783e-17,
+          "max_offset": 0.00027519597142783644,
+          "relocated_fine_m3": 0.06725373180304355,
+          "stratum_class_error_m3": 5.329070518200751e-15,
+          "valid": true,
+          "variance_ratio": 1
+        },
+        {
+          "I": 0.010025109117228759,
+          "gates": {
+            "bounds": true,
+            "global_stock": true,
+            "local_volume": true,
+            "offset": true,
+            "repeat": true,
+            "spatial_discrimination": true,
+            "stratum_stock": true,
+            "variance_global": true,
+            "variance_strata": true
+          },
+          "global_class_error_m3": 2.842170943040401e-14,
+          "local_V_error_m3": 5.551115123125783e-17,
+          "max_offset": 0.0003621071525373046,
+          "relocated_fine_m3": 0.06689473514648796,
+          "stratum_class_error_m3": 5.329070518200751e-15,
+          "valid": true,
+          "variance_ratio": 1.0000000000000013
+        },
+        {
+          "I": -0.03307519658073632,
+          "gates": {
+            "bounds": true,
+            "global_stock": true,
+            "local_volume": true,
+            "offset": true,
+            "repeat": true,
+            "spatial_discrimination": true,
+            "stratum_stock": true,
+            "variance_global": true,
+            "variance_strata": true
+          },
+          "global_class_error_m3": 2.1316282072803006e-14,
+          "local_V_error_m3": 5.551115123125783e-17,
+          "max_offset": 0.0004231021079067474,
+          "relocated_fine_m3": 0.0673207490663831,
+          "stratum_class_error_m3": 8.881784197001252e-15,
+          "valid": true,
+          "variance_ratio": 1.0000000000000002
+        },
+        {
+          "I": -0.04429004480480767,
+          "gates": {
+            "bounds": true,
+            "global_stock": true,
+            "local_volume": true,
+            "offset": true,
+            "repeat": true,
+            "spatial_discrimination": true,
+            "stratum_stock": true,
+            "variance_global": true,
+            "variance_strata": true
+          },
+          "global_class_error_m3": 3.552713678800501e-14,
+          "local_V_error_m3": 5.551115123125783e-17,
+          "max_offset": 0.0003892732877495024,
+          "relocated_fine_m3": 0.06699197574386179,
+          "stratum_class_error_m3": 3.552713678800501e-15,
+          "valid": true,
+          "variance_ratio": 1.0000000000000004
+        }
+      ],
+      "original_I": 0.32275225624630477,
+      "valid_count": 4
+    },
+    "26061109-480": {
+      "controls": [
+        {
+          "I": -0.028824749610998703,
+          "gates": {
+            "bounds": true,
+            "global_stock": true,
+            "local_volume": true,
+            "offset": true,
+            "repeat": true,
+            "spatial_discrimination": true,
+            "stratum_stock": true,
+            "variance_global": true,
+            "variance_strata": true
+          },
+          "global_class_error_m3": 4.973799150320701e-14,
+          "local_V_error_m3": 1.1102230246251565e-16,
+          "max_offset": 0.001384958552034826,
+          "relocated_fine_m3": 0.1179607303452122,
+          "stratum_class_error_m3": 7.105427357601002e-15,
+          "valid": true,
+          "variance_ratio": 1
+        },
+        {
+          "I": 0.010429006377517714,
+          "gates": {
+            "bounds": true,
+            "global_stock": true,
+            "local_volume": true,
+            "offset": true,
+            "repeat": true,
+            "spatial_discrimination": true,
+            "stratum_stock": true,
+            "variance_global": true,
+            "variance_strata": true
+          },
+          "global_class_error_m3": 2.842170943040401e-14,
+          "local_V_error_m3": 1.1102230246251565e-16,
+          "max_offset": 0.001164823883101838,
+          "relocated_fine_m3": 0.1317943491891533,
+          "stratum_class_error_m3": 8.881784197001252e-15,
+          "valid": true,
+          "variance_ratio": 0.9999999999999992
+        },
+        {
+          "I": -0.08689877585965293,
+          "gates": {
+            "bounds": true,
+            "global_stock": true,
+            "local_volume": true,
+            "offset": true,
+            "repeat": true,
+            "spatial_discrimination": true,
+            "stratum_stock": true,
+            "variance_global": true,
+            "variance_strata": true
+          },
+          "global_class_error_m3": 2.842170943040401e-14,
+          "local_V_error_m3": 1.1102230246251565e-16,
+          "max_offset": 0.0010505196341127586,
+          "relocated_fine_m3": 0.13465648655211204,
+          "stratum_class_error_m3": 8.881784197001252e-15,
+          "valid": true,
+          "variance_ratio": 0.9999999999999999
+        },
+        {
+          "I": -0.041674822481213035,
+          "gates": {
+            "bounds": true,
+            "global_stock": true,
+            "local_volume": true,
+            "offset": true,
+            "repeat": true,
+            "spatial_discrimination": true,
+            "stratum_stock": true,
+            "variance_global": true,
+            "variance_strata": true
+          },
+          "global_class_error_m3": 2.1316282072803006e-14,
+          "local_V_error_m3": 1.1102230246251565e-16,
+          "max_offset": 0.0012547392336904556,
+          "relocated_fine_m3": 0.13292367132937621,
+          "stratum_class_error_m3": 5.329070518200751e-15,
+          "valid": true,
+          "variance_ratio": 1.0000000000000002
+        }
+      ],
+      "original_I": 0.3629422859509412,
+      "valid_count": 4
+    },
+    "26061110-240": {
+      "controls": [
+        {
+          "I": -0.035919761592245594,
+          "gates": {
+            "bounds": true,
+            "global_stock": true,
+            "local_volume": true,
+            "offset": true,
+            "repeat": true,
+            "spatial_discrimination": true,
+            "stratum_stock": true,
+            "variance_global": true,
+            "variance_strata": true
+          },
+          "global_class_error_m3": 2.842170943040401e-14,
+          "local_V_error_m3": 5.551115123125783e-17,
+          "max_offset": 0.00024311191202527134,
+          "relocated_fine_m3": 0.05430490185739039,
+          "stratum_class_error_m3": 3.552713678800501e-15,
+          "valid": true,
+          "variance_ratio": 1.0000000000000007
+        },
+        {
+          "I": -0.02142232059962182,
+          "gates": {
+            "bounds": true,
+            "global_stock": true,
+            "local_volume": true,
+            "offset": true,
+            "repeat": true,
+            "spatial_discrimination": true,
+            "stratum_stock": true,
+            "variance_global": true,
+            "variance_strata": true
+          },
+          "global_class_error_m3": 2.842170943040401e-14,
+          "local_V_error_m3": 5.551115123125783e-17,
+          "max_offset": 0.00025289143462758413,
+          "relocated_fine_m3": 0.06021731442263152,
+          "stratum_class_error_m3": 7.105427357601002e-15,
+          "valid": true,
+          "variance_ratio": 1
+        },
+        {
+          "I": -0.037606598465985575,
+          "gates": {
+            "bounds": true,
+            "global_stock": true,
+            "local_volume": true,
+            "offset": true,
+            "repeat": true,
+            "spatial_discrimination": true,
+            "stratum_stock": true,
+            "variance_global": true,
+            "variance_strata": true
+          },
+          "global_class_error_m3": 1.4210854715202004e-14,
+          "local_V_error_m3": 5.551115123125783e-17,
+          "max_offset": 0.00029038440620099285,
+          "relocated_fine_m3": 0.05984151954696913,
+          "stratum_class_error_m3": 3.552713678800501e-15,
+          "valid": true,
+          "variance_ratio": 0.9999999999999998
+        },
+        {
+          "I": -0.020783991646596365,
+          "gates": {
+            "bounds": true,
+            "global_stock": true,
+            "local_volume": true,
+            "offset": true,
+            "repeat": true,
+            "spatial_discrimination": true,
+            "stratum_stock": true,
+            "variance_global": true,
+            "variance_strata": true
+          },
+          "global_class_error_m3": 3.552713678800501e-14,
+          "local_V_error_m3": 5.551115123125783e-17,
+          "max_offset": 0.00029803845690864474,
+          "relocated_fine_m3": 0.058667867954772246,
+          "stratum_class_error_m3": 6.217248937900877e-15,
+          "valid": true,
+          "variance_ratio": 0.9999999999999997
+        }
+      ],
+      "original_I": 0.34190554650803573,
+      "valid_count": 4
+    },
+    "26061110-480": {
+      "controls": [
+        {
+          "I": 0.05958949585584116,
+          "gates": {
+            "bounds": true,
+            "global_stock": true,
+            "local_volume": true,
+            "offset": true,
+            "repeat": true,
+            "spatial_discrimination": true,
+            "stratum_stock": true,
+            "variance_global": true,
+            "variance_strata": true
+          },
+          "global_class_error_m3": 6.394884621840902e-14,
+          "local_V_error_m3": 5.551115123125783e-17,
+          "max_offset": 0.0011555744635749416,
+          "relocated_fine_m3": 0.13115212109517127,
+          "stratum_class_error_m3": 5.329070518200751e-15,
+          "valid": true,
+          "variance_ratio": 1.0000000000000013
+        },
+        {
+          "I": -0.05336981200654274,
+          "gates": {
+            "bounds": true,
+            "global_stock": true,
+            "local_volume": true,
+            "offset": true,
+            "repeat": true,
+            "spatial_discrimination": true,
+            "stratum_stock": true,
+            "variance_global": true,
+            "variance_strata": true
+          },
+          "global_class_error_m3": 2.842170943040401e-14,
+          "local_V_error_m3": 5.551115123125783e-17,
+          "max_offset": 0.0012149961460232082,
+          "relocated_fine_m3": 0.13040670996127793,
+          "stratum_class_error_m3": 8.881784197001252e-15,
+          "valid": true,
+          "variance_ratio": 0.9999999999999998
+        },
+        {
+          "I": -0.0430307059860401,
+          "gates": {
+            "bounds": true,
+            "global_stock": true,
+            "local_volume": true,
+            "offset": true,
+            "repeat": true,
+            "spatial_discrimination": true,
+            "stratum_stock": true,
+            "variance_global": true,
+            "variance_strata": true
+          },
+          "global_class_error_m3": 4.263256414560601e-14,
+          "local_V_error_m3": 5.551115123125783e-17,
+          "max_offset": 0.0012943125682622892,
+          "relocated_fine_m3": 0.13212158307408406,
+          "stratum_class_error_m3": 5.329070518200751e-15,
+          "valid": true,
+          "variance_ratio": 1.0000000000000002
+        },
+        {
+          "I": 0.04289497335984105,
+          "gates": {
+            "bounds": true,
+            "global_stock": true,
+            "local_volume": true,
+            "offset": true,
+            "repeat": true,
+            "spatial_discrimination": true,
+            "stratum_stock": true,
+            "variance_global": true,
+            "variance_strata": true
+          },
+          "global_class_error_m3": 2.842170943040401e-14,
+          "local_V_error_m3": 5.551115123125783e-17,
+          "max_offset": 0.001042107469502352,
+          "relocated_fine_m3": 0.11693023016342899,
+          "stratum_class_error_m3": 3.552713678800501e-15,
+          "valid": true,
+          "variance_ratio": 1
+        }
+      ],
+      "original_I": 0.400257984039174,
+      "valid_count": 4
+    }
+  },
+  "experiment": "E7S2A",
+  "gates": {
+    "archives": true,
+    "fixture": true,
+    "four_cuts": true,
+    "reject_bounds": true,
+    "sham": true,
+    "source_immutable": true
+  },
+  "new_physics_steps": 0,
+  "peak_rss_kib": 205696,
+  "status": "passed_limited",
+  "wall_s": 0.10563477499999863
+}
