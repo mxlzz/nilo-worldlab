@@ -1,0 +1,12 @@
+{
+  "cases": {},
+  "error": "ValueError('prefix guard_or_runtime_failure')",
+  "experiment": "E7S2B",
+  "peak_rss_kib": 210604,
+  "pins": {
+    "e81ra_discharge.py": "8e1a0b7cd73133045696feb034a780b3e915b0d0",
+    "e81rb_integration.py": "74cb68e73b9fdd1c453f4deb3482cf88215dd4dc"
+  },
+  "status": "guard_or_runtime_failure",
+  "wall_s": 0.11632244700000172
+}

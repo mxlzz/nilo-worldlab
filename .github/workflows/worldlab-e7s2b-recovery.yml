@@ -1,0 +1,86 @@
+name: WorldLab E7S2B prospective composition function — single instrument recovery
+on:
+  push:
+    branches: [research/e7s1-composition]
+    paths: [.github/workflows/worldlab-e7s2b-recovery.yml]
+permissions:
+  contents: write
+  actions: read
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  archive-first:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Retain original failure before retry
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          d=evidence/E7/E7S2B
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15870578120/zip > "$d/first.zip"
+          python experiments/archive_e7s2b_first.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$d/first.zip" "$d/first_archive_manifest.json"
+          git commit -m "evidence: retain E7S2B original instrument failure"
+          git push origin HEAD:refs/heads/research/e7s1-composition
+  function:
+    needs: archive-first
+    permissions:
+      contents: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/e7s1-composition
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /evidence/E7/E7S2A/
+            /evidence/E7/E7S2B/
+            /evidence/P3/RBD_SOURCE/
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /research/E7/E7S2B_PROTOCOLO_FUNCION_COMPOSICIONAL.md
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Install profile and record environment
+        run: |
+          test -f evidence/E7/E7S2B/first_archive_manifest.json
+          python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0
+          mkdir e7s2b-env
+          python -m pip freeze > e7s2b-env/pip-freeze.txt
+          lscpu > e7s2b-env/lscpu.txt
+          python -VV > e7s2b-env/python.txt
+          git rev-parse HEAD > e7s2b-env/head.txt
+          python -m py_compile experiments/e7s2b_function.py
+      - name: Generate new terrains and run paired branches
+        run: python experiments/e7s2b_function.py produce e7s2b-producer e7s2b-checkpoint
+      - name: Fresh restart from checkpoint only
+        run: |
+          rm -rf rbd-upstream
+          python experiments/e7s2b_function.py consume e7s2b-checkpoint e7s2b-consumer
+      - name: Compare suffix and issue limited decision
+        run: python experiments/e7s2b_function.py compare e7s2b-producer e7s2b-consumer e7s2b-comparison.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: e7s2b-function-retry
+          path: |
+            e7s2b-env/
+            e7s2b-producer/
+            e7s2b-checkpoint/
+            e7s2b-consumer/
+            e7s2b-comparison.json
+          retention-days: 30

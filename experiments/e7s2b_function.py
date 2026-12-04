@@ -16,6 +16,12 @@ SEEDS=(2606120402,2606120403);VERSION="E7S2B-v1"
 def write(p,x):scale.write(p,x)
 def setup(seed):
     k,b,mode,_=scale.configure(17,seed,"scale17");rb.kernel=k;rb.b=b;k.STEPS=480
+    # NetCDF3 cannot encode terrain_seed > int32; retain the same numeric seed and encode only its metadata.
+    native_initial=k.initial
+    def initial(m):
+        ds=native_initial(m);req(int(ds.attrs["terrain_seed"])==seed,"seed identity")
+        ds.attrs["terrain_seed"]=str(seed);return ds
+    k.initial=b.initial=initial
     req(b.DX==2. and b.DT==.1 and b.A==4.,"profile")
     return k,b,mode
 def check_control_archive():
