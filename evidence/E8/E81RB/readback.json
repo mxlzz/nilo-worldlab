@@ -1,0 +1,74 @@
+{
+  "consumer": {
+    "corruptions_rejected": [
+      "bytes",
+      "epoch",
+      "version"
+    ],
+    "final_owner": "d8cac4da4cf820e6957c911878b7ee397d352d13496bb158d34521cfc01d9f54",
+    "peak_rss_kib": 215512,
+    "status": "passed",
+    "steps": 3,
+    "wall_s": 0.4124874039999895
+  },
+  "producer": {
+    "attempts_completed": 16,
+    "corrections": [
+      {
+        "changes": [
+          {
+            "decrements": 1,
+            "node": 609,
+            "old_excess_m3": 1.7686873200833423e-74
+          }
+        ],
+        "removed_m3": 3.5373746401666845e-74
+      },
+      {
+        "changes": [],
+        "removed_m3": 0
+      },
+      {
+        "changes": [],
+        "removed_m3": 0
+      },
+      {
+        "changes": [],
+        "removed_m3": 0
+      },
+      {
+        "changes": [],
+        "removed_m3": 0
+      },
+      {
+        "changes": [],
+        "removed_m3": 0
+      }
+    ],
+    "experiment": "E81RB",
+    "final_owner": "d8cac4da4cf820e6957c911878b7ee397d352d13496bb158d34521cfc01d9f54",
+    "gates": {
+      "archived_correction_exact": true,
+      "complete": true,
+      "control_exact": true,
+      "negative_reproduced": true,
+      "observed_exact": true,
+      "parents": true,
+      "source_immutable": true
+    },
+    "max_residuals": {
+      "class_res": 1.4722445484949276e-11,
+      "energy_res": 0.000979790580458939,
+      "flow_local": 3.122502256758253e-17,
+      "max_energy_op": 0.000024945242330431938,
+      "solid_res": 0,
+      "water_res": 2.2737367544323206e-13
+    },
+    "owner121_archive_exact": true,
+    "peak_rss_kib": 223356,
+    "status": "passed_limited",
+    "wall_s": 2.135928378000017
+  },
+  "restart_exact": true,
+  "status": "passed_limited"
+}
