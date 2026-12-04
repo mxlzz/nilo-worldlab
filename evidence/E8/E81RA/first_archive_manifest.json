@@ -1,0 +1,32 @@
+{
+  "artifact_id": 15769357046,
+  "job_id": 144572434728,
+  "job_log_sha256": "4f567da35b790cdb9a2ba4aa9ffffbf11250f96859b661af08dc0d4d49c86e4e",
+  "members": {
+    "e81ra-env/head.txt": {
+      "bytes": 41,
+      "sha256": "d75f85351103b6efb1cba2f463fd44aae8c869d894684c6c660da61447ae4cf7"
+    },
+    "e81ra-env/lscpu.txt": {
+      "bytes": 3189,
+      "sha256": "4476e601951bb5e5dc85ca4b9d2e3bc795bb83c0d4e62b8d9f2bdec6659b0e7a"
+    },
+    "e81ra-env/pip-freeze.txt": {
+      "bytes": 738,
+      "sha256": "e843bfd70979c3a690ed97ffb9c0d5a0dded08c157d7d8c936455125f066d707"
+    },
+    "e81ra-env/python.txt": {
+      "bytes": 58,
+      "sha256": "22dd6c021d59a35274ef430188eaae413dac583674ce79dc5771b2ad3752c7c6"
+    },
+    "e81ra/result.json": {
+      "bytes": 1155,
+      "sha256": "025239318f06be6ae606392e7c0a9fa40779728ebb97104d643b67b93cd3a828"
+    }
+  },
+  "reports_equal": true,
+  "run_id": 47195525856,
+  "scope": "original instrumental failure, no dynamics",
+  "zip_bytes": 2768,
+  "zip_sha256": "0dc2ec0c7914ebc9d49b634e756b90ef8effcd09058d98f91c24b5f6c22c57d2"
+}
