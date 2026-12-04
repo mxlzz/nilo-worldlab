@@ -1,0 +1,18 @@
+{
+  "diagnostics": {
+    "121": {
+      "changed_links": [],
+      "independent_local_residual_m": 1.3901928246811204e-17,
+      "rational_overdraw_nodes": 0
+    },
+    "235": {
+      "changed_links": [
+        1160
+      ],
+      "independent_local_residual_m": 2.7050844203513336e-17,
+      "rational_overdraw_nodes": 0
+    }
+  },
+  "new_physics_steps": 0,
+  "status": "passed"
+}
