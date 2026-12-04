@@ -1,0 +1,68 @@
+{
+  "artifact_id": 15870578120,
+  "job_id": 145245378172,
+  "job_log_sha256": "cf71c9f35926a7c40d0fa80f4984a27df11bbcdcfa0c56660f7139abf4043c00",
+  "members": {
+    "e7s2b-env/head.txt": {
+      "bytes": 41,
+      "sha256": "326eed2fde366c6dd307cf9cf0912707df33c9168c48b9ebe381cbcddb24e88b"
+    },
+    "e7s2b-env/lscpu.txt": {
+      "bytes": 3189,
+      "sha256": "7630af067e8703adb64f6501b9ec80e82044e70f37a3df588a41eedc86b6ca24"
+    },
+    "e7s2b-env/pip-freeze.txt": {
+      "bytes": 738,
+      "sha256": "e843bfd70979c3a690ed97ffb9c0d5a0dded08c157d7d8c936455125f066d707"
+    },
+    "e7s2b-env/python.txt": {
+      "bytes": 58,
+      "sha256": "22dd6c021d59a35274ef430188eaae413dac583674ce79dc5771b2ad3752c7c6"
+    },
+    "e7s2b-producer/2606120402/prefix/corrections.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "e7s2b-producer/2606120402/prefix/last_valid.nc": {
+      "bytes": 1052,
+      "sha256": "ed21462e5573d45fb622a14bde68ced5127813076a4c72476dc97c611aaec648"
+    },
+    "e7s2b-producer/2606120402/prefix/result.json": {
+      "bytes": 2137,
+      "sha256": "102e00b2ff0e2a32ded0b3507c694f2fab820492f8fdf23c8caed50541e333fb"
+    },
+    "e7s2b-producer/2606120402/prefix/rows.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "e7s2b-producer/2606120402/prefix/step0.nc": {
+      "bytes": 1052,
+      "sha256": "ed21462e5573d45fb622a14bde68ced5127813076a4c72476dc97c611aaec648"
+    },
+    "e7s2b-producer/2606120402/prefix/transport.npz": {
+      "bytes": 930,
+      "sha256": "22f74bc3a2c37bd43e445e191da9af0cd90869baf3b6c6ceaf1a26a3979c1b45"
+    },
+    "e7s2b-producer/result.json": {
+      "bytes": 360,
+      "sha256": "a3c74a2720b437cb7dcb0e372c077c117bafa96e350b4e4980d8c78d6bea0b5a"
+    },
+    "e7s2b-producer/source_archive_manifest.json": {
+      "bytes": 1752,
+      "sha256": "e15758cb3f4b980791e3c2eabd816c8ddcc2d23ff8c0d5ef4ada7fe437f95769"
+    },
+    "e7s2b-producer/source_manifest.json": {
+      "bytes": 1914,
+      "sha256": "3fcbffe5ae899b183cf97a6bddda11796596da895c4bc13cfd1e574fc1a10d7f"
+    },
+    "e7s2b-producer/upstream_license.md": {
+      "bytes": 1089,
+      "sha256": "c9583c11b4c5130b9a7ce5f9432b3a8881ffff0507afaba40b0fd758759196f0"
+    }
+  },
+  "physical_steps": 0,
+  "reports_equal": true,
+  "run_id": 47391383974,
+  "zip_bytes": 8221,
+  "zip_sha256": "cc18fbb1402fe089dafd2c968ca4b12c1a11717fc0ba4d7adef9b29b194a6343"
+}
