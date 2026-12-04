@@ -1,0 +1,69 @@
+{
+  "diagnostics": {
+    "2606120402": [
+      {
+        "TV": 0.0010711348061014298,
+        "control": 0,
+        "effect_gate": false,
+        "max_relief_difference_m": 7.936806936115204e-05,
+        "valid": true
+      },
+      {
+        "TV": 0.00015635495541022006,
+        "control": 1,
+        "effect_gate": false,
+        "max_relief_difference_m": 1.0027636500486992e-05,
+        "valid": false
+      },
+      {
+        "TV": 0.00111282739519076,
+        "control": 2,
+        "effect_gate": false,
+        "max_relief_difference_m": 7.841727167900991e-05,
+        "valid": true
+      },
+      {
+        "TV": 0.001065874371150849,
+        "control": 3,
+        "effect_gate": false,
+        "max_relief_difference_m": 7.84753340696831e-05,
+        "valid": true
+      }
+    ],
+    "2606120403": [
+      {
+        "TV": 0.0015127614939500508,
+        "control": 0,
+        "effect_gate": false,
+        "max_relief_difference_m": 0.0001097551423996368,
+        "valid": true
+      },
+      {
+        "TV": 0.0014655264677509296,
+        "control": 1,
+        "effect_gate": false,
+        "max_relief_difference_m": 0.00011311000109581748,
+        "valid": true
+      },
+      {
+        "TV": 0.0014278162181287151,
+        "control": 2,
+        "effect_gate": false,
+        "max_relief_difference_m": 0.00012008437944133199,
+        "valid": true
+      },
+      {
+        "TV": 0.0014851742602957154,
+        "control": 3,
+        "effect_gate": false,
+        "max_relief_difference_m": 0.00010966008099799751,
+        "valid": true
+      }
+    ]
+  },
+  "effect_passed": 0,
+  "new_physics_steps": 0,
+  "restart_exact": true,
+  "status": "passed",
+  "valid_controls": 7
+}
