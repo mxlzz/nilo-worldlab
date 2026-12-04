@@ -1,0 +1,33 @@
+name: WorldLab P4RA durable moisture archive
+on:
+  push:
+    branches: [research/p4r-moisture]
+    paths: [.github/workflows/worldlab-archive-p4ra.yml]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Retain ZIP and independently re-evaluate signed budgets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          d=evidence/P4/P4RA
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15870104585/zip > "$d/p4ra-moisture.zip"
+          status=0
+          python experiments/archive_p4ra.py || status=$?
+          test -f "$d/archive_manifest.json"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$d/p4ra-moisture.zip" "$d/archive_manifest.json" "$d/supplemental_audit.json"
+          git commit -m "evidence: retain P4RA finite moisture return and audit"
+          git push origin HEAD:refs/heads/research/p4r-moisture
+          exit "$status"
