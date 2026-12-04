@@ -5,12 +5,12 @@
   "status": "running",
   "stage": "E8",
   "current_task": "WL-parallel-coordination",
-  "next_action": "A verificar E81RB run47327984330, controles, avance235..240, restart y archivo antes de horizonte. B avanzar diseño E7S2A y controles materiales con stocks iguales, fijar versión y prerregistro antes de física; si depende candidato A esperar archivo, si diagnóstico independiente justificar explícitamente. No merge. C libre.",
-  "scientific_next": "E81RB_run_and_E7S2A_design",
+  "next_action": "Verificar A archivo y activar B instrumento conservativo en rama independiente; sólo después de archivo A diseñar horizonte, sólo después B positivo archivado diseñar confirmación. Sin merge ni cambio de gates.",
+  "scientific_next": "E81RB_archive_and_E7S2A_instrument",
   "scientific_state": {
     "E0_E6": "provisional_limited",
-    "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_design",
-    "E8": "E82_archived_E83M1_M2_M3_M4a_M4b_M5_M6_archived_E83M7_negative_archived_E83M7D_archived_E83M7R_passed_limited_archived_M7V_passed_limited_archived_M8A_passed_limited_archived_M8B_passed_limited_archived_E83_paused_E81RA_passed_limited_archived_E81RB_active",
+    "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_instrument_preregistered",
+    "E8": "E82_archived_E83M1_M2_M3_M4a_M4b_M5_M6_archived_E83M7_negative_archived_E83M7D_archived_E83M7R_passed_limited_archived_M7V_passed_limited_archived_M8A_passed_limited_archived_M8B_passed_limited_archived_E83_paused_E81RA_passed_limited_archived_E81RB_passed_limited_archive_pending",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
     "P1_A_R": "passed_ci_readback",
@@ -387,13 +387,15 @@
     "research/E8/E8.1R_B_PROTOCOLO_INTEGRACION.md",
     "https://github.com/mxlzz/nilo-worldlab/blob/77634bc8afbc10d4d1588cedf48d00d0ba1043c9/evidence/E8/E81RA/supplemental_audit.json",
     "research/E7/E7S2A_DISENO_CONTRASTE_CAUSAL.md",
-    "https://github.com/mxlzz/nilo-worldlab/blob/4286ea14a2f66aad785bb9c031d7168e711c7ce4/evidence/E7/E7S1/supplemental_audit.json"
+    "https://github.com/mxlzz/nilo-worldlab/blob/4286ea14a2f66aad785bb9c031d7168e711c7ce4/evidence/E7/E7S1/supplemental_audit.json",
+    "research/E7/E7S2A_PROTOCOLO_CONTROL_CONSERVATIVO.md",
+    "https://github.com/mxlzz/nilo-worldlab/blob/b98b4d45cf8d4721739664948badd9ef7c10503a/evidence/E8/E81RB/READBACK.md"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "1ce4fb1d7c794c2d47bc5bc939b2bd54d74028b7",
+  "last_confirmed_non_state_write": "8d16944bdde8fc166e29b41490e2dac1a8dfaf2e",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -423,7 +425,7 @@
       "lane": "territorio",
       "branch": "research/e81ra-recovery",
       "base": "77634bc8afbc10d4d1588cedf48d00d0ba1043c9",
-      "phase": "integration_in_progress",
+      "phase": "archive_pending",
       "dependencies": [
         "E81",
         "E81D",
@@ -433,24 +435,26 @@
       "budget": "19 attempts, public runner 5min, zero paid",
       "prior_run": 47195525856,
       "scientific_base": "cfac7e19f391728af84e913a3086464bff994ddc",
-      "readback_ref": "958fc5551c370227a7f7b979c4f9ede412653e27:evidence/E8/E81RA/READBACK.md",
+      "readback_ref": "b98b4d45cf8d4721739664948badd9ef7c10503a:evidence/E8/E81RB/READBACK.md",
       "previous_unit": "E8.1R-A",
       "dependency_archive": "77634bc8afbc10d4d1588cedf48d00d0ba1043c9",
       "run_id": 47327984330,
-      "launch_commit": "74764e4c51ef355ab4338d4e60b61b8f4089186e"
+      "launch_commit": "74764e4c51ef355ab4338d4e60b61b8f4089186e",
+      "result": "passed_limited_pending_archive",
+      "archive_launch_commit": "b98b4d45cf8d4721739664948badd9ef7c10503a"
     },
     {
       "id": "E7S2A",
       "lane": "emergencia",
       "branch": "research/e7s1-composition",
       "base": "4286ea14a2f66aad785bb9c031d7168e711c7ce4",
-      "phase": "design_preparation",
+      "phase": "instrument_preregistered",
       "dependencies": [
-        "E7S1 archived and supplemental audit passed",
-        "E81RB if corrected G used for prospective campaign"
+        "P72K archived",
+        "E7S1 archived and supplemental audit passed"
       ],
-      "protocol": "research/E7/E7S2A_DISENO_CONTRASTE_CAUSAL.md",
-      "budget": "documentary now; experimental budget before launch",
+      "protocol": "research/E7/E7S2A_PROTOCOLO_CONTROL_CONSERVATIVO.md",
+      "budget": "16 controls, zero physics steps, public runner 5min, zero paid",
       "previous_unit": "E7S1",
       "dependency_archive": "4286ea14a2f66aad785bb9c031d7168e711c7ce4"
     }
