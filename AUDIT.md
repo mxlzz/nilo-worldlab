@@ -449,3 +449,7 @@ Autoverificación: A revisión estática de subclase y workflow, sin ejecución 
 - 2026-12-04 — A E81RB run47327984330 SUCCESS, 7/7 productor, 16 intentos +3 consumidor, control121 exacto, fallo235 reproducido/corregido, 236..240 sin corrección, restart exacto y 3 corrupciones rechazadas. Archivo pendiente rama commitb98b4d45cf8d4721739664948badd9ef7c10503a. [E7S2A prerregistro de instrumento](research/E7/E7S2A_PROTOCOLO_CONTROL_CONSERVATIVO.md): 16 controles retrospectivos, permutación restringida y offset ponderado, cero dinámica, independiente de A. No horizonte ni confirmación hasta archivo/protocolo.
 
 A: CPU no medida separadamente y controles121 candidatos cotejados en memoria, no snapshots separados; reportar limitación. B: intervención algebraica, no trayectoria natural; no afirmar función ni causalidad. Autoverificación.
+
+- 2026-12-04 — A E81RB archive47388949421 SUCCESS, commit e09fb45aff526e017c8f2c1a8974178727b8e777, 60 miembros, auditoría arrays/owners/sufijo exacta. Cierre limitado. [E81RC prerregistro](research/E8/E8.1R_C_PROTOCOLO_HORIZONTE.md): 2025 core desde240 hasta480 sin lluvia/SW, restart360, 361 intentos, mismo operador y gates. B E7S2A control conservativo activado commit1cb621c1fb9ff1c0c2adb22ae23192a880048243 run47389283219 in_progress. Sin merge ni nuevo motor.
+
+Autoverificación: E81RB cierre limitado prefijo histórico+sufijo corregido, horizonte no evaluado aún; extensión prospectiva conserva forcing y clocks. B instrumento independiente sin dinámica.
