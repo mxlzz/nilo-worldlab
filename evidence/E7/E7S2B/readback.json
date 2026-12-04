@@ -1,0 +1,519 @@
+{
+  "consumer": {
+    "attempted_step": 300,
+    "cpu_s": 0.9652431340000001,
+    "incidence_max_m3": 0,
+    "last_epoch": 300,
+    "last_owner": "477a3ec47bd4ab4ca703af09996ba8f3a959cc180da62ae1ea6b78fe1b4e53d6",
+    "peak_rss_kib": 210632,
+    "snapshots": {
+      "270": {
+        "owner_sha": "20ecdcd914ef6f1e786928ead944256cb632d05b0e3d1c6f7a8a4951bf75d961",
+        "sha256": "5d9ce2b40c6a090368f7a860f6fd6cda7eb6c9a19d823af79c8325fb00bfa338"
+      },
+      "300": {
+        "owner_sha": "477a3ec47bd4ab4ca703af09996ba8f3a959cc180da62ae1ea6b78fe1b4e53d6",
+        "sha256": "0ac80a546c9a5ba457f8bbcebcd27d195c31ead92e6cb13a42521e388f0c60e0"
+      }
+    },
+    "status": "passed",
+    "steps": 30,
+    "transport_m3": 0.10692955562961252,
+    "wall_s": 0.9652976339999952
+  },
+  "corruptions_rejected": [
+    "bytes",
+    "epoch",
+    "version"
+  ],
+  "producer": {
+    "cases": {
+      "2606120402": {
+        "control_report": {
+          "controls": [
+            {
+              "I": 0.0036117379742210583,
+              "class_error_m3": 5.684341886080802e-14,
+              "control": 0,
+              "gates": {
+                "G_validate": true,
+                "bounds": true,
+                "global_stock": true,
+                "local_volume": true,
+                "offset": true,
+                "other_fields": true,
+                "relief": true,
+                "repeat": true,
+                "spatial_discrimination": true,
+                "stratum_stock": true,
+                "temperature": true,
+                "variance_global": true,
+                "variance_strata": true
+              },
+              "local_V_error_m3": 5.551115123125783e-17,
+              "max_offset": 0.0002424461446779396,
+              "physical_valid": true,
+              "relocated_fine_m3": 0.05208979461356742,
+              "stratum_error_m3": 8.881784197001252e-15,
+              "valid": true,
+              "variance_ratio": 1.0000000000000004
+            },
+            {
+              "I": 0.24541295311057007,
+              "class_error_m3": 4.263256414560601e-14,
+              "control": 1,
+              "gates": {
+                "G_validate": true,
+                "bounds": true,
+                "global_stock": true,
+                "local_volume": true,
+                "offset": true,
+                "other_fields": true,
+                "relief": true,
+                "repeat": true,
+                "spatial_discrimination": false,
+                "stratum_stock": true,
+                "temperature": true,
+                "variance_global": true,
+                "variance_strata": true
+              },
+              "local_V_error_m3": 5.551115123125783e-17,
+              "max_offset": 0.000031786562341466,
+              "physical_valid": true,
+              "relocated_fine_m3": 0.01583925493801963,
+              "stratum_error_m3": 7.105427357601002e-15,
+              "valid": false,
+              "variance_ratio": 1.000000000000001
+            },
+            {
+              "I": -0.051049968751410345,
+              "class_error_m3": 1.4210854715202004e-14,
+              "control": 2,
+              "gates": {
+                "G_validate": true,
+                "bounds": true,
+                "global_stock": true,
+                "local_volume": true,
+                "offset": true,
+                "other_fields": true,
+                "relief": true,
+                "repeat": true,
+                "spatial_discrimination": true,
+                "stratum_stock": true,
+                "temperature": true,
+                "variance_global": true,
+                "variance_strata": true
+              },
+              "local_V_error_m3": 5.551115123125783e-17,
+              "max_offset": 0.00020663497530921143,
+              "physical_valid": true,
+              "relocated_fine_m3": 0.051427334933427854,
+              "stratum_error_m3": 8.881784197001252e-15,
+              "valid": true,
+              "variance_ratio": 1.0000000000000009
+            },
+            {
+              "I": -0.05632458709541963,
+              "class_error_m3": 2.842170943040401e-14,
+              "control": 3,
+              "gates": {
+                "G_validate": true,
+                "bounds": true,
+                "global_stock": true,
+                "local_volume": true,
+                "offset": true,
+                "other_fields": true,
+                "relief": true,
+                "repeat": true,
+                "spatial_discrimination": true,
+                "stratum_stock": true,
+                "temperature": true,
+                "variance_global": true,
+                "variance_strata": true
+              },
+              "local_V_error_m3": 5.551115123125783e-17,
+              "max_offset": 0.00020606368125356878,
+              "physical_valid": true,
+              "relocated_fine_m3": 0.05325719991358229,
+              "stratum_error_m3": 8.881784197001252e-15,
+              "valid": true,
+              "variance_ratio": 1.0000000000000007
+            }
+          ],
+          "original_I": 0.29903949533756996,
+          "structural_gate": true
+        },
+        "decision": "negative_under_metric",
+        "effects": [
+          {
+            "TV": 0.00107113480610143,
+            "control": 0,
+            "effect_gate": false,
+            "hydraulic_comparable": true,
+            "hydraulic_first_step_diffs": {
+              "flow_h": 0,
+              "hl": 0,
+              "q": 0
+            },
+            "instrument_valid": true,
+            "max_fine_difference": 0.03774463652942728,
+            "max_relief_difference_m": 0.00007936806936115204,
+            "transport_control_m3": 0.2294855871472873,
+            "transport_live_m3": 0.22969920131004207
+          },
+          {
+            "TV": 0.00015635495541022006,
+            "control": 1,
+            "effect_gate": false,
+            "hydraulic_comparable": true,
+            "hydraulic_first_step_diffs": {
+              "flow_h": 0,
+              "hl": 0,
+              "q": 0
+            },
+            "instrument_valid": false,
+            "max_fine_difference": 0.004945310103002032,
+            "max_relief_difference_m": 0.000010027636500486992,
+            "transport_control_m3": 0.2296818008238044,
+            "transport_live_m3": 0.22969920131004207
+          },
+          {
+            "TV": 0.00111282739519076,
+            "control": 2,
+            "effect_gate": false,
+            "hydraulic_comparable": true,
+            "hydraulic_first_step_diffs": {
+              "flow_h": 0,
+              "hl": 0,
+              "q": 0
+            },
+            "instrument_valid": true,
+            "max_fine_difference": 0.03842701421443573,
+            "max_relief_difference_m": 0.00007841727167900991,
+            "transport_control_m3": 0.22951846660299627,
+            "transport_live_m3": 0.22969920131004207
+          },
+          {
+            "TV": 0.001065874371150849,
+            "control": 3,
+            "effect_gate": false,
+            "hydraulic_comparable": true,
+            "hydraulic_first_step_diffs": {
+              "flow_h": 0,
+              "hl": 0,
+              "q": 0
+            },
+            "instrument_valid": true,
+            "max_fine_difference": 0.03776477654530985,
+            "max_relief_difference_m": 0.0000784753340696831,
+            "transport_control_m3": 0.22948008595202346,
+            "transport_live_m3": 0.22969920131004207
+          }
+        ],
+        "effects_passed": 0,
+        "original": {
+          "attempted_step": 300,
+          "cpu_s": 1.949396225000001,
+          "incidence_max_m3": 0,
+          "last_epoch": 300,
+          "last_owner": "f54020856f11b469e7b59db20ca8d08d45ea1d9a78011c9719caea47ecb4c323",
+          "peak_rss_kib": 213300,
+          "snapshots": {
+            "240": {
+              "owner_sha": "76aa6a861d1608a9df71c6c1e9d18f2977fce7408c8c490787fb701db0579d7f",
+              "sha256": "5aa80ca97fbd23fd6a2c29162fd8e96ba23065f50cb316c89584a40c3177db68"
+            },
+            "270": {
+              "owner_sha": "2c701597926c0558e0007146327899d836fb1cd550d83935a4919e7dae19ebbe",
+              "sha256": "da14488cb141bd28b5212eb6dabf29ef2a19a0189a72ba6375b0013b85138a5a"
+            },
+            "300": {
+              "owner_sha": "f54020856f11b469e7b59db20ca8d08d45ea1d9a78011c9719caea47ecb4c323",
+              "sha256": "1f0a10dded13838a6875d2ca26c6fc54ad2a1517f537c78d6e5da89daa40d92d"
+            }
+          },
+          "status": "passed",
+          "steps": 60,
+          "transport_m3": 0.22969920131004207,
+          "wall_s": 1.9495820409999993
+        },
+        "prefix": {
+          "attempted_step": 240,
+          "cpu_s": 7.333483645,
+          "incidence_max_m3": 0,
+          "last_epoch": 240,
+          "last_owner": "76aa6a861d1608a9df71c6c1e9d18f2977fce7408c8c490787fb701db0579d7f",
+          "peak_rss_kib": 212660,
+          "snapshots": {
+            "0": {
+              "owner_sha": "db35d27a089b6fad17e7d2c005255638d5856e11a329d574ea05b2318d8a2b31",
+              "sha256": "7888092bb9ef95697803ebb341048f2d787beb6f81821baa704a6557efb3ea12"
+            },
+            "120": {
+              "owner_sha": "d61e9768a72f8a0cabc383554da6679c82edc6e8f25fabcf0a4b5e0a0690e863",
+              "sha256": "053ed4da5bd30155a1231954d99ab05b2934febcd84938e7a663f6653a073b54"
+            },
+            "240": {
+              "owner_sha": "76aa6a861d1608a9df71c6c1e9d18f2977fce7408c8c490787fb701db0579d7f",
+              "sha256": "5aa80ca97fbd23fd6a2c29162fd8e96ba23065f50cb316c89584a40c3177db68"
+            }
+          },
+          "status": "passed",
+          "steps": 240,
+          "transport_m3": 1.602427450464934,
+          "wall_s": 7.3340637619999995
+        },
+        "sham_exact": true
+      },
+      "2606120403": {
+        "control_report": {
+          "controls": [
+            {
+              "I": -0.03984453756018243,
+              "class_error_m3": 7.105427357601002e-14,
+              "control": 0,
+              "gates": {
+                "G_validate": true,
+                "bounds": true,
+                "global_stock": true,
+                "local_volume": true,
+                "offset": true,
+                "other_fields": true,
+                "relief": true,
+                "repeat": true,
+                "spatial_discrimination": true,
+                "stratum_stock": true,
+                "temperature": true,
+                "variance_global": true,
+                "variance_strata": true
+              },
+              "local_V_error_m3": 5.551115123125783e-17,
+              "max_offset": 0.00038437270267862835,
+              "physical_valid": true,
+              "relocated_fine_m3": 0.07160322201506872,
+              "stratum_error_m3": 5.329070518200751e-15,
+              "valid": true,
+              "variance_ratio": 0.9999999999999996
+            },
+            {
+              "I": -0.0472348074000987,
+              "class_error_m3": 2.842170943040401e-14,
+              "control": 1,
+              "gates": {
+                "G_validate": true,
+                "bounds": true,
+                "global_stock": true,
+                "local_volume": true,
+                "offset": true,
+                "other_fields": true,
+                "relief": true,
+                "repeat": true,
+                "spatial_discrimination": true,
+                "stratum_stock": true,
+                "temperature": true,
+                "variance_global": true,
+                "variance_strata": true
+              },
+              "local_V_error_m3": 5.551115123125783e-17,
+              "max_offset": 0.00039193397371191255,
+              "physical_valid": true,
+              "relocated_fine_m3": 0.07141718182857883,
+              "stratum_error_m3": 7.105427357601002e-15,
+              "valid": true,
+              "variance_ratio": 0.9999999999999996
+            },
+            {
+              "I": 0.019396330504129394,
+              "class_error_m3": 4.263256414560601e-14,
+              "control": 2,
+              "gates": {
+                "G_validate": true,
+                "bounds": true,
+                "global_stock": true,
+                "local_volume": true,
+                "offset": true,
+                "other_fields": true,
+                "relief": true,
+                "repeat": true,
+                "spatial_discrimination": true,
+                "stratum_stock": true,
+                "temperature": true,
+                "variance_global": true,
+                "variance_strata": true
+              },
+              "local_V_error_m3": 5.551115123125783e-17,
+              "max_offset": 0.0002815766853985012,
+              "physical_valid": true,
+              "relocated_fine_m3": 0.06433562497216436,
+              "stratum_error_m3": 5.329070518200751e-15,
+              "valid": true,
+              "variance_ratio": 1.0000000000000002
+            },
+            {
+              "I": -0.031750398742559686,
+              "class_error_m3": 2.842170943040401e-14,
+              "control": 3,
+              "gates": {
+                "G_validate": true,
+                "bounds": true,
+                "global_stock": true,
+                "local_volume": true,
+                "offset": true,
+                "other_fields": true,
+                "relief": true,
+                "repeat": true,
+                "spatial_discrimination": true,
+                "stratum_stock": true,
+                "temperature": true,
+                "variance_global": true,
+                "variance_strata": true
+              },
+              "local_V_error_m3": 5.551115123125783e-17,
+              "max_offset": 0.00038277434492127227,
+              "physical_valid": true,
+              "relocated_fine_m3": 0.06855215063022213,
+              "stratum_error_m3": 7.105427357601002e-15,
+              "valid": true,
+              "variance_ratio": 1.0000000000000002
+            }
+          ],
+          "original_I": 0.3289127299585779,
+          "structural_gate": true
+        },
+        "decision": "negative_under_metric",
+        "effects": [
+          {
+            "TV": 0.0015127614939500211,
+            "control": 0,
+            "effect_gate": false,
+            "hydraulic_comparable": true,
+            "hydraulic_first_step_diffs": {
+              "flow_h": 0,
+              "hl": 0,
+              "q": 0
+            },
+            "instrument_valid": true,
+            "max_fine_difference": 0.05334491247463624,
+            "max_relief_difference_m": 0.0001097551423996368,
+            "transport_control_m3": 0.24823902087173616,
+            "transport_live_m3": 0.24852524272080936
+          },
+          {
+            "TV": 0.0014655264677508998,
+            "control": 1,
+            "effect_gate": false,
+            "hydraulic_comparable": true,
+            "hydraulic_first_step_diffs": {
+              "flow_h": 3.469446951953614e-18,
+              "hl": 0,
+              "q": 2.168404344971009e-18
+            },
+            "instrument_valid": true,
+            "max_fine_difference": 0.051704791030805164,
+            "max_relief_difference_m": 0.00011311000109581748,
+            "transport_control_m3": 0.2481556628772311,
+            "transport_live_m3": 0.24852524272080936
+          },
+          {
+            "TV": 0.001427816218128716,
+            "control": 2,
+            "effect_gate": false,
+            "hydraulic_comparable": true,
+            "hydraulic_first_step_diffs": {
+              "flow_h": 3.469446951953614e-18,
+              "hl": 0,
+              "q": 2.168404344971009e-18
+            },
+            "instrument_valid": true,
+            "max_fine_difference": 0.05424234190929722,
+            "max_relief_difference_m": 0.00012008437944133199,
+            "transport_control_m3": 0.24838640220741065,
+            "transport_live_m3": 0.24852524272080936
+          },
+          {
+            "TV": 0.001485174260295686,
+            "control": 3,
+            "effect_gate": false,
+            "hydraulic_comparable": true,
+            "hydraulic_first_step_diffs": {
+              "flow_h": 0,
+              "hl": 0,
+              "q": 5.929230630780102e-20
+            },
+            "instrument_valid": true,
+            "max_fine_difference": 0.05425583042785498,
+            "max_relief_difference_m": 0.00010966008099799751,
+            "transport_control_m3": 0.2482463538503402,
+            "transport_live_m3": 0.24852524272080936
+          }
+        ],
+        "effects_passed": 0,
+        "original": {
+          "attempted_step": 300,
+          "cpu_s": 1.8762692530000002,
+          "incidence_max_m3": 0,
+          "last_epoch": 300,
+          "last_owner": "477a3ec47bd4ab4ca703af09996ba8f3a959cc180da62ae1ea6b78fe1b4e53d6",
+          "peak_rss_kib": 214068,
+          "snapshots": {
+            "240": {
+              "owner_sha": "b2988481e69f525f7e1cf79f7d7c2bd258204c38a0267dcc49b91f5ea45c9dfa",
+              "sha256": "bcc4dd3448a24d5cdc4e37ab16b503796c7b0cba3f923c3a462b16843a4c35d7"
+            },
+            "270": {
+              "owner_sha": "20ecdcd914ef6f1e786928ead944256cb632d05b0e3d1c6f7a8a4951bf75d961",
+              "sha256": "41cd54c7180aa4c072c1c8cb02be0402901ddd4aec1f4e3a0bb07379a72b4b79"
+            },
+            "300": {
+              "owner_sha": "477a3ec47bd4ab4ca703af09996ba8f3a959cc180da62ae1ea6b78fe1b4e53d6",
+              "sha256": "59a73af501fd4e384f54d0c5520bf2038846c0bf6b1c6e55c6414bca1e167f7f"
+            }
+          },
+          "status": "passed",
+          "steps": 60,
+          "transport_m3": 0.24852524272080936,
+          "wall_s": 1.876397849
+        },
+        "prefix": {
+          "attempted_step": 240,
+          "cpu_s": 7.331849293000001,
+          "incidence_max_m3": 0,
+          "last_epoch": 240,
+          "last_owner": "b2988481e69f525f7e1cf79f7d7c2bd258204c38a0267dcc49b91f5ea45c9dfa",
+          "peak_rss_kib": 213684,
+          "snapshots": {
+            "0": {
+              "owner_sha": "6066b2c1e22d9c8b399744cfaebfbaf3984a43286599864d4c1512960f4eaea5",
+              "sha256": "d271f837ae3bd3af7078d882a08623520dc782a1d40874efc753884ace307244"
+            },
+            "120": {
+              "owner_sha": "9206c8188097bd2830b58bc55532633e4805c62260478b364324a79871ca15bf",
+              "sha256": "c6ddd38b522f13deaae24b22084cfa0632b02290a850ca3a0f7e88392d262ba8"
+            },
+            "240": {
+              "owner_sha": "b2988481e69f525f7e1cf79f7d7c2bd258204c38a0267dcc49b91f5ea45c9dfa",
+              "sha256": "bcc4dd3448a24d5cdc4e37ab16b503796c7b0cba3f923c3a462b16843a4c35d7"
+            }
+          },
+          "status": "passed",
+          "steps": 240,
+          "transport_m3": 1.6655468143287282,
+          "wall_s": 7.334885693000004
+        },
+        "sham_exact": true
+      }
+    },
+    "experiment": "E7S2B",
+    "peak_rss_kib": 214068,
+    "pins": {
+      "e81ra_discharge.py": "8e1a0b7cd73133045696feb034a780b3e915b0d0",
+      "e81rb_integration.py": "74cb68e73b9fdd1c453f4deb3482cf88215dd4dc"
+    },
+    "scientific_decision": "negative_under_metric",
+    "status": "completed",
+    "wall_s": 37.607193221
+  },
+  "restart_exact": true,
+  "scientific_decision": "negative_under_metric",
+  "status": "completed"
+}

@@ -1,0 +1,34 @@
+name: WorldLab E7S2B durable archive of negative functional test
+on:
+  push:
+    branches: [research/e7s1-composition]
+    paths: [.github/workflows/worldlab-archive-e7s2b.yml]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Retain original retry evidence and audit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0
+          d=evidence/E7/E7S2B
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15870461863/zip > "$d/e7s2b-function.zip"
+          status=0
+          python experiments/archive_e7s2b.py || status=$?
+          test -f "$d/archive_manifest.json"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$d/e7s2b-function.zip" "$d/archive_manifest.json" "$d/supplemental_audit.json"
+          git commit -m "evidence: retain E7S2B negative functional result and audit"
+          git push origin HEAD:refs/heads/research/e7s1-composition
+          exit "$status"
