@@ -5,12 +5,12 @@
   "status": "running",
   "stage": "E8",
   "current_task": "WL-parallel-coordination",
-  "next_action": "Reconciliar E81RA run47320199800 y E7S1 run47320205128 por rama: comprobar archivo original antes de retry, evaluar gates y auditar continuidad local con cálculo independiente desde flujos (no basta comparar reconstrucción Hn consigo misma); archivar resultados en sus ramas. Para E7S1 verificar integridad y dictamen retrospectivo, no afirmar E7. Medir solape real de jobs. Actualizar main sólo coordinador; sin merge ni dependencias nuevas hasta evidencia durable.",
-  "scientific_next": "E8.1R-A-recovery_and_E7S1-screen",
+  "next_action": "Verificar A47325123873 y B47325131445, commits de archivo, ZIP/manifiestos y supplemental_audit.json. Si pasan, cierre limitado por rama y protocolo integración reversible G (A) / diseño confirmatorio de función composicional con semillas nuevas y control físico (B). B puede preparar diseño independiente pero no ejecutar si depende de corrección A aún no integrada. Si falla auditoría, retener original y diagnosticar sólo rama afectada. No merge ni cambio de gates. C libre.",
+  "scientific_next": "E81RA_and_E7S1_archive_audit",
   "scientific_state": {
     "E0_E6": "provisional_limited",
-    "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited",
-    "E8": "E82_archived_E83M1_M2_M3_M4a_M4b_M5_M6_archived_E83M7_negative_archived_E83M7D_archived_E83M7R_passed_limited_archived_M7V_passed_limited_archived_M8A_passed_limited_archived_M8B_passed_limited_archived_E83_paused_E81RA_instrument_failure_recovery_pending",
+    "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archive_audit_pending",
+    "E8": "E82_archived_E83M1_M2_M3_M4a_M4b_M5_M6_archived_E83M7_negative_archived_E83M7D_archived_E83M7R_passed_limited_archived_M7V_passed_limited_archived_M8A_passed_limited_archived_M8B_passed_limited_archived_E83_paused_E81RA_passed_limited_archive_audit_pending",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
     "P1_A_R": "passed_ci_readback",
@@ -381,13 +381,15 @@
     "research/E8/E8.1R_A_INCIDENCIA_1.md",
     "research/E7/E7S1_PROTOCOLO_CRIBADO_COMPOSICION.md",
     "evidence/E8/E81RA/first_readback.json",
-    "evidence/E8/E81RA/job-144572434728.log"
+    "evidence/E8/E81RA/job-144572434728.log",
+    "https://github.com/mxlzz/nilo-worldlab/blob/958fc5551c370227a7f7b979c4f9ede412653e27/evidence/E8/E81RA/READBACK.md",
+    "https://github.com/mxlzz/nilo-worldlab/blob/56c368a3a11860b925768f51ff34a55c47baed9f/evidence/E7/E7S1/READBACK.md"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "6c6c282cd723cbcd4b6b5d01dbaf65b6bcb99dd2",
+  "last_confirmed_non_state_write": "3841cc00a47b28f00dac2104ed678078bd53ef1b",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -417,7 +419,7 @@
       "lane": "territorio",
       "branch": "research/e81ra-recovery",
       "base": "6c6c282cd723cbcd4b6b5d01dbaf65b6bcb99dd2",
-      "phase": "in_progress_archive_then_retry",
+      "phase": "archive_and_supplemental_audit",
       "dependencies": [
         "E81",
         "E81D"
@@ -427,14 +429,18 @@
       "prior_run": 47195525856,
       "scientific_base": "cfac7e19f391728af84e913a3086464bff994ddc",
       "run_id": 47320199800,
-      "launch_commit": "3ad8366933df98af8e9fa6f854b799baf3e6e921"
+      "launch_commit": "3ad8366933df98af8e9fa6f854b799baf3e6e921",
+      "result": "passed_limited_pending_archive_audit",
+      "archive_run_id": 47325123873,
+      "archive_launch_commit": "958fc5551c370227a7f7b979c4f9ede412653e27",
+      "readback_ref": "958fc5551c370227a7f7b979c4f9ede412653e27:evidence/E8/E81RA/READBACK.md"
     },
     {
       "id": "E7S1",
       "lane": "emergencia",
       "branch": "research/e7s1-composition",
       "base": "6c6c282cd723cbcd4b6b5d01dbaf65b6bcb99dd2",
-      "phase": "queued_screen",
+      "phase": "archive_and_supplemental_audit",
       "dependencies": [
         "P72K archived"
       ],
@@ -442,7 +448,11 @@
       "budget": "public runner 5min, zero paid",
       "scientific_base": "cfac7e19f391728af84e913a3086464bff994ddc",
       "run_id": 47320205128,
-      "launch_commit": "275fe279fd2abf800c5688ae8365964cfda518de"
+      "launch_commit": "275fe279fd2abf800c5688ae8365964cfda518de",
+      "result": "candidate_retrospective_pending_archive_audit",
+      "archive_run_id": 47325131445,
+      "archive_launch_commit": "56c368a3a11860b925768f51ff34a55c47baed9f",
+      "readback_ref": "56c368a3a11860b925768f51ff34a55c47baed9f:evidence/E7/E7S1/READBACK.md"
     }
   ]
 }
