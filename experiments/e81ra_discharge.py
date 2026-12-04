@@ -75,7 +75,7 @@ def main(out):
         g["archives"]=True;r["fixtures"]=fixtures();g["fixtures"]=True
         for step,x in caps.items():
             parent=parents[step-1];before=d.digest(parent);H=x["final_H"];q=x["final_q"];scale=x["final_scale"];rr=float(x["final_rr"])
-            c=parent.core.values.astype(bool);act=parent.active.values.astype(bool);t=parent.tail.values;h=parent["head"].values
+            c=parent.core.values.astype(bool);act=parent.active.values.astype(bool);t=parent["tail"].values;h=parent["head"].values
             req(np.array_equal(H,parent.H.values) and np.array_equal(flux(q),x["final_ff"]),"captured roundtrip")
             orig=totals(q,t,h,len(H));oldh=x["final_hh"];prior=[int(i) for i in np.flatnonzero(orig[2]>H)];exact_prior=[i for i,v in enumerate(orig[4]) if v>rational(H[i])]
             if step==235:g["negative_reproduced"]=609 in prior and 609 in exact_prior and oldh[609]<0 and orig[4][609]>rational(H[609])

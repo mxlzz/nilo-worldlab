@@ -1,0 +1,75 @@
+name: WorldLab E81RA branch recovery
+on:
+  push:
+    branches: [research/e81ra-recovery]
+    paths: [.github/workflows/worldlab-e81ra-recovery.yml]
+permissions:
+  contents: write
+  actions: read
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  archive-first:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Retain original failure on isolated branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          d=evidence/E8/E81RA
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15769357046/zip > "$d/first.zip"
+          python experiments/archive_e81ra_first.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$d/first.zip" "$d/first_archive_manifest.json"
+          git commit -m "evidence: retain original E81RA instrument failure"
+          git push origin HEAD:refs/heads/research/e81ra-recovery
+  retry:
+    needs: archive-first
+    permissions:
+      contents: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/e81ra-recovery
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /evidence/E8/E81/
+            /evidence/E8/E81D/
+            /evidence/E8/E81RA/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Verify original retention and install inherited profile
+        run: |
+          test -f evidence/E8/E81RA/first_archive_manifest.json
+          python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0
+          mkdir e81ra-env
+          python -m pip freeze > e81ra-env/pip-freeze.txt
+          lscpu > e81ra-env/lscpu.txt
+          python -VV > e81ra-env/python.txt
+          git rev-parse HEAD > e81ra-env/head.txt
+          python -m py_compile experiments/e81ra_discharge.py
+      - name: One instrumental retry with unchanged gates
+        run: python experiments/e81ra_discharge.py e81ra
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: e81ra-retry
+          path: |
+            e81ra-env/
+            e81ra/
+          retention-days: 30
