@@ -473,3 +473,7 @@ Autoverificación: B resultado negativo no justifica repetir/relajar gates; un c
 - 2026-12-04 — P4RA archive47392866541 SUCCESS commit44eecc7931b2bad45cabcc6249865d39a818e68d,21 miembros, auditoría positiva. Cierre limitado. [P4RB contrato/prerregistro](research/P4/P4R_B_PROTOCOLO_INTERFAZ_TERRITORIAL.md): reemplazar en futuro sensible/evap legados, no sumar duplicados ni reinterpretar vapor exportado; interfaz N con G histórico en copia, 2 referencias/3 casos/controles, cero avances G. A/B pausadas, no merge ni clima.
 
 Autoverificación: contrato de interfaz distinto de integración; fuente G congelada, no física histórica reinterpretada. Baseline separado y referencia de entalpía nueva; validación G original antes de evaluación, no después como si fuera owner válido.
+
+- 2026-12-04 — P4RB activado en rama research/p4r-moisture commit9332485aacb78162f5a56ac5faf3ae7e1df37d16, run47432069791 queued. 2 referencias de P4RA, 3 casos sobre G archivado225 core, repetición/orden, presupuesto conjunto y rehash; cero avances del territorio. Sin merge. A/B pausadas, no unidades independientes adicionales justificadas.
+
+Autoverificación: implementación revisada estáticamente, pendiente resultado. No owner integrado ni equivalencia de referencia de vapor legado; aire inicial declarado, acople futuro reemplaza operadores, no suma.
