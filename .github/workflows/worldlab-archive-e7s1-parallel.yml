@@ -1,0 +1,39 @@
+name: WorldLab archive e7s1 and supplemental audit
+on:
+  push:
+    branches: [research/e7s1-composition]
+    paths: [.github/workflows/worldlab-archive-e7s1-parallel.yml]
+permissions:
+  contents: write
+  actions: read
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Retain original evidence and independent read-only audit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          d=evidence/E7/E7S1
+          python -m pip install --only-binary=:all: numpy==2.5.5
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15833131534/zip > "$d/e7s1-composition.zip"
+          status=0
+          python experiments/archive_e7s1_parallel.py || status=$?
+          test -f "$d/archive_manifest.json"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$d/e7s1-composition.zip" "$d/archive_manifest.json" "$d/supplemental_audit.json"
+          git commit -m "evidence: retain e7s1 and supplemental audit"
+          git push origin HEAD:refs/heads/research/e7s1-composition
+          exit "$status"

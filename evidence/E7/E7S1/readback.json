@@ -1,0 +1,104 @@
+{
+  "candidate": true,
+  "cases": {
+    "26061109": {
+      "cuts": {
+        "240": {
+          "I": 0.32275225624630477,
+          "candidate_cut": true,
+          "edges": 420,
+          "null_p95": 0.02359111211126683,
+          "repeat_exact": true,
+          "strata_counts": [
+            40,
+            40,
+            40,
+            35,
+            35,
+            35
+          ],
+          "variance": 0.0000191267074721945
+        },
+        "480": {
+          "I": 0.3629422859509412,
+          "candidate_cut": true,
+          "edges": 420,
+          "null_p95": 0.05097951756135191,
+          "repeat_exact": true,
+          "strata_counts": [
+            40,
+            40,
+            40,
+            35,
+            35,
+            35
+          ],
+          "variance": 0.00006008165348988225
+        }
+      },
+      "owner_digests": [
+        "9fd390057ae4dc674dd185ccf22f603e83ca4ed1a39d5c2d95512ebe4d80fa42",
+        "e9eb975439cee0dc77662f13580b58db3692dc411c58b0d6ef1dc0f32ae961fa",
+        "52a67ea5c552f116a1eecc746b75b435b390c1b7ce8487a3a6692e9313a820ee"
+      ],
+      "temporal_Pearson": 0.9847247702211933
+    },
+    "26061110": {
+      "cuts": {
+        "240": {
+          "I": 0.34190554650803573,
+          "candidate_cut": true,
+          "edges": 420,
+          "null_p95": 0.03045474633489369,
+          "repeat_exact": true,
+          "strata_counts": [
+            40,
+            40,
+            40,
+            35,
+            35,
+            35
+          ],
+          "variance": 0.000014130823570811276
+        },
+        "480": {
+          "I": 0.400257984039174,
+          "candidate_cut": true,
+          "edges": 420,
+          "null_p95": 0.0635100684658921,
+          "repeat_exact": true,
+          "strata_counts": [
+            40,
+            40,
+            40,
+            35,
+            35,
+            35
+          ],
+          "variance": 0.000053258148411310426
+        }
+      },
+      "owner_digests": [
+        "855a136150889a253b7fe05c68408dc8cfd78d4c9620cc1d41fd837a37d979da",
+        "f9145811f1ba774d2f46a12d822ce0f0eede9bee962abee5ff0abb68c4cee68c",
+        "c2cb6c12dfd77dfbb00bb167727cfa1a2fc4beeddc510474806e9d3721a95ac7"
+      ],
+      "temporal_Pearson": 0.9782262554038255
+    }
+  },
+  "experiment": "E7S1",
+  "gates": {
+    "analytic": true,
+    "archive": true,
+    "constant_control": true,
+    "permutation_invariants_repeat": true,
+    "source_immutable": true,
+    "sources_geometry_stock": true
+  },
+  "new_physics_steps": 0,
+  "peak_rss_kib": 207968,
+  "scope": "retrospective screen only",
+  "screen_decision": "candidate_for_prospective_test",
+  "status": "completed_retrospective",
+  "wall_s": 0.3900704659999974
+}
