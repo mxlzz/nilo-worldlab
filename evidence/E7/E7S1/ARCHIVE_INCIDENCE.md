@@ -1,0 +1,2 @@
+# E7S1 — incidencia de retención
+Run47325131445 FAILURE job145014211231. La verificación de hash y readback llegó a completarse; el script reasignó p (ruta de destino) al percentil float, provocando TypeError al escribir supplemental_audit.json. No commit de ZIP. El artefacto15833131534 original sigue vigente. Corrección instrumental única: nombre p95 en cuatro referencias, mismos criterios y cálculo, sin dinámica ni repetir cribado. Conservar log completo. Autoverificación.

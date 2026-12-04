@@ -29,11 +29,11 @@ try:
                     ids=np.flatnonzero(s==group);mu=math.fsum(map(float,delta[ids]))/len(ids)
                     assert max(abs(float(a[z])-(float(delta[z])-mu)) for z in ids)<=1e-15
                 I=len(a)/(2*len(i))*math.fsum(2*float(a[u])*float(a[v]) for u,v in zip(i,j))/math.fsum(float(v)**2 for v in a)
-                p=float(np.percentile(null,95,method="linear"))
+                p95=float(np.percentile(null,95,method="linear"))
                 old=r["cases"][str(seed)]["cuts"][str(step)]
-                assert abs(I-old["I"])<=1e-12 and abs(p-old["null_p95"])<=1e-12
-                candidate.append(I>0 and I>p);residuals.append(a.copy())
-                diagnostics[f"{seed}-{step}"]={"independent_I":I,"null_p95":p}
+                assert abs(I-old["I"])<=1e-12 and abs(p95-old["null_p95"])<=1e-12
+                candidate.append(I>0 and I>p95);residuals.append(a.copy())
+                diagnostics[f"{seed}-{step}"]={"independent_I":I,"null_p95":p95}
         corr=float(np.corrcoef(*residuals)[0,1]);assert abs(corr-r["cases"][str(seed)]["temporal_Pearson"])<=1e-12
         candidate.append(corr>=.5);diagnostics[str(seed)]={"temporal_Pearson":corr}
     assert all(candidate)==r["candidate"]

@@ -1,4 +1,4 @@
-name: WorldLab archive e7s1 and supplemental audit
+name: WorldLab archive e7s1 and supplemental audit — instrument recovery
 on:
   push:
     branches: [research/e7s1-composition]
