@@ -485,3 +485,7 @@ Autoverificación: global cero a resolución de suma, no conservación matemáti
 - 2026-12-04 — P4RB archive47433637716 SUCCESS, commit a3eefd26677aa203bdc5d9381d1f1825f31f681d,10 miembros y auditoría diferencias firmadas positiva (máx1.6563e-13kg/2.7008e-8J). Cierre limitado. [P4RC prerregistro](research/P4/P4R_C_PROTOCOLO_INTEGRACION.md): 225 core 241..260, sustitución sensible/evap, presupuesto compuesto, sham y restart250, 91 intentos, mismo G corregido fijado. No clima ni merge.
 
 Autoverificación: P4RB residuos firmados no cero pero bajo gates; P4RC horizonte mínimo para contrato, no prueba retorno seco ni función, no relajar dominio.
+
+- 2026-12-04 — P4RC activado rama research/p4r-moisture commit9ad8a0ea4c9a58f837eae8de8ca5b29a0f4b68e5, run47434306874 queued. Operador G fijado y flujo E81RB, nuevo owner compuesto, intercambio P4RB sustituye sensible/evap, 91 intentos, 4 casos y restart250; no merge. A/B pausadas.
+
+Autoverificación: implementación revisada estáticamente, pendiente CI; persistencia compuesta, no atomicidad FS, nuevo ledger no stock; exposición del Dataset aislado no es checkpoint autorizado. No prueba retorno desde aire seco, clima ni efecto geomorfológico relevante.
