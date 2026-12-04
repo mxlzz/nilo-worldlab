@@ -1,0 +1,58 @@
+name: WorldLab E7S2B prospective composition function
+on:
+  push:
+    branches: [research/e7s1-composition]
+    paths: [.github/workflows/worldlab-e7s2b.yml]
+permissions:
+  contents: read
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  function:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /evidence/E7/E7S2A/
+            /evidence/P3/RBD_SOURCE/
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /research/E7/E7S2B_PROTOCOLO_FUNCION_COMPOSICIONAL.md
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Install profile and record environment
+        run: |
+          python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0
+          mkdir e7s2b-env
+          python -m pip freeze > e7s2b-env/pip-freeze.txt
+          lscpu > e7s2b-env/lscpu.txt
+          python -VV > e7s2b-env/python.txt
+          git rev-parse HEAD > e7s2b-env/head.txt
+          python -m py_compile experiments/e7s2b_function.py
+      - name: Generate new terrains and run paired branches
+        run: python experiments/e7s2b_function.py produce e7s2b-producer e7s2b-checkpoint
+      - name: Fresh restart from checkpoint only
+        run: |
+          rm -rf rbd-upstream
+          python experiments/e7s2b_function.py consume e7s2b-checkpoint e7s2b-consumer
+      - name: Compare suffix and issue limited decision
+        run: python experiments/e7s2b_function.py compare e7s2b-producer e7s2b-consumer e7s2b-comparison.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: e7s2b-function
+          path: |
+            e7s2b-env/
+            e7s2b-producer/
+            e7s2b-checkpoint/
+            e7s2b-consumer/
+            e7s2b-comparison.json
+          retention-days: 30
