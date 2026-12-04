@@ -1,0 +1,48 @@
+name: WorldLab E7S2A conservative composition control instrument
+on:
+  push:
+    branches: [research/e7s1-composition]
+    paths: [.github/workflows/worldlab-e7s2a.yml]
+permissions:
+  contents: read
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  instrument:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /evidence/P7/P72K/
+            /evidence/E7/E7S1/
+            /research/E7/E7S2A_PROTOCOLO_CONTROL_CONSERVATIVO.md
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Install profile and record environment
+        run: |
+          python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0
+          mkdir e7s2a-env
+          python -m pip freeze > e7s2a-env/pip-freeze.txt
+          lscpu > e7s2a-env/lscpu.txt
+          python -VV > e7s2a-env/python.txt
+          git rev-parse HEAD > e7s2a-env/head.txt
+          python -m py_compile experiments/e7s2a_control.py
+      - name: Construct fixed conservative controls
+        run: python experiments/e7s2a_control.py e7s2a
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: e7s2a-control
+          path: |
+            e7s2a-env/
+            e7s2a/
+          retention-days: 30
