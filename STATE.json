@@ -5,12 +5,12 @@
   "status": "running",
   "stage": "E8",
   "current_task": "WL-parallel-coordination",
-  "next_action": "Implementar y activar E81RC desde rama A según prerregistro; verificar B run47389283219 y archivar controles antes de diseño confirmatorio. No modificar física, no merge ni abrir C por cupo.",
-  "scientific_next": "E81RC_and_E7S2A",
+  "next_action": "Verificar A47389667130 horizonte seco, guard/último owner, restart y archivo; si falla preservar negativo y diagnosticar causalmente. B47389814975 verificar ZIP y auditoría; si positivo cerrar instrumento y prerregistrar ensayo causal con semillas nuevas, control de composición conservativo y función posterior. Elegir candidato G fijado explícitamente, E81RB ya archivado, no depender de resultado E81RC si horizonte/escala no lo requieren. No merge, no gasto pago, C libre.",
+  "scientific_next": "E81RC_run_and_E7S2A_archive",
   "scientific_state": {
     "E0_E6": "provisional_limited",
-    "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_instrument_active",
-    "E8": "E82_archived_E83M1_M2_M3_M4a_M4b_M5_M6_archived_E83M7_negative_archived_E83M7D_archived_E83M7R_passed_limited_archived_M7V_passed_limited_archived_M8A_passed_limited_archived_M8B_passed_limited_archived_E83_paused_E81RA_passed_limited_archived_E81RB_passed_limited_archived_E81RC_preregistered",
+    "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archive_pending",
+    "E8": "E82_archived_E83M1_M2_M3_M4a_M4b_M5_M6_archived_E83M7_negative_archived_E83M7D_archived_E83M7R_passed_limited_archived_M7V_passed_limited_archived_M8A_passed_limited_archived_M8B_passed_limited_archived_E83_paused_E81RA_passed_limited_archived_E81RB_passed_limited_archived_E81RC_active",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
     "P1_A_R": "passed_ci_readback",
@@ -391,13 +391,14 @@
     "research/E7/E7S2A_PROTOCOLO_CONTROL_CONSERVATIVO.md",
     "https://github.com/mxlzz/nilo-worldlab/blob/b98b4d45cf8d4721739664948badd9ef7c10503a/evidence/E8/E81RB/READBACK.md",
     "research/E8/E8.1R_C_PROTOCOLO_HORIZONTE.md",
-    "https://github.com/mxlzz/nilo-worldlab/blob/e09fb45aff526e017c8f2c1a8974178727b8e777/evidence/E8/E81RB/supplemental_audit.json"
+    "https://github.com/mxlzz/nilo-worldlab/blob/e09fb45aff526e017c8f2c1a8974178727b8e777/evidence/E8/E81RB/supplemental_audit.json",
+    "https://github.com/mxlzz/nilo-worldlab/blob/da8002de5ff9f9fe2f412d74d818b26d0a1a338b/evidence/E7/E7S2A/READBACK.md"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "3a62b3706308fa942df0157582f11629ad5a4c77",
+  "last_confirmed_non_state_write": "654073068ca634779d559bf956cfe43c195771de",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -427,20 +428,22 @@
       "lane": "territorio",
       "branch": "research/e81ra-recovery",
       "base": "e09fb45aff526e017c8f2c1a8974178727b8e777",
-      "phase": "preregistered",
+      "phase": "horizon_in_progress",
       "previous_unit": "E8.1R-B",
       "dependencies": [
         "E81RB archived and supplemental audit passed"
       ],
       "protocol": "research/E8/E8.1R_C_PROTOCOLO_HORIZONTE.md",
-      "budget": "361 attempts, public runner 5min zero paid"
+      "budget": "361 attempts, public runner 5min zero paid",
+      "run_id": 47389667130,
+      "launch_commit": "414e4d87ccdd1a87a7dc713bcfbf5c24b2e35b41"
     },
     {
       "id": "E7S2A",
       "lane": "emergencia",
       "branch": "research/e7s1-composition",
       "base": "4286ea14a2f66aad785bb9c031d7168e711c7ce4",
-      "phase": "instrument_in_progress",
+      "phase": "archive_and_supplemental_audit",
       "dependencies": [
         "P72K archived",
         "E7S1 archived and supplemental audit passed"
@@ -450,7 +453,11 @@
       "previous_unit": "E7S1",
       "dependency_archive": "4286ea14a2f66aad785bb9c031d7168e711c7ce4",
       "launch_commit": "1cb621c1fb9ff1c0c2adb22ae23192a880048243",
-      "run_id": 47389283219
+      "run_id": 47389283219,
+      "result": "passed_limited_16_of_16_pending_archive",
+      "archive_run_id": 47389814975,
+      "archive_launch_commit": "da8002de5ff9f9fe2f412d74d818b26d0a1a338b",
+      "readback_ref": "da8002de5ff9f9fe2f412d74d818b26d0a1a338b:evidence/E7/E7S2A/READBACK.md"
     }
   ]
 }

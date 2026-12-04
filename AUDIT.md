@@ -453,3 +453,7 @@ A: CPU no medida separadamente y controles121 candidatos cotejados en memoria, n
 - 2026-12-04 — A E81RB archive47388949421 SUCCESS, commit e09fb45aff526e017c8f2c1a8974178727b8e777, 60 miembros, auditoría arrays/owners/sufijo exacta. Cierre limitado. [E81RC prerregistro](research/E8/E8.1R_C_PROTOCOLO_HORIZONTE.md): 2025 core desde240 hasta480 sin lluvia/SW, restart360, 361 intentos, mismo operador y gates. B E7S2A control conservativo activado commit1cb621c1fb9ff1c0c2adb22ae23192a880048243 run47389283219 in_progress. Sin merge ni nuevo motor.
 
 Autoverificación: E81RB cierre limitado prefijo histórico+sufijo corregido, horizonte no evaluado aún; extensión prospectiva conserva forcing y clocks. B instrumento independiente sin dinámica.
+
+- 2026-12-04 — A E81RC activado commit414e4d87ccdd1a87a7dc713bcfbf5c24b2e35b41 run47389667130 in_progress; 2025 core, 241..480 secos, restart360, 361 intentos, operador G corregido intacto. B E7S2A run47389283219 SUCCESS job145237968428, 6/6 gates y 16/16 controles, cero dinámica, I control -.086899..+.059589 vs .323.. .400, varianza conservada, V local máx1.11023e-16m3 y clase6.39489e-14m3; archivo/auditoría run47389814975 queued, commitda8002de5ff9f9fe2f412d74d818b26d0a1a338b. No función ni confirmación E7; C libre.
+
+Autoverificación: B inventarios conservados dentro límites, no bitwise de V derivado; control es intervención algebraica, no historia física ni prueba funcional. A revisión estática, horizonte pendiente. Mantener negativos históricos, no ampliar gates.
