@@ -1,0 +1,47 @@
+{
+  "artifact_id": 15833131534,
+  "job_id": 144997451032,
+  "job_log_sha256": "dd190027705bd203dee469e0e6ab40f921b39a0a32bc6853b789d3210f25bf77",
+  "members": {
+    "e7s1-env/head.txt": {
+      "bytes": 41,
+      "sha256": "13d251692d5668d47e8735d7675d73b6cd2dbba2c944cbdb6031e3310846a04e"
+    },
+    "e7s1-env/lscpu.txt": {
+      "bytes": 3427,
+      "sha256": "3d9601a374bc3faf0c92865c7dfdd07f45e654ae6742304cea818ce3e5a7bdb4"
+    },
+    "e7s1-env/pip-freeze.txt": {
+      "bytes": 738,
+      "sha256": "e843bfd70979c3a690ed97ffb9c0d5a0dded08c157d7d8c936455125f066d707"
+    },
+    "e7s1-env/python.txt": {
+      "bytes": 58,
+      "sha256": "22dd6c021d59a35274ef430188eaae413dac583674ce79dc5771b2ad3752c7c6"
+    },
+    "e7s1/26061109-240.npz": {
+      "bytes": 15834,
+      "sha256": "b0714987f542dc239d9d4b507b56f6274f1b4dfea568b88720b58a5c05b0d99f"
+    },
+    "e7s1/26061109-480.npz": {
+      "bytes": 15861,
+      "sha256": "81fa77741aabd2dd108a5027fb0f1e9bcd9e2125ac7f925bfdd863b439e4f8ea"
+    },
+    "e7s1/26061110-240.npz": {
+      "bytes": 15828,
+      "sha256": "9e3f414514971d2a32cf4993aa2fdad37bc2394510c16bf4e30cbc27fda88e9e"
+    },
+    "e7s1/26061110-480.npz": {
+      "bytes": 15843,
+      "sha256": "5be37ef638611ea84c376e67ea4b404400c472b339a43560619665bfc1491958"
+    },
+    "e7s1/result.json": {
+      "bytes": 2697,
+      "sha256": "f6272a444f19f53fba68a72614b38541c0b88d158267d9329990ef3a613f2dcc"
+    }
+  },
+  "reports_equal": true,
+  "run_id": 47320205128,
+  "zip_bytes": 63318,
+  "zip_sha256": "7b6f71de75506d1fe7fbf5dc443e1628d5986a29ca9ac66a10b1c6e88d5b4b39"
+}
