@@ -1,0 +1,95 @@
+{
+  "artifact_id": 15870104585,
+  "job_id": 145249017324,
+  "job_log_sha256": "e8f78fa93b3487e4c8472b3a88010962fb625d57ef6c3f75bd598e1f0254889a",
+  "members": {
+    "p4ra-checkpoint/checkpoint.json": {
+      "bytes": 469,
+      "sha256": "178de9a6909879376c9ec6a407b9b883b45989b6a765f229f5d0befb11f1b1e9"
+    },
+    "p4ra-comparison.json": {
+      "bytes": 5989,
+      "sha256": "265feb83ce775808b085992119c70133767ed9a7a4cfd8c2cd0f27565d49103f"
+    },
+    "p4ra-consumer/bad-epoch/checkpoint.json": {
+      "bytes": 469,
+      "sha256": "970b522c37a35b539d2d385751349e8205ffbd26e284e9317b9870bf7229dbc6"
+    },
+    "p4ra-consumer/bad-mass/checkpoint.json": {
+      "bytes": 469,
+      "sha256": "223e2612099b4e17c84002578692a17ab366f6e4d6d2cb514778a2b803d6df46"
+    },
+    "p4ra-consumer/bad-version/checkpoint.json": {
+      "bytes": 467,
+      "sha256": "c81ee213a006162706571202ddf640e1b821e2fe1380c80d461cf6eae14a1053"
+    },
+    "p4ra-consumer/corruptions.json": {
+      "bytes": 37,
+      "sha256": "84a2c398e6b2f6180a9602e2becac9ecd9899dfbe5d3d9e142e6a1e24f1a95c7"
+    },
+    "p4ra-consumer/suffix/result.json": {
+      "bytes": 866,
+      "sha256": "e707335c209d6b39ba70e73f57aca2b20db1cac327ca4f1a989ac91b2cf7ea06"
+    },
+    "p4ra-consumer/suffix/trajectory.json": {
+      "bytes": 360895,
+      "sha256": "495da9ee48824a54ec84523144cf3bcb09b11b87bee11d003be7c23a4cb3c43f"
+    },
+    "p4ra-env/head.txt": {
+      "bytes": 41,
+      "sha256": "ed5a2b18166a230e008a614883c574d1c0ecf655c48ab1d25bf4fb7eb8b38bad"
+    },
+    "p4ra-env/lscpu.txt": {
+      "bytes": 3427,
+      "sha256": "3d9601a374bc3faf0c92865c7dfdd07f45e654ae6742304cea818ce3e5a7bdb4"
+    },
+    "p4ra-env/pip-freeze.txt": {
+      "bytes": 738,
+      "sha256": "e843bfd70979c3a690ed97ffb9c0d5a0dded08c157d7d8c936455125f066d707"
+    },
+    "p4ra-env/python.txt": {
+      "bytes": 58,
+      "sha256": "22dd6c021d59a35274ef430188eaae413dac583674ce79dc5771b2ad3752c7c6"
+    },
+    "p4ra-producer/ce0/result.json": {
+      "bytes": 762,
+      "sha256": "d3e8935aa192d695fa9b8a1ef3f88fce58c685b4310bb92807aad58f1a4fcb42"
+    },
+    "p4ra-producer/ce0/trajectory.json": {
+      "bytes": 617679,
+      "sha256": "543d10ff9e1db782c9e7403ead34477e56f9b6946fa6b28c3ee63488c3df7500"
+    },
+    "p4ra-producer/observed/result.json": {
+      "bytes": 864,
+      "sha256": "da9ecbb0abb39123db7320e0c4a3fd55e5827d0fbb15e0be123538a6ed86580a"
+    },
+    "p4ra-producer/observed/trajectory.json": {
+      "bytes": 710864,
+      "sha256": "086a1f3b38903c512ffe18f5c3933d078ab6465895d9da0403ebcf2d6ed51387"
+    },
+    "p4ra-producer/result.json": {
+      "bytes": 4561,
+      "sha256": "6de3928be27c2d2eccc1b440f1ab6b97525ec021695ce0d32e3ffeb2c1c6c3b0"
+    },
+    "p4ra-producer/separate/result.json": {
+      "bytes": 880,
+      "sha256": "24c76a2d71c5b71b3561d355bd396a85ff01a7b1b20c3c5a9917ea7c305c9c37"
+    },
+    "p4ra-producer/separate/trajectory.json": {
+      "bytes": 759471,
+      "sha256": "551486cee08624c18e6287cc53f881cdf53523a6f827a661b8a1441fc57352bc"
+    },
+    "p4ra-producer/shared/result.json": {
+      "bytes": 866,
+      "sha256": "4a026a3e00bca8e6728035d904a6b67c0b1449ee3c815bc33efe100b55b46b39"
+    },
+    "p4ra-producer/shared/trajectory.json": {
+      "bytes": 710864,
+      "sha256": "086a1f3b38903c512ffe18f5c3933d078ab6465895d9da0403ebcf2d6ed51387"
+    }
+  },
+  "reports_equal": true,
+  "run_id": 47392419229,
+  "zip_bytes": 542584,
+  "zip_sha256": "e046d4bfa0a273a14d0283124eb7810ae08fd1521d6544fc7914e6cce4264faa"
+}
