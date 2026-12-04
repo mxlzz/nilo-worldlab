@@ -5,12 +5,12 @@
   "status": "running",
   "stage": "E8",
   "current_task": "WL-parallel-coordination",
-  "next_action": "Verificar A archivo E81RC, activar B E7S2B conforme prerregistro, auditar valor marginal antes de nueva escala/horizonte. Sin merge ni cambio de gates.",
-  "scientific_next": "E81RC_archive_and_E7S2B",
+  "next_action": "Verificar B recuperación archivo original+retry; activar P4RA en rama separada conforme prerregistro; A pausa limitada. No integrar aire en G ni afirmar ciclo completo. Sin merge ni gasto pago.",
+  "scientific_next": "E7S2B_recovery_and_P4RA",
   "scientific_state": {
     "E0_E6": "provisional_limited",
-    "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_preregistered",
-    "E8": "E82_archived_E83M1_M2_M3_M4a_M4b_M5_M6_archived_E83M7_negative_archived_E83M7D_archived_E83M7R_passed_limited_archived_M7V_passed_limited_archived_M8A_passed_limited_archived_M8B_passed_limited_archived_E83_paused_E81RA_passed_limited_archived_E81RB_passed_limited_archived_E81RC_passed_limited_archive_pending",
+    "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_instrument_recovery",
+    "E8": "E82_archived_E83M1_M2_M3_M4a_M4b_M5_M6_archived_E83M7_negative_archived_E83M7D_archived_E83M7R_passed_limited_archived_M7V_passed_limited_archived_M8A_passed_limited_archived_M8B_passed_limited_archived_E83_paused_E81RA_passed_limited_archived_E81RB_passed_limited_archived_E81RC_passed_limited_archived_territory_paused",
     "P0": "complete_limited",
     "P1_A": "failed_instrument",
     "P1_A_R": "passed_ci_readback",
@@ -20,7 +20,7 @@
     "P1": "complete_limited_unilateral_environmental_consequence",
     "P2": "complete_documentary_approved_direction",
     "P3": "complete_limited_reciprocal_hydromorphodynamics",
-    "P4": "complete_limited_live_energy_evaporation_external_atmosphere",
+    "P4": "complete_limited_live_energy_evaporation_external_atmosphere_P4RA_preregistered",
     "P5": "complete_limited_grain_class_live_feedback",
     "P6": "complete_limited_integrated_territorial_archive_verified",
     "ARCH": "provisional_retain_A_ARCH03_deferred_BMI_inconclusive_no_jobs"
@@ -395,13 +395,16 @@
     "https://github.com/mxlzz/nilo-worldlab/blob/da8002de5ff9f9fe2f412d74d818b26d0a1a338b/evidence/E7/E7S2A/READBACK.md",
     "research/E7/E7S2B_PROTOCOLO_FUNCION_COMPOSICIONAL.md",
     "https://github.com/mxlzz/nilo-worldlab/blob/e17007e74103cfeb6d6a21833f3aeb59090c952b/evidence/E8/E81RC/READBACK.md",
-    "https://github.com/mxlzz/nilo-worldlab/blob/366e939b4c144ef6f01e224191edac4d44351520/evidence/E7/E7S2A/supplemental_audit.json"
+    "https://github.com/mxlzz/nilo-worldlab/blob/366e939b4c144ef6f01e224191edac4d44351520/evidence/E7/E7S2A/supplemental_audit.json",
+    "research/E8/E81R_AUDITORIA_PRIORIDAD.md",
+    "research/P4/P4R_A_PROTOCOLO_AIRE_FINITO.md",
+    "https://github.com/mxlzz/nilo-worldlab/blob/925ab40a433a80acc1bd78325494f31031848f67/evidence/E8/E81RC/supplemental_audit.json"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "2fff97a59b48bfa7e9a25b0bd336204fb5f6a34d",
+  "last_confirmed_non_state_write": "04f5d7556b1aa5bfd0f44f19067dfbd9c5614903",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -427,36 +430,35 @@
   "updated_at": "2026-12-04",
   "active_units": [
     {
-      "id": "E8.1R-C",
-      "lane": "territorio",
-      "branch": "research/e81ra-recovery",
-      "base": "e09fb45aff526e017c8f2c1a8974178727b8e777",
-      "phase": "archive_pending",
-      "previous_unit": "E8.1R-B",
-      "dependencies": [
-        "E81RB archived and supplemental audit passed"
-      ],
-      "protocol": "research/E8/E8.1R_C_PROTOCOLO_HORIZONTE.md",
-      "budget": "361 attempts, public runner 5min zero paid",
-      "run_id": 47389667130,
-      "launch_commit": "414e4d87ccdd1a87a7dc713bcfbf5c24b2e35b41",
-      "result": "passed_limited_pending_archive",
-      "archive_launch_commit": "e17007e74103cfeb6d6a21833f3aeb59090c952b",
-      "readback_ref": "e17007e74103cfeb6d6a21833f3aeb59090c952b:evidence/E8/E81RC/READBACK.md"
-    },
-    {
       "id": "E7S2B",
       "lane": "emergencia",
       "branch": "research/e7s1-composition",
       "base": "366e939b4c144ef6f01e224191edac4d44351520",
-      "phase": "preregistered",
+      "phase": "instrument_recovery",
       "previous_unit": "E7S2A",
       "dependencies": [
         "E7S2A archived audit passed",
         "E81RB archived audit passed"
       ],
       "protocol": "research/E7/E7S2B_PROTOCOLO_FUNCION_COMPOSICIONAL.md",
-      "budget": "1230 advances max, public runner 5min, zero paid"
+      "budget": "1230 advances max, public runner 5min, zero paid",
+      "run_id": 47391383974,
+      "launch_commit": "02bac98ff0969d137283871cb5293d249a60189b",
+      "recovery_commit": "adeb3ba04105f1368cf65f954499bdd6a290ecf7",
+      "result": "instrument_failure_seed_metadata_before_physics"
+    },
+    {
+      "id": "P4R-A",
+      "lane": "capacidades_locales",
+      "branch": "research/p4r-moisture",
+      "base": "04f5d7556b1aa5bfd0f44f19067dfbd9c5614903",
+      "phase": "preregistered",
+      "dependencies": [
+        "P4.2 archived",
+        "P4 audit"
+      ],
+      "protocol": "research/P4/P4R_A_PROTOCOLO_AIRE_FINITO.md",
+      "budget": "2700 bench steps, public runner 5min, zero paid"
     }
   ]
 }
