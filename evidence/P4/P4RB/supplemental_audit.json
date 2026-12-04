@@ -1,0 +1,46 @@
+{
+  "G_steps": 0,
+  "diagnostics": {
+    "dry": {
+      "condensed_kg": 0.0,
+      "evaporated_kg": 0.0061457303965342155,
+      "local_enthalpy_residual_J": 1.4844502516098146e-08,
+      "local_water_residual_kg": 6.142637193709034e-14,
+      "signed_enthalpy_residual_J": 2.7008354663848877e-08,
+      "signed_water_residual_kg": 9.773768166326802e-14
+    },
+    "mixed": {
+      "condensed_kg": 2.0478477388612504e-07,
+      "evaporated_kg": 4.5754256878404066e-08,
+      "local_enthalpy_residual_J": 1.3754225314244195e-08,
+      "local_water_residual_kg": 5.545527825840534e-14,
+      "signed_enthalpy_residual_J": 3.725290298461914e-09,
+      "signed_water_residual_kg": 1.6562833135272793e-13
+    },
+    "reference-0": {
+      "condensed_kg": 0.0,
+      "evaporated_kg": 3.274153355730817e-05,
+      "local_enthalpy_residual_J": 2.197168669226812e-09,
+      "local_water_residual_kg": 1.0384657814655612e-14,
+      "signed_enthalpy_residual_J": 2.1973391994833946e-09,
+      "signed_water_residual_kg": 1.0384657814655612e-14
+    },
+    "reference-385": {
+      "condensed_kg": 1.9874639514647572e-08,
+      "evaporated_kg": 2.199073030198655e-05,
+      "local_enthalpy_residual_J": 2.7793305434897775e-09,
+      "local_water_residual_kg": 9.68818327970987e-15,
+      "signed_enthalpy_residual_J": 1.2078089639544487e-09,
+      "signed_water_residual_kg": 9.689077815985341e-15
+    },
+    "sham": {
+      "condensed_kg": 0.0,
+      "evaporated_kg": 0.0,
+      "local_enthalpy_residual_J": 0.0,
+      "local_water_residual_kg": 0.0,
+      "signed_enthalpy_residual_J": 0.0,
+      "signed_water_residual_kg": 0.0
+    }
+  },
+  "status": "passed"
+}

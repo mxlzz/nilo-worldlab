@@ -1,0 +1,51 @@
+{
+  "artifact_id": 15893099613,
+  "job_id": 145387643444,
+  "job_log_sha256": "49cfcd889bc7adef6c50ea38d26367e86e1f6e5febf75e43ec3eb11774c0342d",
+  "members": {
+    "p4rb-env/head.txt": {
+      "bytes": 41,
+      "sha256": "b5d6c1def71e57a1f25f907d5b902cc803c90859b5d98f54fb37af3d766a29e5"
+    },
+    "p4rb-env/lscpu.txt": {
+      "bytes": 3339,
+      "sha256": "f714a1ad57457d4b047ce52351754eb0eca05dc8afa599139612cda2bf4ee4b5"
+    },
+    "p4rb-env/pip-freeze.txt": {
+      "bytes": 738,
+      "sha256": "e843bfd70979c3a690ed97ffb9c0d5a0dded08c157d7d8c936455125f066d707"
+    },
+    "p4rb-env/python.txt": {
+      "bytes": 58,
+      "sha256": "22dd6c021d59a35274ef430188eaae413dac583674ce79dc5771b2ad3752c7c6"
+    },
+    "p4rb/dry.npz": {
+      "bytes": 22578,
+      "sha256": "5350fc9725d95138c32cd66055e4681e9dbde3442cc9653ffcb33550287be043"
+    },
+    "p4rb/mixed.npz": {
+      "bytes": 23880,
+      "sha256": "e5875029a1b9101b77ab0f680882bd713ed230cd700793064ddc8f65339815b3"
+    },
+    "p4rb/reference-0.npz": {
+      "bytes": 2158,
+      "sha256": "38abf754ffb5a41155e83eaf312394fbab2543daeef69bf1794119f40a7fcbb8"
+    },
+    "p4rb/reference-385.npz": {
+      "bytes": 2193,
+      "sha256": "d7aed2556406a5f67f713aafe7a5556e71b41c163ea671704be01c1ca3b15c33"
+    },
+    "p4rb/result.json": {
+      "bytes": 5636,
+      "sha256": "fb993c3f1e8f341a6c41df10a00f27e78e04d3561f4bff627b28324675b3f651"
+    },
+    "p4rb/sham.npz": {
+      "bytes": 17480,
+      "sha256": "aaf424dd952a2672e07defa711af24291897705cfc94a054ff325fc1b62a8410"
+    }
+  },
+  "reports_equal": true,
+  "run_id": 47432069791,
+  "zip_bytes": 61182,
+  "zip_sha256": "a7c3720d1df70b9210d5d8f7d995c727fae95752de4c5e34db5ac1b5f7512ebf"
+}
