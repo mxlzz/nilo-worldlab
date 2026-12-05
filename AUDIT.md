@@ -517,3 +517,7 @@ Autoverificación: E auditoría de todas filas y muestras, no reconstrucción in
 - 2026-12-05 — P4RF run47537266417 SUCCESS,6/6 gates y8/8 fixtures,225 nodos/420 aristas, derecha3.06158e-6kg conectado vs0 cortado, restart exacto; archive47537451499 SUCCESS commitd3a43be000865289066d344865608218b45ab8d9,22 miembros, auditoría incidencia positiva. Cierre limitado. [P4RG prerregistro](research/P4/P4R_G_PROTOCOLO_INTERFAZ_LOCAL.md): interfaz celda-aire local y mezcla conservativa, dos evaluaciones de frontera sin avanzar G, reducción a B y contraste de mezcla/no mezcla. No merge, clima ni gasto pago.
 
 Autoverificación: F todos flujos e inventarios auditados, referencia/saturación por readback; no viento ni velocidad física. G hipótesis de interfaz, no trayectoria territorial; estado local de prueba no checkpoint G. Sin rehash independiente coordinador.
+
+- 2026-12-05 — P4RG activado rama research/p4r-air-transport commit5e02e74510bcbf5c655bfd5170d390a64c4bfa3e run47537768960 queued. B y F fuentes fijadas, B evidencia por checkout adicional exacto, 225 core y420 aristas, 4x2 evaluaciones de frontera/reverso, 0 avances G. Sin merge ni gasto pago.
+
+Autoverificación: G sólo interfaz congelada, no dinámica ni nuevo owner persistente; resultado aún pendiente. Fuentes fijadas y preflight declarado. No afirmar clima ni calibración.

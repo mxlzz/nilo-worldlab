@@ -5,8 +5,8 @@
   "status": "running",
   "stage": "E8",
   "current_task": "WL-parallel-coordination",
-  "next_action": "Implementar y activar P4RG conforme protocolo, reusar B/F fijados, conservar parent G sin avances; archivar y auditar antes de integración. E cerrado, no repetir horizonte homogéneo. No merge, clima ni gasto pago.",
-  "scientific_next": "P4RG_local_interface",
+  "next_action": "Verificar P4RG run47537768960, gates y diferencias contra B, balances, orden y retroalimentación local; conservar evidencia y auditar antes de dictamen. Si positivo, diseñar integración reversible de aire local con G usando contrato P4RC y P4RG, sin merge. Si falla distinguir dominio/instrumento/control y conservar negativo. No gasto pago ni arquitectura definitiva.",
+  "scientific_next": "P4RG_run_and_archive",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -20,7 +20,7 @@
     "P1": "complete_limited_unilateral_environmental_consequence",
     "P2": "complete_documentary_approved_direction",
     "P3": "complete_limited_reciprocal_hydromorphodynamics",
-    "P4": "complete_limited_live_energy_evaporation_external_atmosphere_P4RA_passed_limited_archived_P4RB_passed_limited_archived_P4RC_passed_limited_archived_P4RD_passed_limited_archived_P4RE_passed_limited_archived_P4RF_passed_limited_archived_P4RG_preregistered",
+    "P4": "complete_limited_live_energy_evaporation_external_atmosphere_P4RA_passed_limited_archived_P4RB_passed_limited_archived_P4RC_passed_limited_archived_P4RD_passed_limited_archived_P4RE_passed_limited_archived_P4RF_passed_limited_archived_P4RG_active",
     "P5": "complete_limited_grain_class_live_feedback",
     "P6": "complete_limited_integrated_territorial_archive_verified",
     "ARCH": "provisional_retain_A_ARCH03_deferred_BMI_inconclusive_no_jobs"
@@ -421,13 +421,14 @@
     "https://github.com/mxlzz/nilo-worldlab/blob/899130b7db09a068046465dd9d274609bf868344/evidence/P4/P4RE/supplemental_audit.json",
     "https://github.com/mxlzz/nilo-worldlab/blob/1b6444c05630d3b1a7a98e194a92629e93499647/experiments/p4rf_graph.py",
     "research/P4/P4R_G_PROTOCOLO_INTERFAZ_LOCAL.md",
-    "https://github.com/mxlzz/nilo-worldlab/blob/d3a43be000865289066d344865608218b45ab8d9/evidence/P4/P4RF/supplemental_audit.json"
+    "https://github.com/mxlzz/nilo-worldlab/blob/d3a43be000865289066d344865608218b45ab8d9/evidence/P4/P4RF/supplemental_audit.json",
+    "https://github.com/mxlzz/nilo-worldlab/blob/5e02e74510bcbf5c655bfd5170d390a64c4bfa3e/experiments/p4rg_local.py"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "91687e459f4184b911bd997f01bb5a21ea6e8d6b",
+  "last_confirmed_non_state_write": "d3d0b638c0b269190bafffd152ee0ac90f6d875c",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -457,14 +458,16 @@
       "lane": "atmosfera_espacial",
       "branch": "research/p4r-air-transport",
       "base": "d3a43be000865289066d344865608218b45ab8d9",
-      "phase": "preregistered",
+      "phase": "interface_queued",
       "dependencies": [
         "P4RF archived and supplemental audit passed",
         "P4RB archived and supplemental audit passed",
         "P72K archived"
       ],
       "protocol": "research/P4/P4R_G_PROTOCOLO_INTERFAZ_LOCAL.md",
-      "budget": "0 G advances, 4x2 boundary evaluations + reverse, public runner 5min, zero paid"
+      "budget": "0 G advances, 4x2 boundary evaluations + reverse, public runner 5min, zero paid",
+      "run_id": 47537768960,
+      "launch_commit": "5e02e74510bcbf5c655bfd5170d390a64c4bfa3e"
     }
   ]
 }
