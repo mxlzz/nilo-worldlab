@@ -1,0 +1,53 @@
+{
+  "diagnostics": {
+    "dry": {
+      "max_suppression": 0.3853071209319421,
+      "samples_checked": [
+        261,
+        315,
+        370,
+        425,
+        480
+      ],
+      "steps": 220,
+      "streak": 220
+    },
+    "mixed": {
+      "max_suppression": 0.9999982357563597,
+      "samples_checked": [
+        261,
+        315,
+        370,
+        425,
+        480
+      ],
+      "steps": 220,
+      "streak": 220
+    },
+    "restart": {
+      "max_suppression": 0.3853071209319421,
+      "samples_checked": [
+        425,
+        480
+      ],
+      "steps": 110,
+      "streak": 110
+    },
+    "sham": {
+      "max_suppression": null,
+      "samples_checked": [
+        261,
+        315,
+        370,
+        425,
+        480
+      ],
+      "steps": 220,
+      "streak": 0
+    }
+  },
+  "new_physics_steps": 0,
+  "restart_exact": true,
+  "scope": "all rows, sampled raw traces; not independent reconstruction of every unsaved array",
+  "status": "passed"
+}
