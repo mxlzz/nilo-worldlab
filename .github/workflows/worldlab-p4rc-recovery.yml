@@ -1,0 +1,89 @@
+name: WorldLab P4RC single instrumental recovery
+on:
+  push:
+    branches: [research/p4r-moisture]
+    paths: [.github/workflows/worldlab-p4rc-recovery.yml]
+permissions:
+  contents: write
+  actions: read
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  archive-first:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Retain original failure before retry
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          d=evidence/P4/P4RC
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15894001182/zip > "$d/first.zip"
+          python experiments/archive_p4rc_first.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$d/first.zip" "$d/first_archive_manifest.json"
+          git commit -m "evidence: retain P4RC original instrument failure"
+          git push origin HEAD:refs/heads/research/p4r-moisture
+  integration:
+    needs: archive-first
+    permissions:
+      contents: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/p4r-moisture
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /evidence/P4/P4RB/
+            /evidence/P4/P4RC/
+            /evidence/P3/RBD_SOURCE/
+            /evidence/P7/P72K/
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /research/P4/P4R_C_PROTOCOLO_INTEGRACION.md
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Install profile and retain environment
+        run: |
+          test -f evidence/P4/P4RC/first_archive_manifest.json
+          test -f evidence/P3/RBD_SOURCE/archive_manifest.json
+          test -f evidence/P3/RBD_SOURCE/source.zip
+          python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0
+          mkdir p4rc-env
+          python -m pip freeze > p4rc-env/pip-freeze.txt
+          lscpu > p4rc-env/lscpu.txt
+          python -VV > p4rc-env/python.txt
+          git rev-parse HEAD > p4rc-env/head.txt
+          python -m py_compile experiments/p4rc_coupled.py
+      - name: Coupled evolution and controls
+        run: python experiments/p4rc_coupled.py produce p4rc-producer p4rc-checkpoint
+      - name: Fresh restart
+        run: |
+          rm -rf rbd-upstream
+          python experiments/p4rc_coupled.py consume p4rc-checkpoint p4rc-consumer
+      - name: Compare suffix
+        run: python experiments/p4rc_coupled.py compare p4rc-producer p4rc-consumer p4rc-comparison.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: p4rc-coupled-retry
+          path: |
+            p4rc-env/
+            p4rc-producer/
+            p4rc-checkpoint/
+            p4rc-consumer/
+            p4rc-comparison.json
+          retention-days: 30
