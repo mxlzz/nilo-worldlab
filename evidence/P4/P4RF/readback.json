@@ -1,0 +1,117 @@
+{
+  "consumer": {
+    "attempted_step": 60,
+    "cpu_s": 0.13608557099999996,
+    "last_owner": "9adbfc8a2178a8a50aa3d99916ae1e6bb955045401f56bbda26618d7c774e679",
+    "last_peak": 0.0007856026505887857,
+    "last_right_kg": 0.000003061583259895783,
+    "max_enthalpy_residual_J": 4.656612873077393e-10,
+    "max_sparse_enthalpy_J": 3.637978807091713e-12,
+    "max_sparse_water_kg": 1.3552527156068805e-20,
+    "max_water_residual_kg": 8.673617379884035e-19,
+    "peak_rss_kib": 207068,
+    "status": "passed",
+    "steps": 30,
+    "wall_s": 0.13608639899996433
+  },
+  "corruptions_rejected": [
+    "stock",
+    "graph",
+    "epoch",
+    "version"
+  ],
+  "producer": {
+    "cases": {
+      "connected": {
+        "attempted_step": 60,
+        "cpu_s": 0.26684667399999995,
+        "last_owner": "9adbfc8a2178a8a50aa3d99916ae1e6bb955045401f56bbda26618d7c774e679",
+        "last_peak": 0.0007856026505887857,
+        "last_right_kg": 0.000003061583259895783,
+        "max_enthalpy_residual_J": 4.656612873077393e-10,
+        "max_sparse_enthalpy_J": 3.637978807091713e-12,
+        "max_sparse_water_kg": 4.336808689942018e-19,
+        "max_water_residual_kg": 2.168404344971009e-18,
+        "peak_rss_kib": 215260,
+        "status": "passed",
+        "steps": 60,
+        "wall_s": 0.2668474970000716
+      },
+      "cut": {
+        "attempted_step": 60,
+        "cpu_s": 0.25949556499999993,
+        "last_owner": "14b13dca3dd3d0db680a9ec02893d17cbf76b784d89a593cfbf8c0ec7a9a7c19",
+        "last_peak": 0.0007856034488869347,
+        "last_right_kg": 0,
+        "max_enthalpy_residual_J": 0,
+        "max_sparse_enthalpy_J": 3.637978807091713e-12,
+        "max_sparse_water_kg": 4.336808689942018e-19,
+        "max_water_residual_kg": 8.673617379884035e-19,
+        "peak_rss_kib": 226140,
+        "status": "passed",
+        "steps": 60,
+        "wall_s": 0.25950964399999066
+      },
+      "observed": {
+        "attempted_step": 60,
+        "cpu_s": 0.399275904,
+        "last_owner": "9adbfc8a2178a8a50aa3d99916ae1e6bb955045401f56bbda26618d7c774e679",
+        "last_peak": 0.0007856026505887857,
+        "last_right_kg": 0.000003061583259895783,
+        "max_enthalpy_residual_J": 4.656612873077393e-10,
+        "max_sparse_enthalpy_J": 3.637978807091713e-12,
+        "max_sparse_water_kg": 4.336808689942018e-19,
+        "max_water_residual_kg": 2.168404344971009e-18,
+        "peak_rss_kib": 236896,
+        "status": "passed",
+        "steps": 60,
+        "wall_s": 0.39930778100006137
+      },
+      "uniform": {
+        "attempted_step": 60,
+        "cpu_s": 0.25811681600000025,
+        "last_owner": "6890a662252bd4c94bfa4f6eb985769fb14d4a78fd372336d4f3e5fabed54466",
+        "last_peak": 0.001,
+        "last_right_kg": 0.09,
+        "max_enthalpy_residual_J": 0,
+        "max_sparse_enthalpy_J": 0,
+        "max_sparse_water_kg": 0,
+        "max_water_residual_kg": 0,
+        "peak_rss_kib": 231776,
+        "status": "passed",
+        "steps": 60,
+        "wall_s": 0.2581170260000363
+      }
+    },
+    "experiment": "P4RF",
+    "fixtures": {
+      "analytic": true,
+      "orientation": true,
+      "reject_dry_mass": true,
+      "reject_duplicate": true,
+      "reject_gross": true,
+      "reject_loop": true,
+      "reject_negative": true,
+      "reject_supersaturated": true
+    },
+    "gates": {
+      "complete": true,
+      "fixtures": true,
+      "locality": true,
+      "observed": true,
+      "reference": true,
+      "uniform": true
+    },
+    "peak_rss_kib": 238304,
+    "reference": {
+      "evaluations": 600,
+      "max_enthalpy_J": 7.275957614183426e-12,
+      "max_water_kg": 8.673617379884035e-19,
+      "passed": true
+    },
+    "status": "passed_limited",
+    "wall_s": 1.5839670899999874
+  },
+  "restart_exact": true,
+  "status": "passed_limited"
+}
