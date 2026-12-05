@@ -525,3 +525,7 @@ Autoverificación: G sólo interfaz congelada, no dinámica ni nuevo owner persi
 - 2026-12-05 — P4RG run47537768960 SUCCESS job145728935897, 7/7 gates, cero avances G; primera superficie equivale B, máximo feedback5.706175822e-10kg, balances firmados5.89345e-13kg/4.08218e-8J, orden exacto. Archivo47558799188 activado commit963128f873a46dc151abeadfade8b2d572aaf675. [Preparación P4RH](research/P4/P4R_H_DISENO_ACOPLE_LOCAL.md): propietario compuesto y grafo, sustituir sólo intercambio P4RC, no ejecutar dependiente hasta archivo G verificado. No merge ni clima.
 
 Autoverificación: señal de feedback de G nominal e instrumental, no relevancia geomorfológica; retención pendiente. H diseño documental, no nuevo owner validado ni ejecución. No alterar gates.
+
+- 2026-12-05 — P4RG archive47558799188 SUCCESS commit9bc26544d12ef2ba18b23d9489f894e750239c9b,15 miembros y auditoría incidencia positiva. Cierre limitado. [P4RH prerregistro](research/P4/P4R_H_PROTOCOLO_INTEGRACION_LOCAL.md): 113 avances, 3 referencias C mismo host, 5 casos locales, restart dry250, rechazo grafo semántico, no G legado modificado. Sin merge ni clima.
+
+Autoverificación: G archivado y positivo limitado, sensibilidad instrumental. H conserva relojes y operadores territoriales, nueva representación experimental no arquitectura definitiva; no gate de relevancia geomorfológica.
