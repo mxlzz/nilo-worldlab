@@ -1,0 +1,48 @@
+{
+  "diagnostics": {
+    "connected": {
+      "enthalpy_residual_J": 4.656612873077393e-10,
+      "last_owner": "9adbfc8a2178a8a50aa3d99916ae1e6bb955045401f56bbda26618d7c774e679",
+      "local_enthalpy_J": 1.8189894035458565e-12,
+      "local_water_kg": 2.0328790734103208e-19,
+      "right_vapor_kg": 3.061583259895783e-06,
+      "water_residual_kg": 2.168404344971009e-18
+    },
+    "cut": {
+      "enthalpy_residual_J": 0.0,
+      "last_owner": "14b13dca3dd3d0db680a9ec02893d17cbf76b784d89a593cfbf8c0ec7a9a7c19",
+      "local_enthalpy_J": 1.8189894035458565e-12,
+      "local_water_kg": 2.0328790734103208e-19,
+      "right_vapor_kg": 0.0,
+      "water_residual_kg": 8.673617379884035e-19
+    },
+    "observed": {
+      "enthalpy_residual_J": 4.656612873077393e-10,
+      "last_owner": "9adbfc8a2178a8a50aa3d99916ae1e6bb955045401f56bbda26618d7c774e679",
+      "local_enthalpy_J": 1.8189894035458565e-12,
+      "local_water_kg": 2.0328790734103208e-19,
+      "right_vapor_kg": 3.061583259895783e-06,
+      "water_residual_kg": 2.168404344971009e-18
+    },
+    "restart": {
+      "enthalpy_residual_J": 4.656612873077393e-10,
+      "last_owner": "9adbfc8a2178a8a50aa3d99916ae1e6bb955045401f56bbda26618d7c774e679",
+      "local_enthalpy_J": 1.8189894035458565e-12,
+      "local_water_kg": 8.809142651444724e-20,
+      "right_vapor_kg": 3.061583259895783e-06,
+      "water_residual_kg": 8.673617379884035e-19
+    },
+    "uniform": {
+      "enthalpy_residual_J": 0.0,
+      "last_owner": "6890a662252bd4c94bfa4f6eb985769fb14d4a78fd372336d4f3e5fabed54466",
+      "local_enthalpy_J": 8.731149137020111e-14,
+      "local_water_kg": 0.0,
+      "right_vapor_kg": 0.09,
+      "water_residual_kg": 0.0
+    }
+  },
+  "new_physics_steps": 0,
+  "restart_exact": true,
+  "scope": "all graph incidence and states; reference and saturation gates readback",
+  "status": "passed"
+}
