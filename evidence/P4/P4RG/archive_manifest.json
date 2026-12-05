@@ -1,0 +1,71 @@
+{
+  "artifact_id": 15940236282,
+  "job_id": 145728935897,
+  "job_log_sha256": "5c67943b59e70a4728482e4788afd6ecad6e3d99134c5ff0aa174c9411dadf91",
+  "members": {
+    "p4rg-env/head.txt": {
+      "bytes": 41,
+      "sha256": "79978d287baa5ff8a07505f069828bb848c82e311b9d2a5034a95378f6a782b8"
+    },
+    "p4rg-env/lscpu.txt": {
+      "bytes": 3189,
+      "sha256": "4476e601951bb5e5dc85ca4b9d2e3bc795bb83c0d4e62b8d9f2bdec6659b0e7a"
+    },
+    "p4rg-env/p4rb-head.txt": {
+      "bytes": 41,
+      "sha256": "5d87c2256e568ee19456168a4a5aef015d57471728966d176fd18523deac66b9"
+    },
+    "p4rg-env/pip-freeze.txt": {
+      "bytes": 738,
+      "sha256": "e843bfd70979c3a690ed97ffb9c0d5a0dded08c157d7d8c936455125f066d707"
+    },
+    "p4rg-env/python.txt": {
+      "bytes": 58,
+      "sha256": "22dd6c021d59a35274ef430188eaae413dac583674ce79dc5771b2ad3752c7c6"
+    },
+    "p4rg/dry-1.npz": {
+      "bytes": 31844,
+      "sha256": "53bda92f5dc4b369708363930dbeef8a45d05585097e374bb08bcb2a0089534d"
+    },
+    "p4rg/dry-2.npz": {
+      "bytes": 34509,
+      "sha256": "5edcfd51e0cd61599e7339d76b48620c5ffdf4e68d2642a506416842bd922695"
+    },
+    "p4rg/mixed-1.npz": {
+      "bytes": 31640,
+      "sha256": "2eea7358e585c2c0a8c8d1926bdefbebd8095b3e8aa00e00268637e70e843337"
+    },
+    "p4rg/mixed-2.npz": {
+      "bytes": 34192,
+      "sha256": "8ff574b21c1d7af15ca90e9dd911697f1a4a4d37b846c35d718517e3bbfa2dfd"
+    },
+    "p4rg/no_mix-1.npz": {
+      "bytes": 25544,
+      "sha256": "d9b99696d9e41b491e43430efc748b4bac34e9079bbb4880d0cfc33ad6afc8aa"
+    },
+    "p4rg/no_mix-2.npz": {
+      "bytes": 28093,
+      "sha256": "c41f9344dfe02502b2f4670c8d03be1950ebf49adadf85b1abff62888c1f23a2"
+    },
+    "p4rg/parent.npz": {
+      "bytes": 9779,
+      "sha256": "6ec004e07b35a4b8558b871fe0b8029abefbcdeede06f91fc151e1b80dc0cfa1"
+    },
+    "p4rg/result.json": {
+      "bytes": 6144,
+      "sha256": "40b56b3b4a7713f9f482a9586170bd999f97b7628d0ebcd90caa1463723b8ee1"
+    },
+    "p4rg/sham-1.npz": {
+      "bytes": 13197,
+      "sha256": "347884d9a99df9e96a1f5b58385300d580c7cae9f29c4c52fde6bf8a49658496"
+    },
+    "p4rg/sham-2.npz": {
+      "bytes": 13197,
+      "sha256": "347884d9a99df9e96a1f5b58385300d580c7cae9f29c4c52fde6bf8a49658496"
+    }
+  },
+  "reports_equal": true,
+  "run_id": 47537768960,
+  "zip_bytes": 192627,
+  "zip_sha256": "c8a00888c9c5bb72e36a8e0fdabcce176038ece21b73e0fe4ebb6c7b24f7b569"
+}

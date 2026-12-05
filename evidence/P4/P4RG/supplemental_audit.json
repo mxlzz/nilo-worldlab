@@ -1,0 +1,48 @@
+{
+  "G_steps": 0,
+  "diagnostics": {
+    "dry": [
+      {
+        "signed_enthalpy_J": 2.7070200303569436e-08,
+        "signed_water_kg": 9.773743295321888e-14
+      },
+      {
+        "signed_enthalpy_J": 4.082176019437611e-08,
+        "signed_water_kg": 6.839047523557375e-14
+      }
+    ],
+    "mixed": [
+      {
+        "signed_enthalpy_J": 2.9249349609017372e-09,
+        "signed_water_kg": 1.6580874259422952e-13
+      },
+      {
+        "signed_enthalpy_J": 1.624721335247159e-08,
+        "signed_water_kg": 5.893445075489546e-13
+      }
+    ],
+    "no_mix": [
+      {
+        "signed_enthalpy_J": 2.7044734451919794e-08,
+        "signed_water_kg": 9.773740722459311e-14
+      },
+      {
+        "signed_enthalpy_J": 2.9831426218152046e-08,
+        "signed_water_kg": 1.4323337302465586e-14
+      }
+    ],
+    "sham": [
+      {
+        "signed_enthalpy_J": 0.0,
+        "signed_water_kg": 0.0
+      },
+      {
+        "signed_enthalpy_J": 0.0,
+        "signed_water_kg": 0.0
+      }
+    ]
+  },
+  "feedback_max_mass_kg": 5.706175822242686e-10,
+  "scope": "all saved incidence and budgets; source and B reference gates readback",
+  "status": "passed"
+}
