@@ -23,8 +23,8 @@ jobs:
           python -m pip install --only-binary=:all: numpy==2.5.5
           d=evidence/P4/P4RH
           mkdir -p "$d"
-          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15949835296/zip > "$d/p4rh-coupled.zip"
-          gh api repos/"$GITHUB_REPOSITORY"/actions/jobs/145796386549/logs > "$d/job-145796386549.log"
+          gh api --allow-escape-sequences repos/"$GITHUB_REPOSITORY"/actions/artifacts/15949835296/zip > "$d/p4rh-coupled.zip"
+          gh api --allow-escape-sequences repos/"$GITHUB_REPOSITORY"/actions/jobs/145796386549/logs > "$d/job-145796386549.log"
           status=0
           python experiments/archive_p4rh.py || status=$?
           test -f "$d/archive_manifest.json"

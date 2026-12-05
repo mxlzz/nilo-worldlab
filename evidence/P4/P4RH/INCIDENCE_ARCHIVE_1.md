@@ -1,0 +1,2 @@
+# Archive incidence 1 — 2026-12-05
+Run 47575751366/job 145848556925 failed before archive audit: gh CLI refused terminal escape sequences. Preserve decoded job log. Correction only: --allow-escape-sequences on both gh api downloads redirected to files, never printed to terminal. Same immutable source artifact 15949835296 and digest, same archive audit script, no new physical advances or changed gates. One recovery attempt. Physical readback remains preliminary positive, no downstream launch until archive passes.
