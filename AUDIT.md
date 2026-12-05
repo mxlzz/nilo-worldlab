@@ -489,3 +489,7 @@ Autoverificación: P4RB residuos firmados no cero pero bajo gates; P4RC horizont
 - 2026-12-04 — P4RC activado rama research/p4r-moisture commit9ad8a0ea4c9a58f837eae8de8ca5b29a0f4b68e5, run47434306874 queued. Operador G fijado y flujo E81RB, nuevo owner compuesto, intercambio P4RB sustituye sensible/evap, 91 intentos, 4 casos y restart250; no merge. A/B pausadas.
 
 Autoverificación: implementación revisada estáticamente, pendiente CI; persistencia compuesta, no atomicidad FS, nuevo ledger no stock; exposición del Dataset aislado no es checkpoint autorizado. No prueba retorno desde aire seco, clima ni efecto geomorfológico relevante.
+
+- 2026-12-04 — P4RC run47434306874 FAILURE job145395407487 antes de física: sparse-checkout omitió evidence/P3/RBD_SOURCE/, requerido por load_provider. Artefacto15894001182 2696 bytes, SHA256 ad02fbf3dc788951774152675180b87787b594a976ffa42b7cf5094f5dd92235. Incidencia/log/readback conservados rama commit6bc8748e3e831cb810e46b723b5dd1292faa64db; recuperación47451380303 in_progress, archivo original antes del retry único, sólo ruta y preflight de dependencia; código físico blob7cd460f249fab696be55336b851634514b367f4c y protocolo blob37618dc846081f032110f2c6fd21e8364fb1b31c verificados sin cambio. No dictamen físico ni merge.
+
+Autoverificación: dependencia existe en repositorio y loader valida su identidad. No se avanzó física ni se evaluó H1; omisión de workflow atribuible a implementación. No ampliar presupuesto físico. Archivo primero pendiente de verificación.
