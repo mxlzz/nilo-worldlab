@@ -529,3 +529,7 @@ Autoverificación: señal de feedback de G nominal e instrumental, no relevancia
 - 2026-12-05 — P4RG archive47558799188 SUCCESS commit9bc26544d12ef2ba18b23d9489f894e750239c9b,15 miembros y auditoría incidencia positiva. Cierre limitado. [P4RH prerregistro](research/P4/P4R_H_PROTOCOLO_INTEGRACION_LOCAL.md): 113 avances, 3 referencias C mismo host, 5 casos locales, restart dry250, rechazo grafo semántico, no G legado modificado. Sin merge ni clima.
 
 Autoverificación: G archivado y positivo limitado, sensibilidad instrumental. H conserva relojes y operadores territoriales, nueva representación experimental no arquitectura definitiva; no gate de relevancia geomorfológica.
+
+- 2026-12-05 — P4RH activado rama research/p4r-air-transport commitb32d2c0c85f774b9aab5ff31ed765104552dc5a3 run47559235533 queued. C fuente literal y reemplazos versionados, G stage/mapping y proveedores fijados, 3 referencias homogéneas mismo host, 5 casos locales, restart dry250 y rechazo de grafo aun con hashes recalculados, 113 avances máximos. Sin merge, clima ni gasto pago.
+
+Autoverificación: implementación derivada por reemplazos explícitos y diff previsto en artefacto, preflight de dependencias. No resultado H todavía; no afirmar relevancia geomorfológica, cierre hídrico o viento. Estado experimental compuesto no arquitectura aprobada.
