@@ -1,0 +1,256 @@
+{
+  "consumer": {
+    "alpha": 0.01,
+    "attempted_step": 600,
+    "cold_condensed_kg": 0.00020530796281479984,
+    "cpu_s": 0.03218863599999999,
+    "first_condensation": 454,
+    "first_evap": 301,
+    "last_owner": "9b9bb0e36338b41b024fae5adf1488634e90078c25c431bcc4df4167ac6d4a74",
+    "last_state": {
+      "air_enthalpy_J": [
+        32962.731850456184,
+        27787.60071258772
+      ],
+      "dry_air_kg": [
+        0.6,
+        0.6
+      ],
+      "liquid_kg": [
+        159.98584417635942,
+        0.0002053079628147999
+      ],
+      "mode": "separate",
+      "step": 600,
+      "surface_enthalpy_J": [
+        70253545.79828617,
+        20004644.969150923
+      ],
+      "vapor_kg": [
+        0.007466291586654419,
+        0.006484224090853295
+      ]
+    },
+    "max_enthalpy_J": 1.4901161193847656e-7,
+    "max_q_difference": 0.0019498845809437443,
+    "max_water_kg": 2.2737367544323206e-13,
+    "net_enthalpy_to_cold_J": 16368.599700598614,
+    "net_vapor_to_cold_kg": 0.0032132586007787073,
+    "peak_rss_kib": 202816,
+    "status": "passed",
+    "steps": 300,
+    "wall_s": 0.03218843700000207
+  },
+  "corruptions_rejected": [
+    "mass",
+    "epoch",
+    "version"
+  ],
+  "producer": {
+    "cases": {
+      "finite": {
+        "alpha": 0.01,
+        "attempted_step": 600,
+        "cold_condensed_kg": 0.00020530796281479984,
+        "cpu_s": 0.065308127,
+        "first_condensation": 454,
+        "first_evap": 1,
+        "last_owner": "9b9bb0e36338b41b024fae5adf1488634e90078c25c431bcc4df4167ac6d4a74",
+        "last_state": {
+          "air_enthalpy_J": [
+            32962.731850456184,
+            27787.60071258772
+          ],
+          "dry_air_kg": [
+            0.6,
+            0.6
+          ],
+          "liquid_kg": [
+            159.98584417635942,
+            0.0002053079628147999
+          ],
+          "mode": "separate",
+          "step": 600,
+          "surface_enthalpy_J": [
+            70253545.79828617,
+            20004644.969150923
+          ],
+          "vapor_kg": [
+            0.007466291586654419,
+            0.006484224090853295
+          ]
+        },
+        "max_enthalpy_J": 2.086162567138672e-7,
+        "max_q_difference": 0.0021716684264370656,
+        "max_water_kg": 3.410605131648481e-13,
+        "net_enthalpy_to_cold_J": 32402.019863505753,
+        "net_vapor_to_cold_kg": 0.006689532053668093,
+        "peak_rss_kib": 216368,
+        "status": "passed",
+        "steps": 600,
+        "wall_s": 0.0653139980000006
+      },
+      "observed": {
+        "alpha": 0.01,
+        "attempted_step": 600,
+        "cold_condensed_kg": 0.00020530796281479984,
+        "cpu_s": 0.08558267799999997,
+        "first_condensation": 454,
+        "first_evap": 1,
+        "last_owner": "9b9bb0e36338b41b024fae5adf1488634e90078c25c431bcc4df4167ac6d4a74",
+        "last_state": {
+          "air_enthalpy_J": [
+            32962.731850456184,
+            27787.60071258772
+          ],
+          "dry_air_kg": [
+            0.6,
+            0.6
+          ],
+          "liquid_kg": [
+            159.98584417635942,
+            0.0002053079628147999
+          ],
+          "mode": "separate",
+          "step": 600,
+          "surface_enthalpy_J": [
+            70253545.79828617,
+            20004644.969150923
+          ],
+          "vapor_kg": [
+            0.007466291586654419,
+            0.006484224090853295
+          ]
+        },
+        "max_enthalpy_J": 2.086162567138672e-7,
+        "max_q_difference": 0.0021716684264370656,
+        "max_water_kg": 3.410605131648481e-13,
+        "net_enthalpy_to_cold_J": 32402.019863505753,
+        "net_vapor_to_cold_kg": 0.006689532053668093,
+        "peak_rss_kib": 218288,
+        "status": "passed",
+        "steps": 600,
+        "wall_s": 0.08559312999999946
+      },
+      "separate": {
+        "alpha": 0,
+        "attempted_step": 600,
+        "cold_condensed_kg": 0,
+        "cpu_s": 0.06583721999999992,
+        "first_condensation": null,
+        "first_evap": 1,
+        "last_owner": "16013974bd015d1790997e77d96feb8b3b5d768b71ca43532c0523606d48f6c4",
+        "last_state": {
+          "air_enthalpy_J": [
+            46843.336774845564,
+            7315.253524966263
+          ],
+          "dry_air_kg": [
+            0.6,
+            0.6
+          ],
+          "liquid_kg": [
+            159.9886951626861,
+            0
+          ],
+          "mode": "separate",
+          "step": 600,
+          "surface_enthalpy_J": [
+            70272067.213225,
+            19992715.296475053
+          ],
+          "vapor_kg": [
+            0.011304837313866648,
+            0
+          ]
+        },
+        "max_enthalpy_J": 2.682209014892578e-7,
+        "max_q_difference": 0.01849296230591142,
+        "max_water_kg": 1.9895196601282805e-13,
+        "net_enthalpy_to_cold_J": 0,
+        "net_vapor_to_cold_kg": 0,
+        "peak_rss_kib": 212656,
+        "status": "passed",
+        "steps": 600,
+        "wall_s": 0.06584842399999502
+      },
+      "shared_limit": {
+        "alpha": 0.5,
+        "attempted_step": 600,
+        "cold_condensed_kg": 0.00045206483598445165,
+        "cpu_s": 0.06386194699999992,
+        "first_condensation": 386,
+        "first_evap": 1,
+        "last_owner": "7af5786c4327c18239ad4ff3ce01c36b13d06d6ecc61ba4bbc8e9a095a27e2ac",
+        "last_state": {
+          "air_enthalpy_J": [
+            30722.277913498332,
+            30722.277913498332
+          ],
+          "dry_air_kg": [
+            0.6,
+            0.6
+          ],
+          "liquid_kg": [
+            159.98532296124966,
+            0.0004520648359844516
+          ],
+          "mode": "separate",
+          "step": 600,
+          "surface_enthalpy_J": [
+            70247286.76375291,
+            20010209.78042009
+          ],
+          "vapor_kg": [
+            0.007112486957158659,
+            0.007112486957158659
+          ]
+        },
+        "max_enthalpy_J": 1.043081283569336e-7,
+        "max_q_difference": 0,
+        "max_water_kg": 1.1368683772161603e-13,
+        "net_enthalpy_to_cold_J": 40901.508333575446,
+        "net_vapor_to_cold_kg": 0.007564551793143112,
+        "peak_rss_kib": 214576,
+        "status": "passed",
+        "steps": 600,
+        "wall_s": 0.06386864399999581
+      }
+    },
+    "experiment": "P4RD",
+    "fixtures": {
+      "alpha_zero": true,
+      "analytic": true,
+      "reject_excess_alpha": true,
+      "reject_negative_alpha": true,
+      "reject_negative_stock": true,
+      "reject_supersaturated": true,
+      "zero_gradient": true
+    },
+    "gates": {
+      "complete": true,
+      "finite_discrimination": true,
+      "fixtures": true,
+      "observed_exact": true,
+      "parent": true,
+      "reference_controls": true
+    },
+    "peak_rss_kib": 218288,
+    "reference_controls": {
+      "separate": {
+        "enthalpy_J": 0,
+        "mass_kg": 0,
+        "passed": true
+      },
+      "shared": {
+        "enthalpy_J": 6.548361852765083e-11,
+        "mass_kg": 1.734723475976807e-17,
+        "passed": true
+      }
+    },
+    "status": "passed_limited",
+    "wall_s": 0.3485606640000043
+  },
+  "restart_exact": true,
+  "status": "passed_limited"
+}
