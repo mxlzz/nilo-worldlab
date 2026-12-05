@@ -1,0 +1,34 @@
+name: WorldLab P4RE durable feedback horizon archive
+on:
+  push:
+    branches: [research/p4r-moisture]
+    paths: [.github/workflows/worldlab-archive-p4re.yml]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Retain ZIP and audit feedback samples and suffix
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0
+          d=evidence/P4/P4RE
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15937045357/zip > "$d/p4re-feedback.zip"
+          status=0
+          python experiments/archive_p4re.py || status=$?
+          test -f "$d/archive_manifest.json"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$d/p4re-feedback.zip" "$d/archive_manifest.json" "$d/supplemental_audit.json"
+          git commit -m "evidence: retain P4RE feedback and sampled audit"
+          git push origin HEAD:refs/heads/research/p4r-moisture
+          exit "$status"

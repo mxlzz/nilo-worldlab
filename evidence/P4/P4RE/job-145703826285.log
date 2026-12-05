@@ -1,0 +1,429 @@
+﻿2026-12-05T14:17:26.9121720Z Current runner version: '2.338.2'
+2026-12-05T14:17:26.9144743Z ##[group]Runner Image Provisioner
+2026-12-05T14:17:26.9145471Z Hosted Compute Agent
+2026-12-05T14:17:26.9146191Z Version: 20261111.635
+2026-12-05T14:17:26.9146735Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-05T14:17:26.9147328Z Build Date: 2026-11-11T01:49:01Z
+2026-12-05T14:17:26.9147967Z Worker ID: {d1fbbc69-6b36-43da-8e7c-39cee9d6445f}
+2026-12-05T14:17:26.9148591Z Region: centralus
+2026-12-05T14:17:26.9149091Z Cloud: Azure
+2026-12-05T14:17:26.9149615Z ##[endgroup]
+2026-12-05T14:17:26.9150789Z ##[group]Operating System
+2026-12-05T14:17:26.9151417Z Ubuntu
+2026-12-05T14:17:26.9151874Z 24.04.5
+2026-12-05T14:17:26.9152368Z LTS
+2026-12-05T14:17:26.9152834Z ##[endgroup]
+2026-12-05T14:17:26.9153311Z ##[group]Runner Image
+2026-12-05T14:17:26.9153874Z Image: ubuntu-24.04
+2026-12-05T14:17:26.9154413Z Version: 20261129.29.1
+2026-12-05T14:17:26.9155887Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-05T14:17:26.9157281Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-05T14:17:26.9158203Z ##[endgroup]
+2026-12-05T14:17:26.9159187Z ##[group]GITHUB_TOKEN Permissions
+2026-12-05T14:17:26.9161115Z Contents: read
+2026-12-05T14:17:26.9161663Z Metadata: read
+2026-12-05T14:17:26.9162199Z ##[endgroup]
+2026-12-05T14:17:26.9164063Z Secret source: Actions
+2026-12-05T14:17:26.9164816Z Cache mode: write
+2026-12-05T14:17:26.9165726Z Prepare workflow directory
+2026-12-05T14:17:26.9541523Z Prepare all required actions
+2026-12-05T14:17:26.9603689Z Getting action download info
+2026-12-05T14:17:27.1916733Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-05T14:17:27.7838173Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-12-05T14:17:27.9208098Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-05T14:17:28.2170204Z Complete job name: horizon
+2026-12-05T14:17:28.3059868Z ##[group]Run actions/checkout@v4
+2026-12-05T14:17:28.3061022Z with:
+2026-12-05T14:17:28.3061754Z   persist-credentials: false
+2026-12-05T14:17:28.3062670Z   sparse-checkout-cone-mode: false
+2026-12-05T14:17:28.3064771Z   sparse-checkout: /experiments/
+/evidence/P4/P4RC/
+/evidence/P3/RBD_SOURCE/
+/research/P3/RBD_SOURCE_MANIFEST.json
+/research/P4/P4R_E_PROTOCOLO_RETROALIMENTACION.md
+
+2026-12-05T14:17:28.3067091Z   repository: mxlzz/nilo-worldlab
+2026-12-05T14:17:28.3074325Z   token: ***
+2026-12-05T14:17:28.3075062Z   ssh-strict: true
+2026-12-05T14:17:28.3075807Z   ssh-user: git
+2026-12-05T14:17:28.3076620Z   clean: true
+2026-12-05T14:17:28.3077334Z   fetch-depth: 1
+2026-12-05T14:17:28.3078073Z   fetch-tags: false
+2026-12-05T14:17:28.3078848Z   show-progress: true
+2026-12-05T14:17:28.3079602Z   lfs: false
+2026-12-05T14:17:28.3080312Z   submodules: false
+2026-12-05T14:17:28.3081077Z   set-safe-directory: true
+2026-12-05T14:17:28.3081974Z   allow-unsafe-pr-checkout: false
+2026-12-05T14:17:28.3083170Z env:
+2026-12-05T14:17:28.3084071Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-05T14:17:28.3085218Z   OPENBLAS_NUM_THREADS: 1
+2026-12-05T14:17:28.3086126Z   OMP_NUM_THREADS: 1
+2026-12-05T14:17:28.3086889Z   MKL_NUM_THREADS: 1
+2026-12-05T14:17:28.3087679Z ##[endgroup]
+2026-12-05T14:17:30.4086937Z Syncing repository: mxlzz/nilo-worldlab
+2026-12-05T14:17:30.4089079Z ##[group]Getting Git version info
+2026-12-05T14:17:30.4089539Z Working directory is '/home/runner/work/nilo-worldlab/nilo-worldlab'
+2026-12-05T14:17:30.4090673Z [command]/usr/bin/git version
+2026-12-05T14:17:30.5431496Z git version 2.56.1
+2026-12-05T14:17:30.5447943Z ##[endgroup]
+2026-12-05T14:17:30.5461691Z Temporarily overriding HOME='/home/runner/work/_temp/1ebd29cc-135c-4a91-a820-2e0a37a174a7' before making global git config changes
+2026-12-05T14:17:30.5462855Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-05T14:17:30.5467881Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nilo-worldlab/nilo-worldlab
+2026-12-05T14:17:30.5703796Z Deleting the contents of '/home/runner/work/nilo-worldlab/nilo-worldlab'
+2026-12-05T14:17:30.5707683Z ##[group]Initializing the repository
+2026-12-05T14:17:30.5711963Z [command]/usr/bin/git init /home/runner/work/nilo-worldlab/nilo-worldlab
+2026-12-05T14:17:30.6319696Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-05T14:17:30.6320340Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-05T14:17:30.6320835Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-05T14:17:30.6321217Z hint: call:
+2026-12-05T14:17:30.6321413Z hint:
+2026-12-05T14:17:30.6321726Z hint: 	git config --global init.defaultBranch <name>
+2026-12-05T14:17:30.6322019Z hint:
+2026-12-05T14:17:30.6322305Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-05T14:17:30.6322839Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-05T14:17:30.6323174Z hint:
+2026-12-05T14:17:30.6323378Z hint: 	git branch -m <name>
+2026-12-05T14:17:30.6323598Z hint:
+2026-12-05T14:17:30.6323902Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-05T14:17:30.6423996Z Initialized empty Git repository in /home/runner/work/nilo-worldlab/nilo-worldlab/.git/
+2026-12-05T14:17:30.6434832Z [command]/usr/bin/git remote add origin https://github.com/mxlzz/nilo-worldlab
+2026-12-05T14:17:30.6692086Z ##[endgroup]
+2026-12-05T14:17:30.6692600Z ##[group]Disabling automatic garbage collection
+2026-12-05T14:17:30.6695603Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-05T14:17:30.6737332Z ##[endgroup]
+2026-12-05T14:17:30.6737758Z ##[group]Setting up auth
+2026-12-05T14:17:30.6743633Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-05T14:17:30.6787480Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-05T14:17:30.8881930Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-05T14:17:30.8927788Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-05T14:17:30.9158421Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-05T14:17:30.9202074Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-05T14:17:30.9433426Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-05T14:17:30.9484085Z ##[endgroup]
+2026-12-05T14:17:30.9484854Z ##[group]Fetching the repository
+2026-12-05T14:17:30.9495249Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --filter=blob:none --depth=1 origin +f6183f788f8ca0536aedf6997d22088b5067a41a:refs/remotes/origin/research/p4r-moisture
+2026-12-05T14:17:31.3739794Z From https://github.com/mxlzz/nilo-worldlab
+2026-12-05T14:17:31.3740679Z  * [new ref]         f6183f788f8ca0536aedf6997d22088b5067a41a -> origin/research/p4r-moisture
+2026-12-05T14:17:31.3744792Z ##[endgroup]
+2026-12-05T14:17:31.3745316Z ##[group]Determining the checkout info
+2026-12-05T14:17:31.3747645Z ##[endgroup]
+2026-12-05T14:17:31.3748140Z ##[group]Setting up sparse checkout
+2026-12-05T14:17:31.3754371Z [command]/usr/bin/git config core.sparseCheckout true
+2026-12-05T14:17:31.3809225Z [command]/usr/bin/git rev-parse --git-path info/sparse-checkout
+2026-12-05T14:17:31.3840586Z .git/info/sparse-checkout
+2026-12-05T14:17:31.3847954Z ##[endgroup]
+2026-12-05T14:17:31.3848453Z ##[group]Checking out the ref
+2026-12-05T14:17:31.3888297Z [command]/usr/bin/git checkout --progress --force -B research/p4r-moisture refs/remotes/origin/research/p4r-moisture
+2026-12-05T14:17:32.0268448Z Switched to a new branch 'research/p4r-moisture'
+2026-12-05T14:17:32.0319868Z branch 'research/p4r-moisture' set up to track 'origin/research/p4r-moisture'.
+2026-12-05T14:17:32.0328328Z ##[endgroup]
+2026-12-05T14:17:32.0423491Z [command]/usr/bin/git log -1 --format=%H
+2026-12-05T14:17:32.0460607Z f6183f788f8ca0536aedf6997d22088b5067a41a
+2026-12-05T14:17:32.0470990Z ##[group]Removing auth
+2026-12-05T14:17:32.0474592Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-05T14:17:32.0518242Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-05T14:17:32.0794062Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-05T14:17:32.0829988Z http.https://github.com/.extraheader
+2026-12-05T14:17:32.0859175Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-05T14:17:32.0887799Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-05T14:17:32.1136802Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-05T14:17:32.1177295Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-05T14:17:32.1404847Z ##[endgroup]
+2026-12-05T14:17:32.1779726Z ##[group]Run actions/setup-python@v5
+2026-12-05T14:17:32.1779980Z with:
+2026-12-05T14:17:32.1780160Z   python-version: 3.13.18
+2026-12-05T14:17:32.1780367Z   check-latest: false
+2026-12-05T14:17:32.1782471Z   token: ***
+2026-12-05T14:17:32.1782654Z   update-environment: true
+2026-12-05T14:17:32.1782880Z   allow-prereleases: false
+2026-12-05T14:17:32.1783067Z   freethreaded: false
+2026-12-05T14:17:32.1783246Z env:
+2026-12-05T14:17:32.1783466Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-05T14:17:32.1783742Z   OPENBLAS_NUM_THREADS: 1
+2026-12-05T14:17:32.1783933Z   OMP_NUM_THREADS: 1
+2026-12-05T14:17:32.1784104Z   MKL_NUM_THREADS: 1
+2026-12-05T14:17:32.1784280Z ##[endgroup]
+2026-12-05T14:17:32.3092690Z ##[group]Installed versions
+2026-12-05T14:17:32.3278790Z (node:2236) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-05T14:17:32.3279781Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-05T14:17:32.3280302Z Successfully set up CPython (3.13.18)
+2026-12-05T14:17:32.3280907Z ##[endgroup]
+2026-12-05T14:17:32.3465180Z ##[group]Run test -f evidence/P3/RBD_SOURCE/archive_manifest.json
+2026-12-05T14:17:32.3465846Z [36;1mtest -f evidence/P3/RBD_SOURCE/archive_manifest.json[0m
+2026-12-05T14:17:32.3466544Z [36;1mtest -f evidence/P3/RBD_SOURCE/source.zip[0m
+2026-12-05T14:17:32.3466979Z [36;1mtest -f evidence/P4/P4RC/p4rc-coupled.zip[0m
+2026-12-05T14:17:32.3467627Z [36;1mpython -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0[0m
+2026-12-05T14:17:32.3468243Z [36;1mmkdir p4re-env[0m
+2026-12-05T14:17:32.3468606Z [36;1mpython -m pip freeze > p4re-env/pip-freeze.txt[0m
+2026-12-05T14:17:32.3469029Z [36;1mlscpu > p4re-env/lscpu.txt[0m
+2026-12-05T14:17:32.3469386Z [36;1mpython -VV > p4re-env/python.txt[0m
+2026-12-05T14:17:32.3469777Z [36;1mgit rev-parse HEAD > p4re-env/head.txt[0m
+2026-12-05T14:17:32.3470353Z [36;1mpython -m py_compile experiments/p4re_feedback.py experiments/p4re_coupled.py[0m
+2026-12-05T14:17:32.3576550Z shell: /usr/bin/bash -e {0}
+2026-12-05T14:17:32.3576921Z env:
+2026-12-05T14:17:32.3577274Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-05T14:17:32.3578070Z   OPENBLAS_NUM_THREADS: 1
+2026-12-05T14:17:32.3578440Z   OMP_NUM_THREADS: 1
+2026-12-05T14:17:32.3578711Z   MKL_NUM_THREADS: 1
+2026-12-05T14:17:32.3579060Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T14:17:32.3579612Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-12-05T14:17:32.3580176Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T14:17:32.3580663Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T14:17:32.3581126Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T14:17:32.3581649Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-12-05T14:17:32.3582072Z ##[endgroup]
+2026-12-05T14:17:35.3783611Z Collecting numpy==2.5.5
+2026-12-05T14:17:35.4397869Z   Downloading numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+2026-12-05T14:17:35.5512574Z Collecting scipy==1.18.1
+2026-12-05T14:17:35.5616551Z   Downloading scipy-1.18.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+2026-12-05T14:17:35.6137797Z Collecting xarray==2026.9.0
+2026-12-05T14:17:35.6242302Z   Downloading xarray-2026.9.0-py3-none-any.whl.metadata (12 kB)
+2026-12-05T14:17:35.6946155Z Collecting landlab==2.11.0
+2026-12-05T14:17:35.7060040Z   Downloading landlab-2.11.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (11 kB)
+2026-12-05T14:17:35.7324572Z Collecting packaging>=24.2 (from xarray==2026.9.0)
+2026-12-05T14:17:35.7429769Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+2026-12-05T14:17:35.8403472Z Collecting pandas>=2.2 (from xarray==2026.9.0)
+2026-12-05T14:17:35.8508896Z   Downloading pandas-3.1.2-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (16 kB)
+2026-12-05T14:17:35.8811977Z Collecting bmipy (from landlab==2.11.0)
+2026-12-05T14:17:35.8922557Z   Downloading bmipy-2.0.1-py3-none-any.whl.metadata (2.7 kB)
+2026-12-05T14:17:35.9939645Z Collecting matplotlib (from landlab==2.11.0)
+2026-12-05T14:17:36.0045504Z   Downloading matplotlib-3.11.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (80 kB)
+2026-12-05T14:17:36.0798714Z Collecting netcdf4 (from landlab==2.11.0)
+2026-12-05T14:17:36.0911896Z   Downloading netcdf4-1.7.5.1.post1-cp311-abi3-manylinux_2_28_x86_64.whl.metadata (1.7 kB)
+2026-12-05T14:17:36.1156138Z Collecting py-richdem (from landlab==2.11.0)
+2026-12-05T14:17:36.1303222Z   Downloading py_richdem-2.2.0rc3-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (3.0 kB)
+2026-12-05T14:17:36.1707055Z Collecting pyyaml (from landlab==2.11.0)
+2026-12-05T14:17:36.1815027Z   Downloading pyyaml-6.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+2026-12-05T14:17:36.2067118Z Collecting pyshp!=2.3.0 (from landlab==2.11.0)
+2026-12-05T14:17:36.2172575Z   Downloading pyshp-3.1.11-py3-none-any.whl.metadata (81 kB)
+2026-12-05T14:17:36.2498803Z Collecting requireit (from landlab==2.11.0)
+2026-12-05T14:17:36.2615778Z   Downloading requireit-0.12.0-py3-none-any.whl.metadata (15 kB)
+2026-12-05T14:17:36.2995646Z Collecting rich-click (from landlab==2.11.0)
+2026-12-05T14:17:36.3101433Z   Downloading rich_click-1.9.9-py3-none-any.whl.metadata (7.4 kB)
+2026-12-05T14:17:36.3569310Z Collecting statsmodels (from landlab==2.11.0)
+2026-12-05T14:17:36.3675031Z   Downloading statsmodels-0.15.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.6 kB)
+2026-12-05T14:17:36.3934834Z Collecting python-dateutil>=2.9.0 (from pandas>=2.2->xarray==2026.9.0)
+2026-12-05T14:17:36.4043727Z   Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+2026-12-05T14:17:36.4287690Z Collecting tzdata (from python-dateutil>=2.9.0->pandas>=2.2->xarray==2026.9.0)
+2026-12-05T14:17:36.4393107Z   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+2026-12-05T14:17:36.4912109Z Collecting black (from bmipy->landlab==2.11.0)
+2026-12-05T14:17:36.5019272Z   Downloading black-26.10.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (108 kB)
+2026-12-05T14:17:36.5428492Z Collecting click (from bmipy->landlab==2.11.0)
+2026-12-05T14:17:36.5533512Z   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+2026-12-05T14:17:36.5774944Z Collecting jinja2 (from bmipy->landlab==2.11.0)
+2026-12-05T14:17:36.5879964Z   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+2026-12-05T14:17:36.6111008Z Collecting mypy-extensions>=0.4.3 (from black->bmipy->landlab==2.11.0)
+2026-12-05T14:17:36.6216251Z   Downloading mypy_extensions-1.2.0-py3-none-any.whl.metadata (1.1 kB)
+2026-12-05T14:17:36.6449805Z Collecting pathspec>=1.0.0 (from black->bmipy->landlab==2.11.0)
+2026-12-05T14:17:36.6554730Z   Downloading pathspec-1.1.1-py3-none-any.whl.metadata (14 kB)
+2026-12-05T14:17:36.6838840Z Collecting platformdirs>=2 (from black->bmipy->landlab==2.11.0)
+2026-12-05T14:17:36.6945704Z   Downloading platformdirs-4.14.9-py3-none-any.whl.metadata (5.7 kB)
+2026-12-05T14:17:36.7340951Z Collecting pytokens~=0.4.0 (from black->bmipy->landlab==2.11.0)
+2026-12-05T14:17:36.7444663Z   Downloading pytokens-0.4.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+2026-12-05T14:17:36.7977771Z Collecting MarkupSafe>=2.0 (from jinja2->bmipy->landlab==2.11.0)
+2026-12-05T14:17:36.8085472Z   Downloading markupsafe-3.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+2026-12-05T14:17:36.8664255Z Collecting contourpy>=1.0.1 (from matplotlib->landlab==2.11.0)
+2026-12-05T14:17:36.8772545Z   Downloading contourpy-1.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+2026-12-05T14:17:36.9210160Z Collecting cycler>=0.10 (from matplotlib->landlab==2.11.0)
+2026-12-05T14:17:36.9314062Z   Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+2026-12-05T14:17:37.0439593Z Collecting fonttools>=4.28.2 (from matplotlib->landlab==2.11.0)
+2026-12-05T14:17:37.0543324Z   Downloading fonttools-4.69.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+2026-12-05T14:17:37.1356704Z Collecting kiwisolver>=1.3.1 (from matplotlib->landlab==2.11.0)
+2026-12-05T14:17:37.1466751Z   Downloading kiwisolver-1.5.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+2026-12-05T14:17:37.2783470Z Collecting pillow>=9 (from matplotlib->landlab==2.11.0)
+2026-12-05T14:17:37.2889623Z   Downloading pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+2026-12-05T14:17:37.3186655Z Collecting pyparsing>=3 (from matplotlib->landlab==2.11.0)
+2026-12-05T14:17:37.3291728Z   Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+2026-12-05T14:17:37.3840555Z Collecting cftime (from netcdf4->landlab==2.11.0)
+2026-12-05T14:17:37.3946380Z   Downloading cftime-1.6.6.1-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (8.8 kB)
+2026-12-05T14:17:37.4236665Z Collecting certifi (from netcdf4->landlab==2.11.0)
+2026-12-05T14:17:37.4347632Z   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+2026-12-05T14:17:37.4709438Z Collecting rich>=12 (from rich-click->landlab==2.11.0)
+2026-12-05T14:17:37.4815479Z   Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+2026-12-05T14:17:37.5061355Z Collecting markdown-it-py>=2.2.0 (from rich>=12->rich-click->landlab==2.11.0)
+2026-12-05T14:17:37.5166261Z   Downloading markdown_it_py-4.3.0-py3-none-any.whl.metadata (7.9 kB)
+2026-12-05T14:17:37.5700394Z Collecting pygments<3.0.0,>=2.13.0 (from rich>=12->rich-click->landlab==2.11.0)
+2026-12-05T14:17:37.5803151Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+2026-12-05T14:17:37.6022341Z Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=12->rich-click->landlab==2.11.0)
+2026-12-05T14:17:37.6124892Z   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+2026-12-05T14:17:37.6375627Z Collecting patsy>=0.5.6 (from statsmodels->landlab==2.11.0)
+2026-12-05T14:17:37.6480158Z   Downloading patsy-1.0.3-py2.py3-none-any.whl.metadata (3.7 kB)
+2026-12-05T14:17:37.6725024Z Collecting formulaic>=1.1.0 (from statsmodels->landlab==2.11.0)
+2026-12-05T14:17:37.6828600Z   Downloading formulaic-1.2.2-py3-none-any.whl.metadata (7.0 kB)
+2026-12-05T14:17:37.7069392Z Collecting interface-meta>=1.2.0 (from formulaic>=1.1.0->statsmodels->landlab==2.11.0)
+2026-12-05T14:17:37.7173889Z   Downloading interface_meta-2.0.1-py3-none-any.whl.metadata (6.4 kB)
+2026-12-05T14:17:37.7643999Z Collecting narwhals>=1.17 (from formulaic>=1.1.0->statsmodels->landlab==2.11.0)
+2026-12-05T14:17:37.7746883Z   Downloading narwhals-2.30.0-py3-none-any.whl.metadata (15 kB)
+2026-12-05T14:17:37.8023720Z Collecting typing-extensions>=4.2.0 (from formulaic>=1.1.0->statsmodels->landlab==2.11.0)
+2026-12-05T14:17:37.8127389Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+2026-12-05T14:17:38.0733317Z Collecting wrapt>=1.17.0rc1 (from formulaic>=1.1.0->statsmodels->landlab==2.11.0)
+2026-12-05T14:17:38.0841468Z   Downloading wrapt-2.6.0.dev1-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (7.6 kB)
+2026-12-05T14:17:38.1011595Z Downloading numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+2026-12-05T14:17:38.6159034Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 32.0 MB/s  0:00:00
+2026-12-05T14:17:38.6262413Z Downloading scipy-1.18.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+2026-12-05T14:17:39.0404563Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 85.2 MB/s  0:00:00
+2026-12-05T14:17:39.0510541Z Downloading xarray-2026.9.0-py3-none-any.whl (1.4 MB)
+2026-12-05T14:17:39.0647738Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 102.1 MB/s  0:00:00
+2026-12-05T14:17:39.0757589Z Downloading landlab-2.11.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (52.7 MB)
+2026-12-05T14:17:39.7490937Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 52.7/52.7 MB 78.1 MB/s  0:00:00
+2026-12-05T14:17:39.7594607Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+2026-12-05T14:17:39.7719024Z Downloading pandas-3.1.2-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.0 MB)
+2026-12-05T14:17:39.8733821Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.0/12.0 MB 118.0 MB/s  0:00:00
+2026-12-05T14:17:39.8837963Z Downloading pyshp-3.1.11-py3-none-any.whl (77 kB)
+2026-12-05T14:17:39.8960973Z Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+2026-12-05T14:17:39.9102665Z Downloading bmipy-2.0.1-py3-none-any.whl (8.4 kB)
+2026-12-05T14:17:39.9235515Z Downloading black-26.10.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (2.1 MB)
+2026-12-05T14:17:39.9610374Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 51.1 MB/s  0:00:00
+2026-12-05T14:17:39.9714793Z Downloading pytokens-0.4.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (268 kB)
+2026-12-05T14:17:39.9849891Z Downloading click-8.5.1-py3-none-any.whl (126 kB)
+2026-12-05T14:17:39.9980460Z Downloading mypy_extensions-1.2.0-py3-none-any.whl (5.1 kB)
+2026-12-05T14:17:40.0101123Z Downloading pathspec-1.1.1-py3-none-any.whl (57 kB)
+2026-12-05T14:17:40.0221065Z Downloading platformdirs-4.14.9-py3-none-any.whl (94 kB)
+2026-12-05T14:17:40.0346739Z Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+2026-12-05T14:17:40.0470077Z Downloading markupsafe-3.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (23 kB)
+2026-12-05T14:17:40.0595564Z Downloading matplotlib-3.11.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.9 MB)
+2026-12-05T14:17:40.1702230Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.9/9.9 MB 88.7 MB/s  0:00:00
+2026-12-05T14:17:40.1811074Z Downloading contourpy-1.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (384 kB)
+2026-12-05T14:17:40.1950013Z Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+2026-12-05T14:17:40.2096473Z Downloading fonttools-4.69.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.7 MB)
+2026-12-05T14:17:40.2605496Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.7/6.7 MB 135.4 MB/s  0:00:00
+2026-12-05T14:17:40.2722005Z Downloading kiwisolver-1.5.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.5 MB)
+2026-12-05T14:17:40.2859629Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 104.6 MB/s  0:00:00
+2026-12-05T14:17:40.2976835Z Downloading pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+2026-12-05T14:17:40.3517614Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 135.8 MB/s  0:00:00
+2026-12-05T14:17:40.3622844Z Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+2026-12-05T14:17:40.3835681Z Downloading netcdf4-1.7.5.1.post1-cp311-abi3-manylinux_2_28_x86_64.whl (10.6 MB)
+2026-12-05T14:17:40.4694367Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.6/10.6 MB 123.9 MB/s  0:00:00
+2026-12-05T14:17:40.4798434Z Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+2026-12-05T14:17:40.4924240Z Downloading cftime-1.6.6.1-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (1.7 MB)
+2026-12-05T14:17:40.5067123Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 117.9 MB/s  0:00:00
+2026-12-05T14:17:40.5185538Z Downloading py_richdem-2.2.0rc3-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (768 kB)
+2026-12-05T14:17:40.5276537Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 768.1/768.1 kB 83.1 MB/s  0:00:00
+2026-12-05T14:17:40.5383167Z Downloading pyyaml-6.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (838 kB)
+2026-12-05T14:17:40.5465817Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 838.5/838.5 kB 91.0 MB/s  0:00:00
+2026-12-05T14:17:40.5574065Z Downloading requireit-0.12.0-py3-none-any.whl (11 kB)
+2026-12-05T14:17:40.5698440Z Downloading rich_click-1.9.9-py3-none-any.whl (71 kB)
+2026-12-05T14:17:40.5919723Z Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+2026-12-05T14:17:40.6063904Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+2026-12-05T14:17:40.6169541Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 116.0 MB/s  0:00:00
+2026-12-05T14:17:40.6274432Z Downloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+2026-12-05T14:17:40.6398985Z Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+2026-12-05T14:17:40.6522846Z Downloading statsmodels-0.15.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (12.1 MB)
+2026-12-05T14:17:40.7435812Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.1/12.1 MB 132.5 MB/s  0:00:00
+2026-12-05T14:17:40.7541444Z Downloading formulaic-1.2.2-py3-none-any.whl (118 kB)
+2026-12-05T14:17:40.7670506Z Downloading interface_meta-2.0.1-py3-none-any.whl (15 kB)
+2026-12-05T14:17:40.7794871Z Downloading narwhals-2.30.0-py3-none-any.whl (510 kB)
+2026-12-05T14:17:40.8042412Z Downloading patsy-1.0.3-py2.py3-none-any.whl (233 kB)
+2026-12-05T14:17:40.8171395Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+2026-12-05T14:17:40.8293315Z Downloading wrapt-2.6.0.dev1-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (248 kB)
+2026-12-05T14:17:40.8420817Z Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+2026-12-05T14:17:41.3528171Z Installing collected packages: wrapt, tzdata, typing-extensions, requireit, pyyaml, pytokens, pyshp, pyparsing, pygments, platformdirs, pillow, pathspec, packaging, numpy, narwhals, mypy-extensions, mdurl, MarkupSafe, kiwisolver, interface-meta, fonttools, cycler, click, certifi, scipy, python-dateutil, py-richdem, patsy, markdown-it-py, jinja2, contourpy, cftime, black, rich, pandas, netcdf4, matplotlib, bmipy, xarray, rich-click, formulaic, statsmodels, landlab
+2026-12-05T14:18:01.1236908Z 
+2026-12-05T14:18:01.1272425Z Successfully installed MarkupSafe-3.0.4 black-26.10.1 bmipy-2.0.1 certifi-2026.11.20 cftime-1.6.6.1 click-8.5.1 contourpy-1.4.0 cycler-0.12.1 fonttools-4.69.1 formulaic-1.2.2 interface-meta-2.0.1 jinja2-3.1.6 kiwisolver-1.5.1 landlab-2.11.0 markdown-it-py-4.3.0 matplotlib-3.11.2 mdurl-0.1.2 mypy-extensions-1.2.0 narwhals-2.30.0 netcdf4-1.7.5.1.post1 numpy-2.5.5 packaging-26.4 pandas-3.1.2 pathspec-1.1.1 patsy-1.0.3 pillow-13.0.0 platformdirs-4.14.9 py-richdem-2.2.0rc3 pygments-2.21.0 pyparsing-3.3.3 pyshp-3.1.11 python-dateutil-4.0.0 pytokens-0.4.1 pyyaml-6.0.4 requireit-0.12.0 rich-15.0.0 rich-click-1.9.9 scipy-1.18.1 statsmodels-0.15.0 typing-extensions-4.16.0 tzdata-2026.6 wrapt-2.6.0.dev1 xarray-2026.9.0
+2026-12-05T14:18:01.5185195Z ##[group]Run python experiments/p4re_feedback.py produce p4re-producer p4re-checkpoint
+2026-12-05T14:18:01.5185713Z [36;1mpython experiments/p4re_feedback.py produce p4re-producer p4re-checkpoint[0m
+2026-12-05T14:18:01.5223397Z shell: /usr/bin/bash -e {0}
+2026-12-05T14:18:01.5223611Z env:
+2026-12-05T14:18:01.5223849Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-05T14:18:01.5224144Z   OPENBLAS_NUM_THREADS: 1
+2026-12-05T14:18:01.5224340Z   OMP_NUM_THREADS: 1
+2026-12-05T14:18:01.5224513Z   MKL_NUM_THREADS: 1
+2026-12-05T14:18:01.5224753Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T14:18:01.5225109Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-12-05T14:18:01.5225448Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T14:18:01.5225751Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T14:18:01.5226143Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T14:18:01.5226496Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-12-05T14:18:01.5226760Z ##[endgroup]
+2026-12-05T14:18:27.4606505Z WORLD_P4RE_PRODUCER {"cases": {"dry": {"attempted_step": 480, "cpu_s": 7.592749322, "first_feedback": {"air_q": 0.0008892479292753774, "evap_dry_same_state_kg": 0.00611796589847504, "evap_real_kg": 0.005870484642765985, "suppression": 0.04045155854346005}, "last_epoch": 480, "last_feedback": {"air_q": 0.008465807072194739, "evap_dry_same_state_kg": 0.006087358672533535, "evap_real_kg": 0.00374185602833955, "suppression": 0.3853071209319421}, "last_owner": "86519241fac6b1637e4a2c2993e8ea89805fa7f1e73a0fb85d1e82811245d8aa", "last_sidecar": {"air": {"dry_kg": 135.0, "enthalpy_J": 6618460.073884887, "vapor_kg": 1.156383855566024}, "air_initial": {"dry_kg": 135.0, "enthalpy_J": 3778775.4181792163, "vapor_kg": 0.0}, "base_enthalpy_J": 13983948517.607094, "base_ledger": {"deposition": 0.5891120692023736, "erosion": 0.5891120692023738, "inc": 0.0, "infiltration": 0.0535731899371793, "longwave_in_J": 7676593.3082886925, "longwave_out_J": 9425155.307483392, "out": 2.3726711628584107, "rain": 0.16200000000000042, "rain_J": 18181745.999999978, "release": 0.5353559925282105, "sensible_in_J": 0.0, "sensible_out_J": 1080537.2694990363, "shortwave_J": 5184000.0, "solid_out": 0.0, "solid_out_J": 0.0, "vapor_kg": 0.9368380421005341, "vapor_latent_J": 2295253.203146307, "vapor_sensible_J": 105153.96083470341, "water_out_J": 266318497.37852773}, "base_water_kg": 69788.39199909949, "case": "dry", "ce": 0.0013, "epoch": 480, "hs": 10.0, "internal": {"condensed_kg": 0.0, "evaporated_kg": 1.156383855566024, "mass_enthalpy_J": 2948389.9465027405, "sensible_J": -108705.29079706858}, "origin": "e9eb975439cee0dc77662f13580b58db3692dc411c58b0d6ef1dc0f32ae961fa", "version": "P4RC-v1"}, "max_feedback_streak": 220, "max_residuals": {"enthalpy_res_J": 0.00015854835510253906, "max_energy_op": 3.995791303168517e-06, "signed_step_enthalpy_J": 9.294599294662476e-07, "signed_step_water_kg": 1.4760159418555669e-12, "solid_res_m3": 1.4210854715202004e-14, "water_res_kg": 2.0463630789890885e-11}, "max_suppression": 0.3853071209319421, "observation_fork_exact": true, "peak_rss_kib": 213792, "snapshots": {"260": {"epoch": 260, "owner": "9d8b227c374915d6921050afddcf88526401c9359c4da02f38ee54f114dda88b", "sidecar_sha256": "0b82e1d1001ee600e5138557885e5eec0a8ae5c23b07bc70819162ff4aa1a9da", "territory_sha256": "d80c721bab8c1527063ac1338ad71780eb922738c5aea2ca2d00cdbb53b81a3e", "version": "P4RC-v1"}, "261": {"epoch": 261, "owner": "e6b55cdc422355cc36617a9450aa70d127d5df4602c0e2df1ca2be109d7d9763", "sidecar_sha256": "5338a86e31c4fc3518d34c905119fb2d678cf8012c06283e40ab484bc0d0dbfa", "territory_sha256": "c9c459cec618abaa18169096a6a7890625339bed27ae9908574b33a04824cb32", "version": "P4RC-v1"}, "315": {"epoch": 315, "owner": "bd71e95c1cd9ec2106f3451c906ea67789afcafdac9d9c199ecc0992e20adf6a", "sidecar_sha256": "45a115caa6f3e4db7b79b56e432074d6a7a136dcf3d416231f8d70d8b37a38e1", "territory_sha256": "a45176155df6f23fdf59b8fb368f4a47fd378dc07b928fcb3e5e3b90a22d047d", "version": "P4RC-v1"}, "370": {"epoch": 370, "owner": "bce1f0270edb237ec63c6b78006fdbfad33e4f8c54fd9faf1c78e64ec5d66e52", "sidecar_sha256": "474b7c5e22feae59b1f5b961aa77526b55e707ce8fcea3bcb6a1905a7fd61299", "territory_sha256": "940f5c1e6628b33f8ae5ba2e8ab4ae797717b9062f36b8bda1e5c0371e3cfaf2", "version": "P4RC-v1"}, "425": {"epoch": 425, "owner": "33bb1fce3d4b0180a8faf9cb901fd8870fd26428fed3bc5bdfcdc3d076858ca7", "sidecar_sha256": "66fb5836ed5a1660e99e1b1c0bbdda61da61cd0426b990ae2b993fdb0dca9bf6", "territory_sha256": "c67a0bf8c4cf5778c33e6b36c66ac80c3f715158803fbde9a0578052cb7a659c", "version": "P4RC-v1"}, "480": {"epoch": 480, "owner": "86519241fac6b1637e4a2c2993e8ea89805fa7f1e73a0fb85d1e82811245d8aa", "sidecar_sha256": "91ac79d4bb7d763cd3ec15ec3355a607c3fc3be4897e04cdf91db6596ce42ed0", "territory_sha256": "83aa3262600f7b24b444d14ae14d4b96a540c7686efaecb4af4663ea047f3daa", "version": "P4RC-v1"}}, "status": "passed", "steps": 220, "wall_s": 7.593347503999979}, "mixed": {"attempted_step": 480, "cpu_s": 7.605502755999998, "first_feedback": {"air_q": 0.021984746069608964, "evap_dry_same_state_kg": 0.0061181893131114565, "evap_real_kg": 3.5876357428671014e-08, "suppression": 0.9999941361151817}, "last_epoch": 480, "last_feedback": {"air_q": 0.02198362447129058, "evap_dry_same_state_kg": 0.006089568599862815, "evap_real_kg": 1.0743482674371973e-08, "suppression": 0.9999982357563597}, "last_owner": "5d637e8ec6c0c7d791735231074f8db350fa021b21b66f8aea42503b75f76f0a", "last_sidecar": {"air": {"dry_kg": 135.0, "enthalpy_J": 11410121.380862944, "vapor_kg": 3.0344974316424422}, "air_initial": {"dry_kg": 135.0, "enthalpy_J": 11521790.785095789, "vapor_kg": 3.034661065136064}, "base_enthalpy_J": 13991691532.97401, "base_ledger": {"deposition": 0.5891120692023736, "erosion": 0.5891120692023738, "inc": 0.0, "infiltration": 0.0535731899371793, "longwave_in_J": 7676593.3082886925, "longwave_out_J": 9425155.307483392, "out": 2.3726711628584107, "rain": 0.16200000000000042, "rain_J": 18181745.999999978, "release": 0.5353559925282105, "sensible_in_J": 0.0, "sensible_out_J": 1080537.2694990363, "shortwave_J": 5184000.0, "solid_out": 0.0, "solid_out_J": 0.0, "vapor_kg": 0.9368380421005341, "vapor_latent_J": 2295253.203146307, "vapor_sensible_J": 105153.96083470341, "water_out_J": 266318497.37852773}, "base_water_kg": 69791.42666016462, "case": "mixed", "ce": 0.0013, "epoch": 480, "hs": 10.0, "internal": {"condensed_kg": 0.00016834160957037892, "evaporated_kg": 4.708115947280739e-06, "mass_enthalpy_J": -417.3444392663076, "sensible_J": -111252.05979357612}, "origin": "e9eb975439cee0dc77662f13580b58db3692dc411c58b0d6ef1dc0f32ae961fa", "version": "P4RC-v1"}, "max_feedback_streak": 220, "max_residuals": {"enthalpy_res_J": 0.00016123056411743164, "max_energy_op": 4.559505214274395e-06, "signed_step_enthalpy_J": 1.0281801223754883e-06, "signed_step_water_kg": 1.5098825373153742e-12, "solid_res_m3": 1.4210854715202004e-14, "water_res_kg": 1.1823431123048067e-11}, "max_suppression": 0.9999982357563597, "peak_rss_kib": 213792, "snapshots": {"260": {"epoch": 260, "owner": "1a722c3dba26ebcc22302fa7f0635aac6a602dbff05f49beaaf856b067d89d71", "sidecar_sha256": "5ebfd8f71713878930fc3efabf04a2516bba0fcf20e92ed8c7a8cf413d3144fb", "territory_sha256": "3df4bca92f6ea7344e508a94c3e533a29ebb085b111f994b27602427506bf8f8", "version": "P4RC-v1"}, "261": {"epoch": 261, "owner": "fd9be8c4078efd53c7f18189ac4097db8e833c2a02bfdc96713dfc258fbc7cd2", "sidecar_sha256": "0d51bd07fd391e8590c042e82faa902ae4a36e17466bddc7be1873e938de7938", "territory_sha256": "779cbcd54d5a2707e02e39a935ae79c08cbe184345e910ff0e219a8793947b93", "version": "P4RC-v1"}, "315": {"epoch": 315, "owner": "eef5961238fa9efee5a2d56d84f8381b2db08e396544d708878fb0320b75d7f5", "sidecar_sha256": "7dcc0d33b95fa181af192704a5ac6bb22db78dbeef2c17d202a94524a4608aa1", "territory_sha256": "909173fdbb8f5dbbd32e575a6b0510fb644ff8e9c4864919c6d12b6c9062007a", "version": "P4RC-v1"}, "370": {"epoch": 370, "owner": "f83eea86ce96a022948dc9ecddd7010387f66ca79d9ab10a5612a4282a23cfb2", "sidecar_sha256": "7ba5327dc1f83a1ab0492460030c89fae7c40d5ab99449a07a35225a97db6d5d", "territory_sha256": "503f2156b22dd7631d3bea2df4fd6a58b625692701288f4e7a773dd758731b43", "version": "P4RC-v1"}, "425": {"epoch": 425, "owner": "642075d42dac6c4810dc20e2797ab14d974d8224502e41200ebea3617727fab8", "sidecar_sha256": "5a7f56bdc552e2068e617dc737b90c6351aff8e0c5ae46d9f707e2db3214afd2", "territory_sha256": "6cfea0870f173ff2da248bed23f43945b5091eb82b587dd753ba832393060f8e", "version": "P4RC-v1"}, "480": {"epoch": 480, "owner": "5d637e8ec6c0c7d791735231074f8db350fa021b21b66f8aea42503b75f76f0a", "sidecar_sha256": "e9574e1ea6ab29dd5531064fb3831e97478b2e0adee6edb914ffa3967360531c", "territory_sha256": "1c1fdc4e7c0f44b25e9130ae72fe1bb01da6fdd383ec9678b1d9b3847d144af3", "version": "P4RC-v1"}}, "status": "passed", "steps": 220, "wall_s": 7.6059726020000085}, "sham": {"attempted_step": 480, "cpu_s": 7.547278564999999, "first_feedback": {"air_q": 0.021984775720237847, "evap_dry_same_state_kg": 0.0, "evap_real_kg": 0.0, "suppression": null}, "last_epoch": 480, "last_feedback": {"air_q": 0.021984775720237847, "evap_dry_same_state_kg": 0.0, "evap_real_kg": 0.0, "suppression": null}, "last_owner": "f2043ebd6950c30b20326c6f468abc4a494121da24cc66e82dbaea3297b7b0d7", "last_sidecar": {"air": {"dry_kg": 135.0, "enthalpy_J": 11521790.785095789, "vapor_kg": 3.034661065136064}, "air_initial": {"dry_kg": 135.0, "enthalpy_J": 11521790.785095789, "vapor_kg": 3.034661065136064}, "base_enthalpy_J": 13991691532.97401, "base_ledger": {"deposition": 0.5891120692023736, "erosion": 0.5891120692023738, "inc": 0.0, "infiltration": 0.0535731899371793, "longwave_in_J": 7676593.3082886925, "longwave_out_J": 9425155.307483392, "out": 2.3726711628584107, "rain": 0.16200000000000042, "rain_J": 18181745.999999978, "release": 0.5353559925282105, "sensible_in_J": 0.0, "sensible_out_J": 1080537.2694990363, "shortwave_J": 5184000.0, "solid_out": 0.0, "solid_out_J": 0.0, "vapor_kg": 0.9368380421005341, "vapor_latent_J": 2295253.203146307, "vapor_sensible_J": 105153.96083470341, "water_out_J": 266318497.37852773}, "base_water_kg": 69791.42666016462, "case": "sham", "ce": 0.0, "epoch": 480, "hs": 0.0, "internal": {"condensed_kg": 0.0, "evaporated_kg": 0.0, "mass_enthalpy_J": 0.0, "sensible_J": 0.0}, "origin": "e9eb975439cee0dc77662f13580b58db3692dc411c58b0d6ef1dc0f32ae961fa", "version": "P4RC-v1"}, "max_feedback_streak": 0, "max_residuals": {"enthalpy_res_J": 0.00015914440155029297, "max_energy_op": 4.416986485011876e-06, "signed_step_enthalpy_J": 8.754432201385498e-07, "signed_step_water_kg": 1.102708187280632e-12, "solid_res_m3": 1.4210854715202004e-14, "water_res_kg": 2.000888343900442e-11}, "max_suppression": null, "peak_rss_kib": 213792, "snapshots": {"260": {"epoch": 260, "owner": "c9027f68c4d0b87c9d490b8b3299f3ab7f696ef03e25cb2dd8252c9a32d9baac", "sidecar_sha256": "5b89e2ad9dd3d80026cdb25326c331a60688a99e2fd38c02171c20bfca76fbc6", "territory_sha256": "760142f805cecc6df5d75f4b4782c14c9775aa0d5736ee149c71bdcfc3cea979", "version": "P4RC-v1"}, "261": {"epoch": 261, "owner": "1ab610b3cc24436a8c7eddd47851f664c1df4fcf2ef1067015bf1ff3576aa392", "sidecar_sha256": "54f23ada3f304a526d44d1a28e9a403c3c330c7d25ff01418a45d65c380bb938", "territory_sha256": "a11b3c289e25c076c9956ed3c5ea4aaeb9eb1f27facd726c3933e01557c53cc6", "version": "P4RC-v1"}, "315": {"epoch": 315, "owner": "a927e40244abe24f75e3907dfa34b688467126e409c741ac3e5adba32adc9c44", "sidecar_sha256": "677151fbf1b02c6b6433328e6227744dc4d066217aab6776b7d965e637e5e7b0", "territory_sha256": "982479c0f1764bfc58f548bc73697ef295ff7275d851560ffe41f4d3d9144579", "version": "P4RC-v1"}, "370": {"epoch": 370, "owner": "c793d6f334263df9a7e508d11ce5d02bd8fcf12db1f3fc4811f1440e17586e6b", "sidecar_sha256": "003d1c6c0d5548b10f32d968d2a4b8c12a58142fdcda123ff3cd6a5a451212f8", "territory_sha256": "b56fb7eaef7700b1c0039ee2745431fc3c24ce9b20bde489502821959ee7f255", "version": "P4RC-v1"}, "425": {"epoch": 425, "owner": "26d07229ed39e267d7770663cb0f9a6a54f1a45b309d7b5541ca18656a93d489", "sidecar_sha256": "65c0d6acfdb8aa70e618c42f9631fb8cf3ddebda51b820ad413cc274761dbc42", "territory_sha256": "0c130cd4abb15561f77644de27e524b58d5ad671268f34b2770932285f421f61", "version": "P4RC-v1"}, "480": {"epoch": 480, "owner": "f2043ebd6950c30b20326c6f468abc4a494121da24cc66e82dbaea3297b7b0d7", "sidecar_sha256": "f7e1b71b7b6ad2d511ee74fcc16cede8c8ebb3e51220788fe2816ba64af988e3", "territory_sha256": "dad86391a00a93e7cc635f0c9293a7e66312b819a34b6e33aa2e525c68845e28", "version": "P4RC-v1"}}, "status": "passed", "steps": 220, "wall_s": 7.547833830999991}}, "effects_vs_sham": {"dry": {"max_E_J": 40417.96592973173, "max_H_m3": 0.00032046133264906906, "max_relief_m": 7.994690952028982e-05}, "mixed": {"max_E_J": 683.608935162425, "max_H_m3": 3.2377513170533945e-08, "max_relief_m": 8.1776456717364e-09}}, "experiment": "P4RE", "gates": {"complete": true, "feedback": true, "observation": true, "parents": true, "sham": true}, "peak_rss_kib": 213792, "status": "passed_limited", "wall_s": 22.932711600000005}
+2026-12-05T14:18:27.8047114Z ##[group]Run rm -rf rbd-upstream
+2026-12-05T14:18:27.8047404Z [36;1mrm -rf rbd-upstream[0m
+2026-12-05T14:18:27.8047731Z [36;1mpython experiments/p4re_feedback.py consume p4re-checkpoint p4re-consumer[0m
+2026-12-05T14:18:27.8085111Z shell: /usr/bin/bash -e {0}
+2026-12-05T14:18:27.8085340Z env:
+2026-12-05T14:18:27.8085576Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-05T14:18:27.8085871Z   OPENBLAS_NUM_THREADS: 1
+2026-12-05T14:18:27.8086201Z   OMP_NUM_THREADS: 1
+2026-12-05T14:18:27.8086387Z   MKL_NUM_THREADS: 1
+2026-12-05T14:18:27.8086624Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T14:18:27.8086966Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-12-05T14:18:27.8087317Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T14:18:27.8087618Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T14:18:27.8087969Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T14:18:27.8088268Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-12-05T14:18:27.8088534Z ##[endgroup]
+2026-12-05T14:18:33.2224381Z ##[group]Run python experiments/p4re_feedback.py compare p4re-producer p4re-consumer p4re-comparison.json
+2026-12-05T14:18:33.2225028Z [36;1mpython experiments/p4re_feedback.py compare p4re-producer p4re-consumer p4re-comparison.json[0m
+2026-12-05T14:18:33.2262761Z shell: /usr/bin/bash -e {0}
+2026-12-05T14:18:33.2262979Z env:
+2026-12-05T14:18:33.2263214Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-05T14:18:33.2263503Z   OPENBLAS_NUM_THREADS: 1
+2026-12-05T14:18:33.2263701Z   OMP_NUM_THREADS: 1
+2026-12-05T14:18:33.2263879Z   MKL_NUM_THREADS: 1
+2026-12-05T14:18:33.2264284Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T14:18:33.2264627Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-12-05T14:18:33.2264958Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T14:18:33.2265264Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T14:18:33.2265605Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T14:18:33.2265907Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-12-05T14:18:33.2266356Z ##[endgroup]
+2026-12-05T14:18:34.5777462Z WORLD_P4RE_JSON {"consumer": {"attempted_step": 480, "cpu_s": 3.748343239, "first_feedback": {"air_q": 0.005129661983361717, "evap_dry_same_state_kg": 0.006061429395090108, "evap_real_kg": 0.004646627582783079, "suppression": 0.23341059015766974}, "last_epoch": 480, "last_feedback": {"air_q": 0.008465807072194739, "evap_dry_same_state_kg": 0.006087358672533535, "evap_real_kg": 0.00374185602833955, "suppression": 0.3853071209319421}, "last_owner": "86519241fac6b1637e4a2c2993e8ea89805fa7f1e73a0fb85d1e82811245d8aa", "last_sidecar": {"air": {"dry_kg": 135.0, "enthalpy_J": 6618460.073884887, "vapor_kg": 1.156383855566024}, "air_initial": {"dry_kg": 135.0, "enthalpy_J": 3778775.4181792163, "vapor_kg": 0.0}, "base_enthalpy_J": 13983948517.607094, "base_ledger": {"deposition": 0.5891120692023736, "erosion": 0.5891120692023738, "inc": 0.0, "infiltration": 0.0535731899371793, "longwave_in_J": 7676593.3082886925, "longwave_out_J": 9425155.307483392, "out": 2.3726711628584107, "rain": 0.16200000000000042, "rain_J": 18181745.999999978, "release": 0.5353559925282105, "sensible_in_J": 0.0, "sensible_out_J": 1080537.2694990363, "shortwave_J": 5184000.0, "solid_out": 0.0, "solid_out_J": 0.0, "vapor_kg": 0.9368380421005341, "vapor_latent_J": 2295253.203146307, "vapor_sensible_J": 105153.96083470341, "water_out_J": 266318497.37852773}, "base_water_kg": 69788.39199909949, "case": "dry", "ce": 0.0013, "epoch": 480, "hs": 10.0, "internal": {"condensed_kg": 0.0, "evaporated_kg": 1.156383855566024, "mass_enthalpy_J": 2948389.9465027405, "sensible_J": -108705.29079706858}, "origin": "e9eb975439cee0dc77662f13580b58db3692dc411c58b0d6ef1dc0f32ae961fa", "version": "P4RC-v1"}, "max_feedback_streak": 110, "max_residuals": {"enthalpy_res_J": 0.00015854835510253906, "max_energy_op": 3.814697265625e-06, "signed_step_enthalpy_J": 8.614733815193176e-07, "signed_step_water_kg": 1.4760159418555669e-12, "solid_res_m3": 1.4210854715202004e-14, "water_res_kg": 2.0463630789890885e-11}, "max_suppression": 0.3853071209319421, "peak_rss_kib": 211496, "snapshots": {"370": {"epoch": 370, "owner": "bce1f0270edb237ec63c6b78006fdbfad33e4f8c54fd9faf1c78e64ec5d66e52", "sidecar_sha256": "474b7c5e22feae59b1f5b961aa77526b55e707ce8fcea3bcb6a1905a7fd61299", "territory_sha256": "940f5c1e6628b33f8ae5ba2e8ab4ae797717b9062f36b8bda1e5c0371e3cfaf2", "version": "P4RC-v1"}, "425": {"epoch": 425, "owner": "33bb1fce3d4b0180a8faf9cb901fd8870fd26428fed3bc5bdfcdc3d076858ca7", "sidecar_sha256": "66fb5836ed5a1660e99e1b1c0bbdda61da61cd0426b990ae2b993fdb0dca9bf6", "territory_sha256": "c67a0bf8c4cf5778c33e6b36c66ac80c3f715158803fbde9a0578052cb7a659c", "version": "P4RC-v1"}, "480": {"epoch": 480, "owner": "86519241fac6b1637e4a2c2993e8ea89805fa7f1e73a0fb85d1e82811245d8aa", "sidecar_sha256": "91ac79d4bb7d763cd3ec15ec3355a607c3fc3be4897e04cdf91db6596ce42ed0", "territory_sha256": "83aa3262600f7b24b444d14ae14d4b96a540c7686efaecb4af4663ea047f3daa", "version": "P4RC-v1"}}, "status": "passed", "steps": 110, "wall_s": 3.7486243559999934}, "corruptions_rejected": ["territory", "sidecar", "epoch", "version"], "producer": {"cases": {"dry": {"attempted_step": 480, "cpu_s": 7.592749322, "first_feedback": {"air_q": 0.0008892479292753774, "evap_dry_same_state_kg": 0.00611796589847504, "evap_real_kg": 0.005870484642765985, "suppression": 0.04045155854346005}, "last_epoch": 480, "last_feedback": {"air_q": 0.008465807072194739, "evap_dry_same_state_kg": 0.006087358672533535, "evap_real_kg": 0.00374185602833955, "suppression": 0.3853071209319421}, "last_owner": "86519241fac6b1637e4a2c2993e8ea89805fa7f1e73a0fb85d1e82811245d8aa", "last_sidecar": {"air": {"dry_kg": 135.0, "enthalpy_J": 6618460.073884887, "vapor_kg": 1.156383855566024}, "air_initial": {"dry_kg": 135.0, "enthalpy_J": 3778775.4181792163, "vapor_kg": 0.0}, "base_enthalpy_J": 13983948517.607094, "base_ledger": {"deposition": 0.5891120692023736, "erosion": 0.5891120692023738, "inc": 0.0, "infiltration": 0.0535731899371793, "longwave_in_J": 7676593.3082886925, "longwave_out_J": 9425155.307483392, "out": 2.3726711628584107, "rain": 0.16200000000000042, "rain_J": 18181745.999999978, "release": 0.5353559925282105, "sensible_in_J": 0.0, "sensible_out_J": 1080537.2694990363, "shortwave_J": 5184000.0, "solid_out": 0.0, "solid_out_J": 0.0, "vapor_kg": 0.9368380421005341, "vapor_latent_J": 2295253.203146307, "vapor_sensible_J": 105153.96083470341, "water_out_J": 266318497.37852773}, "base_water_kg": 69788.39199909949, "case": "dry", "ce": 0.0013, "epoch": 480, "hs": 10.0, "internal": {"condensed_kg": 0.0, "evaporated_kg": 1.156383855566024, "mass_enthalpy_J": 2948389.9465027405, "sensible_J": -108705.29079706858}, "origin": "e9eb975439cee0dc77662f13580b58db3692dc411c58b0d6ef1dc0f32ae961fa", "version": "P4RC-v1"}, "max_feedback_streak": 220, "max_residuals": {"enthalpy_res_J": 0.00015854835510253906, "max_energy_op": 3.995791303168517e-06, "signed_step_enthalpy_J": 9.294599294662476e-07, "signed_step_water_kg": 1.4760159418555669e-12, "solid_res_m3": 1.4210854715202004e-14, "water_res_kg": 2.0463630789890885e-11}, "max_suppression": 0.3853071209319421, "observation_fork_exact": true, "peak_rss_kib": 213792, "snapshots": {"260": {"epoch": 260, "owner": "9d8b227c374915d6921050afddcf88526401c9359c4da02f38ee54f114dda88b", "sidecar_sha256": "0b82e1d1001ee600e5138557885e5eec0a8ae5c23b07bc70819162ff4aa1a9da", "territory_sha256": "d80c721bab8c1527063ac1338ad71780eb922738c5aea2ca2d00cdbb53b81a3e", "version": "P4RC-v1"}, "261": {"epoch": 261, "owner": "e6b55cdc422355cc36617a9450aa70d127d5df4602c0e2df1ca2be109d7d9763", "sidecar_sha256": "5338a86e31c4fc3518d34c905119fb2d678cf8012c06283e40ab484bc0d0dbfa", "territory_sha256": "c9c459cec618abaa18169096a6a7890625339bed27ae9908574b33a04824cb32", "version": "P4RC-v1"}, "315": {"epoch": 315, "owner": "bd71e95c1cd9ec2106f3451c906ea67789afcafdac9d9c199ecc0992e20adf6a", "sidecar_sha256": "45a115caa6f3e4db7b79b56e432074d6a7a136dcf3d416231f8d70d8b37a38e1", "territory_sha256": "a45176155df6f23fdf59b8fb368f4a47fd378dc07b928fcb3e5e3b90a22d047d", "version": "P4RC-v1"}, "370": {"epoch": 370, "owner": "bce1f0270edb237ec63c6b78006fdbfad33e4f8c54fd9faf1c78e64ec5d66e52", "sidecar_sha256": "474b7c5e22feae59b1f5b961aa77526b55e707ce8fcea3bcb6a1905a7fd61299", "territory_sha256": "940f5c1e6628b33f8ae5ba2e8ab4ae797717b9062f36b8bda1e5c0371e3cfaf2", "version": "P4RC-v1"}, "425": {"epoch": 425, "owner": "33bb1fce3d4b0180a8faf9cb901fd8870fd26428fed3bc5bdfcdc3d076858ca7", "sidecar_sha256": "66fb5836ed5a1660e99e1b1c0bbdda61da61cd0426b990ae2b993fdb0dca9bf6", "territory_sha256": "c67a0bf8c4cf5778c33e6b36c66ac80c3f715158803fbde9a0578052cb7a659c", "version": "P4RC-v1"}, "480": {"epoch": 480, "owner": "86519241fac6b1637e4a2c2993e8ea89805fa7f1e73a0fb85d1e82811245d8aa", "sidecar_sha256": "91ac79d4bb7d763cd3ec15ec3355a607c3fc3be4897e04cdf91db6596ce42ed0", "territory_sha256": "83aa3262600f7b24b444d14ae14d4b96a540c7686efaecb4af4663ea047f3daa", "version": "P4RC-v1"}}, "status": "passed", "steps": 220, "wall_s": 7.593347503999979}, "mixed": {"attempted_step": 480, "cpu_s": 7.605502755999998, "first_feedback": {"air_q": 0.021984746069608964, "evap_dry_same_state_kg": 0.0061181893131114565, "evap_real_kg": 3.5876357428671014e-08, "suppression": 0.9999941361151817}, "last_epoch": 480, "last_feedback": {"air_q": 0.02198362447129058, "evap_dry_same_state_kg": 0.006089568599862815, "evap_real_kg": 1.0743482674371973e-08, "suppression": 0.9999982357563597}, "last_owner": "5d637e8ec6c0c7d791735231074f8db350fa021b21b66f8aea42503b75f76f0a", "last_sidecar": {"air": {"dry_kg": 135.0, "enthalpy_J": 11410121.380862944, "vapor_kg": 3.0344974316424422}, "air_initial": {"dry_kg": 135.0, "enthalpy_J": 11521790.785095789, "vapor_kg": 3.034661065136064}, "base_enthalpy_J": 13991691532.97401, "base_ledger": {"deposition": 0.5891120692023736, "erosion": 0.5891120692023738, "inc": 0.0, "infiltration": 0.0535731899371793, "longwave_in_J": 7676593.3082886925, "longwave_out_J": 9425155.307483392, "out": 2.3726711628584107, "rain": 0.16200000000000042, "rain_J": 18181745.999999978, "release": 0.5353559925282105, "sensible_in_J": 0.0, "sensible_out_J": 1080537.2694990363, "shortwave_J": 5184000.0, "solid_out": 0.0, "solid_out_J": 0.0, "vapor_kg": 0.9368380421005341, "vapor_latent_J": 2295253.203146307, "vapor_sensible_J": 105153.96083470341, "water_out_J": 266318497.37852773}, "base_water_kg": 69791.42666016462, "case": "mixed", "ce": 0.0013, "epoch": 480, "hs": 10.0, "internal": {"condensed_kg": 0.00016834160957037892, "evaporated_kg": 4.708115947280739e-06, "mass_enthalpy_J": -417.3444392663076, "sensible_J": -111252.05979357612}, "origin": "e9eb975439cee0dc77662f13580b58db3692dc411c58b0d6ef1dc0f32ae961fa", "version": "P4RC-v1"}, "max_feedback_streak": 220, "max_residuals": {"enthalpy_res_J": 0.00016123056411743164, "max_energy_op": 4.559505214274395e-06, "signed_step_enthalpy_J": 1.0281801223754883e-06, "signed_step_water_kg": 1.5098825373153742e-12, "solid_res_m3": 1.4210854715202004e-14, "water_res_kg": 1.1823431123048067e-11}, "max_suppression": 0.9999982357563597, "peak_rss_kib": 213792, "snapshots": {"260": {"epoch": 260, "owner": "1a722c3dba26ebcc22302fa7f0635aac6a602dbff05f49beaaf856b067d89d71", "sidecar_sha256": "5ebfd8f71713878930fc3efabf04a2516bba0fcf20e92ed8c7a8cf413d3144fb", "territory_sha256": "3df4bca92f6ea7344e508a94c3e533a29ebb085b111f994b27602427506bf8f8", "version": "P4RC-v1"}, "261": {"epoch": 261, "owner": "fd9be8c4078efd53c7f18189ac4097db8e833c2a02bfdc96713dfc258fbc7cd2", "sidecar_sha256": "0d51bd07fd391e8590c042e82faa902ae4a36e17466bddc7be1873e938de7938", "territory_sha256": "779cbcd54d5a2707e02e39a935ae79c08cbe184345e910ff0e219a8793947b93", "version": "P4RC-v1"}, "315": {"epoch": 315, "owner": "eef5961238fa9efee5a2d56d84f8381b2db08e396544d708878fb0320b75d7f5", "sidecar_sha256": "7dcc0d33b95fa181af192704a5ac6bb22db78dbeef2c17d202a94524a4608aa1", "territory_sha256": "909173fdbb8f5dbbd32e575a6b0510fb644ff8e9c4864919c6d12b6c9062007a", "version": "P4RC-v1"}, "370": {"epoch": 370, "owner": "f83eea86ce96a022948dc9ecddd7010387f66ca79d9ab10a5612a4282a23cfb2", "sidecar_sha256": "7ba5327dc1f83a1ab0492460030c89fae7c40d5ab99449a07a35225a97db6d5d", "territory_sha256": "503f2156b22dd7631d3bea2df4fd6a58b625692701288f4e7a773dd758731b43", "version": "P4RC-v1"}, "425": {"epoch": 425, "owner": "642075d42dac6c4810dc20e2797ab14d974d8224502e41200ebea3617727fab8", "sidecar_sha256": "5a7f56bdc552e2068e617dc737b90c6351aff8e0c5ae46d9f707e2db3214afd2", "territory_sha256": "6cfea0870f173ff2da248bed23f43945b5091eb82b587dd753ba832393060f8e", "version": "P4RC-v1"}, "480": {"epoch": 480, "owner": "5d637e8ec6c0c7d791735231074f8db350fa021b21b66f8aea42503b75f76f0a", "sidecar_sha256": "e9574e1ea6ab29dd5531064fb3831e97478b2e0adee6edb914ffa3967360531c", "territory_sha256": "1c1fdc4e7c0f44b25e9130ae72fe1bb01da6fdd383ec9678b1d9b3847d144af3", "version": "P4RC-v1"}}, "status": "passed", "steps": 220, "wall_s": 7.6059726020000085}, "sham": {"attempted_step": 480, "cpu_s": 7.547278564999999, "first_feedback": {"air_q": 0.021984775720237847, "evap_dry_same_state_kg": 0.0, "evap_real_kg": 0.0, "suppression": null}, "last_epoch": 480, "last_feedback": {"air_q": 0.021984775720237847, "evap_dry_same_state_kg": 0.0, "evap_real_kg": 0.0, "suppression": null}, "last_owner": "f2043ebd6950c30b20326c6f468abc4a494121da24cc66e82dbaea3297b7b0d7", "last_sidecar": {"air": {"dry_kg": 135.0, "enthalpy_J": 11521790.785095789, "vapor_kg": 3.034661065136064}, "air_initial": {"dry_kg": 135.0, "enthalpy_J": 11521790.785095789, "vapor_kg": 3.034661065136064}, "base_enthalpy_J": 13991691532.97401, "base_ledger": {"deposition": 0.5891120692023736, "erosion": 0.5891120692023738, "inc": 0.0, "infiltration": 0.0535731899371793, "longwave_in_J": 7676593.3082886925, "longwave_out_J": 9425155.307483392, "out": 2.3726711628584107, "rain": 0.16200000000000042, "rain_J": 18181745.999999978, "release": 0.5353559925282105, "sensible_in_J": 0.0, "sensible_out_J": 1080537.2694990363, "shortwave_J": 5184000.0, "solid_out": 0.0, "solid_out_J": 0.0, "vapor_kg": 0.9368380421005341, "vapor_latent_J": 2295253.203146307, "vapor_sensible_J": 105153.96083470341, "water_out_J": 266318497.37852773}, "base_water_kg": 69791.42666016462, "case": "sham", "ce": 0.0, "epoch": 480, "hs": 0.0, "internal": {"condensed_kg": 0.0, "evaporated_kg": 0.0, "mass_enthalpy_J": 0.0, "sensible_J": 0.0}, "origin": "e9eb975439cee0dc77662f13580b58db3692dc411c58b0d6ef1dc0f32ae961fa", "version": "P4RC-v1"}, "max_feedback_streak": 0, "max_residuals": {"enthalpy_res_J": 0.00015914440155029297, "max_energy_op": 4.416986485011876e-06, "signed_step_enthalpy_J": 8.754432201385498e-07, "signed_step_water_kg": 1.102708187280632e-12, "solid_res_m3": 1.4210854715202004e-14, "water_res_kg": 2.000888343900442e-11}, "max_suppression": null, "peak_rss_kib": 213792, "snapshots": {"260": {"epoch": 260, "owner": "c9027f68c4d0b87c9d490b8b3299f3ab7f696ef03e25cb2dd8252c9a32d9baac", "sidecar_sha256": "5b89e2ad9dd3d80026cdb25326c331a60688a99e2fd38c02171c20bfca76fbc6", "territory_sha256": "760142f805cecc6df5d75f4b4782c14c9775aa0d5736ee149c71bdcfc3cea979", "version": "P4RC-v1"}, "261": {"epoch": 261, "owner": "1ab610b3cc24436a8c7eddd47851f664c1df4fcf2ef1067015bf1ff3576aa392", "sidecar_sha256": "54f23ada3f304a526d44d1a28e9a403c3c330c7d25ff01418a45d65c380bb938", "territory_sha256": "a11b3c289e25c076c9956ed3c5ea4aaeb9eb1f27facd726c3933e01557c53cc6", "version": "P4RC-v1"}, "315": {"epoch": 315, "owner": "a927e40244abe24f75e3907dfa34b688467126e409c741ac3e5adba32adc9c44", "sidecar_sha256": "677151fbf1b02c6b6433328e6227744dc4d066217aab6776b7d965e637e5e7b0", "territory_sha256": "982479c0f1764bfc58f548bc73697ef295ff7275d851560ffe41f4d3d9144579", "version": "P4RC-v1"}, "370": {"epoch": 370, "owner": "c793d6f334263df9a7e508d11ce5d02bd8fcf12db1f3fc4811f1440e17586e6b", "sidecar_sha256": "003d1c6c0d5548b10f32d968d2a4b8c12a58142fdcda123ff3cd6a5a451212f8", "territory_sha256": "b56fb7eaef7700b1c0039ee2745431fc3c24ce9b20bde489502821959ee7f255", "version": "P4RC-v1"}, "425": {"epoch": 425, "owner": "26d07229ed39e267d7770663cb0f9a6a54f1a45b309d7b5541ca18656a93d489", "sidecar_sha256": "65c0d6acfdb8aa70e618c42f9631fb8cf3ddebda51b820ad413cc274761dbc42", "territory_sha256": "0c130cd4abb15561f77644de27e524b58d5ad671268f34b2770932285f421f61", "version": "P4RC-v1"}, "480": {"epoch": 480, "owner": "f2043ebd6950c30b20326c6f468abc4a494121da24cc66e82dbaea3297b7b0d7", "sidecar_sha256": "f7e1b71b7b6ad2d511ee74fcc16cede8c8ebb3e51220788fe2816ba64af988e3", "territory_sha256": "dad86391a00a93e7cc635f0c9293a7e66312b819a34b6e33aa2e525c68845e28", "version": "P4RC-v1"}}, "status": "passed", "steps": 220, "wall_s": 7.547833830999991}}, "effects_vs_sham": {"dry": {"max_E_J": 40417.96592973173, "max_H_m3": 0.00032046133264906906, "max_relief_m": 7.994690952028982e-05}, "mixed": {"max_E_J": 683.608935162425, "max_H_m3": 3.2377513170533945e-08, "max_relief_m": 8.1776456717364e-09}}, "experiment": "P4RE", "gates": {"complete": true, "feedback": true, "observation": true, "parents": true, "sham": true}, "peak_rss_kib": 213792, "status": "passed_limited", "wall_s": 22.932711600000005}, "restart_exact": true, "status": "passed_limited"}
+2026-12-05T14:18:34.9279138Z ##[group]Run actions/upload-artifact@v4
+2026-12-05T14:18:34.9279411Z with:
+2026-12-05T14:18:34.9279588Z   name: p4re-feedback
+2026-12-05T14:18:34.9279908Z   path: p4re-env/
+p4re-producer/
+p4re-checkpoint/
+p4re-consumer/
+p4re-comparison.json
+
+2026-12-05T14:18:34.9280259Z   retention-days: 30
+2026-12-05T14:18:34.9280453Z   if-no-files-found: warn
+2026-12-05T14:18:34.9280654Z   compression-level: 6
+2026-12-05T14:18:34.9280842Z   overwrite: false
+2026-12-05T14:18:34.9281026Z   include-hidden-files: false
+2026-12-05T14:18:34.9281228Z env:
+2026-12-05T14:18:34.9281614Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-05T14:18:34.9281915Z   OPENBLAS_NUM_THREADS: 1
+2026-12-05T14:18:34.9282107Z   OMP_NUM_THREADS: 1
+2026-12-05T14:18:34.9282282Z   MKL_NUM_THREADS: 1
+2026-12-05T14:18:34.9282507Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T14:18:34.9282851Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-12-05T14:18:34.9283222Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T14:18:34.9283532Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T14:18:34.9283834Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T14:18:34.9284141Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-12-05T14:18:34.9284403Z ##[endgroup]
+2026-12-05T14:18:35.0783553Z (node:2312) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-05T14:18:35.0784271Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-05T14:18:35.1038380Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-05T14:18:35.1613461Z The least common ancestor is /home/runner/work/nilo-worldlab/nilo-worldlab. This will be the root directory of the artifact
+2026-12-05T14:18:35.1614469Z With the provided path, there will be 131 files uploaded
+2026-12-05T14:18:35.1615559Z Artifact name is valid!
+2026-12-05T14:18:35.1616177Z Root directory input is valid!
+2026-12-05T14:18:35.5616127Z Beginning upload of artifact content to blob storage
+2026-12-05T14:18:35.7171629Z (node:2312) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-05T14:18:36.0761890Z Uploaded bytes 1922895
+2026-12-05T14:18:36.1165867Z Finished uploading artifact content to blob storage!
+2026-12-05T14:18:36.1166684Z SHA256 digest of uploaded artifact zip is 042782f9c309adcbfb5b97956f4a68e9357ad601dd63740eefe23fe3ab4f2b8e
+2026-12-05T14:18:36.1168161Z Finalizing artifact upload
+2026-12-05T14:18:36.4452688Z Artifact p4re-feedback.zip successfully finalized. Artifact ID 15937045357
+2026-12-05T14:18:36.4453524Z Artifact p4re-feedback has been successfully uploaded! Final size is 1922895 bytes. Artifact ID is 15937045357
+2026-12-05T14:18:36.4458710Z Artifact download URL: https://github.com/mxlzz/nilo-worldlab/actions/runs/47529673486/artifacts/15937045357
+2026-12-05T14:18:36.4694666Z Post job cleanup.
+2026-12-05T14:18:36.5693644Z (node:2325) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-05T14:18:36.5694527Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-05T14:18:36.5868717Z Post job cleanup.
+2026-12-05T14:18:36.6681190Z [command]/usr/bin/git version
+2026-12-05T14:18:36.6751699Z git version 2.56.1
+2026-12-05T14:18:36.6782595Z Temporarily overriding HOME='/home/runner/work/_temp/97f6c324-64c5-4fa1-bcc0-209407ef6e39' before making global git config changes
+2026-12-05T14:18:36.6783680Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-05T14:18:36.6787427Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nilo-worldlab/nilo-worldlab
+2026-12-05T14:18:36.6826895Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-05T14:18:36.6862402Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-05T14:18:36.7107088Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-05T14:18:36.7151454Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-05T14:18:36.7406781Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-05T14:18:36.7443750Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-05T14:18:36.7818543Z Cleaning up orphan processes
+2026-12-05T14:18:36.8136113Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

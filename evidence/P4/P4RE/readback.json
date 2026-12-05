@@ -1,0 +1,509 @@
+{
+  "consumer": {
+    "attempted_step": 480,
+    "cpu_s": 3.748343239,
+    "first_feedback": {
+      "air_q": 0.005129661983361717,
+      "evap_dry_same_state_kg": 0.006061429395090108,
+      "evap_real_kg": 0.004646627582783079,
+      "suppression": 0.23341059015766974
+    },
+    "last_epoch": 480,
+    "last_feedback": {
+      "air_q": 0.008465807072194739,
+      "evap_dry_same_state_kg": 0.006087358672533535,
+      "evap_real_kg": 0.00374185602833955,
+      "suppression": 0.3853071209319421
+    },
+    "last_owner": "86519241fac6b1637e4a2c2993e8ea89805fa7f1e73a0fb85d1e82811245d8aa",
+    "last_sidecar": {
+      "air": {
+        "dry_kg": 135,
+        "enthalpy_J": 6618460.073884887,
+        "vapor_kg": 1.156383855566024
+      },
+      "air_initial": {
+        "dry_kg": 135,
+        "enthalpy_J": 3778775.4181792163,
+        "vapor_kg": 0
+      },
+      "base_enthalpy_J": 13983948517.607094,
+      "base_ledger": {
+        "deposition": 0.5891120692023736,
+        "erosion": 0.5891120692023738,
+        "inc": 0,
+        "infiltration": 0.0535731899371793,
+        "longwave_in_J": 7676593.3082886925,
+        "longwave_out_J": 9425155.307483392,
+        "out": 2.3726711628584107,
+        "rain": 0.16200000000000042,
+        "rain_J": 18181745.999999978,
+        "release": 0.5353559925282105,
+        "sensible_in_J": 0,
+        "sensible_out_J": 1080537.2694990363,
+        "shortwave_J": 5184000,
+        "solid_out": 0,
+        "solid_out_J": 0,
+        "vapor_kg": 0.9368380421005341,
+        "vapor_latent_J": 2295253.203146307,
+        "vapor_sensible_J": 105153.96083470341,
+        "water_out_J": 266318497.37852773
+      },
+      "base_water_kg": 69788.39199909949,
+      "case": "dry",
+      "ce": 0.0013,
+      "epoch": 480,
+      "hs": 10,
+      "internal": {
+        "condensed_kg": 0,
+        "evaporated_kg": 1.156383855566024,
+        "mass_enthalpy_J": 2948389.9465027405,
+        "sensible_J": -108705.29079706858
+      },
+      "origin": "e9eb975439cee0dc77662f13580b58db3692dc411c58b0d6ef1dc0f32ae961fa",
+      "version": "P4RC-v1"
+    },
+    "max_feedback_streak": 110,
+    "max_residuals": {
+      "enthalpy_res_J": 0.00015854835510253906,
+      "max_energy_op": 0.000003814697265625,
+      "signed_step_enthalpy_J": 8.614733815193176e-7,
+      "signed_step_water_kg": 1.4760159418555669e-12,
+      "solid_res_m3": 1.4210854715202004e-14,
+      "water_res_kg": 2.0463630789890885e-11
+    },
+    "max_suppression": 0.3853071209319421,
+    "peak_rss_kib": 211496,
+    "snapshots": {
+      "370": {
+        "epoch": 370,
+        "owner": "bce1f0270edb237ec63c6b78006fdbfad33e4f8c54fd9faf1c78e64ec5d66e52",
+        "sidecar_sha256": "474b7c5e22feae59b1f5b961aa77526b55e707ce8fcea3bcb6a1905a7fd61299",
+        "territory_sha256": "940f5c1e6628b33f8ae5ba2e8ab4ae797717b9062f36b8bda1e5c0371e3cfaf2",
+        "version": "P4RC-v1"
+      },
+      "425": {
+        "epoch": 425,
+        "owner": "33bb1fce3d4b0180a8faf9cb901fd8870fd26428fed3bc5bdfcdc3d076858ca7",
+        "sidecar_sha256": "66fb5836ed5a1660e99e1b1c0bbdda61da61cd0426b990ae2b993fdb0dca9bf6",
+        "territory_sha256": "c67a0bf8c4cf5778c33e6b36c66ac80c3f715158803fbde9a0578052cb7a659c",
+        "version": "P4RC-v1"
+      },
+      "480": {
+        "epoch": 480,
+        "owner": "86519241fac6b1637e4a2c2993e8ea89805fa7f1e73a0fb85d1e82811245d8aa",
+        "sidecar_sha256": "91ac79d4bb7d763cd3ec15ec3355a607c3fc3be4897e04cdf91db6596ce42ed0",
+        "territory_sha256": "83aa3262600f7b24b444d14ae14d4b96a540c7686efaecb4af4663ea047f3daa",
+        "version": "P4RC-v1"
+      }
+    },
+    "status": "passed",
+    "steps": 110,
+    "wall_s": 3.7486243559999934
+  },
+  "corruptions_rejected": [
+    "territory",
+    "sidecar",
+    "epoch",
+    "version"
+  ],
+  "producer": {
+    "cases": {
+      "dry": {
+        "attempted_step": 480,
+        "cpu_s": 7.592749322,
+        "first_feedback": {
+          "air_q": 0.0008892479292753774,
+          "evap_dry_same_state_kg": 0.00611796589847504,
+          "evap_real_kg": 0.005870484642765985,
+          "suppression": 0.04045155854346005
+        },
+        "last_epoch": 480,
+        "last_feedback": {
+          "air_q": 0.008465807072194739,
+          "evap_dry_same_state_kg": 0.006087358672533535,
+          "evap_real_kg": 0.00374185602833955,
+          "suppression": 0.3853071209319421
+        },
+        "last_owner": "86519241fac6b1637e4a2c2993e8ea89805fa7f1e73a0fb85d1e82811245d8aa",
+        "last_sidecar": {
+          "air": {
+            "dry_kg": 135,
+            "enthalpy_J": 6618460.073884887,
+            "vapor_kg": 1.156383855566024
+          },
+          "air_initial": {
+            "dry_kg": 135,
+            "enthalpy_J": 3778775.4181792163,
+            "vapor_kg": 0
+          },
+          "base_enthalpy_J": 13983948517.607094,
+          "base_ledger": {
+            "deposition": 0.5891120692023736,
+            "erosion": 0.5891120692023738,
+            "inc": 0,
+            "infiltration": 0.0535731899371793,
+            "longwave_in_J": 7676593.3082886925,
+            "longwave_out_J": 9425155.307483392,
+            "out": 2.3726711628584107,
+            "rain": 0.16200000000000042,
+            "rain_J": 18181745.999999978,
+            "release": 0.5353559925282105,
+            "sensible_in_J": 0,
+            "sensible_out_J": 1080537.2694990363,
+            "shortwave_J": 5184000,
+            "solid_out": 0,
+            "solid_out_J": 0,
+            "vapor_kg": 0.9368380421005341,
+            "vapor_latent_J": 2295253.203146307,
+            "vapor_sensible_J": 105153.96083470341,
+            "water_out_J": 266318497.37852773
+          },
+          "base_water_kg": 69788.39199909949,
+          "case": "dry",
+          "ce": 0.0013,
+          "epoch": 480,
+          "hs": 10,
+          "internal": {
+            "condensed_kg": 0,
+            "evaporated_kg": 1.156383855566024,
+            "mass_enthalpy_J": 2948389.9465027405,
+            "sensible_J": -108705.29079706858
+          },
+          "origin": "e9eb975439cee0dc77662f13580b58db3692dc411c58b0d6ef1dc0f32ae961fa",
+          "version": "P4RC-v1"
+        },
+        "max_feedback_streak": 220,
+        "max_residuals": {
+          "enthalpy_res_J": 0.00015854835510253906,
+          "max_energy_op": 0.000003995791303168517,
+          "signed_step_enthalpy_J": 9.294599294662476e-7,
+          "signed_step_water_kg": 1.4760159418555669e-12,
+          "solid_res_m3": 1.4210854715202004e-14,
+          "water_res_kg": 2.0463630789890885e-11
+        },
+        "max_suppression": 0.3853071209319421,
+        "observation_fork_exact": true,
+        "peak_rss_kib": 213792,
+        "snapshots": {
+          "260": {
+            "epoch": 260,
+            "owner": "9d8b227c374915d6921050afddcf88526401c9359c4da02f38ee54f114dda88b",
+            "sidecar_sha256": "0b82e1d1001ee600e5138557885e5eec0a8ae5c23b07bc70819162ff4aa1a9da",
+            "territory_sha256": "d80c721bab8c1527063ac1338ad71780eb922738c5aea2ca2d00cdbb53b81a3e",
+            "version": "P4RC-v1"
+          },
+          "261": {
+            "epoch": 261,
+            "owner": "e6b55cdc422355cc36617a9450aa70d127d5df4602c0e2df1ca2be109d7d9763",
+            "sidecar_sha256": "5338a86e31c4fc3518d34c905119fb2d678cf8012c06283e40ab484bc0d0dbfa",
+            "territory_sha256": "c9c459cec618abaa18169096a6a7890625339bed27ae9908574b33a04824cb32",
+            "version": "P4RC-v1"
+          },
+          "315": {
+            "epoch": 315,
+            "owner": "bd71e95c1cd9ec2106f3451c906ea67789afcafdac9d9c199ecc0992e20adf6a",
+            "sidecar_sha256": "45a115caa6f3e4db7b79b56e432074d6a7a136dcf3d416231f8d70d8b37a38e1",
+            "territory_sha256": "a45176155df6f23fdf59b8fb368f4a47fd378dc07b928fcb3e5e3b90a22d047d",
+            "version": "P4RC-v1"
+          },
+          "370": {
+            "epoch": 370,
+            "owner": "bce1f0270edb237ec63c6b78006fdbfad33e4f8c54fd9faf1c78e64ec5d66e52",
+            "sidecar_sha256": "474b7c5e22feae59b1f5b961aa77526b55e707ce8fcea3bcb6a1905a7fd61299",
+            "territory_sha256": "940f5c1e6628b33f8ae5ba2e8ab4ae797717b9062f36b8bda1e5c0371e3cfaf2",
+            "version": "P4RC-v1"
+          },
+          "425": {
+            "epoch": 425,
+            "owner": "33bb1fce3d4b0180a8faf9cb901fd8870fd26428fed3bc5bdfcdc3d076858ca7",
+            "sidecar_sha256": "66fb5836ed5a1660e99e1b1c0bbdda61da61cd0426b990ae2b993fdb0dca9bf6",
+            "territory_sha256": "c67a0bf8c4cf5778c33e6b36c66ac80c3f715158803fbde9a0578052cb7a659c",
+            "version": "P4RC-v1"
+          },
+          "480": {
+            "epoch": 480,
+            "owner": "86519241fac6b1637e4a2c2993e8ea89805fa7f1e73a0fb85d1e82811245d8aa",
+            "sidecar_sha256": "91ac79d4bb7d763cd3ec15ec3355a607c3fc3be4897e04cdf91db6596ce42ed0",
+            "territory_sha256": "83aa3262600f7b24b444d14ae14d4b96a540c7686efaecb4af4663ea047f3daa",
+            "version": "P4RC-v1"
+          }
+        },
+        "status": "passed",
+        "steps": 220,
+        "wall_s": 7.593347503999979
+      },
+      "mixed": {
+        "attempted_step": 480,
+        "cpu_s": 7.605502755999998,
+        "first_feedback": {
+          "air_q": 0.021984746069608964,
+          "evap_dry_same_state_kg": 0.0061181893131114565,
+          "evap_real_kg": 3.5876357428671014e-8,
+          "suppression": 0.9999941361151817
+        },
+        "last_epoch": 480,
+        "last_feedback": {
+          "air_q": 0.02198362447129058,
+          "evap_dry_same_state_kg": 0.006089568599862815,
+          "evap_real_kg": 1.0743482674371973e-8,
+          "suppression": 0.9999982357563597
+        },
+        "last_owner": "5d637e8ec6c0c7d791735231074f8db350fa021b21b66f8aea42503b75f76f0a",
+        "last_sidecar": {
+          "air": {
+            "dry_kg": 135,
+            "enthalpy_J": 11410121.380862944,
+            "vapor_kg": 3.0344974316424422
+          },
+          "air_initial": {
+            "dry_kg": 135,
+            "enthalpy_J": 11521790.785095789,
+            "vapor_kg": 3.034661065136064
+          },
+          "base_enthalpy_J": 13991691532.97401,
+          "base_ledger": {
+            "deposition": 0.5891120692023736,
+            "erosion": 0.5891120692023738,
+            "inc": 0,
+            "infiltration": 0.0535731899371793,
+            "longwave_in_J": 7676593.3082886925,
+            "longwave_out_J": 9425155.307483392,
+            "out": 2.3726711628584107,
+            "rain": 0.16200000000000042,
+            "rain_J": 18181745.999999978,
+            "release": 0.5353559925282105,
+            "sensible_in_J": 0,
+            "sensible_out_J": 1080537.2694990363,
+            "shortwave_J": 5184000,
+            "solid_out": 0,
+            "solid_out_J": 0,
+            "vapor_kg": 0.9368380421005341,
+            "vapor_latent_J": 2295253.203146307,
+            "vapor_sensible_J": 105153.96083470341,
+            "water_out_J": 266318497.37852773
+          },
+          "base_water_kg": 69791.42666016462,
+          "case": "mixed",
+          "ce": 0.0013,
+          "epoch": 480,
+          "hs": 10,
+          "internal": {
+            "condensed_kg": 0.00016834160957037892,
+            "evaporated_kg": 0.000004708115947280739,
+            "mass_enthalpy_J": -417.3444392663076,
+            "sensible_J": -111252.05979357612
+          },
+          "origin": "e9eb975439cee0dc77662f13580b58db3692dc411c58b0d6ef1dc0f32ae961fa",
+          "version": "P4RC-v1"
+        },
+        "max_feedback_streak": 220,
+        "max_residuals": {
+          "enthalpy_res_J": 0.00016123056411743164,
+          "max_energy_op": 0.000004559505214274395,
+          "signed_step_enthalpy_J": 0.0000010281801223754883,
+          "signed_step_water_kg": 1.5098825373153742e-12,
+          "solid_res_m3": 1.4210854715202004e-14,
+          "water_res_kg": 1.1823431123048067e-11
+        },
+        "max_suppression": 0.9999982357563597,
+        "peak_rss_kib": 213792,
+        "snapshots": {
+          "260": {
+            "epoch": 260,
+            "owner": "1a722c3dba26ebcc22302fa7f0635aac6a602dbff05f49beaaf856b067d89d71",
+            "sidecar_sha256": "5ebfd8f71713878930fc3efabf04a2516bba0fcf20e92ed8c7a8cf413d3144fb",
+            "territory_sha256": "3df4bca92f6ea7344e508a94c3e533a29ebb085b111f994b27602427506bf8f8",
+            "version": "P4RC-v1"
+          },
+          "261": {
+            "epoch": 261,
+            "owner": "fd9be8c4078efd53c7f18189ac4097db8e833c2a02bfdc96713dfc258fbc7cd2",
+            "sidecar_sha256": "0d51bd07fd391e8590c042e82faa902ae4a36e17466bddc7be1873e938de7938",
+            "territory_sha256": "779cbcd54d5a2707e02e39a935ae79c08cbe184345e910ff0e219a8793947b93",
+            "version": "P4RC-v1"
+          },
+          "315": {
+            "epoch": 315,
+            "owner": "eef5961238fa9efee5a2d56d84f8381b2db08e396544d708878fb0320b75d7f5",
+            "sidecar_sha256": "7dcc0d33b95fa181af192704a5ac6bb22db78dbeef2c17d202a94524a4608aa1",
+            "territory_sha256": "909173fdbb8f5dbbd32e575a6b0510fb644ff8e9c4864919c6d12b6c9062007a",
+            "version": "P4RC-v1"
+          },
+          "370": {
+            "epoch": 370,
+            "owner": "f83eea86ce96a022948dc9ecddd7010387f66ca79d9ab10a5612a4282a23cfb2",
+            "sidecar_sha256": "7ba5327dc1f83a1ab0492460030c89fae7c40d5ab99449a07a35225a97db6d5d",
+            "territory_sha256": "503f2156b22dd7631d3bea2df4fd6a58b625692701288f4e7a773dd758731b43",
+            "version": "P4RC-v1"
+          },
+          "425": {
+            "epoch": 425,
+            "owner": "642075d42dac6c4810dc20e2797ab14d974d8224502e41200ebea3617727fab8",
+            "sidecar_sha256": "5a7f56bdc552e2068e617dc737b90c6351aff8e0c5ae46d9f707e2db3214afd2",
+            "territory_sha256": "6cfea0870f173ff2da248bed23f43945b5091eb82b587dd753ba832393060f8e",
+            "version": "P4RC-v1"
+          },
+          "480": {
+            "epoch": 480,
+            "owner": "5d637e8ec6c0c7d791735231074f8db350fa021b21b66f8aea42503b75f76f0a",
+            "sidecar_sha256": "e9574e1ea6ab29dd5531064fb3831e97478b2e0adee6edb914ffa3967360531c",
+            "territory_sha256": "1c1fdc4e7c0f44b25e9130ae72fe1bb01da6fdd383ec9678b1d9b3847d144af3",
+            "version": "P4RC-v1"
+          }
+        },
+        "status": "passed",
+        "steps": 220,
+        "wall_s": 7.6059726020000085
+      },
+      "sham": {
+        "attempted_step": 480,
+        "cpu_s": 7.547278564999999,
+        "first_feedback": {
+          "air_q": 0.021984775720237847,
+          "evap_dry_same_state_kg": 0,
+          "evap_real_kg": 0,
+          "suppression": null
+        },
+        "last_epoch": 480,
+        "last_feedback": {
+          "air_q": 0.021984775720237847,
+          "evap_dry_same_state_kg": 0,
+          "evap_real_kg": 0,
+          "suppression": null
+        },
+        "last_owner": "f2043ebd6950c30b20326c6f468abc4a494121da24cc66e82dbaea3297b7b0d7",
+        "last_sidecar": {
+          "air": {
+            "dry_kg": 135,
+            "enthalpy_J": 11521790.785095789,
+            "vapor_kg": 3.034661065136064
+          },
+          "air_initial": {
+            "dry_kg": 135,
+            "enthalpy_J": 11521790.785095789,
+            "vapor_kg": 3.034661065136064
+          },
+          "base_enthalpy_J": 13991691532.97401,
+          "base_ledger": {
+            "deposition": 0.5891120692023736,
+            "erosion": 0.5891120692023738,
+            "inc": 0,
+            "infiltration": 0.0535731899371793,
+            "longwave_in_J": 7676593.3082886925,
+            "longwave_out_J": 9425155.307483392,
+            "out": 2.3726711628584107,
+            "rain": 0.16200000000000042,
+            "rain_J": 18181745.999999978,
+            "release": 0.5353559925282105,
+            "sensible_in_J": 0,
+            "sensible_out_J": 1080537.2694990363,
+            "shortwave_J": 5184000,
+            "solid_out": 0,
+            "solid_out_J": 0,
+            "vapor_kg": 0.9368380421005341,
+            "vapor_latent_J": 2295253.203146307,
+            "vapor_sensible_J": 105153.96083470341,
+            "water_out_J": 266318497.37852773
+          },
+          "base_water_kg": 69791.42666016462,
+          "case": "sham",
+          "ce": 0,
+          "epoch": 480,
+          "hs": 0,
+          "internal": {
+            "condensed_kg": 0,
+            "evaporated_kg": 0,
+            "mass_enthalpy_J": 0,
+            "sensible_J": 0
+          },
+          "origin": "e9eb975439cee0dc77662f13580b58db3692dc411c58b0d6ef1dc0f32ae961fa",
+          "version": "P4RC-v1"
+        },
+        "max_feedback_streak": 0,
+        "max_residuals": {
+          "enthalpy_res_J": 0.00015914440155029297,
+          "max_energy_op": 0.000004416986485011876,
+          "signed_step_enthalpy_J": 8.754432201385498e-7,
+          "signed_step_water_kg": 1.102708187280632e-12,
+          "solid_res_m3": 1.4210854715202004e-14,
+          "water_res_kg": 2.000888343900442e-11
+        },
+        "max_suppression": null,
+        "peak_rss_kib": 213792,
+        "snapshots": {
+          "260": {
+            "epoch": 260,
+            "owner": "c9027f68c4d0b87c9d490b8b3299f3ab7f696ef03e25cb2dd8252c9a32d9baac",
+            "sidecar_sha256": "5b89e2ad9dd3d80026cdb25326c331a60688a99e2fd38c02171c20bfca76fbc6",
+            "territory_sha256": "760142f805cecc6df5d75f4b4782c14c9775aa0d5736ee149c71bdcfc3cea979",
+            "version": "P4RC-v1"
+          },
+          "261": {
+            "epoch": 261,
+            "owner": "1ab610b3cc24436a8c7eddd47851f664c1df4fcf2ef1067015bf1ff3576aa392",
+            "sidecar_sha256": "54f23ada3f304a526d44d1a28e9a403c3c330c7d25ff01418a45d65c380bb938",
+            "territory_sha256": "a11b3c289e25c076c9956ed3c5ea4aaeb9eb1f27facd726c3933e01557c53cc6",
+            "version": "P4RC-v1"
+          },
+          "315": {
+            "epoch": 315,
+            "owner": "a927e40244abe24f75e3907dfa34b688467126e409c741ac3e5adba32adc9c44",
+            "sidecar_sha256": "677151fbf1b02c6b6433328e6227744dc4d066217aab6776b7d965e637e5e7b0",
+            "territory_sha256": "982479c0f1764bfc58f548bc73697ef295ff7275d851560ffe41f4d3d9144579",
+            "version": "P4RC-v1"
+          },
+          "370": {
+            "epoch": 370,
+            "owner": "c793d6f334263df9a7e508d11ce5d02bd8fcf12db1f3fc4811f1440e17586e6b",
+            "sidecar_sha256": "003d1c6c0d5548b10f32d968d2a4b8c12a58142fdcda123ff3cd6a5a451212f8",
+            "territory_sha256": "b56fb7eaef7700b1c0039ee2745431fc3c24ce9b20bde489502821959ee7f255",
+            "version": "P4RC-v1"
+          },
+          "425": {
+            "epoch": 425,
+            "owner": "26d07229ed39e267d7770663cb0f9a6a54f1a45b309d7b5541ca18656a93d489",
+            "sidecar_sha256": "65c0d6acfdb8aa70e618c42f9631fb8cf3ddebda51b820ad413cc274761dbc42",
+            "territory_sha256": "0c130cd4abb15561f77644de27e524b58d5ad671268f34b2770932285f421f61",
+            "version": "P4RC-v1"
+          },
+          "480": {
+            "epoch": 480,
+            "owner": "f2043ebd6950c30b20326c6f468abc4a494121da24cc66e82dbaea3297b7b0d7",
+            "sidecar_sha256": "f7e1b71b7b6ad2d511ee74fcc16cede8c8ebb3e51220788fe2816ba64af988e3",
+            "territory_sha256": "dad86391a00a93e7cc635f0c9293a7e66312b819a34b6e33aa2e525c68845e28",
+            "version": "P4RC-v1"
+          }
+        },
+        "status": "passed",
+        "steps": 220,
+        "wall_s": 7.547833830999991
+      }
+    },
+    "effects_vs_sham": {
+      "dry": {
+        "max_E_J": 40417.96592973173,
+        "max_H_m3": 0.00032046133264906906,
+        "max_relief_m": 0.00007994690952028982
+      },
+      "mixed": {
+        "max_E_J": 683.608935162425,
+        "max_H_m3": 3.2377513170533945e-8,
+        "max_relief_m": 8.1776456717364e-9
+      }
+    },
+    "experiment": "P4RE",
+    "gates": {
+      "complete": true,
+      "feedback": true,
+      "observation": true,
+      "parents": true,
+      "sham": true
+    },
+    "peak_rss_kib": 213792,
+    "status": "passed_limited",
+    "wall_s": 22.932711600000005
+  },
+  "restart_exact": true,
+  "status": "passed_limited"
+}
