@@ -1,0 +1,1043 @@
+{
+  "consumer": {
+    "attempted_step": 260,
+    "cpu_s": 0.45366373000000015,
+    "last_epoch": 260,
+    "last_owner": "1a722c3dba26ebcc22302fa7f0635aac6a602dbff05f49beaaf856b067d89d71",
+    "last_sidecar": {
+      "air": {
+        "dry_kg": 135,
+        "enthalpy_J": 11504795.503851635,
+        "vapor_kg": 3.0346568803194245
+      },
+      "air_initial": {
+        "dry_kg": 135,
+        "enthalpy_J": 11521790.785095789,
+        "vapor_kg": 3.034661065136064
+      },
+      "base_enthalpy_J": 13991691532.97401,
+      "base_ledger": {
+        "deposition": 0.5891120692023736,
+        "erosion": 0.5891120692023738,
+        "inc": 0,
+        "infiltration": 0.0535731899371793,
+        "longwave_in_J": 7676593.3082886925,
+        "longwave_out_J": 9425155.307483392,
+        "out": 2.3726711628584107,
+        "rain": 0.16200000000000042,
+        "rain_J": 18181745.999999978,
+        "release": 0.5353559925282105,
+        "sensible_in_J": 0,
+        "sensible_out_J": 1080537.2694990363,
+        "shortwave_J": 5184000,
+        "solid_out": 0,
+        "solid_out_J": 0,
+        "vapor_kg": 0.9368380421005341,
+        "vapor_latent_J": 2295253.203146307,
+        "vapor_sensible_J": 105153.96083470341,
+        "water_out_J": 266318497.37852773
+      },
+      "base_water_kg": 69791.42666016462,
+      "case": "mixed",
+      "ce": 0.0013,
+      "epoch": 260,
+      "hs": 10,
+      "internal": {
+        "condensed_kg": 0.0000049900970868818245,
+        "evaporated_kg": 8.052804481486794e-7,
+        "mass_enthalpy_J": -10.678587021971655,
+        "sensible_J": -16984.60265713463
+      },
+      "origin": "e9eb975439cee0dc77662f13580b58db3692dc411c58b0d6ef1dc0f32ae961fa",
+      "version": "P4RC-v1"
+    },
+    "max_residuals": {
+      "enthalpy_res_J": 0.000013224780559539795,
+      "max_energy_op": 0.000003814697265625,
+      "signed_step_enthalpy_J": 9.57399606704712e-7,
+      "signed_step_water_kg": 9.110981238877132e-13,
+      "solid_res_m3": 1.4210854715202004e-14,
+      "water_res_kg": 1.028865881380625e-11
+    },
+    "peak_rss_kib": 211516,
+    "snapshots": {
+      "250": {
+        "epoch": 250,
+        "owner": "ab8de2fbdfd1bd6f537bdd92d8f318cd0f7c224ecf19954c878697ca6d627a1b",
+        "sidecar_sha256": "fd63ac524e24ecc97be0fdb9e6f01f5a5c34db66391a7402dd6c645357bbb8a7",
+        "territory_sha256": "541f319b443d78595b3a71fc7301b7f62476517de30ebeff1219205335643752",
+        "version": "P4RC-v1"
+      },
+      "251": {
+        "epoch": 251,
+        "owner": "7237b92e5e5b58bcf09d7c19b1d5925a2065d2c1af3404d6936b24b254ef6a68",
+        "sidecar_sha256": "3fbe79bd31e8369f6ce9bcdfe776184d4e0a972a16eec98405ed37e6893ff2da",
+        "territory_sha256": "7000edae30a15fe92f744a516b227d361f933b72a033a321c215b405412d1e1f",
+        "version": "P4RC-v1"
+      },
+      "252": {
+        "epoch": 252,
+        "owner": "2dd977957a368198f9d05f63fd5b80cb264a666264c21161a8fe383d66469280",
+        "sidecar_sha256": "e77d744b19ba8ae019fc451f6acccc6427ed1adb2f1d415080f11517cc7108ad",
+        "territory_sha256": "baccf6d6480377b6e9aab8a0d809a3a700fbb86f8ec78dc6fe8f77bbfdc5919a",
+        "version": "P4RC-v1"
+      },
+      "253": {
+        "epoch": 253,
+        "owner": "c4a83bf577701375c3bedb7500f46601314c5a5c26260640e20a3c5d997d2492",
+        "sidecar_sha256": "4d7ead0f934c4a56619a7ff3dff73e73801ec93b2f0eaec80d8ae1519ed286d4",
+        "territory_sha256": "5bc824b202e4018a1a823b0d00727ae9f3fab50b1f4b22f4f1332c99065a0f0f",
+        "version": "P4RC-v1"
+      },
+      "254": {
+        "epoch": 254,
+        "owner": "1cab23eebc0d761545eb0e4142ae788eb2c975a3a8258deff6cd2a10a6489c75",
+        "sidecar_sha256": "bbedeba3023dd30cc6ac920eb0f49d6b8767d97c3cd4f527fabcaf94524db0b6",
+        "territory_sha256": "f87c37bec3f23821000957cc1d10a94553ef8f006508f8eefec8b4ce5ba04192",
+        "version": "P4RC-v1"
+      },
+      "255": {
+        "epoch": 255,
+        "owner": "149d3744f789d360e558db9593bfd56ed9f94d2ec16d3e4ff00537bbca5656de",
+        "sidecar_sha256": "392b31bff4adc87b4343f923fa7114ce1ad69f22589afbcc1ce2903f665cae6b",
+        "territory_sha256": "056556fff51fac0a1551462e62455b741923ae74033ee81e90510d481e42cf06",
+        "version": "P4RC-v1"
+      },
+      "256": {
+        "epoch": 256,
+        "owner": "e523f5ba1225f78481eeacbcfa3dff74ab2b49510516c3adc91d0e1d7194f9fb",
+        "sidecar_sha256": "d0c89cfaf6f022f854d728c47df029b4b9f86bb41d250cb601bd797e0064e06c",
+        "territory_sha256": "52acd2d234e6883f053d62c19643a6271ef7899e1a7200f6078667d722874478",
+        "version": "P4RC-v1"
+      },
+      "257": {
+        "epoch": 257,
+        "owner": "91ff8d7a8da41db7ebbc447a27ebecec8bc30f79cabb518f9450907db27735e1",
+        "sidecar_sha256": "74286fdd1ae1e6f001ac3c22b933a0fa662dc0d754906a2d7594186889e4886b",
+        "territory_sha256": "e9891f63539359dea5b51eac1b3def159f35d875aa265ce70592e8fbcaacea78",
+        "version": "P4RC-v1"
+      },
+      "258": {
+        "epoch": 258,
+        "owner": "7fd9a5cba59a475f10b3f2482ee47fa82b65eaa4b8db999eb21d35e24cf4ad4e",
+        "sidecar_sha256": "8e807aa111f058cfee6532a0a7fe5bfcd08466d4575c2531e4708f747230ffb4",
+        "territory_sha256": "15db0d2d0c12ce8f068e97dfcf577f7bf98b35872f2b05bf760c351fa4417dfc",
+        "version": "P4RC-v1"
+      },
+      "259": {
+        "epoch": 259,
+        "owner": "7585dbebde302e85475dc6ec081559a946610b8d61e62a2cee703f9285505f2d",
+        "sidecar_sha256": "50afe86c8d72686e0c8d670dead91842cc49808d8dc4d4e457785c74fcbeccdd",
+        "territory_sha256": "4a263617207387f43459423f380e9918ce34144482e30a709d87a47afd17ef79",
+        "version": "P4RC-v1"
+      },
+      "260": {
+        "epoch": 260,
+        "owner": "1a722c3dba26ebcc22302fa7f0635aac6a602dbff05f49beaaf856b067d89d71",
+        "sidecar_sha256": "5ebfd8f71713878930fc3efabf04a2516bba0fcf20e92ed8c7a8cf413d3144fb",
+        "territory_sha256": "3df4bca92f6ea7344e508a94c3e533a29ebb085b111f994b27602427506bf8f8",
+        "version": "P4RC-v1"
+      }
+    },
+    "status": "passed",
+    "steps": 10,
+    "wall_s": 0.45387049599992224
+  },
+  "corruptions_rejected": [
+    "territory",
+    "sidecar",
+    "epoch",
+    "version"
+  ],
+  "producer": {
+    "cases": {
+      "dry": {
+        "attempted_step": 260,
+        "cpu_s": 0.8791297610000002,
+        "last_epoch": 260,
+        "last_owner": "9d8b227c374915d6921050afddcf88526401c9359c4da02f38ee54f114dda88b",
+        "last_sidecar": {
+          "air": {
+            "dry_kg": 135,
+            "enthalpy_J": 4068196.5959211905,
+            "vapor_kg": 0.12015531832018359
+          },
+          "air_initial": {
+            "dry_kg": 135,
+            "enthalpy_J": 3778775.4181792163,
+            "vapor_kg": 0
+          },
+          "base_enthalpy_J": 13983948517.607094,
+          "base_ledger": {
+            "deposition": 0.5891120692023736,
+            "erosion": 0.5891120692023738,
+            "inc": 0,
+            "infiltration": 0.0535731899371793,
+            "longwave_in_J": 7676593.3082886925,
+            "longwave_out_J": 9425155.307483392,
+            "out": 2.3726711628584107,
+            "rain": 0.16200000000000042,
+            "rain_J": 18181745.999999978,
+            "release": 0.5353559925282105,
+            "sensible_in_J": 0,
+            "sensible_out_J": 1080537.2694990363,
+            "shortwave_J": 5184000,
+            "solid_out": 0,
+            "solid_out_J": 0,
+            "vapor_kg": 0.9368380421005341,
+            "vapor_latent_J": 2295253.203146307,
+            "vapor_sensible_J": 105153.96083470341,
+            "water_out_J": 266318497.37852773
+          },
+          "base_water_kg": 69788.39199909949,
+          "case": "dry",
+          "ce": 0.0013,
+          "epoch": 260,
+          "hs": 10,
+          "internal": {
+            "condensed_kg": 0,
+            "evaporated_kg": 0.12015531832018359,
+            "mass_enthalpy_J": 306356.5825327693,
+            "sensible_J": -16935.404790795634
+          },
+          "origin": "e9eb975439cee0dc77662f13580b58db3692dc411c58b0d6ef1dc0f32ae961fa",
+          "version": "P4RC-v1"
+        },
+        "max_residuals": {
+          "enthalpy_res_J": 0.00001220405101776123,
+          "max_energy_op": 0.000003814697265625,
+          "signed_step_enthalpy_J": 8.083879947662354e-7,
+          "signed_step_water_kg": 8.607030832410295e-13,
+          "solid_res_m3": 1.4210854715202004e-14,
+          "water_res_kg": 7.503331289626658e-12
+        },
+        "peak_rss_kib": 213472,
+        "snapshots": {
+          "240": {
+            "epoch": 240,
+            "owner": "0f9196c4809653ac738ab067dbf8c4b2cb4b07c9e92270693f47c3fc5f65c8df",
+            "sidecar_sha256": "09a41d6eeae2d22d070c2f8263a0efc2ee5581172ba2d44e1afe2ad4e0c328ae",
+            "territory_sha256": "de7b42438598b4e9d0d48a389bbe24534709f1663c5a0258933683df006b7cdc",
+            "version": "P4RC-v1"
+          },
+          "241": {
+            "epoch": 241,
+            "owner": "226a6f81a88c5a329f03bef3b18a40780ffbdd84f90f54958a8b7d39b0949c53",
+            "sidecar_sha256": "3453965b2de9e2b5b920375c0daa800fdb9e965327b02b7b3a21c5ca9ad45a70",
+            "territory_sha256": "16ef6e76e59b4b21ccce9d2f7a1e19a71750c92210c3ce9230d83dd7ac87bacf",
+            "version": "P4RC-v1"
+          },
+          "242": {
+            "epoch": 242,
+            "owner": "311ee84c1e0a30c9ca21757ddaaf954e716873a4c6fe590569f7196d778625c6",
+            "sidecar_sha256": "242cba75790794bc4333ab84ee570297e94193fce7f7f84afaf0ac742c720a85",
+            "territory_sha256": "0c6582707f282e0715f71a1c71b19b30992bc4deee26cbb969aba44380c8c6e1",
+            "version": "P4RC-v1"
+          },
+          "243": {
+            "epoch": 243,
+            "owner": "bac0e0dd8e26be39c9c0739d9539390e26fc8685edc0bd80cf0523b51843e587",
+            "sidecar_sha256": "5b1cbb6d26ca83e1a58569283fb77851f10503a4f6027d2f2347038c57983cb6",
+            "territory_sha256": "ddcd566825162306393792c5f7aa1cf43f8783f6367acfcf5814fcca1c900f0d",
+            "version": "P4RC-v1"
+          },
+          "244": {
+            "epoch": 244,
+            "owner": "b6b53d753671538ce4e9aa7089063fa4f70e4acb6c71b1ab189072819ab7f0fe",
+            "sidecar_sha256": "9ada4bcc243617729a0dbe362f3aa1d29f78ea98816a6ec9cab791ce7e1d7277",
+            "territory_sha256": "95df2641b867bc0cf79e644fe57c962f657c1dae7527676e3a0711ad59bbfedb",
+            "version": "P4RC-v1"
+          },
+          "245": {
+            "epoch": 245,
+            "owner": "7fe599c8ddfb302f988213715e566d5f297f569e77afb9363f0e2619f2ce2750",
+            "sidecar_sha256": "4711bae4ef6fa25d9975ce44db26cf5c732f96db3022b0474a4a9f26f5783cf9",
+            "territory_sha256": "35f186ab7488c91ab2e68454abea8c1765cd7db2de43d85a813252305a46a0d7",
+            "version": "P4RC-v1"
+          },
+          "246": {
+            "epoch": 246,
+            "owner": "1b2ef657a7a5ef6516a3afe633638fcc76fff05261043db62cac058073924eb0",
+            "sidecar_sha256": "d2f240970d3134942714d9ef4922d821c141cb15c2050245c9c7e67df75dab59",
+            "territory_sha256": "f2a40c8645404e0633514c0f830633b383b5066b58ada91e41b18a153b5740f9",
+            "version": "P4RC-v1"
+          },
+          "247": {
+            "epoch": 247,
+            "owner": "bd5f12f4768c09807443a11065e18a7b389bb704e0e79f519b649e924329fc20",
+            "sidecar_sha256": "db4907a926f31a95699e0d24306ea70b0cdd969696e3acf14e1f8334f0f1d539",
+            "territory_sha256": "9e0044d9a6eb9d466238e5d228a876109c2c8d64067caa1d314abcba3b2f8666",
+            "version": "P4RC-v1"
+          },
+          "248": {
+            "epoch": 248,
+            "owner": "3aab0e8738778512b40784531d34215b5bc2eb911a1527fa64e36dcecf44340f",
+            "sidecar_sha256": "a2c7575a588159e6a96554ee85187252a29ccbae2175f436f37c5d9d83aa4a32",
+            "territory_sha256": "a20dfe10ded01b6f94d2e9b9a246d115b41866277288c5b624064351e2baccfa",
+            "version": "P4RC-v1"
+          },
+          "249": {
+            "epoch": 249,
+            "owner": "bee9636bcef1bb5a2995e8cf6f56464345d2b1a3473b5b6a7253e3761c87261b",
+            "sidecar_sha256": "772d09ffedaa1e33237b3acab3e0ad4b7547a6891552a07f3f71fdf82bb8e8c6",
+            "territory_sha256": "9bd809bd7d10b615547a27f960eeeb34f9acf2fd090453f7bdec3c717e336084",
+            "version": "P4RC-v1"
+          },
+          "250": {
+            "epoch": 250,
+            "owner": "bdd3af8caa9f764268a705295b59b3d4daca27b0130ed02ea45a7f1bca30ee81",
+            "sidecar_sha256": "46ab5d3533314d4f49e08efabd0f73f1dc7fe39194ee4b2b2821c97a1def0006",
+            "territory_sha256": "fda4e2087973aa6c5b311d43770cf30d5125a646321152d8eaecfa63c3dd7fe0",
+            "version": "P4RC-v1"
+          },
+          "251": {
+            "epoch": 251,
+            "owner": "467b2e43e7d1fa8ead16f192e4fbb4ace6666b5317fb41fe5b3ceadd177d6dbf",
+            "sidecar_sha256": "39a4fb1d5147f10ede5b6e02736c4ec2961cd0c2c8c66e9b6dcb0ce57d9c4feb",
+            "territory_sha256": "ba011b351bda57fa678801819949fca7dc160312ef02d9a5c19a1a594149628f",
+            "version": "P4RC-v1"
+          },
+          "252": {
+            "epoch": 252,
+            "owner": "0b361a88e9d03a07cd046775b1b060658838cd505f9144e46a6d2dbf23ee5e9e",
+            "sidecar_sha256": "ebdede81f636c30ab81f106ca418dc86d497c83b8d9a381773cb14a54d99195f",
+            "territory_sha256": "4f8e96eed9891cd4bf5cdf8c5f4885c48dc942d05239befcbade2182b3d95535",
+            "version": "P4RC-v1"
+          },
+          "253": {
+            "epoch": 253,
+            "owner": "007f8cefacecb5a404ea1f7ad20f9a8d89da81871f52002c1239c54075602053",
+            "sidecar_sha256": "9baecef03997bea7aaca00464d4f3369592a8cd06f4daa569be56c7c782608a1",
+            "territory_sha256": "b1ca45281c444c93d45b304bafe2203c1ecc486e9e9a68e85da70d8ed6eb0b4b",
+            "version": "P4RC-v1"
+          },
+          "254": {
+            "epoch": 254,
+            "owner": "5da7313b6001ccb3a6f56d6a9f6b7fef257347fd541551887667a6e9b461a3f5",
+            "sidecar_sha256": "51c2e75060cc2dd991ce36ce946ba6e440e13dc1e1b77c09a01ca5cbc2ca47e3",
+            "territory_sha256": "2177257b8b12b819772648fd990c0099aea641bbd3f65c3b763576756e032407",
+            "version": "P4RC-v1"
+          },
+          "255": {
+            "epoch": 255,
+            "owner": "5abfc11c911a66e493cb2d20dce708d2e8fefa3267e4f5e7fc5649ffbb35d01b",
+            "sidecar_sha256": "5ab95ec66bb97beef7c612005288eeac5cf3d0d22393e911ccf86c2cf3d5f5a2",
+            "territory_sha256": "a85ddefccafec376c8511de455db5cc8e171c12945062e4b6e0ef4f068d9cadb",
+            "version": "P4RC-v1"
+          },
+          "256": {
+            "epoch": 256,
+            "owner": "c34f7b641b3cad17a39bfcd915bb7fc4935488a708de466334aeee8466910b67",
+            "sidecar_sha256": "6426e28d6fbd0d7d50db93cb3b652112473439da96d1bfcc1482cb04baa8a9a5",
+            "territory_sha256": "f1007ee96ec5e96299f0b4226671a4acd85ee964030dd1ba1d7bf7123b666a73",
+            "version": "P4RC-v1"
+          },
+          "257": {
+            "epoch": 257,
+            "owner": "776181c4d85e4098e730d2c2dabd9e3cfe6ae8cbc9124f863f0454a76e739d40",
+            "sidecar_sha256": "a6da1feca968045166989161ea24f61d572b93d20e133c75e9d47b9a7cf9ccf1",
+            "territory_sha256": "9a1c1f54ab314dada209d4bd6cc0f09c653191e6feca75b378469f3f1943ffd8",
+            "version": "P4RC-v1"
+          },
+          "258": {
+            "epoch": 258,
+            "owner": "cfffb122c6b799ecf3a19f37200470858d701bd60957d2685d1fbbbec65d62ce",
+            "sidecar_sha256": "d161a06799ed75466ee9e96fbd04cd5fd35cdd6aea4687a656f7662546537646",
+            "territory_sha256": "69fd2f6ff5635842477740d2224e8facadb13625839bd1c830c9df9a1ffddedf",
+            "version": "P4RC-v1"
+          },
+          "259": {
+            "epoch": 259,
+            "owner": "537b7d44ef0d3b29117861b055bc64de391f24a425070b5c22b3f99054d660b9",
+            "sidecar_sha256": "2234d85d59f8540dcde0a07da5ed89642eded0229cc7e84d10a3547fbb271688",
+            "territory_sha256": "87aa99db5157bfd8678528c3f66d14162606f49fc476bebd98e749b5d4d6629a",
+            "version": "P4RC-v1"
+          },
+          "260": {
+            "epoch": 260,
+            "owner": "9d8b227c374915d6921050afddcf88526401c9359c4da02f38ee54f114dda88b",
+            "sidecar_sha256": "0b82e1d1001ee600e5138557885e5eec0a8ae5c23b07bc70819162ff4aa1a9da",
+            "territory_sha256": "d80c721bab8c1527063ac1338ad71780eb922738c5aea2ca2d00cdbb53b81a3e",
+            "version": "P4RC-v1"
+          }
+        },
+        "status": "passed",
+        "steps": 20,
+        "wall_s": 0.8795966579999686
+      },
+      "mixed": {
+        "attempted_step": 260,
+        "cpu_s": 0.8796043459999998,
+        "last_epoch": 260,
+        "last_owner": "1a722c3dba26ebcc22302fa7f0635aac6a602dbff05f49beaaf856b067d89d71",
+        "last_sidecar": {
+          "air": {
+            "dry_kg": 135,
+            "enthalpy_J": 11504795.503851635,
+            "vapor_kg": 3.0346568803194245
+          },
+          "air_initial": {
+            "dry_kg": 135,
+            "enthalpy_J": 11521790.785095789,
+            "vapor_kg": 3.034661065136064
+          },
+          "base_enthalpy_J": 13991691532.97401,
+          "base_ledger": {
+            "deposition": 0.5891120692023736,
+            "erosion": 0.5891120692023738,
+            "inc": 0,
+            "infiltration": 0.0535731899371793,
+            "longwave_in_J": 7676593.3082886925,
+            "longwave_out_J": 9425155.307483392,
+            "out": 2.3726711628584107,
+            "rain": 0.16200000000000042,
+            "rain_J": 18181745.999999978,
+            "release": 0.5353559925282105,
+            "sensible_in_J": 0,
+            "sensible_out_J": 1080537.2694990363,
+            "shortwave_J": 5184000,
+            "solid_out": 0,
+            "solid_out_J": 0,
+            "vapor_kg": 0.9368380421005341,
+            "vapor_latent_J": 2295253.203146307,
+            "vapor_sensible_J": 105153.96083470341,
+            "water_out_J": 266318497.37852773
+          },
+          "base_water_kg": 69791.42666016462,
+          "case": "mixed",
+          "ce": 0.0013,
+          "epoch": 260,
+          "hs": 10,
+          "internal": {
+            "condensed_kg": 0.0000049900970868818245,
+            "evaporated_kg": 8.052804481486794e-7,
+            "mass_enthalpy_J": -10.678587021971655,
+            "sensible_J": -16984.60265713463
+          },
+          "origin": "e9eb975439cee0dc77662f13580b58db3692dc411c58b0d6ef1dc0f32ae961fa",
+          "version": "P4RC-v1"
+        },
+        "max_residuals": {
+          "enthalpy_res_J": 0.000013224780559539795,
+          "max_energy_op": 0.000003814697265625,
+          "signed_step_enthalpy_J": 9.57399606704712e-7,
+          "signed_step_water_kg": 9.110981238877132e-13,
+          "solid_res_m3": 1.4210854715202004e-14,
+          "water_res_kg": 1.0942358130705543e-11
+        },
+        "peak_rss_kib": 213600,
+        "snapshots": {
+          "240": {
+            "epoch": 240,
+            "owner": "2bd3d91a534e819eeb2cb1b7ba4f37915cd54085f00d06a5bac574b812e5e1d4",
+            "sidecar_sha256": "dd1e7038ff24d6697e0846468ca8ee02f1dc7682c9f603615b7572bbf7060710",
+            "territory_sha256": "de7b42438598b4e9d0d48a389bbe24534709f1663c5a0258933683df006b7cdc",
+            "version": "P4RC-v1"
+          },
+          "241": {
+            "epoch": 241,
+            "owner": "2a7176550ab06eda6e7982490217b33803e4f031f3b9fcd9b3b3ba94fac91a2a",
+            "sidecar_sha256": "75378f83f649209481d765824753d06af0f66cb6e2a75e240d773a190e605a01",
+            "territory_sha256": "0e24f2c95418e834e38d9b85fa012101783975c516d47a2c333376cf856607b8",
+            "version": "P4RC-v1"
+          },
+          "242": {
+            "epoch": 242,
+            "owner": "add6ae0a2fad738c5c9b0d4e18b9ed7f8ddba6acd22a98b07739d45190d86f90",
+            "sidecar_sha256": "13ccb22abd3a5e0ad08869d9299b95b969a599b8bf45acfeca4612f253b2cf70",
+            "territory_sha256": "0f26aa6ab9b7b2f83494847df1a536932904b984a87e54edceb398a611356f83",
+            "version": "P4RC-v1"
+          },
+          "243": {
+            "epoch": 243,
+            "owner": "4ba665244511fd8f652da96148c43c8e89747b9bea910e7d94f7085860f66f6a",
+            "sidecar_sha256": "a309ee06446e3a67c939835d7681805892fea95ea84a62f6a9c2a5ec0158b46e",
+            "territory_sha256": "c02ada476fc4c2d95cd7100eded61feda346d724a9ecd805071ae348ca7ccc97",
+            "version": "P4RC-v1"
+          },
+          "244": {
+            "epoch": 244,
+            "owner": "c59dbfe97c7363ddce5a80f5ce9ed87e40f96ff26953137b8054d242e15d1de4",
+            "sidecar_sha256": "0c7b4b5379186c02178a5f03c1f2504934b5a83288dc6eb3c69bdabd1775a994",
+            "territory_sha256": "36cbadf4027dcf8fb5e9c24b6c848971cbad859340c22e6c0056f739100b670e",
+            "version": "P4RC-v1"
+          },
+          "245": {
+            "epoch": 245,
+            "owner": "35d81b217ab9f2c5a4d11a9c1cc2c7cf14c0121ba4e0fb545522fa0b8008b879",
+            "sidecar_sha256": "fd9c084c8909fa373fae8da7b05b22c5ef07e6a514fc2eb28951220a7bb602e1",
+            "territory_sha256": "1fd8f2c8e9bff2651ecee244aafa00069bc8d3f7898214a7a4001553cf9e3934",
+            "version": "P4RC-v1"
+          },
+          "246": {
+            "epoch": 246,
+            "owner": "d2359ba1cf419e857dd34b6e5e93698976ad9d3d451437078e49f66c44931a14",
+            "sidecar_sha256": "b08a876ca550251a95e6d42ff8621e0ee022b6657223c965d78c0bf45c6ac2dd",
+            "territory_sha256": "c9990becfa72b0f65505201df2380a02e9553ad383df5700ae79dd1b698823a4",
+            "version": "P4RC-v1"
+          },
+          "247": {
+            "epoch": 247,
+            "owner": "2c1e527c3090ec762cd010c90472b341376bf98430e9ac8af751aa6ce3408de6",
+            "sidecar_sha256": "2618e1aed3a86f934f695e78c5ab0545c0be7b5e4c4b3daf39d51873f2516c39",
+            "territory_sha256": "f147bd36af5968eacf9ab6400320f5df76d6b141721bc9cab2f8d3db54e0959a",
+            "version": "P4RC-v1"
+          },
+          "248": {
+            "epoch": 248,
+            "owner": "1a6e6ee9a35c30af6f3d0b6abab8fc51d9d7bb17bce9350f2a6af540a67ca325",
+            "sidecar_sha256": "9ca6809ce1e0156f94c8e693c730b19473b623f6ec80812c7a3af2edd92e05fc",
+            "territory_sha256": "3379d00921a6f0eeed832420e392449da4f81d854d9fc931f37b17c234c3048d",
+            "version": "P4RC-v1"
+          },
+          "249": {
+            "epoch": 249,
+            "owner": "d38f70b0b3151b4a5437d35299c933e118142eacadd30afd098e06c5d9d33e6e",
+            "sidecar_sha256": "93af5f2734da025f796d928352a34d1c241f04f9c9a27e8e442665f7320425cb",
+            "territory_sha256": "28f26462081ba0f4957618b1edc0a164d5328d10b977ca756738e6d09e9564f5",
+            "version": "P4RC-v1"
+          },
+          "250": {
+            "epoch": 250,
+            "owner": "ab8de2fbdfd1bd6f537bdd92d8f318cd0f7c224ecf19954c878697ca6d627a1b",
+            "sidecar_sha256": "fd63ac524e24ecc97be0fdb9e6f01f5a5c34db66391a7402dd6c645357bbb8a7",
+            "territory_sha256": "541f319b443d78595b3a71fc7301b7f62476517de30ebeff1219205335643752",
+            "version": "P4RC-v1"
+          },
+          "251": {
+            "epoch": 251,
+            "owner": "7237b92e5e5b58bcf09d7c19b1d5925a2065d2c1af3404d6936b24b254ef6a68",
+            "sidecar_sha256": "3fbe79bd31e8369f6ce9bcdfe776184d4e0a972a16eec98405ed37e6893ff2da",
+            "territory_sha256": "7000edae30a15fe92f744a516b227d361f933b72a033a321c215b405412d1e1f",
+            "version": "P4RC-v1"
+          },
+          "252": {
+            "epoch": 252,
+            "owner": "2dd977957a368198f9d05f63fd5b80cb264a666264c21161a8fe383d66469280",
+            "sidecar_sha256": "e77d744b19ba8ae019fc451f6acccc6427ed1adb2f1d415080f11517cc7108ad",
+            "territory_sha256": "baccf6d6480377b6e9aab8a0d809a3a700fbb86f8ec78dc6fe8f77bbfdc5919a",
+            "version": "P4RC-v1"
+          },
+          "253": {
+            "epoch": 253,
+            "owner": "c4a83bf577701375c3bedb7500f46601314c5a5c26260640e20a3c5d997d2492",
+            "sidecar_sha256": "4d7ead0f934c4a56619a7ff3dff73e73801ec93b2f0eaec80d8ae1519ed286d4",
+            "territory_sha256": "5bc824b202e4018a1a823b0d00727ae9f3fab50b1f4b22f4f1332c99065a0f0f",
+            "version": "P4RC-v1"
+          },
+          "254": {
+            "epoch": 254,
+            "owner": "1cab23eebc0d761545eb0e4142ae788eb2c975a3a8258deff6cd2a10a6489c75",
+            "sidecar_sha256": "bbedeba3023dd30cc6ac920eb0f49d6b8767d97c3cd4f527fabcaf94524db0b6",
+            "territory_sha256": "f87c37bec3f23821000957cc1d10a94553ef8f006508f8eefec8b4ce5ba04192",
+            "version": "P4RC-v1"
+          },
+          "255": {
+            "epoch": 255,
+            "owner": "149d3744f789d360e558db9593bfd56ed9f94d2ec16d3e4ff00537bbca5656de",
+            "sidecar_sha256": "392b31bff4adc87b4343f923fa7114ce1ad69f22589afbcc1ce2903f665cae6b",
+            "territory_sha256": "056556fff51fac0a1551462e62455b741923ae74033ee81e90510d481e42cf06",
+            "version": "P4RC-v1"
+          },
+          "256": {
+            "epoch": 256,
+            "owner": "e523f5ba1225f78481eeacbcfa3dff74ab2b49510516c3adc91d0e1d7194f9fb",
+            "sidecar_sha256": "d0c89cfaf6f022f854d728c47df029b4b9f86bb41d250cb601bd797e0064e06c",
+            "territory_sha256": "52acd2d234e6883f053d62c19643a6271ef7899e1a7200f6078667d722874478",
+            "version": "P4RC-v1"
+          },
+          "257": {
+            "epoch": 257,
+            "owner": "91ff8d7a8da41db7ebbc447a27ebecec8bc30f79cabb518f9450907db27735e1",
+            "sidecar_sha256": "74286fdd1ae1e6f001ac3c22b933a0fa662dc0d754906a2d7594186889e4886b",
+            "territory_sha256": "e9891f63539359dea5b51eac1b3def159f35d875aa265ce70592e8fbcaacea78",
+            "version": "P4RC-v1"
+          },
+          "258": {
+            "epoch": 258,
+            "owner": "7fd9a5cba59a475f10b3f2482ee47fa82b65eaa4b8db999eb21d35e24cf4ad4e",
+            "sidecar_sha256": "8e807aa111f058cfee6532a0a7fe5bfcd08466d4575c2531e4708f747230ffb4",
+            "territory_sha256": "15db0d2d0c12ce8f068e97dfcf577f7bf98b35872f2b05bf760c351fa4417dfc",
+            "version": "P4RC-v1"
+          },
+          "259": {
+            "epoch": 259,
+            "owner": "7585dbebde302e85475dc6ec081559a946610b8d61e62a2cee703f9285505f2d",
+            "sidecar_sha256": "50afe86c8d72686e0c8d670dead91842cc49808d8dc4d4e457785c74fcbeccdd",
+            "territory_sha256": "4a263617207387f43459423f380e9918ce34144482e30a709d87a47afd17ef79",
+            "version": "P4RC-v1"
+          },
+          "260": {
+            "epoch": 260,
+            "owner": "1a722c3dba26ebcc22302fa7f0635aac6a602dbff05f49beaaf856b067d89d71",
+            "sidecar_sha256": "5ebfd8f71713878930fc3efabf04a2516bba0fcf20e92ed8c7a8cf413d3144fb",
+            "territory_sha256": "3df4bca92f6ea7344e508a94c3e533a29ebb085b111f994b27602427506bf8f8",
+            "version": "P4RC-v1"
+          }
+        },
+        "status": "passed",
+        "steps": 20,
+        "wall_s": 0.8800336990000233
+      },
+      "observed": {
+        "attempted_step": 260,
+        "cpu_s": 0.9578416920000006,
+        "last_epoch": 260,
+        "last_owner": "1a722c3dba26ebcc22302fa7f0635aac6a602dbff05f49beaaf856b067d89d71",
+        "last_sidecar": {
+          "air": {
+            "dry_kg": 135,
+            "enthalpy_J": 11504795.503851635,
+            "vapor_kg": 3.0346568803194245
+          },
+          "air_initial": {
+            "dry_kg": 135,
+            "enthalpy_J": 11521790.785095789,
+            "vapor_kg": 3.034661065136064
+          },
+          "base_enthalpy_J": 13991691532.97401,
+          "base_ledger": {
+            "deposition": 0.5891120692023736,
+            "erosion": 0.5891120692023738,
+            "inc": 0,
+            "infiltration": 0.0535731899371793,
+            "longwave_in_J": 7676593.3082886925,
+            "longwave_out_J": 9425155.307483392,
+            "out": 2.3726711628584107,
+            "rain": 0.16200000000000042,
+            "rain_J": 18181745.999999978,
+            "release": 0.5353559925282105,
+            "sensible_in_J": 0,
+            "sensible_out_J": 1080537.2694990363,
+            "shortwave_J": 5184000,
+            "solid_out": 0,
+            "solid_out_J": 0,
+            "vapor_kg": 0.9368380421005341,
+            "vapor_latent_J": 2295253.203146307,
+            "vapor_sensible_J": 105153.96083470341,
+            "water_out_J": 266318497.37852773
+          },
+          "base_water_kg": 69791.42666016462,
+          "case": "mixed",
+          "ce": 0.0013,
+          "epoch": 260,
+          "hs": 10,
+          "internal": {
+            "condensed_kg": 0.0000049900970868818245,
+            "evaporated_kg": 8.052804481486794e-7,
+            "mass_enthalpy_J": -10.678587021971655,
+            "sensible_J": -16984.60265713463
+          },
+          "origin": "e9eb975439cee0dc77662f13580b58db3692dc411c58b0d6ef1dc0f32ae961fa",
+          "version": "P4RC-v1"
+        },
+        "max_residuals": {
+          "enthalpy_res_J": 0.000013224780559539795,
+          "max_energy_op": 0.000003814697265625,
+          "signed_step_enthalpy_J": 9.57399606704712e-7,
+          "signed_step_water_kg": 9.110981238877132e-13,
+          "solid_res_m3": 1.4210854715202004e-14,
+          "water_res_kg": 1.0942358130705543e-11
+        },
+        "peak_rss_kib": 213856,
+        "snapshots": {
+          "240": {
+            "epoch": 240,
+            "owner": "2bd3d91a534e819eeb2cb1b7ba4f37915cd54085f00d06a5bac574b812e5e1d4",
+            "sidecar_sha256": "dd1e7038ff24d6697e0846468ca8ee02f1dc7682c9f603615b7572bbf7060710",
+            "territory_sha256": "de7b42438598b4e9d0d48a389bbe24534709f1663c5a0258933683df006b7cdc",
+            "version": "P4RC-v1"
+          },
+          "241": {
+            "epoch": 241,
+            "owner": "2a7176550ab06eda6e7982490217b33803e4f031f3b9fcd9b3b3ba94fac91a2a",
+            "sidecar_sha256": "75378f83f649209481d765824753d06af0f66cb6e2a75e240d773a190e605a01",
+            "territory_sha256": "0e24f2c95418e834e38d9b85fa012101783975c516d47a2c333376cf856607b8",
+            "version": "P4RC-v1"
+          },
+          "242": {
+            "epoch": 242,
+            "owner": "add6ae0a2fad738c5c9b0d4e18b9ed7f8ddba6acd22a98b07739d45190d86f90",
+            "sidecar_sha256": "13ccb22abd3a5e0ad08869d9299b95b969a599b8bf45acfeca4612f253b2cf70",
+            "territory_sha256": "0f26aa6ab9b7b2f83494847df1a536932904b984a87e54edceb398a611356f83",
+            "version": "P4RC-v1"
+          },
+          "243": {
+            "epoch": 243,
+            "owner": "4ba665244511fd8f652da96148c43c8e89747b9bea910e7d94f7085860f66f6a",
+            "sidecar_sha256": "a309ee06446e3a67c939835d7681805892fea95ea84a62f6a9c2a5ec0158b46e",
+            "territory_sha256": "c02ada476fc4c2d95cd7100eded61feda346d724a9ecd805071ae348ca7ccc97",
+            "version": "P4RC-v1"
+          },
+          "244": {
+            "epoch": 244,
+            "owner": "c59dbfe97c7363ddce5a80f5ce9ed87e40f96ff26953137b8054d242e15d1de4",
+            "sidecar_sha256": "0c7b4b5379186c02178a5f03c1f2504934b5a83288dc6eb3c69bdabd1775a994",
+            "territory_sha256": "36cbadf4027dcf8fb5e9c24b6c848971cbad859340c22e6c0056f739100b670e",
+            "version": "P4RC-v1"
+          },
+          "245": {
+            "epoch": 245,
+            "owner": "35d81b217ab9f2c5a4d11a9c1cc2c7cf14c0121ba4e0fb545522fa0b8008b879",
+            "sidecar_sha256": "fd9c084c8909fa373fae8da7b05b22c5ef07e6a514fc2eb28951220a7bb602e1",
+            "territory_sha256": "1fd8f2c8e9bff2651ecee244aafa00069bc8d3f7898214a7a4001553cf9e3934",
+            "version": "P4RC-v1"
+          },
+          "246": {
+            "epoch": 246,
+            "owner": "d2359ba1cf419e857dd34b6e5e93698976ad9d3d451437078e49f66c44931a14",
+            "sidecar_sha256": "b08a876ca550251a95e6d42ff8621e0ee022b6657223c965d78c0bf45c6ac2dd",
+            "territory_sha256": "c9990becfa72b0f65505201df2380a02e9553ad383df5700ae79dd1b698823a4",
+            "version": "P4RC-v1"
+          },
+          "247": {
+            "epoch": 247,
+            "owner": "2c1e527c3090ec762cd010c90472b341376bf98430e9ac8af751aa6ce3408de6",
+            "sidecar_sha256": "2618e1aed3a86f934f695e78c5ab0545c0be7b5e4c4b3daf39d51873f2516c39",
+            "territory_sha256": "f147bd36af5968eacf9ab6400320f5df76d6b141721bc9cab2f8d3db54e0959a",
+            "version": "P4RC-v1"
+          },
+          "248": {
+            "epoch": 248,
+            "owner": "1a6e6ee9a35c30af6f3d0b6abab8fc51d9d7bb17bce9350f2a6af540a67ca325",
+            "sidecar_sha256": "9ca6809ce1e0156f94c8e693c730b19473b623f6ec80812c7a3af2edd92e05fc",
+            "territory_sha256": "3379d00921a6f0eeed832420e392449da4f81d854d9fc931f37b17c234c3048d",
+            "version": "P4RC-v1"
+          },
+          "249": {
+            "epoch": 249,
+            "owner": "d38f70b0b3151b4a5437d35299c933e118142eacadd30afd098e06c5d9d33e6e",
+            "sidecar_sha256": "93af5f2734da025f796d928352a34d1c241f04f9c9a27e8e442665f7320425cb",
+            "territory_sha256": "28f26462081ba0f4957618b1edc0a164d5328d10b977ca756738e6d09e9564f5",
+            "version": "P4RC-v1"
+          },
+          "250": {
+            "epoch": 250,
+            "owner": "ab8de2fbdfd1bd6f537bdd92d8f318cd0f7c224ecf19954c878697ca6d627a1b",
+            "sidecar_sha256": "fd63ac524e24ecc97be0fdb9e6f01f5a5c34db66391a7402dd6c645357bbb8a7",
+            "territory_sha256": "541f319b443d78595b3a71fc7301b7f62476517de30ebeff1219205335643752",
+            "version": "P4RC-v1"
+          },
+          "251": {
+            "epoch": 251,
+            "owner": "7237b92e5e5b58bcf09d7c19b1d5925a2065d2c1af3404d6936b24b254ef6a68",
+            "sidecar_sha256": "3fbe79bd31e8369f6ce9bcdfe776184d4e0a972a16eec98405ed37e6893ff2da",
+            "territory_sha256": "7000edae30a15fe92f744a516b227d361f933b72a033a321c215b405412d1e1f",
+            "version": "P4RC-v1"
+          },
+          "252": {
+            "epoch": 252,
+            "owner": "2dd977957a368198f9d05f63fd5b80cb264a666264c21161a8fe383d66469280",
+            "sidecar_sha256": "e77d744b19ba8ae019fc451f6acccc6427ed1adb2f1d415080f11517cc7108ad",
+            "territory_sha256": "baccf6d6480377b6e9aab8a0d809a3a700fbb86f8ec78dc6fe8f77bbfdc5919a",
+            "version": "P4RC-v1"
+          },
+          "253": {
+            "epoch": 253,
+            "owner": "c4a83bf577701375c3bedb7500f46601314c5a5c26260640e20a3c5d997d2492",
+            "sidecar_sha256": "4d7ead0f934c4a56619a7ff3dff73e73801ec93b2f0eaec80d8ae1519ed286d4",
+            "territory_sha256": "5bc824b202e4018a1a823b0d00727ae9f3fab50b1f4b22f4f1332c99065a0f0f",
+            "version": "P4RC-v1"
+          },
+          "254": {
+            "epoch": 254,
+            "owner": "1cab23eebc0d761545eb0e4142ae788eb2c975a3a8258deff6cd2a10a6489c75",
+            "sidecar_sha256": "bbedeba3023dd30cc6ac920eb0f49d6b8767d97c3cd4f527fabcaf94524db0b6",
+            "territory_sha256": "f87c37bec3f23821000957cc1d10a94553ef8f006508f8eefec8b4ce5ba04192",
+            "version": "P4RC-v1"
+          },
+          "255": {
+            "epoch": 255,
+            "owner": "149d3744f789d360e558db9593bfd56ed9f94d2ec16d3e4ff00537bbca5656de",
+            "sidecar_sha256": "392b31bff4adc87b4343f923fa7114ce1ad69f22589afbcc1ce2903f665cae6b",
+            "territory_sha256": "056556fff51fac0a1551462e62455b741923ae74033ee81e90510d481e42cf06",
+            "version": "P4RC-v1"
+          },
+          "256": {
+            "epoch": 256,
+            "owner": "e523f5ba1225f78481eeacbcfa3dff74ab2b49510516c3adc91d0e1d7194f9fb",
+            "sidecar_sha256": "d0c89cfaf6f022f854d728c47df029b4b9f86bb41d250cb601bd797e0064e06c",
+            "territory_sha256": "52acd2d234e6883f053d62c19643a6271ef7899e1a7200f6078667d722874478",
+            "version": "P4RC-v1"
+          },
+          "257": {
+            "epoch": 257,
+            "owner": "91ff8d7a8da41db7ebbc447a27ebecec8bc30f79cabb518f9450907db27735e1",
+            "sidecar_sha256": "74286fdd1ae1e6f001ac3c22b933a0fa662dc0d754906a2d7594186889e4886b",
+            "territory_sha256": "e9891f63539359dea5b51eac1b3def159f35d875aa265ce70592e8fbcaacea78",
+            "version": "P4RC-v1"
+          },
+          "258": {
+            "epoch": 258,
+            "owner": "7fd9a5cba59a475f10b3f2482ee47fa82b65eaa4b8db999eb21d35e24cf4ad4e",
+            "sidecar_sha256": "8e807aa111f058cfee6532a0a7fe5bfcd08466d4575c2531e4708f747230ffb4",
+            "territory_sha256": "15db0d2d0c12ce8f068e97dfcf577f7bf98b35872f2b05bf760c351fa4417dfc",
+            "version": "P4RC-v1"
+          },
+          "259": {
+            "epoch": 259,
+            "owner": "7585dbebde302e85475dc6ec081559a946610b8d61e62a2cee703f9285505f2d",
+            "sidecar_sha256": "50afe86c8d72686e0c8d670dead91842cc49808d8dc4d4e457785c74fcbeccdd",
+            "territory_sha256": "4a263617207387f43459423f380e9918ce34144482e30a709d87a47afd17ef79",
+            "version": "P4RC-v1"
+          },
+          "260": {
+            "epoch": 260,
+            "owner": "1a722c3dba26ebcc22302fa7f0635aac6a602dbff05f49beaaf856b067d89d71",
+            "sidecar_sha256": "5ebfd8f71713878930fc3efabf04a2516bba0fcf20e92ed8c7a8cf413d3144fb",
+            "territory_sha256": "3df4bca92f6ea7344e508a94c3e533a29ebb085b111f994b27602427506bf8f8",
+            "version": "P4RC-v1"
+          }
+        },
+        "status": "passed",
+        "steps": 20,
+        "wall_s": 0.9583153590000393
+      },
+      "sham": {
+        "attempted_step": 260,
+        "cpu_s": 0.8743822800000003,
+        "last_epoch": 260,
+        "last_owner": "c9027f68c4d0b87c9d490b8b3299f3ab7f696ef03e25cb2dd8252c9a32d9baac",
+        "last_sidecar": {
+          "air": {
+            "dry_kg": 135,
+            "enthalpy_J": 11521790.785095789,
+            "vapor_kg": 3.034661065136064
+          },
+          "air_initial": {
+            "dry_kg": 135,
+            "enthalpy_J": 11521790.785095789,
+            "vapor_kg": 3.034661065136064
+          },
+          "base_enthalpy_J": 13991691532.97401,
+          "base_ledger": {
+            "deposition": 0.5891120692023736,
+            "erosion": 0.5891120692023738,
+            "inc": 0,
+            "infiltration": 0.0535731899371793,
+            "longwave_in_J": 7676593.3082886925,
+            "longwave_out_J": 9425155.307483392,
+            "out": 2.3726711628584107,
+            "rain": 0.16200000000000042,
+            "rain_J": 18181745.999999978,
+            "release": 0.5353559925282105,
+            "sensible_in_J": 0,
+            "sensible_out_J": 1080537.2694990363,
+            "shortwave_J": 5184000,
+            "solid_out": 0,
+            "solid_out_J": 0,
+            "vapor_kg": 0.9368380421005341,
+            "vapor_latent_J": 2295253.203146307,
+            "vapor_sensible_J": 105153.96083470341,
+            "water_out_J": 266318497.37852773
+          },
+          "base_water_kg": 69791.42666016462,
+          "case": "sham",
+          "ce": 0,
+          "epoch": 260,
+          "hs": 0,
+          "internal": {
+            "condensed_kg": 0,
+            "evaporated_kg": 0,
+            "mass_enthalpy_J": 0,
+            "sensible_J": 0
+          },
+          "origin": "e9eb975439cee0dc77662f13580b58db3692dc411c58b0d6ef1dc0f32ae961fa",
+          "version": "P4RC-v1"
+        },
+        "max_residuals": {
+          "enthalpy_res_J": 0.000013049691915512085,
+          "max_energy_op": 0.0000038642092476948164,
+          "signed_step_enthalpy_J": 8.009374141693115e-7,
+          "signed_step_water_kg": 1.150366355450426e-12,
+          "solid_res_m3": 1.4210854715202004e-14,
+          "water_res_kg": 1.3642420526593924e-11
+        },
+        "peak_rss_kib": 213728,
+        "snapshots": {
+          "240": {
+            "epoch": 240,
+            "owner": "30624238f066f840cb866e7fe06b3cdbfb33957edbedd5affd19f69a82affa9d",
+            "sidecar_sha256": "26a0cc677eb16f12bdbab62b34968f1936383fe1e7a2e145cd38da0dda707ffa",
+            "territory_sha256": "de7b42438598b4e9d0d48a389bbe24534709f1663c5a0258933683df006b7cdc",
+            "version": "P4RC-v1"
+          },
+          "241": {
+            "epoch": 241,
+            "owner": "dfa9eada1964f95d7255fb9243a24e047a8ce17726feffaaa7ddbeb45b08cff2",
+            "sidecar_sha256": "4d2aefa8de05ec3af637410725fc68aece4161b98c0417c8c1cb12e35e070283",
+            "territory_sha256": "29a80e690712eceb4b4c38faa1238cf71a0bc08c3b4181550857b328f3b1a013",
+            "version": "P4RC-v1"
+          },
+          "242": {
+            "epoch": 242,
+            "owner": "da267871c52be79318789cea15b66306a4d5e3458a771bced0db7e726c7d854b",
+            "sidecar_sha256": "112fb8a56cb5621254520acfb0320b9328a743afd315edccf443181a5c23abec",
+            "territory_sha256": "0bbfda3be4fb6941fccdd1e489260016375dca87de0de0323fdee38ea182d86a",
+            "version": "P4RC-v1"
+          },
+          "243": {
+            "epoch": 243,
+            "owner": "7a9027900d74b7c8524f670e7cc6b8bf1b43d33560dbf666319cfb8c9cb72b8a",
+            "sidecar_sha256": "f17ec5a0e91757be1dc2ad6c137114416eec999b84e4d4814dbcb1c122bf95fe",
+            "territory_sha256": "bc5c30985c639a2d1f1f32f622e8463f4c7ced6bd2dee0ec421f60d7d918f966",
+            "version": "P4RC-v1"
+          },
+          "244": {
+            "epoch": 244,
+            "owner": "0ce906595a55828ac26c21cc851189a509592269031fbc0d005026439ed87575",
+            "sidecar_sha256": "7fa815e8724b8b8d57afc551cfa1659c6f141b61efd2d7a49917aa0fe3fad589",
+            "territory_sha256": "e3f1657ea09597c5a16de60420eda8bc4778ea2e3963c21d08448cf8abb95538",
+            "version": "P4RC-v1"
+          },
+          "245": {
+            "epoch": 245,
+            "owner": "2dc840534146ecff266ded41140280bb6d900926ef9b502faa30c4059216ed9c",
+            "sidecar_sha256": "c282fa03ad5d035300fc07a75b300b1b74b69c392bdf7a153f788c03ebd03c32",
+            "territory_sha256": "fc633e623b619d72fe2542c7fad499af76cff413800f4bcc777ce0e4496d3495",
+            "version": "P4RC-v1"
+          },
+          "246": {
+            "epoch": 246,
+            "owner": "71de95f359274224f68a5f8c8bd3f44e06d71602f8b790f141e842a7090d314e",
+            "sidecar_sha256": "5b92c6bcc76538b32da14bc7252138948edf481521b1a26728dd9ea76c022f5f",
+            "territory_sha256": "58e0cba5d37feb630cd51a8909705c3f3ab5c9b4de3a28970aa337a5eb2f9ee8",
+            "version": "P4RC-v1"
+          },
+          "247": {
+            "epoch": 247,
+            "owner": "4ec9f061c19379e71f183c9758d4d4c5a4b37537a8dfa4cedbc1f8851121842b",
+            "sidecar_sha256": "774ce44b08136a90591a5cd35453c4c8506e57ee4221ad366fed130ee39c1eeb",
+            "territory_sha256": "18e19c500699b810dd7ed7d753eeb87299caff1c0a7c088a91beda8854f965c6",
+            "version": "P4RC-v1"
+          },
+          "248": {
+            "epoch": 248,
+            "owner": "8513449950580da0fc236721bf439ba7120d7ab55ab45155bd1e5d9433578dc7",
+            "sidecar_sha256": "7de81e155de00c977af228d61a806b769a76c17088ec79819dd9ff0ff8fee4ed",
+            "territory_sha256": "f4e8b2a8762c47aca190db3d57d3d90d8e1dc01929584921ef88ee61f3f0c842",
+            "version": "P4RC-v1"
+          },
+          "249": {
+            "epoch": 249,
+            "owner": "affcd5c2ecaa0cfecaab7605f376954f22f3554957ab962beef540f9fe77a263",
+            "sidecar_sha256": "c0adca4f73549f1e0ad15367a2378700e3a094636c10f94118838d2b4a933f5d",
+            "territory_sha256": "660a579884323889eae3e238a3388377e141da68313809acc2a952408260249d",
+            "version": "P4RC-v1"
+          },
+          "250": {
+            "epoch": 250,
+            "owner": "44827518722ea4e3c695404dd39cc27f9ff0cc1cd05d1e1a682c7545ee79eebc",
+            "sidecar_sha256": "d0dac82e231e8a36cd02bbd2427ef57812e8bc43d981a9780c9c2f02864fc88c",
+            "territory_sha256": "15a520d266076f9915934c780bd6be4351d2b27ec704e04977ae3fb06446275e",
+            "version": "P4RC-v1"
+          },
+          "251": {
+            "epoch": 251,
+            "owner": "3b93d00ffc890bbe73bf2a3335096b6c45a1290b695b5de4c0410137810177cc",
+            "sidecar_sha256": "1e340b5166247116fc45703ab60cdacedb48f3829202e6ec89ffacbb274406c5",
+            "territory_sha256": "02bd5db2b32bcfb542da5c269d512e9d0cea9f7fda77976c1bec426ee20e30da",
+            "version": "P4RC-v1"
+          },
+          "252": {
+            "epoch": 252,
+            "owner": "26b8e5963c3ff7e482afd7b8eda8e7e6807fa2d85c63ebcc6559740d92c7a996",
+            "sidecar_sha256": "eb3a8d3f4c161136f48991ce873588bf28cdcca0b6bee4f2cefef8c2db0dbcac",
+            "territory_sha256": "65574c73c063ca63e6cd3c933f9e0580bf6ac181605fffbfb61ccb8cec8f018b",
+            "version": "P4RC-v1"
+          },
+          "253": {
+            "epoch": 253,
+            "owner": "bf9fbcb64e4a85a380eea9abe275f618228c51d7250924d8f62c78091bde42a3",
+            "sidecar_sha256": "44c98936fb4efc283c494648a16d15eee86ff03156b3bb96e00d1f5778d71fad",
+            "territory_sha256": "5ffa685de3e9b58c0d52c5a17a30a7d1cc12f2f28957bfa550fbf42912d02335",
+            "version": "P4RC-v1"
+          },
+          "254": {
+            "epoch": 254,
+            "owner": "50f17404d62ecb360c70dcdb5d5670478ddc073b8ec6b7dc067202ecf3b17c5c",
+            "sidecar_sha256": "499b38d58739b3b040bde4bad6cafda2c2298f7a4de9c636847ecf1572902c55",
+            "territory_sha256": "ccf981b9d4fc3dae08ae499559528efd0de99f595fca637d7126098a77c81ba8",
+            "version": "P4RC-v1"
+          },
+          "255": {
+            "epoch": 255,
+            "owner": "5a5805a29635b2539920aeef8d59612cdcd2891b97ec7f0672cef0e85d28bb5b",
+            "sidecar_sha256": "4977a7adda47969bb56c9eca5e99a8c5c3b363446290da0de0629aa8bd9ff3f5",
+            "territory_sha256": "968baf55a0a68580a9139cd0023cb31212f90f1fd69807801ef8a2e6895ec25f",
+            "version": "P4RC-v1"
+          },
+          "256": {
+            "epoch": 256,
+            "owner": "2eb1f173e04873f206a75a52398121d89f55a9a039b65e37419f8c56207d312b",
+            "sidecar_sha256": "19567ae00b9ab0ba398d418b23cec94cb29e71a35c9dd0f94d338944dc7de36b",
+            "territory_sha256": "fb3eccb2d18b3b8008c8d7d9f5615fff5cc63d9efd39444140901001c0879f5b",
+            "version": "P4RC-v1"
+          },
+          "257": {
+            "epoch": 257,
+            "owner": "98cb3fdbc2ca0defdf4da4e4dd197fb141e93e4d39a7126ded674e087864b23b",
+            "sidecar_sha256": "5b043d43937767067bdbad90c49c2016ede92df52ac8920d8d67003461778e55",
+            "territory_sha256": "f57a2270f51d98e8421cfd11dedbd9e0751df3f7668ef93cdbd9c81baca701a9",
+            "version": "P4RC-v1"
+          },
+          "258": {
+            "epoch": 258,
+            "owner": "61597853fb88fca457e7c7ec028a3af16e0b4c8b9af65b27885a26891c9a91ca",
+            "sidecar_sha256": "4bce7f3a5f281ddd1aedeb390c17d331e699aafed775441c0ea4b1fd268576fc",
+            "territory_sha256": "547c94d4efd9a44776c6e6c6dd6e1c510dbe3dbb6d9b09c9c8ca1b67000e02c0",
+            "version": "P4RC-v1"
+          },
+          "259": {
+            "epoch": 259,
+            "owner": "464bf32f826ba0d0a551c06ec3fad8ceeb935ec8c6276a24ce437c9a239d5ff3",
+            "sidecar_sha256": "f0f6dd99971be37d9fc53ecfd1ef984b715cf7b0af8a5ebfe0e0fdb14e172161",
+            "territory_sha256": "dff53f949d4f41caaac3690b6a1ddc90e2a754b54d6e41e2fc57767eb555cfd0",
+            "version": "P4RC-v1"
+          },
+          "260": {
+            "epoch": 260,
+            "owner": "c9027f68c4d0b87c9d490b8b3299f3ab7f696ef03e25cb2dd8252c9a32d9baac",
+            "sidecar_sha256": "5b89e2ad9dd3d80026cdb25326c331a60688a99e2fd38c02171c20bfca76fbc6",
+            "territory_sha256": "760142f805cecc6df5d75f4b4782c14c9775aa0d5736ee149c71bdcfc3cea979",
+            "version": "P4RC-v1"
+          }
+        },
+        "status": "passed",
+        "steps": 20,
+        "wall_s": 0.8748512500000061
+      }
+    },
+    "effects_vs_sham": {
+      "dry": {
+        "max_E_J": 1335.0461840480566,
+        "max_H_m3": 8.300863001686754e-7,
+        "max_relief_m": 2.1947049733128665e-8
+      },
+      "mixed": {
+        "max_E_J": 77.59461161494255,
+        "max_H_m3": 4.840123614402447e-11,
+        "max_relief_m": 1.6560086635308835e-12
+      }
+    },
+    "experiment": "P4RC",
+    "gates": {
+      "active_exchange": true,
+      "complete": true,
+      "legacy_first_stage_exact": true,
+      "observed_exact": true,
+      "parent_verified": true,
+      "sham": true,
+      "source_immutable": true
+    },
+    "peak_rss_kib": 213856,
+    "pins": {
+      "e81ra_discharge.py": "8e1a0b7cd73133045696feb034a780b3e915b0d0",
+      "e81rb_integration.py": "74cb68e73b9fdd1c453f4deb3482cf88215dd4dc"
+    },
+    "status": "passed_limited",
+    "wall_s": 4.306182367000019
+  },
+  "restart_exact": true,
+  "status": "passed_limited"
+}

@@ -1,0 +1,34 @@
+name: WorldLab P4RC durable coupled archive
+on:
+  push:
+    branches: [research/p4r-moisture]
+    paths: [.github/workflows/worldlab-archive-p4rc.yml]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Retain original ZIP and audit compound state
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0
+          d=evidence/P4/P4RC
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15902880495/zip > "$d/p4rc-coupled.zip"
+          status=0
+          python experiments/archive_p4rc.py || status=$?
+          test -f "$d/archive_manifest.json"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$d/p4rc-coupled.zip" "$d/archive_manifest.json" "$d/supplemental_audit.json"
+          git commit -m "evidence: retain P4RC coupled trajectory and audit"
+          git push origin HEAD:refs/heads/research/p4r-moisture
+          exit "$status"
