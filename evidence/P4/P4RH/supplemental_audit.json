@@ -1,0 +1,88 @@
+{
+  "diagnostics": {
+    "dry": {
+      "mix_energy_J": 1.8189894035458565e-12,
+      "mix_water_kg": 5.4210104585307387e-20,
+      "stage_energy_J": 9.920040611177683e-08,
+      "stage_water_kg": 5.125360110825629e-13,
+      "surface_energy_J": 1.47505119230118e-08,
+      "surface_water_kg": 1.078736404402144e-13
+    },
+    "mixed": {
+      "mix_energy_J": 3.637978807091713e-12,
+      "mix_water_kg": 8.673617379884035e-19,
+      "stage_energy_J": 1.211228664033115e-07,
+      "stage_water_kg": 3.080045684756704e-13,
+      "surface_energy_J": 1.4800614955845504e-08,
+      "surface_water_kg": 9.211451812444394e-14
+    },
+    "no_mix": {
+      "mix_energy_J": 0.0,
+      "mix_water_kg": 0.0,
+      "stage_energy_J": 1.0500298230908811e-07,
+      "stage_water_kg": 5.976155442906361e-13,
+      "surface_energy_J": 1.476531963362504e-08,
+      "surface_water_kg": 1.0930508207536091e-13
+    },
+    "observed": {
+      "mix_energy_J": 1.8189894035458565e-12,
+      "mix_water_kg": 5.4210104585307387e-20,
+      "stage_energy_J": 9.920040611177683e-08,
+      "stage_water_kg": 5.125360110825629e-13,
+      "surface_energy_J": 1.47505119230118e-08,
+      "surface_water_kg": 1.078736404402144e-13
+    },
+    "restart": {
+      "mix_energy_J": 1.8189894035458565e-12,
+      "mix_water_kg": 5.4210104585307387e-20,
+      "stage_energy_J": 7.62956915423274e-08,
+      "stage_water_kg": 3.993742863543995e-13,
+      "surface_energy_J": 1.47505119230118e-08,
+      "surface_water_kg": 1.078736404402144e-13
+    },
+    "sham": {
+      "mix_energy_J": 0.0,
+      "mix_water_kg": 0.0,
+      "stage_energy_J": 0.0,
+      "stage_water_kg": 0.0,
+      "surface_energy_J": 0.0,
+      "surface_water_kg": 0.0
+    }
+  },
+  "feedback_kg": 5.706170227725595e-10,
+  "final_internal": {
+    "dry": {
+      "condensed_kg": 0.0,
+      "evaporated_kg": 0.12014164262946654,
+      "mass_enthalpy_J": 306321.71402193286,
+      "sensible_J": -16935.405332180933
+    },
+    "mixed": {
+      "condensed_kg": 4.9642373122189585e-06,
+      "evaporated_kg": 7.794197668675612e-07,
+      "mass_enthalpy_J": -10.678545015685163,
+      "sensible_J": -16984.60266101345
+    },
+    "no_mix": {
+      "condensed_kg": 0.0,
+      "evaporated_kg": 0.12013985101944631,
+      "mass_enthalpy_J": 306317.1460077417,
+      "sensible_J": -16935.40539649773
+    },
+    "observed": {
+      "condensed_kg": 0.0,
+      "evaporated_kg": 0.12014164262946654,
+      "mass_enthalpy_J": 306321.71402193286,
+      "sensible_J": -16935.405332180933
+    },
+    "sham": {
+      "condensed_kg": 0.0,
+      "evaporated_kg": 0.0,
+      "mass_enthalpy_J": 0.0,
+      "sensible_J": 0.0
+    }
+  },
+  "scope": "all retained surface and mixing incidence, snapshot bytes, reported global gates, first-stage arrays, observation and suffix; no new physical execution; semantic corruption and source/guards by readback",
+  "status": "passed",
+  "steps_audited": 110
+}

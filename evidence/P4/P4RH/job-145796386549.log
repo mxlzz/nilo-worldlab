@@ -1,0 +1,683 @@
+﻿2026-12-05T19:22:38.5112951Z Current runner version: '2.338.2'
+2026-12-05T19:22:38.5129231Z ##[group]Runner Image Provisioner
+2026-12-05T19:22:38.5129895Z Hosted Compute Agent
+2026-12-05T19:22:38.5130366Z Version: 20261111.635
+2026-12-05T19:22:38.5130814Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-05T19:22:38.5131322Z Build Date: 2026-11-11T01:49:01Z
+2026-12-05T19:22:38.5131878Z Worker ID: {b94d7662-d4f5-4ce0-861f-f8bc6e06eab7}
+2026-12-05T19:22:38.5132386Z Region: us-west-2
+2026-12-05T19:22:38.5132784Z Cloud: AWS
+2026-12-05T19:22:38.5133156Z ##[endgroup]
+2026-12-05T19:22:38.5133985Z ##[group]Operating System
+2026-12-05T19:22:38.5134684Z Ubuntu
+2026-12-05T19:22:38.5135048Z 24.04.5
+2026-12-05T19:22:38.5135403Z LTS
+2026-12-05T19:22:38.5135769Z ##[endgroup]
+2026-12-05T19:22:38.5136474Z ##[group]Runner Image
+2026-12-05T19:22:38.5136982Z Image: ubuntu-24.04
+2026-12-05T19:22:38.5137371Z Version: 20261129.29.1
+2026-12-05T19:22:38.5138403Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-05T19:22:38.5139493Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-05T19:22:38.5140238Z ##[endgroup]
+2026-12-05T19:22:38.5141023Z ##[group]GITHUB_TOKEN Permissions
+2026-12-05T19:22:38.5142598Z Contents: read
+2026-12-05T19:22:38.5143006Z Metadata: read
+2026-12-05T19:22:38.5143414Z ##[endgroup]
+2026-12-05T19:22:38.5144920Z Secret source: Actions
+2026-12-05T19:22:38.5145575Z Cache mode: write
+2026-12-05T19:22:38.5146072Z Prepare workflow directory
+2026-12-05T19:22:38.5405709Z Prepare all required actions
+2026-12-05T19:22:38.5441301Z Getting action download info
+2026-12-05T19:22:38.9107620Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-05T19:22:40.3372896Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-12-05T19:22:40.5390584Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-05T19:22:40.9554806Z Complete job name: integration
+2026-12-05T19:22:41.0294060Z ##[group]Run actions/checkout@v4
+2026-12-05T19:22:41.0295145Z with:
+2026-12-05T19:22:41.0295968Z   persist-credentials: false
+2026-12-05T19:22:41.0297145Z   sparse-checkout-cone-mode: false
+2026-12-05T19:22:41.0299680Z   sparse-checkout: /experiments/
+/evidence/P4/P4RG/
+/evidence/P4/P4RF/
+/evidence/P7/P72K/
+/evidence/P3/RBD_SOURCE/
+/research/P3/RBD_SOURCE_MANIFEST.json
+/research/P4/P4R_H_PROTOCOLO_INTEGRACION_LOCAL.md
+
+2026-12-05T19:22:41.0302156Z   repository: mxlzz/nilo-worldlab
+2026-12-05T19:22:41.0308638Z   token: ***
+2026-12-05T19:22:41.0309419Z   ssh-strict: true
+2026-12-05T19:22:41.0310168Z   ssh-user: git
+2026-12-05T19:22:41.0310884Z   clean: true
+2026-12-05T19:22:41.0311677Z   fetch-depth: 1
+2026-12-05T19:22:41.0312423Z   fetch-tags: false
+2026-12-05T19:22:41.0313234Z   show-progress: true
+2026-12-05T19:22:41.0314004Z   lfs: false
+2026-12-05T19:22:41.0314717Z   submodules: false
+2026-12-05T19:22:41.0315538Z   set-safe-directory: true
+2026-12-05T19:22:41.0316625Z   allow-unsafe-pr-checkout: false
+2026-12-05T19:22:41.0317815Z env:
+2026-12-05T19:22:41.0318705Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-05T19:22:41.0319867Z   OPENBLAS_NUM_THREADS: 1
+2026-12-05T19:22:41.0320695Z   OMP_NUM_THREADS: 1
+2026-12-05T19:22:41.0321484Z   MKL_NUM_THREADS: 1
+2026-12-05T19:22:41.0322292Z ##[endgroup]
+2026-12-05T19:22:43.7679511Z Syncing repository: mxlzz/nilo-worldlab
+2026-12-05T19:22:43.7680834Z ##[group]Getting Git version info
+2026-12-05T19:22:43.7681266Z Working directory is '/home/runner/work/nilo-worldlab/nilo-worldlab'
+2026-12-05T19:22:43.7681927Z [command]/usr/bin/git version
+2026-12-05T19:22:43.9072487Z git version 2.56.1
+2026-12-05T19:22:43.9087641Z ##[endgroup]
+2026-12-05T19:22:43.9098152Z Temporarily overriding HOME='/home/runner/work/_temp/354be5cb-1fd5-4b3e-8958-68d9ff2a4ab2' before making global git config changes
+2026-12-05T19:22:43.9099009Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-05T19:22:43.9103188Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nilo-worldlab/nilo-worldlab
+2026-12-05T19:22:43.9550629Z Deleting the contents of '/home/runner/work/nilo-worldlab/nilo-worldlab'
+2026-12-05T19:22:43.9554979Z ##[group]Initializing the repository
+2026-12-05T19:22:43.9558334Z [command]/usr/bin/git init /home/runner/work/nilo-worldlab/nilo-worldlab
+2026-12-05T19:22:44.0116716Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-05T19:22:44.0117591Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-05T19:22:44.0118114Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-05T19:22:44.0118537Z hint: call:
+2026-12-05T19:22:44.0118786Z hint:
+2026-12-05T19:22:44.0119147Z hint: 	git config --global init.defaultBranch <name>
+2026-12-05T19:22:44.0119498Z hint:
+2026-12-05T19:22:44.0119828Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-05T19:22:44.0120400Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-05T19:22:44.0120798Z hint:
+2026-12-05T19:22:44.0121072Z hint: 	git branch -m <name>
+2026-12-05T19:22:44.0121372Z hint:
+2026-12-05T19:22:44.0121737Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-05T19:22:44.0132276Z Initialized empty Git repository in /home/runner/work/nilo-worldlab/nilo-worldlab/.git/
+2026-12-05T19:22:44.0142453Z [command]/usr/bin/git remote add origin https://github.com/mxlzz/nilo-worldlab
+2026-12-05T19:22:44.0204550Z ##[endgroup]
+2026-12-05T19:22:44.0205146Z ##[group]Disabling automatic garbage collection
+2026-12-05T19:22:44.0207393Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-05T19:22:44.0230388Z ##[endgroup]
+2026-12-05T19:22:44.0231297Z ##[group]Setting up auth
+2026-12-05T19:22:44.0235256Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-05T19:22:44.0264861Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-05T19:22:44.2952256Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-05T19:22:44.2977462Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-05T19:22:44.3131187Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-05T19:22:44.3154908Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-05T19:22:44.3303968Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-05T19:22:44.3332788Z ##[endgroup]
+2026-12-05T19:22:44.3333230Z ##[group]Fetching the repository
+2026-12-05T19:22:44.3345615Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --filter=blob:none --depth=1 origin +b32d2c0c85f774b9aab5ff31ed765104552dc5a3:refs/remotes/origin/research/p4r-air-transport
+2026-12-05T19:22:44.8759561Z From https://github.com/mxlzz/nilo-worldlab
+2026-12-05T19:22:44.8760261Z  * [new ref]         b32d2c0c85f774b9aab5ff31ed765104552dc5a3 -> origin/research/p4r-air-transport
+2026-12-05T19:22:44.8763052Z ##[endgroup]
+2026-12-05T19:22:44.8763568Z ##[group]Determining the checkout info
+2026-12-05T19:22:44.8765426Z ##[endgroup]
+2026-12-05T19:22:44.8767174Z ##[group]Setting up sparse checkout
+2026-12-05T19:22:44.8771196Z [command]/usr/bin/git config core.sparseCheckout true
+2026-12-05T19:22:44.8816014Z [command]/usr/bin/git rev-parse --git-path info/sparse-checkout
+2026-12-05T19:22:44.8835032Z .git/info/sparse-checkout
+2026-12-05T19:22:44.8849923Z ##[endgroup]
+2026-12-05T19:22:44.8850757Z ##[group]Checking out the ref
+2026-12-05T19:22:44.8852864Z [command]/usr/bin/git checkout --progress --force -B research/p4r-air-transport refs/remotes/origin/research/p4r-air-transport
+2026-12-05T19:22:45.5890610Z Switched to a new branch 'research/p4r-air-transport'
+2026-12-05T19:22:45.5899248Z branch 'research/p4r-air-transport' set up to track 'origin/research/p4r-air-transport'.
+2026-12-05T19:22:45.5904915Z ##[endgroup]
+2026-12-05T19:22:45.5944669Z [command]/usr/bin/git log -1 --format=%H
+2026-12-05T19:22:45.5964876Z b32d2c0c85f774b9aab5ff31ed765104552dc5a3
+2026-12-05T19:22:45.5972225Z ##[group]Removing auth
+2026-12-05T19:22:45.5974528Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-05T19:22:45.5997796Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-05T19:22:45.6163266Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-05T19:22:45.6186672Z http.https://github.com/.extraheader
+2026-12-05T19:22:45.6192202Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-05T19:22:45.6215841Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-05T19:22:45.6361799Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-05T19:22:45.6383145Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-05T19:22:45.6525675Z ##[endgroup]
+2026-12-05T19:22:45.6720593Z ##[group]Run actions/checkout@v4
+2026-12-05T19:22:45.6720878Z with:
+2026-12-05T19:22:45.6721123Z   ref: a3eefd26677aa203bdc5d9381d1f1825f31f681d
+2026-12-05T19:22:45.6721446Z   path: p4rb-source
+2026-12-05T19:22:45.6721693Z   persist-credentials: false
+2026-12-05T19:22:45.6721965Z   sparse-checkout-cone-mode: false
+2026-12-05T19:22:45.6722245Z   sparse-checkout: /evidence/P4/P4RB/
+
+2026-12-05T19:22:45.6722509Z   repository: mxlzz/nilo-worldlab
+2026-12-05T19:22:45.6724462Z   token: ***
+2026-12-05T19:22:45.6724679Z   ssh-strict: true
+2026-12-05T19:22:45.6724903Z   ssh-user: git
+2026-12-05T19:22:45.6725106Z   clean: true
+2026-12-05T19:22:45.6725301Z   fetch-depth: 1
+2026-12-05T19:22:45.6725543Z   fetch-tags: false
+2026-12-05T19:22:45.6725756Z   show-progress: true
+2026-12-05T19:22:45.6725967Z   lfs: false
+2026-12-05T19:22:45.6726383Z   submodules: false
+2026-12-05T19:22:45.6726629Z   set-safe-directory: true
+2026-12-05T19:22:45.6726921Z   allow-unsafe-pr-checkout: false
+2026-12-05T19:22:45.6727249Z env:
+2026-12-05T19:22:45.6727538Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-05T19:22:45.6727843Z   OPENBLAS_NUM_THREADS: 1
+2026-12-05T19:22:45.6728074Z   OMP_NUM_THREADS: 1
+2026-12-05T19:22:45.6728321Z   MKL_NUM_THREADS: 1
+2026-12-05T19:22:45.6728530Z ##[endgroup]
+2026-12-05T19:22:45.7404016Z Syncing repository: mxlzz/nilo-worldlab
+2026-12-05T19:22:45.7404663Z ##[group]Getting Git version info
+2026-12-05T19:22:45.7405147Z Working directory is '/home/runner/work/nilo-worldlab/nilo-worldlab/p4rb-source'
+2026-12-05T19:22:45.7432747Z [command]/usr/bin/git version
+2026-12-05T19:22:45.7468144Z git version 2.56.1
+2026-12-05T19:22:45.7484332Z ##[endgroup]
+2026-12-05T19:22:45.7494826Z Temporarily overriding HOME='/home/runner/work/_temp/d06f7c5b-62d2-4e8c-9a2c-1acd5c91ee21' before making global git config changes
+2026-12-05T19:22:45.7495586Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-05T19:22:45.7499796Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nilo-worldlab/nilo-worldlab/p4rb-source
+2026-12-05T19:22:45.7525774Z ##[group]Initializing the repository
+2026-12-05T19:22:45.7529014Z [command]/usr/bin/git init /home/runner/work/nilo-worldlab/nilo-worldlab/p4rb-source
+2026-12-05T19:22:45.7552869Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-05T19:22:45.7554145Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-05T19:22:45.7554816Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-05T19:22:45.7555140Z hint: call:
+2026-12-05T19:22:45.7555343Z hint:
+2026-12-05T19:22:45.7555626Z hint: 	git config --global init.defaultBranch <name>
+2026-12-05T19:22:45.7555879Z hint:
+2026-12-05T19:22:45.7556415Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-05T19:22:45.7556827Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-05T19:22:45.7557173Z hint:
+2026-12-05T19:22:45.7557393Z hint: 	git branch -m <name>
+2026-12-05T19:22:45.7557605Z hint:
+2026-12-05T19:22:45.7557898Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-05T19:22:45.7558383Z Initialized empty Git repository in /home/runner/work/nilo-worldlab/nilo-worldlab/p4rb-source/.git/
+2026-12-05T19:22:45.7564399Z [command]/usr/bin/git remote add origin https://github.com/mxlzz/nilo-worldlab
+2026-12-05T19:22:45.7587119Z ##[endgroup]
+2026-12-05T19:22:45.7587530Z ##[group]Disabling automatic garbage collection
+2026-12-05T19:22:45.7591134Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-05T19:22:45.7611731Z ##[endgroup]
+2026-12-05T19:22:45.7612145Z ##[group]Setting up auth
+2026-12-05T19:22:45.7618658Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-05T19:22:45.7642569Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-05T19:22:45.7845230Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-05T19:22:45.7871254Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-05T19:22:45.8032125Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-05T19:22:45.8058685Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-05T19:22:45.8227807Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-05T19:22:45.8255757Z ##[endgroup]
+2026-12-05T19:22:45.8256699Z ##[group]Fetching the repository
+2026-12-05T19:22:45.8263453Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --filter=blob:none --depth=1 origin a3eefd26677aa203bdc5d9381d1f1825f31f681d
+2026-12-05T19:22:46.0952112Z From https://github.com/mxlzz/nilo-worldlab
+2026-12-05T19:22:46.0953150Z  * branch            a3eefd26677aa203bdc5d9381d1f1825f31f681d -> FETCH_HEAD
+2026-12-05T19:22:46.0955870Z ##[endgroup]
+2026-12-05T19:22:46.0956872Z ##[group]Determining the checkout info
+2026-12-05T19:22:46.0958005Z ##[endgroup]
+2026-12-05T19:22:46.0958623Z ##[group]Setting up sparse checkout
+2026-12-05T19:22:46.0962856Z [command]/usr/bin/git config core.sparseCheckout true
+2026-12-05T19:22:46.0989843Z [command]/usr/bin/git rev-parse --git-path info/sparse-checkout
+2026-12-05T19:22:46.1012321Z .git/info/sparse-checkout
+2026-12-05T19:22:46.1018383Z ##[endgroup]
+2026-12-05T19:22:46.1019008Z ##[group]Checking out the ref
+2026-12-05T19:22:46.1022236Z [command]/usr/bin/git checkout --progress --force a3eefd26677aa203bdc5d9381d1f1825f31f681d
+2026-12-05T19:22:46.3671670Z Note: switching to 'a3eefd26677aa203bdc5d9381d1f1825f31f681d'.
+2026-12-05T19:22:46.3672086Z 
+2026-12-05T19:22:46.3672771Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-05T19:22:46.3673231Z changes and commit them, and you can discard any commits you make in this
+2026-12-05T19:22:46.3673836Z state without impacting any branches by switching back to a branch.
+2026-12-05T19:22:46.3674077Z 
+2026-12-05T19:22:46.3674253Z If you want to create a new branch to retain commits you create, you may
+2026-12-05T19:22:46.3674635Z do so (now or later) by using -c with the switch command. Example:
+2026-12-05T19:22:46.3674840Z 
+2026-12-05T19:22:46.3674989Z   git switch -c <new-branch-name>
+2026-12-05T19:22:46.3675160Z 
+2026-12-05T19:22:46.3675303Z Or undo this operation with:
+2026-12-05T19:22:46.3675472Z 
+2026-12-05T19:22:46.3675567Z   git switch -
+2026-12-05T19:22:46.3675706Z 
+2026-12-05T19:22:46.3675874Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-05T19:22:46.3676321Z 
+2026-12-05T19:22:46.3676569Z HEAD is now at a3eefd2 evidence: retain P4RB interface and signed budget audit
+2026-12-05T19:22:46.3678030Z ##[endgroup]
+2026-12-05T19:22:46.3710155Z [command]/usr/bin/git log -1 --format=%H
+2026-12-05T19:22:46.3729698Z a3eefd26677aa203bdc5d9381d1f1825f31f681d
+2026-12-05T19:22:46.3735962Z ##[group]Removing auth
+2026-12-05T19:22:46.3739260Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-05T19:22:46.3762347Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-05T19:22:46.3917967Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-05T19:22:46.3934645Z http.https://github.com/.extraheader
+2026-12-05T19:22:46.3940788Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-05T19:22:46.3963215Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-05T19:22:46.4112114Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-05T19:22:46.4134567Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-05T19:22:46.4278610Z ##[endgroup]
+2026-12-05T19:22:46.4427722Z ##[group]Run actions/checkout@v4
+2026-12-05T19:22:46.4427977Z with:
+2026-12-05T19:22:46.4428241Z   ref: 784b7f5ce99edde676cd985c821f558ddcf5fdeb
+2026-12-05T19:22:46.4428533Z   path: p4rc-source
+2026-12-05T19:22:46.4428785Z   persist-credentials: false
+2026-12-05T19:22:46.4429066Z   sparse-checkout-cone-mode: false
+2026-12-05T19:22:46.4429366Z   sparse-checkout: /evidence/P4/P4RC/
+
+2026-12-05T19:22:46.4429669Z   repository: mxlzz/nilo-worldlab
+2026-12-05T19:22:46.4431527Z   token: ***
+2026-12-05T19:22:46.4431765Z   ssh-strict: true
+2026-12-05T19:22:46.4431995Z   ssh-user: git
+2026-12-05T19:22:46.4432214Z   clean: true
+2026-12-05T19:22:46.4432462Z   fetch-depth: 1
+2026-12-05T19:22:46.4432677Z   fetch-tags: false
+2026-12-05T19:22:46.4432931Z   show-progress: true
+2026-12-05T19:22:46.4433163Z   lfs: false
+2026-12-05T19:22:46.4433367Z   submodules: false
+2026-12-05T19:22:46.4433606Z   set-safe-directory: true
+2026-12-05T19:22:46.4433862Z   allow-unsafe-pr-checkout: false
+2026-12-05T19:22:46.4434259Z env:
+2026-12-05T19:22:46.4434521Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-05T19:22:46.4435084Z   OPENBLAS_NUM_THREADS: 1
+2026-12-05T19:22:46.4435348Z   OMP_NUM_THREADS: 1
+2026-12-05T19:22:46.4435616Z   MKL_NUM_THREADS: 1
+2026-12-05T19:22:46.4435835Z ##[endgroup]
+2026-12-05T19:22:46.5074969Z Syncing repository: mxlzz/nilo-worldlab
+2026-12-05T19:22:46.5093068Z ##[group]Getting Git version info
+2026-12-05T19:22:46.5093514Z Working directory is '/home/runner/work/nilo-worldlab/nilo-worldlab/p4rc-source'
+2026-12-05T19:22:46.5114988Z [command]/usr/bin/git version
+2026-12-05T19:22:46.5145627Z git version 2.56.1
+2026-12-05T19:22:46.5158179Z ##[endgroup]
+2026-12-05T19:22:46.5166865Z Temporarily overriding HOME='/home/runner/work/_temp/28046feb-d1d3-494f-ad33-67528e94d082' before making global git config changes
+2026-12-05T19:22:46.5168123Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-05T19:22:46.5170768Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nilo-worldlab/nilo-worldlab/p4rc-source
+2026-12-05T19:22:46.5194583Z ##[group]Initializing the repository
+2026-12-05T19:22:46.5198404Z [command]/usr/bin/git init /home/runner/work/nilo-worldlab/nilo-worldlab/p4rc-source
+2026-12-05T19:22:46.5226987Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-05T19:22:46.5227592Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-05T19:22:46.5228345Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-05T19:22:46.5228877Z hint: call:
+2026-12-05T19:22:46.5230906Z hint:
+2026-12-05T19:22:46.5231392Z hint: 	git config --global init.defaultBranch <name>
+2026-12-05T19:22:46.5231812Z hint:
+2026-12-05T19:22:46.5232325Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-05T19:22:46.5232946Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-05T19:22:46.5233482Z hint:
+2026-12-05T19:22:46.5233759Z hint: 	git branch -m <name>
+2026-12-05T19:22:46.5234059Z hint:
+2026-12-05T19:22:46.5234531Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-05T19:22:46.5235280Z Initialized empty Git repository in /home/runner/work/nilo-worldlab/nilo-worldlab/p4rc-source/.git/
+2026-12-05T19:22:46.5236832Z [command]/usr/bin/git remote add origin https://github.com/mxlzz/nilo-worldlab
+2026-12-05T19:22:46.5267003Z ##[endgroup]
+2026-12-05T19:22:46.5267440Z ##[group]Disabling automatic garbage collection
+2026-12-05T19:22:46.5270723Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-05T19:22:46.5292704Z ##[endgroup]
+2026-12-05T19:22:46.5293087Z ##[group]Setting up auth
+2026-12-05T19:22:46.5300077Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-05T19:22:46.5322773Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-05T19:22:46.5486480Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-05T19:22:46.5503892Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-05T19:22:46.5671030Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-05T19:22:46.5689354Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-05T19:22:46.5881950Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-05T19:22:46.5911726Z ##[endgroup]
+2026-12-05T19:22:46.5912382Z ##[group]Fetching the repository
+2026-12-05T19:22:46.5919100Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --filter=blob:none --depth=1 origin 784b7f5ce99edde676cd985c821f558ddcf5fdeb
+2026-12-05T19:22:46.8586309Z From https://github.com/mxlzz/nilo-worldlab
+2026-12-05T19:22:46.8586853Z  * branch            784b7f5ce99edde676cd985c821f558ddcf5fdeb -> FETCH_HEAD
+2026-12-05T19:22:46.8596791Z ##[endgroup]
+2026-12-05T19:22:46.8597239Z ##[group]Determining the checkout info
+2026-12-05T19:22:46.8597674Z ##[endgroup]
+2026-12-05T19:22:46.8598046Z ##[group]Setting up sparse checkout
+2026-12-05T19:22:46.8599607Z [command]/usr/bin/git config core.sparseCheckout true
+2026-12-05T19:22:46.8628754Z [command]/usr/bin/git rev-parse --git-path info/sparse-checkout
+2026-12-05T19:22:46.8658576Z .git/info/sparse-checkout
+2026-12-05T19:22:46.8664591Z ##[endgroup]
+2026-12-05T19:22:46.8665391Z ##[group]Checking out the ref
+2026-12-05T19:22:46.8668777Z [command]/usr/bin/git checkout --progress --force 784b7f5ce99edde676cd985c821f558ddcf5fdeb
+2026-12-05T19:22:47.6110122Z Note: switching to '784b7f5ce99edde676cd985c821f558ddcf5fdeb'.
+2026-12-05T19:22:47.6110473Z 
+2026-12-05T19:22:47.6110672Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-05T19:22:47.6111231Z changes and commit them, and you can discard any commits you make in this
+2026-12-05T19:22:47.6111675Z state without impacting any branches by switching back to a branch.
+2026-12-05T19:22:47.6111908Z 
+2026-12-05T19:22:47.6112097Z If you want to create a new branch to retain commits you create, you may
+2026-12-05T19:22:47.6112485Z do so (now or later) by using -c with the switch command. Example:
+2026-12-05T19:22:47.6112676Z 
+2026-12-05T19:22:47.6112803Z   git switch -c <new-branch-name>
+2026-12-05T19:22:47.6112932Z 
+2026-12-05T19:22:47.6113098Z Or undo this operation with:
+2026-12-05T19:22:47.6113284Z 
+2026-12-05T19:22:47.6113382Z   git switch -
+2026-12-05T19:22:47.6113594Z 
+2026-12-05T19:22:47.6113794Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-05T19:22:47.6114137Z 
+2026-12-05T19:22:47.6114327Z HEAD is now at 784b7f5 evidence: retain P4RC coupled trajectory and audit
+2026-12-05T19:22:47.6115235Z ##[endgroup]
+2026-12-05T19:22:47.6150257Z [command]/usr/bin/git log -1 --format=%H
+2026-12-05T19:22:47.6171718Z 784b7f5ce99edde676cd985c821f558ddcf5fdeb
+2026-12-05T19:22:47.6178910Z ##[group]Removing auth
+2026-12-05T19:22:47.6182723Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-05T19:22:47.6207966Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-05T19:22:47.6365963Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-05T19:22:47.6384593Z http.https://github.com/.extraheader
+2026-12-05T19:22:47.6390618Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-05T19:22:47.6413963Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-05T19:22:47.6560155Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-05T19:22:47.6582343Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-05T19:22:47.6728386Z ##[endgroup]
+2026-12-05T19:22:47.6848187Z ##[group]Run actions/setup-python@v5
+2026-12-05T19:22:47.6848568Z with:
+2026-12-05T19:22:47.6848777Z   python-version: 3.13.18
+2026-12-05T19:22:47.6849020Z   check-latest: false
+2026-12-05T19:22:47.6850794Z   token: ***
+2026-12-05T19:22:47.6851045Z   update-environment: true
+2026-12-05T19:22:47.6851300Z   allow-prereleases: false
+2026-12-05T19:22:47.6851531Z   freethreaded: false
+2026-12-05T19:22:47.6851750Z env:
+2026-12-05T19:22:47.6852002Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-05T19:22:47.6852321Z   OPENBLAS_NUM_THREADS: 1
+2026-12-05T19:22:47.6852613Z   OMP_NUM_THREADS: 1
+2026-12-05T19:22:47.6852855Z   MKL_NUM_THREADS: 1
+2026-12-05T19:22:47.6853075Z ##[endgroup]
+2026-12-05T19:22:47.7865776Z ##[group]Installed versions
+2026-12-05T19:22:47.8520655Z (node:2630) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-05T19:22:47.8522626Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-05T19:22:47.8523067Z Successfully set up CPython (3.13.18)
+2026-12-05T19:22:47.8542255Z ##[endgroup]
+2026-12-05T19:22:47.8631665Z ##[group]Run test -f evidence/P3/RBD_SOURCE/source.zip
+2026-12-05T19:22:47.8632087Z [36;1mtest -f evidence/P3/RBD_SOURCE/source.zip[0m
+2026-12-05T19:22:47.8632697Z [36;1mtest -f evidence/P3/RBD_SOURCE/archive_manifest.json[0m
+2026-12-05T19:22:47.8633077Z [36;1mtest -f evidence/P7/P72K/p72k-integration.zip[0m
+2026-12-05T19:22:47.8633395Z [36;1mtest -f evidence/P4/P4RF/p4rf-graph.zip[0m
+2026-12-05T19:22:47.8633687Z [36;1mtest -f evidence/P4/P4RG/p4rg-local.zip[0m
+2026-12-05T19:22:47.8634040Z [36;1mtest -f p4rb-source/evidence/P4/P4RB/p4rb-interface.zip[0m
+2026-12-05T19:22:47.8634389Z [36;1mtest -f p4rc-source/evidence/P4/P4RC/p4rc-coupled.zip[0m
+2026-12-05T19:22:47.8634788Z [36;1mtest "$(git -C p4rb-source rev-parse HEAD)" = a3eefd26677aa203bdc5d9381d1f1825f31f681d[0m
+2026-12-05T19:22:47.8635301Z [36;1mtest "$(git -C p4rc-source rev-parse HEAD)" = 784b7f5ce99edde676cd985c821f558ddcf5fdeb[0m
+2026-12-05T19:22:47.8635901Z [36;1mpython -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0[0m
+2026-12-05T19:22:47.8636511Z [36;1mmkdir p4rh-env[0m
+2026-12-05T19:22:47.8636788Z [36;1mpython -m pip freeze > p4rh-env/pip-freeze.txt[0m
+2026-12-05T19:22:47.8637097Z [36;1mlscpu > p4rh-env/lscpu.txt[0m
+2026-12-05T19:22:47.8637360Z [36;1mpython -VV > p4rh-env/python.txt[0m
+2026-12-05T19:22:47.8637628Z [36;1mgit rev-parse HEAD > p4rh-env/head.txt[0m
+2026-12-05T19:22:47.8638086Z [36;1mdiff -u experiments/p4rc_reference.py experiments/p4rh_coupled.py > p4rh-env/c-h.diff || test "$?" = 1[0m
+2026-12-05T19:22:47.8638608Z [36;1mpython -m py_compile experiments/p4rh_coupled.py[0m
+2026-12-05T19:22:48.4401186Z shell: /usr/bin/bash -e {0}
+2026-12-05T19:22:48.4401535Z env:
+2026-12-05T19:22:48.4401825Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-05T19:22:48.4402199Z   OPENBLAS_NUM_THREADS: 1
+2026-12-05T19:22:48.4402430Z   OMP_NUM_THREADS: 1
+2026-12-05T19:22:48.4402641Z   MKL_NUM_THREADS: 1
+2026-12-05T19:22:48.4403000Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T19:22:48.4403372Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-12-05T19:22:48.4403779Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T19:22:48.4404107Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T19:22:48.4404420Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T19:22:48.4404776Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-12-05T19:22:48.4405071Z ##[endgroup]
+2026-12-05T19:22:52.8744263Z Collecting numpy==2.5.5
+2026-12-05T19:22:52.9283589Z   Downloading numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+2026-12-05T19:22:53.0175895Z Collecting scipy==1.18.1
+2026-12-05T19:22:53.0265969Z   Downloading scipy-1.18.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+2026-12-05T19:22:53.0663760Z Collecting xarray==2026.9.0
+2026-12-05T19:22:53.0744368Z   Downloading xarray-2026.9.0-py3-none-any.whl.metadata (12 kB)
+2026-12-05T19:22:53.1818927Z Collecting landlab==2.11.0
+2026-12-05T19:22:53.1924073Z   Downloading landlab-2.11.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (11 kB)
+2026-12-05T19:22:53.2098613Z Collecting packaging>=24.2 (from xarray==2026.9.0)
+2026-12-05T19:22:53.2179688Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+2026-12-05T19:22:53.3048625Z Collecting pandas>=2.2 (from xarray==2026.9.0)
+2026-12-05T19:22:53.3139328Z   Downloading pandas-3.1.2-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (16 kB)
+2026-12-05T19:22:53.3554918Z Collecting bmipy (from landlab==2.11.0)
+2026-12-05T19:22:53.3684168Z   Downloading bmipy-2.0.1-py3-none-any.whl.metadata (2.7 kB)
+2026-12-05T19:22:53.4564929Z Collecting matplotlib (from landlab==2.11.0)
+2026-12-05T19:22:53.4650925Z   Downloading matplotlib-3.11.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (80 kB)
+2026-12-05T19:22:53.5185703Z Collecting netcdf4 (from landlab==2.11.0)
+2026-12-05T19:22:53.5273662Z   Downloading netcdf4-1.7.5.1.post1-cp311-abi3-manylinux_2_28_x86_64.whl.metadata (1.7 kB)
+2026-12-05T19:22:53.6113801Z Collecting py-richdem (from landlab==2.11.0)
+2026-12-05T19:22:53.6225916Z   Downloading py_richdem-2.2.0rc3-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (3.0 kB)
+2026-12-05T19:22:53.6519157Z Collecting pyyaml (from landlab==2.11.0)
+2026-12-05T19:22:53.6612140Z   Downloading pyyaml-6.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+2026-12-05T19:22:53.6809293Z Collecting pyshp!=2.3.0 (from landlab==2.11.0)
+2026-12-05T19:22:53.6894763Z   Downloading pyshp-3.1.11-py3-none-any.whl.metadata (81 kB)
+2026-12-05T19:22:53.7789267Z Collecting requireit (from landlab==2.11.0)
+2026-12-05T19:22:53.7893503Z   Downloading requireit-0.12.0-py3-none-any.whl.metadata (15 kB)
+2026-12-05T19:22:53.8083657Z Collecting rich-click (from landlab==2.11.0)
+2026-12-05T19:22:53.8165756Z   Downloading rich_click-1.9.9-py3-none-any.whl.metadata (7.4 kB)
+2026-12-05T19:22:53.8506711Z Collecting statsmodels (from landlab==2.11.0)
+2026-12-05T19:22:53.8597076Z   Downloading statsmodels-0.15.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.6 kB)
+2026-12-05T19:22:53.8763363Z Collecting python-dateutil>=2.9.0 (from pandas>=2.2->xarray==2026.9.0)
+2026-12-05T19:22:53.8846580Z   Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+2026-12-05T19:22:53.9020119Z Collecting tzdata (from python-dateutil>=2.9.0->pandas>=2.2->xarray==2026.9.0)
+2026-12-05T19:22:53.9106339Z   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+2026-12-05T19:22:53.9481458Z Collecting black (from bmipy->landlab==2.11.0)
+2026-12-05T19:22:53.9571807Z   Downloading black-26.10.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (108 kB)
+2026-12-05T19:22:53.9800619Z Collecting click (from bmipy->landlab==2.11.0)
+2026-12-05T19:22:53.9885691Z   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+2026-12-05T19:22:54.0035204Z Collecting jinja2 (from bmipy->landlab==2.11.0)
+2026-12-05T19:22:54.0124174Z   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+2026-12-05T19:22:54.0260362Z Collecting mypy-extensions>=0.4.3 (from black->bmipy->landlab==2.11.0)
+2026-12-05T19:22:54.0347188Z   Downloading mypy_extensions-1.2.0-py3-none-any.whl.metadata (1.1 kB)
+2026-12-05T19:22:54.0508046Z Collecting pathspec>=1.0.0 (from black->bmipy->landlab==2.11.0)
+2026-12-05T19:22:54.0588487Z   Downloading pathspec-1.1.1-py3-none-any.whl.metadata (14 kB)
+2026-12-05T19:22:54.0830084Z Collecting platformdirs>=2 (from black->bmipy->landlab==2.11.0)
+2026-12-05T19:22:54.0923502Z   Downloading platformdirs-4.14.9-py3-none-any.whl.metadata (5.7 kB)
+2026-12-05T19:22:54.1093438Z Collecting pytokens~=0.4.0 (from black->bmipy->landlab==2.11.0)
+2026-12-05T19:22:54.1192612Z   Downloading pytokens-0.4.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+2026-12-05T19:22:54.1593203Z Collecting MarkupSafe>=2.0 (from jinja2->bmipy->landlab==2.11.0)
+2026-12-05T19:22:54.1680060Z   Downloading markupsafe-3.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+2026-12-05T19:22:54.2111945Z Collecting contourpy>=1.0.1 (from matplotlib->landlab==2.11.0)
+2026-12-05T19:22:54.2196444Z   Downloading contourpy-1.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+2026-12-05T19:22:54.2329623Z Collecting cycler>=0.10 (from matplotlib->landlab==2.11.0)
+2026-12-05T19:22:54.2411987Z   Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+2026-12-05T19:22:54.3363612Z Collecting fonttools>=4.28.2 (from matplotlib->landlab==2.11.0)
+2026-12-05T19:22:54.3448912Z   Downloading fonttools-4.69.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+2026-12-05T19:22:54.3976927Z Collecting kiwisolver>=1.3.1 (from matplotlib->landlab==2.11.0)
+2026-12-05T19:22:54.4060610Z   Downloading kiwisolver-1.5.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+2026-12-05T19:22:54.5172366Z Collecting pillow>=9 (from matplotlib->landlab==2.11.0)
+2026-12-05T19:22:54.5260099Z   Downloading pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+2026-12-05T19:22:54.5473683Z Collecting pyparsing>=3 (from matplotlib->landlab==2.11.0)
+2026-12-05T19:22:54.5555305Z   Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+2026-12-05T19:22:54.5950457Z Collecting cftime (from netcdf4->landlab==2.11.0)
+2026-12-05T19:22:54.6034722Z   Downloading cftime-1.6.6.1-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (8.8 kB)
+2026-12-05T19:22:54.6238232Z Collecting certifi (from netcdf4->landlab==2.11.0)
+2026-12-05T19:22:54.6328273Z   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+2026-12-05T19:22:54.6603177Z Collecting rich>=12 (from rich-click->landlab==2.11.0)
+2026-12-05T19:22:54.6685292Z   Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+2026-12-05T19:22:54.6871307Z Collecting markdown-it-py>=2.2.0 (from rich>=12->rich-click->landlab==2.11.0)
+2026-12-05T19:22:54.6954470Z   Downloading markdown_it_py-4.3.0-py3-none-any.whl.metadata (7.9 kB)
+2026-12-05T19:22:54.7384476Z Collecting pygments<3.0.0,>=2.13.0 (from rich>=12->rich-click->landlab==2.11.0)
+2026-12-05T19:22:54.7469413Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+2026-12-05T19:22:54.7615968Z Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=12->rich-click->landlab==2.11.0)
+2026-12-05T19:22:54.7699112Z   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+2026-12-05T19:22:54.7909671Z Collecting patsy>=0.5.6 (from statsmodels->landlab==2.11.0)
+2026-12-05T19:22:54.7992582Z   Downloading patsy-1.0.3-py2.py3-none-any.whl.metadata (3.7 kB)
+2026-12-05T19:22:54.8171565Z Collecting formulaic>=1.1.0 (from statsmodels->landlab==2.11.0)
+2026-12-05T19:22:54.8253291Z   Downloading formulaic-1.2.2-py3-none-any.whl.metadata (7.0 kB)
+2026-12-05T19:22:54.8435894Z Collecting interface-meta>=1.2.0 (from formulaic>=1.1.0->statsmodels->landlab==2.11.0)
+2026-12-05T19:22:54.8522885Z   Downloading interface_meta-2.0.1-py3-none-any.whl.metadata (6.4 kB)
+2026-12-05T19:22:54.8842982Z Collecting narwhals>=1.17 (from formulaic>=1.1.0->statsmodels->landlab==2.11.0)
+2026-12-05T19:22:54.8928752Z   Downloading narwhals-2.30.0-py3-none-any.whl.metadata (15 kB)
+2026-12-05T19:22:54.9238351Z Collecting typing-extensions>=4.2.0 (from formulaic>=1.1.0->statsmodels->landlab==2.11.0)
+2026-12-05T19:22:54.9320236Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+2026-12-05T19:22:55.1631590Z Collecting wrapt>=1.17.0rc1 (from formulaic>=1.1.0->statsmodels->landlab==2.11.0)
+2026-12-05T19:22:55.1734113Z   Downloading wrapt-2.6.0.dev1-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (7.6 kB)
+2026-12-05T19:22:55.1874366Z Downloading numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+2026-12-05T19:22:55.3060277Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 240.3 MB/s  0:00:00
+2026-12-05T19:22:55.3153798Z Downloading scipy-1.18.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+2026-12-05T19:22:55.4307153Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 315.0 MB/s  0:00:00
+2026-12-05T19:22:55.4433185Z Downloading xarray-2026.9.0-py3-none-any.whl (1.4 MB)
+2026-12-05T19:22:55.4587495Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 94.6 MB/s  0:00:00
+2026-12-05T19:22:55.4680778Z Downloading landlab-2.11.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (52.7 MB)
+2026-12-05T19:22:55.9727217Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 52.7/52.7 MB 104.3 MB/s  0:00:00
+2026-12-05T19:22:55.9810998Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+2026-12-05T19:22:55.9908964Z Downloading pandas-3.1.2-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.0 MB)
+2026-12-05T19:22:56.0223118Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.0/12.0 MB 393.8 MB/s  0:00:00
+2026-12-05T19:22:56.0312356Z Downloading pyshp-3.1.11-py3-none-any.whl (77 kB)
+2026-12-05T19:22:56.0422304Z Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+2026-12-05T19:22:56.0523128Z Downloading bmipy-2.0.1-py3-none-any.whl (8.4 kB)
+2026-12-05T19:22:56.0618735Z Downloading black-26.10.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (2.1 MB)
+2026-12-05T19:22:56.0682919Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 396.3 MB/s  0:00:00
+2026-12-05T19:22:56.0763205Z Downloading pytokens-0.4.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (268 kB)
+2026-12-05T19:22:56.0862839Z Downloading click-8.5.1-py3-none-any.whl (126 kB)
+2026-12-05T19:22:56.0956350Z Downloading mypy_extensions-1.2.0-py3-none-any.whl (5.1 kB)
+2026-12-05T19:22:56.1048314Z Downloading pathspec-1.1.1-py3-none-any.whl (57 kB)
+2026-12-05T19:22:56.1143151Z Downloading platformdirs-4.14.9-py3-none-any.whl (94 kB)
+2026-12-05T19:22:56.1240375Z Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+2026-12-05T19:22:56.1338557Z Downloading markupsafe-3.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (23 kB)
+2026-12-05T19:22:56.1434382Z Downloading matplotlib-3.11.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.9 MB)
+2026-12-05T19:22:56.1849920Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.9/9.9 MB 240.6 MB/s  0:00:00
+2026-12-05T19:22:56.1934482Z Downloading contourpy-1.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (384 kB)
+2026-12-05T19:22:56.2032142Z Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+2026-12-05T19:22:56.2148643Z Downloading fonttools-4.69.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.7 MB)
+2026-12-05T19:22:56.2335268Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.7/6.7 MB 372.5 MB/s  0:00:00
+2026-12-05T19:22:56.2423083Z Downloading kiwisolver-1.5.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.5 MB)
+2026-12-05T19:22:56.2470736Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 379.0 MB/s  0:00:00
+2026-12-05T19:22:56.2552416Z Downloading pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+2026-12-05T19:22:56.2743005Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 390.4 MB/s  0:00:00
+2026-12-05T19:22:56.2828290Z Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+2026-12-05T19:22:56.2949142Z Downloading netcdf4-1.7.5.1.post1-cp311-abi3-manylinux_2_28_x86_64.whl (10.6 MB)
+2026-12-05T19:22:56.3706735Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.6/10.6 MB 139.0 MB/s  0:00:00
+2026-12-05T19:22:56.3793019Z Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+2026-12-05T19:22:56.3888955Z Downloading cftime-1.6.6.1-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (1.7 MB)
+2026-12-05T19:22:56.3980573Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 212.8 MB/s  0:00:00
+2026-12-05T19:22:56.4077560Z Downloading py_richdem-2.2.0rc3-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (768 kB)
+2026-12-05T19:22:56.4151484Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 768.1/768.1 kB 116.8 MB/s  0:00:00
+2026-12-05T19:22:56.4240853Z Downloading pyyaml-6.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (838 kB)
+2026-12-05T19:22:56.4275860Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 838.5/838.5 kB 257.6 MB/s  0:00:00
+2026-12-05T19:22:56.4473955Z Downloading requireit-0.12.0-py3-none-any.whl (11 kB)
+2026-12-05T19:22:56.4577861Z Downloading rich_click-1.9.9-py3-none-any.whl (71 kB)
+2026-12-05T19:22:56.4674523Z Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+2026-12-05T19:22:56.4808472Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+2026-12-05T19:22:56.4867975Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 230.5 MB/s  0:00:00
+2026-12-05T19:22:56.4964485Z Downloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+2026-12-05T19:22:56.5068231Z Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+2026-12-05T19:22:56.5163448Z Downloading statsmodels-0.15.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (12.1 MB)
+2026-12-05T19:22:56.5898143Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.1/12.1 MB 165.6 MB/s  0:00:00
+2026-12-05T19:22:56.5989964Z Downloading formulaic-1.2.2-py3-none-any.whl (118 kB)
+2026-12-05T19:22:56.6087420Z Downloading interface_meta-2.0.1-py3-none-any.whl (15 kB)
+2026-12-05T19:22:56.6184495Z Downloading narwhals-2.30.0-py3-none-any.whl (510 kB)
+2026-12-05T19:22:56.6288269Z Downloading patsy-1.0.3-py2.py3-none-any.whl (233 kB)
+2026-12-05T19:22:56.6417481Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+2026-12-05T19:22:56.6512771Z Downloading wrapt-2.6.0.dev1-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (248 kB)
+2026-12-05T19:22:56.6635670Z Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+2026-12-05T19:22:57.1375296Z Installing collected packages: wrapt, tzdata, typing-extensions, requireit, pyyaml, pytokens, pyshp, pyparsing, pygments, platformdirs, pillow, pathspec, packaging, numpy, narwhals, mypy-extensions, mdurl, MarkupSafe, kiwisolver, interface-meta, fonttools, cycler, click, certifi, scipy, python-dateutil, py-richdem, patsy, markdown-it-py, jinja2, contourpy, cftime, black, rich, pandas, netcdf4, matplotlib, bmipy, xarray, rich-click, formulaic, statsmodels, landlab
+2026-12-05T19:23:12.6889232Z 
+2026-12-05T19:23:12.6921994Z Successfully installed MarkupSafe-3.0.4 black-26.10.1 bmipy-2.0.1 certifi-2026.11.20 cftime-1.6.6.1 click-8.5.1 contourpy-1.4.0 cycler-0.12.1 fonttools-4.69.1 formulaic-1.2.2 interface-meta-2.0.1 jinja2-3.1.6 kiwisolver-1.5.1 landlab-2.11.0 markdown-it-py-4.3.0 matplotlib-3.11.2 mdurl-0.1.2 mypy-extensions-1.2.0 narwhals-2.30.0 netcdf4-1.7.5.1.post1 numpy-2.5.5 packaging-26.4 pandas-3.1.2 pathspec-1.1.1 patsy-1.0.3 pillow-13.0.0 platformdirs-4.14.9 py-richdem-2.2.0rc3 pygments-2.21.0 pyparsing-3.3.3 pyshp-3.1.11 python-dateutil-4.0.0 pytokens-0.4.1 pyyaml-6.0.4 requireit-0.12.0 rich-15.0.0 rich-click-1.9.9 scipy-1.18.1 statsmodels-0.15.0 typing-extensions-4.16.0 tzdata-2026.6 wrapt-2.6.0.dev1 xarray-2026.9.0
+2026-12-05T19:23:13.0180924Z ##[group]Run python experiments/p4rh_coupled.py produce p4rh-producer p4rh-checkpoint
+2026-12-05T19:23:13.0181439Z [36;1mpython experiments/p4rh_coupled.py produce p4rh-producer p4rh-checkpoint[0m
+2026-12-05T19:23:13.0209789Z shell: /usr/bin/bash -e {0}
+2026-12-05T19:23:13.0210037Z env:
+2026-12-05T19:23:13.0210354Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-05T19:23:13.0210680Z   OPENBLAS_NUM_THREADS: 1
+2026-12-05T19:23:13.0211201Z   OMP_NUM_THREADS: 1
+2026-12-05T19:23:13.0211422Z   MKL_NUM_THREADS: 1
+2026-12-05T19:23:13.0211689Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T19:23:13.0212059Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-12-05T19:23:13.0212424Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T19:23:13.0212757Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T19:23:13.0213192Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T19:23:13.0213606Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-12-05T19:23:13.0213901Z ##[endgroup]
+2026-12-05T19:23:27.2890855Z WORLD_P4RH_PRODUCER {"cases": {"dry": {"attempted_step": 260, "cpu_s": 1.726311313, "last_epoch": 260, "last_owner": "3c64cfd69910456fd4937ceadf62673b0f683196581c9f115f60e7568ff52eb0", "max_residuals": {"enthalpy_res_J": 1.3552606105804443e-05, "max_energy_op": 3.622882104536984e-06, "signed_step_enthalpy_J": 7.67875462770462e-07, "signed_step_water_kg": 1.0285998855913197e-12, "solid_res_m3": 1.4210854715202004e-14, "water_res_kg": 7.02016222930979e-12}, "peak_rss_kib": 226080, "snapshots": {"240": {"epoch": 240, "owner": "ca045421c85ab92540a03e92ff7a5da326bb80764a498e231ca6e3cac0d0f260", "sidecar_sha256": "8ef707b239864ef256f0acc1eba4cafe1d24a919576f144b9374c25689029ad2", "territory_sha256": "de7b42438598b4e9d0d48a389bbe24534709f1663c5a0258933683df006b7cdc", "version": "P4RH-v1"}, "241": {"epoch": 241, "owner": "c94cb0c79aa536cc6d1b2e820c59e682823e2c410fcb6af6f013e002769b168c", "sidecar_sha256": "397e4a0db547427b32391f7e2a683d8cd7908ef348d0afc651c4cde903593d71", "territory_sha256": "16ef6e76e59b4b21ccce9d2f7a1e19a71750c92210c3ce9230d83dd7ac87bacf", "version": "P4RH-v1"}, "242": {"epoch": 242, "owner": "8755ab4191502cf9e15542205f9ee69762e6fd206805bee487bffce5ddf39cd4", "sidecar_sha256": "afaf45788b6d1bc67bf0f656465bfa46db0b2845e7a6c0b38c175cf9aefd244e", "territory_sha256": "8ce1ce903072fd7345e7c354091f9af72796571ab5467c967ab849f30399424f", "version": "P4RH-v1"}, "243": {"epoch": 243, "owner": "3452cb97b6c247af121560aec73579efd39c5f8b8231ea75cc10cee9e372b55a", "sidecar_sha256": "ee5716d5ed47cac6b3c764d9a9a72c918cb9f75a8312b2a0e0076c59de79c6e6", "territory_sha256": "3cfde39991c1be84711565941e0647bbc82a61f0800f6f73695289e0815f5f22", "version": "P4RH-v1"}, "244": {"epoch": 244, "owner": "4ff5a645f959c026cec0a00d81d8173cff0952c01c9c311c2fcd4df002be04bb", "sidecar_sha256": "66a49beeb893ec51b358dd79fa12c3416a39d7b8c26af63d905b70f8e8313566", "territory_sha256": "5ab7d9f171ec39cbb2ca16839a3280c348ad950fc876202db9623fd708d32ddf", "version": "P4RH-v1"}, "245": {"epoch": 245, "owner": "bda46e4711c50efb7dcccba065e0c5de40eeccf87b2529a81fbe5a45788977e8", "sidecar_sha256": "121e5cb530946aa4e750b8503662a15c291e6a3cb0f604ddca5d571b64479e84", "territory_sha256": "757894755cdfd93f7a910c6d2b089bb7b186026a1913d5851a494710fa56ed1c", "version": "P4RH-v1"}, "246": {"epoch": 246, "owner": "e581bc15f6e4d53cd4d4db115d6f3ca42c86192968fc88b9b8d24e0ba9a98c82", "sidecar_sha256": "be7ea59c1e84da5d289ab17b959e51da76e23ba02ac3706ea7cb430eb7f54766", "territory_sha256": "a9ff5df2f0ac1410a109a2480c4d2d020d51dbf4120db7a45b542417c4c152bf", "version": "P4RH-v1"}, "247": {"epoch": 247, "owner": "9e86b221a43b15b044c8dbee7b195dfad70350e2fb3d9381c503abdb2ccfd33e", "sidecar_sha256": "ae21688934090e97817068c065af9ae5b34bd53717613031a15c5b0afc41bf69", "territory_sha256": "4b8eccca669c2e7c0ee6e98f634bd3eb4a01f1a6604f3abcdeb1656d05d65d91", "version": "P4RH-v1"}, "248": {"epoch": 248, "owner": "78ad0c30b749ed53edd998e431e1e18d81c59de7f234373e2f5e8a768581d208", "sidecar_sha256": "1de2c8ec2f4867fddb33b134b2ffb079fe348b58343a23fbe8b8912a7a10c990", "territory_sha256": "376945a2475b2902c689ed12b7baf601895bfeb7da6274adaca786f496f729fe", "version": "P4RH-v1"}, "249": {"epoch": 249, "owner": "2bca0aefe942b03b1584b96f20171287019eb7967d7aa60024f387c67014e467", "sidecar_sha256": "4cd1d8f14ff9dfb77f9eb1509305b64790687e7c6279fb5536a95c375790b63d", "territory_sha256": "9a1c517e1c198a31329c34498d35c53bae0e8e4443d13bdeee5ae302f89c416a", "version": "P4RH-v1"}, "250": {"epoch": 250, "owner": "3f389202d6e5cc55441a1106a606ce36bb56018cc8b64436a3c77c69509b2a41", "sidecar_sha256": "10ce915aa77c6468ce1e333269b261a48620f2eabe82d90eb41d3621f4244d83", "territory_sha256": "b136b64c4c304902e2b4d47308174c713fd0990765d930a84558dabaab2161b1", "version": "P4RH-v1"}, "251": {"epoch": 251, "owner": "c4062c4123e7ca06df2b347237d259f78658f5e4643f79047bbd6fcf1040b1bb", "sidecar_sha256": "d8078e7b2804e973a352820b253ed6e919576018b546fd0669d2af89ab4873ef", "territory_sha256": "7a1afedcced5f728c151b4f3583571d544be8bf3f9a4800d1d8409a5f463965d", "version": "P4RH-v1"}, "252": {"epoch": 252, "owner": "8613f6b5b8f4b65c6a7050c159ab3a6454e5ea92da21896e7046fea13f445a53", "sidecar_sha256": "0d776c996aec929b6e3fb42b279193e93c13ca09b81bb46c20b7d3c5470b08fa", "territory_sha256": "dae223257febfde68ba9b074c43d31b6afca0aba75c325334a7f0dacaafdc621", "version": "P4RH-v1"}, "253": {"epoch": 253, "owner": "55eef9e7c5015514375173ae9e23a919bd224ab3ec7d8fa9ec2fe748bc90584f", "sidecar_sha256": "e1797552eb9bfba15164435bad9d1cd73bf8b1e28ee8550a80461831bd87fb0d", "territory_sha256": "d0b968713425c7a319691142eb0765944c5e316e54dbe758cb29f20e3448eab1", "version": "P4RH-v1"}, "254": {"epoch": 254, "owner": "9915b6d518f327e73a9aff5c89e64dbb89b36b47d781807ffdf8ca503e789b03", "sidecar_sha256": "8a5d90b74aecd48ffc95f83a34bc7d7aac059990e81fa92c3df4f29d503ae141", "territory_sha256": "e15d783bed46f6816663afdf0239b7c343fba447d1522a832da26ed735904578", "version": "P4RH-v1"}, "255": {"epoch": 255, "owner": "e6bd430c639bb715124af77039eebb6b281c7b432689058c4cb9adeb1ec1b8df", "sidecar_sha256": "4ac7694e75068a7b3489f9a7429fa6711de4e154b9522cc2689e0be7ba50b366", "territory_sha256": "b44ed59f6b35afee921746a7be13b3413f9e2300ced1d8964dea5b0a570a5fe8", "version": "P4RH-v1"}, "256": {"epoch": 256, "owner": "21531ae729a094498b608419af75611bb356a47468015b09148a53c3fa71f44a", "sidecar_sha256": "91af3e8d38f5791ac0e59bc02880068cc818b98a40bb79d93b834dce8171657c", "territory_sha256": "1fa437333abe4f5c937110a9e8afee5fc6b641712dc6191cb153234ea8d3c5a1", "version": "P4RH-v1"}, "257": {"epoch": 257, "owner": "8f71b5e1767cbf64b8fcdd465190d734ac4938bdb03fc312506c8f0230071062", "sidecar_sha256": "1b9254b5733a2299412614c0d055d3f58702c91e3996f9a4cb9e7805e657cf2b", "territory_sha256": "c99f35efb7c8cd191a47bb5eb05a6c48e190be93e0443dd4881999923cd6cf58", "version": "P4RH-v1"}, "258": {"epoch": 258, "owner": "823ca88bd37d2d014005869d3ba1f8de3f826a9314ab449c23ae0c0e995e8680", "sidecar_sha256": "e6018e38308cd5cf985585238aeaeb24d06dd677c8b723e288588733a0a64a8c", "territory_sha256": "018d5ca658cf81141a04a74ae0780635ff03b6740b14bc81a408a09bb7703700", "version": "P4RH-v1"}, "259": {"epoch": 259, "owner": "1457b41f65f46d6316112d62924a39514e90ffad9afd6f8e5860604559e88ecb", "sidecar_sha256": "ca58b36ff41dac3db8d9597c862af399280ebdc47aa7b73f292d3dc8a474328e", "territory_sha256": "5862b26aa3dc64a5bdfc24053f3d57967471ec3eeadd97d32ebce08af3bcf6a8", "version": "P4RH-v1"}, "260": {"epoch": 260, "owner": "3c64cfd69910456fd4937ceadf62673b0f683196581c9f115f60e7568ff52eb0", "sidecar_sha256": "a0ebadabd9066d4587035ef6048a51cb0b5a6677955b26ef490a8c496c55658b", "territory_sha256": "2f12f2e8ac427a471077a8c4fa32dcf69b7729c20c28086a4bc798d0ba1e9120", "version": "P4RH-v1"}}, "status": "passed", "steps": 20, "wall_s": 1.727111710999992}, "mixed": {"attempted_step": 260, "cpu_s": 1.7593708110000001, "last_epoch": 260, "last_owner": "9238886e74840297c32f946c130b3374be38203f74c721a2bab03cacbfc0ecf6", "max_residuals": {"enthalpy_res_J": 1.379847526550293e-05, "max_energy_op": 3.299910531495698e-06, "signed_step_enthalpy_J": 8.568167686462402e-07, "signed_step_water_kg": 7.104260144168569e-13, "solid_res_m3": 1.4210854715202004e-14, "water_res_kg": 1.1482370609883219e-11}, "peak_rss_kib": 226464, "snapshots": {"240": {"epoch": 240, "owner": "8d110284bed8202223d8253747c21581f27a18bce4eb9940e486bece19076f4c", "sidecar_sha256": "e944c4aa0b14bef754b74396ecc8bb8b74d302d5b61256161e62d873c4b1d38f", "territory_sha256": "de7b42438598b4e9d0d48a389bbe24534709f1663c5a0258933683df006b7cdc", "version": "P4RH-v1"}, "241": {"epoch": 241, "owner": "27288f064966755ec7c516ebf7ae95dac13f4240ad1548481d59989ffd5f618c", "sidecar_sha256": "b05a9fcd54adc080212a93b04a1ec47359678453bc7dd5cbffbe954b35d82f47", "territory_sha256": "0e24f2c95418e834e38d9b85fa012101783975c516d47a2c333376cf856607b8", "version": "P4RH-v1"}, "242": {"epoch": 242, "owner": "2d790844b18bd2862eb43b7a00d2d7724458662ea85ad82920b866aa29f8f74c", "sidecar_sha256": "62317299eee3d84a719e96e610a8c80cb00af07fa0bb3e88ffe63819e50fd46d", "territory_sha256": "bd09c40b05a00cddcab5c34fcc6ddb61001156498e7a37ffd829c20740480834", "version": "P4RH-v1"}, "243": {"epoch": 243, "owner": "4e785871e34cc43430cded7614560a56fd522475f1bd74485b4367c53f0b319f", "sidecar_sha256": "a33bda3a7d64cacc4c9197b8cd46ae06bd41dc75288e6f0f6a146959420ba12e", "territory_sha256": "0915e32112e9cf9b18a4b3da7a982a051aee17641cd3fa4700ff225bf39e4920", "version": "P4RH-v1"}, "244": {"epoch": 244, "owner": "c61f8ff461f717243f797218eb2504f9cd0d345b8beb5efe6ffaedffdff006f5", "sidecar_sha256": "0826f8dd4f4b60d343a90102c8e8dbab6c11965d8fd3f15270a4df882f2c5589", "territory_sha256": "19c68eafb677d63fe544d1592fce6a9450781366a71face8c5e84b2e113081a0", "version": "P4RH-v1"}, "245": {"epoch": 245, "owner": "377f5c4cf374fb55868b7cb804ec23ad8e6d806d9edb854079a44b0364532569", "sidecar_sha256": "bcd6e28864febe5d238a03a3fad08a12946f43a3ddf2bb5449b845f9c9e93913", "territory_sha256": "6498d0074d44097d25ed86a2503b0b7811009780bc13e8d00a665be9d35a181d", "version": "P4RH-v1"}, "246": {"epoch": 246, "owner": "5bc0c5f7fcc306207a064f13585a41acf8eb93b640138e58c5454bfd6d95d5d3", "sidecar_sha256": "a80337963d124095c3c97dd0825b6351febb4dbafcb8be17ad06907879af1dd3", "territory_sha256": "4d4b937f77b755b4fa715ec024a206d2d009f34a84f70d7a80fbb94d3d96545e", "version": "P4RH-v1"}, "247": {"epoch": 247, "owner": "81d3b8496dc772cf13648047adc285855e5a91a219ab2d18378568d319ca4c92", "sidecar_sha256": "fb3fdb1f58a1b89bc0da6a62db147a0526e1c05f3f4e9255864b30bb896d6a5b", "territory_sha256": "c31d6ecbf00e2730e9ae82a8928badcb7157fc7d283b763b9b437940040de38f", "version": "P4RH-v1"}, "248": {"epoch": 248, "owner": "98628bd74681f9c73babf74dc5bb67e1e0618ac6f074e107cd6436a9bab9f607", "sidecar_sha256": "966e4d48cd19c9346c115ed4cd578826fc76a45a4bda7e16b19bad83625d44cb", "territory_sha256": "130f7e7e3d57ccd0502ab5bd3ba0caf234c96d03fe3f45963e522c4ce59305cb", "version": "P4RH-v1"}, "249": {"epoch": 249, "owner": "e3a13b1add6865c4e9c5d232ac7a7228c3e479c9a66c2f79232f007f6240d6eb", "sidecar_sha256": "db3fe4638be96a898f4ae7a6e16392930c53b6e611e030f04c09103b4ea08114", "territory_sha256": "12e70f075e4d605ff8713159149e78842f7a4e4b76e2938162c5cc4aa1b668aa", "version": "P4RH-v1"}, "250": {"epoch": 250, "owner": "cc89b8340c348580824e3dab35966d5b42ca9273249b9047e9fedb53ca413420", "sidecar_sha256": "c0028a3913d08681f45345f7c201a011711fee01a966ffef3efc7464989ae485", "territory_sha256": "7c4a84cc849cc96a6adc23bbdaf945a3ed60d6b4524b0f45d98a70cc7b665cca", "version": "P4RH-v1"}, "251": {"epoch": 251, "owner": "66526e722d575b98778161ff53830e6ee9edc28a52afefa14eb05ca4c936c936", "sidecar_sha256": "d510b13e95a5a1e25a7c1583de722f1ca9fa298caf6e30cbe398575556b135c6", "territory_sha256": "84a78679b8d745452ab66b3e21eb4ea19d8bfb6926da169985bb61481eb8537d", "version": "P4RH-v1"}, "252": {"epoch": 252, "owner": "daa02ccd4eba5b6f0d87d203cfbbffe6fd3a4f54dee2dc7eec3d03a4409558b3", "sidecar_sha256": "4750fecfb232817c42f1cf13e5950341fcd798d52bba42b4cb9a4b1106a6dca7", "territory_sha256": "ba8887ad7cc8ef68ac8b006a61057adaedd707987634814091c14c596f1c47f7", "version": "P4RH-v1"}, "253": {"epoch": 253, "owner": "29f67952f76fa5a8092730a0acf0a659786515f518fd02428d4c076b1dbd81f5", "sidecar_sha256": "d546e4f462be93ab80be8277700614c58b92e8a432e0adef2fec5b43d8f21504", "territory_sha256": "1b465ff1465c5092cf8142c43196595d84337819dd0624d7b9bf358f7fb235d2", "version": "P4RH-v1"}, "254": {"epoch": 254, "owner": "ef2eb57a8d8fe9f4b1d0d192af953ad1f137f6fbb841764a89935cf2c2f726d0", "sidecar_sha256": "a865acd20609d1f05d5d3b987626eba3af86d3cbd7a7ebb2c89a9f1776863a2e", "territory_sha256": "bf032d03011f756cf4178ec8062c9a58ca8cea5b774e22133b718f0b3493b86d", "version": "P4RH-v1"}, "255": {"epoch": 255, "owner": "f342f69e5a7e1cf9553ff224c46ddef209b65f73c442a0f8c62621bfa11cb93f", "sidecar_sha256": "e13fe3ec568fa4ceecf8e89543fcd11ad5af8c7eebc2ac925c2d73419114a9c4", "territory_sha256": "4437268348d471659e8905967ec62575ad109a176579c19df2a0d143d2fbb556", "version": "P4RH-v1"}, "256": {"epoch": 256, "owner": "6ecb5ae115e18bfe95e6b4aea436f88faa25b79704b55037016641a22e2b8fd4", "sidecar_sha256": "37038569cf974a012be00e856309c44a1cdb61b619a9ed5dad820becf5d2f803", "territory_sha256": "3b54273a2016c8ab9f1592cc53f6484522e3ecbeb63a8bcee14ced8c77b5c001", "version": "P4RH-v1"}, "257": {"epoch": 257, "owner": "5423128c55dc2c2c5c2ef562e0eb365bfca09286b8f4e0adec559d251c5156d0", "sidecar_sha256": "b8263441cb5752a8eb725a07777081962813fbacabca8c30233410733d540acc", "territory_sha256": "78ab0adc338e5056569fa487be2fabaf9e9f120789f952606a7dd78d1563e1be", "version": "P4RH-v1"}, "258": {"epoch": 258, "owner": "bc1f9e8682f16c27f24f7b9e8bcc615614471396b7ed55009793dfc177b79b89", "sidecar_sha256": "ac9b85715f4dee958fb17bbc4defb6c0851d8f849845759d693e53f1808bad04", "territory_sha256": "a2dd9a9de51ca59f4094aa7c3ac356a97a77f80305e9456d4a5d06b981fab07a", "version": "P4RH-v1"}, "259": {"epoch": 259, "owner": "aa2bf75a96bcc6407d2035058ac3eb231504e2fd7d915aa940f4b351ad63bc5e", "sidecar_sha256": "6cf41a0dcbbe1e62ffcf2de55b700e5bbf69109d048125f18b7afb13ebc2454e", "territory_sha256": "cb809b8e4820488607a554a791884f6ba48a5d424c4338a52774a166c972930a", "version": "P4RH-v1"}, "260": {"epoch": 260, "owner": "9238886e74840297c32f946c130b3374be38203f74c721a2bab03cacbfc0ecf6", "sidecar_sha256": "6c3f22894bdcc12da8190938d2c406eaf1653c576f1fa885539b26670e1b023e", "territory_sha256": "619539ff8b194724be702dc6498634c63d00d3663e5aa50977a98308de7cc063", "version": "P4RH-v1"}}, "status": "passed", "steps": 20, "wall_s": 1.7735244950000038}, "no_mix": {"attempted_step": 260, "cpu_s": 1.7074318310000005, "last_epoch": 260, "last_owner": "e7c0453c88556f00c7a1820dbb16398546367bc9c042211412fe7c68c6c8496a", "max_residuals": {"enthalpy_res_J": 1.2561678886413574e-05, "max_energy_op": 3.814697265625e-06, "signed_step_enthalpy_J": 9.103678166866302e-07, "signed_step_water_kg": 7.148536489587787e-13, "solid_res_m3": 1.4210854715202004e-14, "water_res_kg": 7.958078640513122e-12}, "peak_rss_kib": 226208, "snapshots": {"240": {"epoch": 240, "owner": "ca14a518b61b368df5e906a9852941db98ed17ac4af7175d7b651a3c9e1e18d2", "sidecar_sha256": "8dd055a2efb1fe6eff12b6cd1bad8899c84438352c0f1022d34304f950d24444", "territory_sha256": "de7b42438598b4e9d0d48a389bbe24534709f1663c5a0258933683df006b7cdc", "version": "P4RH-v1"}, "241": {"epoch": 241, "owner": "2b3e019347204081ce17d6cafd3e3d3ea27eb3427cb6568a6012d7876671b914", "sidecar_sha256": "87c79534bbf3076e4c60a5859270144b8de4e68eed754fc432915f270f0cc3e8", "territory_sha256": "16ef6e76e59b4b21ccce9d2f7a1e19a71750c92210c3ce9230d83dd7ac87bacf", "version": "P4RH-v1"}, "242": {"epoch": 242, "owner": "7de18df91bead8ac3683a8480c76c59a1637d98c3ed18b64eb2c41d4675d6e51", "sidecar_sha256": "c089fc0387980eceab835e6e1a1aee23207623bac03bd4f45d6fe3d9cef89793", "territory_sha256": "2718bd9c852260936b017cd4cb76c7a0598235c09c641ba67651a44bcd620d2a", "version": "P4RH-v1"}, "243": {"epoch": 243, "owner": "e53411e4b9f4097a6886cac5e311027af7862e230a6a9abf0ca27056349426ec", "sidecar_sha256": "0bb486e6906539a73080d2ea83af6da959158b85d85a9e9657a800b039c35e74", "territory_sha256": "299f9220c363588ccdeec6c117664754f5f3c116fda2e2bccf4e40720d06065c", "version": "P4RH-v1"}, "244": {"epoch": 244, "owner": "2b6c9a9d2e07c9727e8dfd45653c8356b713810a37066095a9cd6fa075d8ab86", "sidecar_sha256": "3771325a1281420b973252b52f406de6cd44f72d2cc7cdf51674047ecf422509", "territory_sha256": "9f6ba62b98f8a6b3d5a9523b2e20972e6fcf3e27844027874dfeb62a792eeaa7", "version": "P4RH-v1"}, "245": {"epoch": 245, "owner": "0e489e7d362cae62f4f56b31c2b78a7e86a7286828f48c3e0d3877473613e789", "sidecar_sha256": "91e54c5c3b45f798bf5245c1645ecd1d358757fcf2eae7f22379c4c7eec3da60", "territory_sha256": "97f80a8673dabb2a2889ac044e3becace4e13f270598ccfc54a8c2995227d439", "version": "P4RH-v1"}, "246": {"epoch": 246, "owner": "66503cfe40c11ef27a5e21fa55ea9c364e0db79cb41c4fb72ae20e44b52f5871", "sidecar_sha256": "b61f45c96a7455cd2019512ef4fa2fb2cc6cf1030fc4bb9e68ea6a654ceb26b2", "territory_sha256": "72304be647c0a69ddef4feb4fd7ee02d3b537fbd5c1b4e12471d0737730ce384", "version": "P4RH-v1"}, "247": {"epoch": 247, "owner": "17ffd1c5cfeba9d36eae7c3df3dff0e066c7958b2ee245de767b08ff4c3ed3b7", "sidecar_sha256": "e4203056c3186853f21c4db277d5aeb78d4429ed754cb0fe1681f8d9e12263c6", "territory_sha256": "d1c50f56c7f9c09c5c8c119ef0f061b8e3cfdce27396c6ec61c98ba3195f5bd7", "version": "P4RH-v1"}, "248": {"epoch": 248, "owner": "6b9b4322870bf2eca41bb3dd2e1e12faa6f3f062ade154b908f49f04a2cd1899", "sidecar_sha256": "493a03b8eae9076f7f9fe92d7ff9ccf5030ee68bd2b1233a757080782436b0a2", "territory_sha256": "48589c3f57f81d1c4723bbfeb8c362392f5731308c4d6889738116e59530f017", "version": "P4RH-v1"}, "249": {"epoch": 249, "owner": "30d488e338a6348cabeed864f49b97db840d7487af39c1a26055cbb091242061", "sidecar_sha256": "b85d837afb6267816adcbe617155e5e505c55cd7ef46e73ce2e2757c23e847f6", "territory_sha256": "478094f422d3ee3ca656f26e0e19da37dd8e9148403553f82ea7786c9d826923", "version": "P4RH-v1"}, "250": {"epoch": 250, "owner": "5cddd4074a0c71ddc65b636f87100631f39ed9805529a934f48ccbb3f9305cb0", "sidecar_sha256": "cbdbc8076708ac6b24aea6700483048420bff4946e24224eccb3aabadb647b1f", "territory_sha256": "bc531a0f5bc95cec52968e52d10a750323a2dcc405ab5b7551762f11f9f0ab52", "version": "P4RH-v1"}, "251": {"epoch": 251, "owner": "b63fe5d7e143c89a14f06a09c462e4cb962fa8750d26bbb64a61d7c2f5db47a9", "sidecar_sha256": "ada1a504486dba9393818533f87313f9e83a6f65dcae0c2686118551bd482926", "territory_sha256": "659cc131a0db42ed74e80d372462ed7d893427d6cbb3c2dde54a8635dfc4329c", "version": "P4RH-v1"}, "252": {"epoch": 252, "owner": "9edfece706d616e77e11d2de166907d68f5ccbf7e5e3eae58f9925c2c0262dc8", "sidecar_sha256": "28a5e923aa11b83b1184e76d6ccf05ad8ebed7b6103d1904e771b05a761c020b", "territory_sha256": "f74e87f779bbad77afb5b3d617f2dd01b59798feb2302dd19112c7122273d9f7", "version": "P4RH-v1"}, "253": {"epoch": 253, "owner": "fff8b5a57b7d5802d5babd1ce374edd6be8565b771b7ea5d97e77bc2174f4ebd", "sidecar_sha256": "8c4fd3f67789dc642de465ba5703fabadabd3d059232cb53aff2ce987d8d583a", "territory_sha256": "112c90d7c76f7871e83e5d14cd20a6162e266b263d2a4f6dd6e7b4f7ed51d496", "version": "P4RH-v1"}, "254": {"epoch": 254, "owner": "6a48729ac174fd412400e8ed25021392e23c924752acd90a0b57563ce6741e88", "sidecar_sha256": "6fc332cd911525985a62ccbe9a5c188daf53a676148bbe80ef7a6797f80a80b6", "territory_sha256": "138e6fea629e871ecfaca3d0dca2141b33cc27a0a2a6d6a241b3b099f796d05b", "version": "P4RH-v1"}, "255": {"epoch": 255, "owner": "1590750be2ca73ba992a69345c5ea9edb42a243edeba2d0179a045abbc061c74", "sidecar_sha256": "1318cb18b771963d0d90d9b9ab18986a7de81e794ff9551cc3c3de8900e5981b", "territory_sha256": "42d6828e2d6e82a66bfd974057a9501d789f4718619f8ce960b699d82767db15", "version": "P4RH-v1"}, "256": {"epoch": 256, "owner": "2a8306fdb67124dfa5c81635314b2fd7088e5f093ba449b02955d8c20f910f49", "sidecar_sha256": "c46c0d7056c3314cf9a925a48184986136e17a44d8994a140ab80668e01cfe4e", "territory_sha256": "4b87a8aced1ea2793e8a59f3331b4712310541cc808fb30bfe99a15f87018575", "version": "P4RH-v1"}, "257": {"epoch": 257, "owner": "879e94f5a1adcaa827c0c7663472469c8bde0c3bb12739a0ee8df816a6e80c24", "sidecar_sha256": "133d5c6a7fba7b6b88c47ed8c26868ab24db878a5a9accf2e44516190c026793", "territory_sha256": "bc2c6103b658228155d1f4cada32701699210e7b825e8725030d3e9c76281b21", "version": "P4RH-v1"}, "258": {"epoch": 258, "owner": "41ff78f0538c19c22bc9c7d7645c9724f226fea7654a02ac670e2e90a74685f9", "sidecar_sha256": "39437ac15ae8d50a87dc0a1df594f433f94db1bf0eaa80ce98dd4b8d199c2f89", "territory_sha256": "b1b2111688cc1654a4168878840794120576c8fcfe6c73a3862a19f9c39309fa", "version": "P4RH-v1"}, "259": {"epoch": 259, "owner": "12d57faf5171772c02b3c8060461683cbeff5336c6ee7052c508855573f0b549", "sidecar_sha256": "450d0d086566944a2769126e9bf24b58753eeefc4c5f4f5927a51f1a67863405", "territory_sha256": "1a615d5f73d7fc62e828b3f362e6f237cdab3bd7a79c09438de43a82d8429fd4", "version": "P4RH-v1"}, "260": {"epoch": 260, "owner": "e7c0453c88556f00c7a1820dbb16398546367bc9c042211412fe7c68c6c8496a", "sidecar_sha256": "af960d545fa7513c1981c28f55670f4c555dc2757dfa6ec7116682f5177efe0f", "territory_sha256": "ce4d41f9a9e06334c559cab3d45fdb3cb4a8ddc0e56756621cc4734378754ee0", "version": "P4RH-v1"}}, "status": "passed", "steps": 20, "wall_s": 1.708348848}, "observed": {"attempted_step": 260, "cpu_s": 1.9079464359999996, "last_epoch": 260, "last_owner": "3c64cfd69910456fd4937ceadf62673b0f683196581c9f115f60e7568ff52eb0", "max_residuals": {"enthalpy_res_J": 1.3552606105804443e-05, "max_energy_op": 3.622882104536984e-06, "signed_step_enthalpy_J": 7.67875462770462e-07, "signed_step_water_kg": 1.0285998855913197e-12, "solid_res_m3": 1.4210854715202004e-14, "water_res_kg": 7.02016222930979e-12}, "peak_rss_kib": 226464, "snapshots": {"240": {"epoch": 240, "owner": "ca045421c85ab92540a03e92ff7a5da326bb80764a498e231ca6e3cac0d0f260", "sidecar_sha256": "8ef707b239864ef256f0acc1eba4cafe1d24a919576f144b9374c25689029ad2", "territory_sha256": "de7b42438598b4e9d0d48a389bbe24534709f1663c5a0258933683df006b7cdc", "version": "P4RH-v1"}, "241": {"epoch": 241, "owner": "c94cb0c79aa536cc6d1b2e820c59e682823e2c410fcb6af6f013e002769b168c", "sidecar_sha256": "397e4a0db547427b32391f7e2a683d8cd7908ef348d0afc651c4cde903593d71", "territory_sha256": "16ef6e76e59b4b21ccce9d2f7a1e19a71750c92210c3ce9230d83dd7ac87bacf", "version": "P4RH-v1"}, "242": {"epoch": 242, "owner": "8755ab4191502cf9e15542205f9ee69762e6fd206805bee487bffce5ddf39cd4", "sidecar_sha256": "afaf45788b6d1bc67bf0f656465bfa46db0b2845e7a6c0b38c175cf9aefd244e", "territory_sha256": "8ce1ce903072fd7345e7c354091f9af72796571ab5467c967ab849f30399424f", "version": "P4RH-v1"}, "243": {"epoch": 243, "owner": "3452cb97b6c247af121560aec73579efd39c5f8b8231ea75cc10cee9e372b55a", "sidecar_sha256": "ee5716d5ed47cac6b3c764d9a9a72c918cb9f75a8312b2a0e0076c59de79c6e6", "territory_sha256": "3cfde39991c1be84711565941e0647bbc82a61f0800f6f73695289e0815f5f22", "version": "P4RH-v1"}, "244": {"epoch": 244, "owner": "4ff5a645f959c026cec0a00d81d8173cff0952c01c9c311c2fcd4df002be04bb", "sidecar_sha256": "66a49beeb893ec51b358dd79fa12c3416a39d7b8c26af63d905b70f8e8313566", "territory_sha256": "5ab7d9f171ec39cbb2ca16839a3280c348ad950fc876202db9623fd708d32ddf", "version": "P4RH-v1"}, "245": {"epoch": 245, "owner": "bda46e4711c50efb7dcccba065e0c5de40eeccf87b2529a81fbe5a45788977e8", "sidecar_sha256": "121e5cb530946aa4e750b8503662a15c291e6a3cb0f604ddca5d571b64479e84", "territory_sha256": "757894755cdfd93f7a910c6d2b089bb7b186026a1913d5851a494710fa56ed1c", "version": "P4RH-v1"}, "246": {"epoch": 246, "owner": "e581bc15f6e4d53cd4d4db115d6f3ca42c86192968fc88b9b8d24e0ba9a98c82", "sidecar_sha256": "be7ea59c1e84da5d289ab17b959e51da76e23ba02ac3706ea7cb430eb7f54766", "territory_sha256": "a9ff5df2f0ac1410a109a2480c4d2d020d51dbf4120db7a45b542417c4c152bf", "version": "P4RH-v1"}, "247": {"epoch": 247, "owner": "9e86b221a43b15b044c8dbee7b195dfad70350e2fb3d9381c503abdb2ccfd33e", "sidecar_sha256": "ae21688934090e97817068c065af9ae5b34bd53717613031a15c5b0afc41bf69", "territory_sha256": "4b8eccca669c2e7c0ee6e98f634bd3eb4a01f1a6604f3abcdeb1656d05d65d91", "version": "P4RH-v1"}, "248": {"epoch": 248, "owner": "78ad0c30b749ed53edd998e431e1e18d81c59de7f234373e2f5e8a768581d208", "sidecar_sha256": "1de2c8ec2f4867fddb33b134b2ffb079fe348b58343a23fbe8b8912a7a10c990", "territory_sha256": "376945a2475b2902c689ed12b7baf601895bfeb7da6274adaca786f496f729fe", "version": "P4RH-v1"}, "249": {"epoch": 249, "owner": "2bca0aefe942b03b1584b96f20171287019eb7967d7aa60024f387c67014e467", "sidecar_sha256": "4cd1d8f14ff9dfb77f9eb1509305b64790687e7c6279fb5536a95c375790b63d", "territory_sha256": "9a1c517e1c198a31329c34498d35c53bae0e8e4443d13bdeee5ae302f89c416a", "version": "P4RH-v1"}, "250": {"epoch": 250, "owner": "3f389202d6e5cc55441a1106a606ce36bb56018cc8b64436a3c77c69509b2a41", "sidecar_sha256": "10ce915aa77c6468ce1e333269b261a48620f2eabe82d90eb41d3621f4244d83", "territory_sha256": "b136b64c4c304902e2b4d47308174c713fd0990765d930a84558dabaab2161b1", "version": "P4RH-v1"}, "251": {"epoch": 251, "owner": "c4062c4123e7ca06df2b347237d259f78658f5e4643f79047bbd6fcf1040b1bb", "sidecar_sha256": "d8078e7b2804e973a352820b253ed6e919576018b546fd0669d2af89ab4873ef", "territory_sha256": "7a1afedcced5f728c151b4f3583571d544be8bf3f9a4800d1d8409a5f463965d", "version": "P4RH-v1"}, "252": {"epoch": 252, "owner": "8613f6b5b8f4b65c6a7050c159ab3a6454e5ea92da21896e7046fea13f445a53", "sidecar_sha256": "0d776c996aec929b6e3fb42b279193e93c13ca09b81bb46c20b7d3c5470b08fa", "territory_sha256": "dae223257febfde68ba9b074c43d31b6afca0aba75c325334a7f0dacaafdc621", "version": "P4RH-v1"}, "253": {"epoch": 253, "owner": "55eef9e7c5015514375173ae9e23a919bd224ab3ec7d8fa9ec2fe748bc90584f", "sidecar_sha256": "e1797552eb9bfba15164435bad9d1cd73bf8b1e28ee8550a80461831bd87fb0d", "territory_sha256": "d0b968713425c7a319691142eb0765944c5e316e54dbe758cb29f20e3448eab1", "version": "P4RH-v1"}, "254": {"epoch": 254, "owner": "9915b6d518f327e73a9aff5c89e64dbb89b36b47d781807ffdf8ca503e789b03", "sidecar_sha256": "8a5d90b74aecd48ffc95f83a34bc7d7aac059990e81fa92c3df4f29d503ae141", "territory_sha256": "e15d783bed46f6816663afdf0239b7c343fba447d1522a832da26ed735904578", "version": "P4RH-v1"}, "255": {"epoch": 255, "owner": "e6bd430c639bb715124af77039eebb6b281c7b432689058c4cb9adeb1ec1b8df", "sidecar_sha256": "4ac7694e75068a7b3489f9a7429fa6711de4e154b9522cc2689e0be7ba50b366", "territory_sha256": "b44ed59f6b35afee921746a7be13b3413f9e2300ced1d8964dea5b0a570a5fe8", "version": "P4RH-v1"}, "256": {"epoch": 256, "owner": "21531ae729a094498b608419af75611bb356a47468015b09148a53c3fa71f44a", "sidecar_sha256": "91af3e8d38f5791ac0e59bc02880068cc818b98a40bb79d93b834dce8171657c", "territory_sha256": "1fa437333abe4f5c937110a9e8afee5fc6b641712dc6191cb153234ea8d3c5a1", "version": "P4RH-v1"}, "257": {"epoch": 257, "owner": "8f71b5e1767cbf64b8fcdd465190d734ac4938bdb03fc312506c8f0230071062", "sidecar_sha256": "1b9254b5733a2299412614c0d055d3f58702c91e3996f9a4cb9e7805e657cf2b", "territory_sha256": "c99f35efb7c8cd191a47bb5eb05a6c48e190be93e0443dd4881999923cd6cf58", "version": "P4RH-v1"}, "258": {"epoch": 258, "owner": "823ca88bd37d2d014005869d3ba1f8de3f826a9314ab449c23ae0c0e995e8680", "sidecar_sha256": "e6018e38308cd5cf985585238aeaeb24d06dd677c8b723e288588733a0a64a8c", "territory_sha256": "018d5ca658cf81141a04a74ae0780635ff03b6740b14bc81a408a09bb7703700", "version": "P4RH-v1"}, "259": {"epoch": 259, "owner": "1457b41f65f46d6316112d62924a39514e90ffad9afd6f8e5860604559e88ecb", "sidecar_sha256": "ca58b36ff41dac3db8d9597c862af399280ebdc47aa7b73f292d3dc8a474328e", "territory_sha256": "5862b26aa3dc64a5bdfc24053f3d57967471ec3eeadd97d32ebce08af3bcf6a8", "version": "P4RH-v1"}, "260": {"epoch": 260, "owner": "3c64cfd69910456fd4937ceadf62673b0f683196581c9f115f60e7568ff52eb0", "sidecar_sha256": "a0ebadabd9066d4587035ef6048a51cb0b5a6677955b26ef490a8c496c55658b", "territory_sha256": "2f12f2e8ac427a471077a8c4fa32dcf69b7729c20c28086a4bc798d0ba1e9120", "version": "P4RH-v1"}}, "status": "passed", "steps": 20, "wall_s": 1.9085238630000134}, "sham": {"attempted_step": 260, "cpu_s": 1.7215177020000008, "last_epoch": 260, "last_owner": "32aa4e371bd9902651deda37b7ea238678951cd3fb2b195df953d884cc1ad9bf", "max_residuals": {"enthalpy_res_J": 1.3049691915512085e-05, "max_energy_op": 3.8642092476948164e-06, "signed_step_enthalpy_J": 8.009374141693115e-07, "signed_step_water_kg": 1.150366355450426e-12, "solid_res_m3": 1.4210854715202004e-14, "water_res_kg": 1.3642420526593924e-11}, "peak_rss_kib": 226464, "snapshots": {"240": {"epoch": 240, "owner": "44e872a3764a9d155ad86571d71565d2a6c13dcbe86bb306e19f3439df5353af", "sidecar_sha256": "f8418947578ef4021ba0672392bf1375662ac18bfe9898afaaa4ee7a27e98cfb", "territory_sha256": "de7b42438598b4e9d0d48a389bbe24534709f1663c5a0258933683df006b7cdc", "version": "P4RH-v1"}, "241": {"epoch": 241, "owner": "97bb8b5e643ca9216b70c987edfbfcccfbf7f9d46dca2432c377f59379a8aa37", "sidecar_sha256": "7baf37aef295ec1c4ff48e63bc4b36ff26edc632d3dd192ea3f9404d4948b9d5", "territory_sha256": "29a80e690712eceb4b4c38faa1238cf71a0bc08c3b4181550857b328f3b1a013", "version": "P4RH-v1"}, "242": {"epoch": 242, "owner": "ce88334cee07db1b5a64a0353d1cf6ea3b0100c0afad395b0fbf98d0967699dd", "sidecar_sha256": "f84ac9a9e61afb96537033ede7132f792ba4f1d0b4c92c605518716223ec3bde", "territory_sha256": "0bbfda3be4fb6941fccdd1e489260016375dca87de0de0323fdee38ea182d86a", "version": "P4RH-v1"}, "243": {"epoch": 243, "owner": "1ed623b6f1e2c8ff4119a8a8c13f0d26a91e7dd36dae91e642a167d5ed251cc0", "sidecar_sha256": "a1e534eccb89087c726b38b37f816cbeb80d69425070aab92f958e9a097d1703", "territory_sha256": "bc5c30985c639a2d1f1f32f622e8463f4c7ced6bd2dee0ec421f60d7d918f966", "version": "P4RH-v1"}, "244": {"epoch": 244, "owner": "601dbd6add3ce6386ea32f65cd92d84635a0d02901762bfc5a0c4d27986eac31", "sidecar_sha256": "ff3882437d7bdd739b4498678b0b27ef3ae2d80939edbe95828a7cf258a97656", "territory_sha256": "e3f1657ea09597c5a16de60420eda8bc4778ea2e3963c21d08448cf8abb95538", "version": "P4RH-v1"}, "245": {"epoch": 245, "owner": "412093f66c1065c9caa33fac4617c3fccff2b95e6fa2fd9f499979b6c61fc357", "sidecar_sha256": "b3d88be269d5a2545f951be6e7907379de85ca1fabec7f942b57e07d4d4314fa", "territory_sha256": "fc633e623b619d72fe2542c7fad499af76cff413800f4bcc777ce0e4496d3495", "version": "P4RH-v1"}, "246": {"epoch": 246, "owner": "08bedf3215d20322b4956a982b0edc9e459eb511a8b3c205cc3e46e3bac7e183", "sidecar_sha256": "b2a2cf7ea6363f64d09480de0177fc1ece1baf1b55ed07a6d333f83da12a2493", "territory_sha256": "58e0cba5d37feb630cd51a8909705c3f3ab5c9b4de3a28970aa337a5eb2f9ee8", "version": "P4RH-v1"}, "247": {"epoch": 247, "owner": "10877ff53c8f2440c878ed9b3b66f18f7fe744b91167a46083e59bea9c3f5ce5", "sidecar_sha256": "c0c2c9de5eef7a2e008b0bd9fe67f8dabeeb6be746d917deb767e18bbb670798", "territory_sha256": "18e19c500699b810dd7ed7d753eeb87299caff1c0a7c088a91beda8854f965c6", "version": "P4RH-v1"}, "248": {"epoch": 248, "owner": "242d970a53ea2816180b502f8efe3b3dd8f3381e3e1a0429c777c85586330169", "sidecar_sha256": "c59058021da93a220aa032bae595c36e1795997b6e9f12d2469f4a3d5bbac845", "territory_sha256": "f4e8b2a8762c47aca190db3d57d3d90d8e1dc01929584921ef88ee61f3f0c842", "version": "P4RH-v1"}, "249": {"epoch": 249, "owner": "982b021112a4d045d2793712c8f8d1e63803731ef2b114803b359286aa87226a", "sidecar_sha256": "ecbf4d89b6cf7b1e0e204a8c544ca4f72c107f24e9e5a69459b9fded2917370e", "territory_sha256": "660a579884323889eae3e238a3388377e141da68313809acc2a952408260249d", "version": "P4RH-v1"}, "250": {"epoch": 250, "owner": "5a6e850449f1586ac9d36a67bd038a901594a76f7900a239757ecc155568e6bd", "sidecar_sha256": "9e72c7af5df0a48ad11f99c1c552e18f5c1163ded53a4c93fe477db7f7470ef2", "territory_sha256": "15a520d266076f9915934c780bd6be4351d2b27ec704e04977ae3fb06446275e", "version": "P4RH-v1"}, "251": {"epoch": 251, "owner": "45347e1bd9292add946e87f0469c9212b1657b69f61040e3433ef07f972bdeda", "sidecar_sha256": "006110ba00004a597e563ffa66cdcadc53d734c9beffbd70ef273fc2a691cf73", "territory_sha256": "02bd5db2b32bcfb542da5c269d512e9d0cea9f7fda77976c1bec426ee20e30da", "version": "P4RH-v1"}, "252": {"epoch": 252, "owner": "7d8c575e11467a9ca4b5251995dac987bf1717db90f2ca44245294b4249ceb03", "sidecar_sha256": "225d1ad2a8abac621513089a30487fc3894181f2da8c51764393e94fc6c19ca1", "territory_sha256": "65574c73c063ca63e6cd3c933f9e0580bf6ac181605fffbfb61ccb8cec8f018b", "version": "P4RH-v1"}, "253": {"epoch": 253, "owner": "67f92d4ad5ba712e44f1decb6631eb2be8763984fa56871c5df280c138aa1f5a", "sidecar_sha256": "f9c92d2dea587be65cdfcaf5ce9f06d313312a802dee5717cd3ff8f8e70a2943", "territory_sha256": "5ffa685de3e9b58c0d52c5a17a30a7d1cc12f2f28957bfa550fbf42912d02335", "version": "P4RH-v1"}, "254": {"epoch": 254, "owner": "fe5588dc5850b226bba28362932ed5c201c44805921957e0dbf1f75289205e3a", "sidecar_sha256": "33cf3ee7ccbc53583774a60bbd891aa2518154448997dceafbbede7bb2fac76f", "territory_sha256": "ccf981b9d4fc3dae08ae499559528efd0de99f595fca637d7126098a77c81ba8", "version": "P4RH-v1"}, "255": {"epoch": 255, "owner": "861093af013639b6cd8a5a97a8adff09973d99fb22b1a3e9f7ddc6f411ee62cf", "sidecar_sha256": "bb15f87e0358b24b4cf221afd2120978ed420464435465fb18ac2432b04e98c8", "territory_sha256": "968baf55a0a68580a9139cd0023cb31212f90f1fd69807801ef8a2e6895ec25f", "version": "P4RH-v1"}, "256": {"epoch": 256, "owner": "30bdb1663dc8b4c6f377a155c266bd3403563575dae3d83394c91d1c5b227ce2", "sidecar_sha256": "bcfd26d99376fca608b81a0d8af26df992ebcce4d5d03ac64fcc1cb75d7aec48", "territory_sha256": "fb3eccb2d18b3b8008c8d7d9f5615fff5cc63d9efd39444140901001c0879f5b", "version": "P4RH-v1"}, "257": {"epoch": 257, "owner": "521dd01ac9bdfd6d6d629c3d533ced9bf20dfd0fa31c4af97a6c7259c89919c8", "sidecar_sha256": "f91184a2d6fd139d303b0020b840a442af3c0263be14edc1fe31e765d9a50e6f", "territory_sha256": "f57a2270f51d98e8421cfd11dedbd9e0751df3f7668ef93cdbd9c81baca701a9", "version": "P4RH-v1"}, "258": {"epoch": 258, "owner": "7cdb7a77aa0b4402c61c6c134fe7846abb7ec714259021b576136ce23a856d66", "sidecar_sha256": "801ed9dc2b99299fcfd5df3d41f78ca92cc5ac2dad386f86d17bc6c978e646b7", "territory_sha256": "547c94d4efd9a44776c6e6c6dd6e1c510dbe3dbb6d9b09c9c8ca1b67000e02c0", "version": "P4RH-v1"}, "259": {"epoch": 259, "owner": "16150d8b72a2ae7a90afb4dd3ccb3e951786ce34e48131106ae7297f4da300bb", "sidecar_sha256": "f7c4cfc64187d929161f1204a3f3866366ad7bde04beb6d6f3b6c1a7a3f720ad", "territory_sha256": "dff53f949d4f41caaac3690b6a1ddc90e2a754b54d6e41e2fc57767eb555cfd0", "version": "P4RH-v1"}, "260": {"epoch": 260, "owner": "32aa4e371bd9902651deda37b7ea238678951cd3fb2b195df953d884cc1ad9bf", "sidecar_sha256": "21f92ad13321a43f8cca276f62e2a3f2f265f83fc3569aacee37f8c949f19628", "territory_sha256": "760142f805cecc6df5d75f4b4782c14c9775aa0d5736ee149c71bdcfc3cea979", "version": "P4RH-v1"}}, "status": "passed", "steps": 20, "wall_s": 1.7556912250000067}}, "effects": {"dry_vs_no_mix": {"max_E_J": 1.4786699563264847, "max_H_m3": 5.721295937011206e-10, "max_relief_m": 1.4146461779773745e-12}, "dry_vs_sham": {"max_E_J": 1334.8603034466505, "max_H_m3": 8.301391616061249e-07, "max_relief_m": 2.194718562442688e-08}, "mixed_vs_sham": {"max_E_J": 77.60051499307156, "max_H_m3": 4.79539090728065e-11, "max_relief_m": 1.6489032361732825e-12}}, "experiment": "P4RH", "feedback": {"first_edge_vapor_kg": 2.7436446113252525e-07, "first_q_range": 4.435822276555966e-05, "max_mass_difference_kg": 5.706170227725595e-10}, "gates": {"C_first_stage_and_surface": true, "active_exchange": true, "complete": true, "local_feedback": true, "observed_exact": true, "parent_verified": true, "same_first_surface": true, "sham": true, "source_immutable": true}, "peak_rss_kib": 229024, "pins": {"e81ra_discharge.py": "8e1a0b7cd73133045696feb034a780b3e915b0d0", "e81rb_integration.py": "74cb68e73b9fdd1c453f4deb3482cf88215dd4dc"}, "reference_differences": {"dry": {"E": 0.0, "H": 0.0, "air_U": 0.0, "air_v": 0.0, "exchange_mass": 0.0, "exchange_mass_enthalpy": 0.0, "exchange_sensible": 0.0}, "mixed": {"E": 0.0, "H": 0.0, "air_U": 0.0, "air_v": 0.0, "exchange_mass": 0.0, "exchange_mass_enthalpy": 0.0, "exchange_sensible": 0.0}, "no_mix": {"E": 0.0, "H": 0.0, "air_U": 0.0, "air_v": 0.0, "exchange_mass": 0.0, "exchange_mass_enthalpy": 0.0, "exchange_sensible": 0.0}, "observed": {"E": 0.0, "H": 0.0, "air_U": 0.0, "air_v": 0.0, "exchange_mass": 0.0, "exchange_mass_enthalpy": 0.0, "exchange_sensible": 0.0}, "sham": {"E": 0.0, "H": 0.0, "air_U": 0.0, "air_v": 0.0, "exchange_mass": 0.0, "exchange_mass_enthalpy": 0.0, "exchange_sensible": 0.0}}, "status": "passed_limited", "wall_s": 10.231593598999993}
+2026-12-05T19:23:27.4872899Z ##[group]Run rm -rf rbd-upstream
+2026-12-05T19:23:27.4873334Z [36;1mrm -rf rbd-upstream[0m
+2026-12-05T19:23:27.4873870Z [36;1mpython experiments/p4rh_coupled.py consume p4rh-checkpoint p4rh-consumer[0m
+2026-12-05T19:23:27.4914536Z shell: /usr/bin/bash -e {0}
+2026-12-05T19:23:27.4914943Z env:
+2026-12-05T19:23:27.4915323Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-05T19:23:27.4915985Z   OPENBLAS_NUM_THREADS: 1
+2026-12-05T19:23:27.4916514Z   OMP_NUM_THREADS: 1
+2026-12-05T19:23:27.4916839Z   MKL_NUM_THREADS: 1
+2026-12-05T19:23:27.4917222Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T19:23:27.4917757Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-12-05T19:23:27.4918320Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T19:23:27.4918833Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T19:23:27.4919467Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T19:23:27.4919949Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-12-05T19:23:27.4920528Z ##[endgroup]
+2026-12-05T19:23:29.6558148Z ##[group]Run python experiments/p4rh_coupled.py compare p4rh-producer p4rh-consumer p4rh-comparison.json
+2026-12-05T19:23:29.6559072Z [36;1mpython experiments/p4rh_coupled.py compare p4rh-producer p4rh-consumer p4rh-comparison.json[0m
+2026-12-05T19:23:29.6599924Z shell: /usr/bin/bash -e {0}
+2026-12-05T19:23:29.6600290Z env:
+2026-12-05T19:23:29.6600564Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-05T19:23:29.6600875Z   OPENBLAS_NUM_THREADS: 1
+2026-12-05T19:23:29.6601156Z   OMP_NUM_THREADS: 1
+2026-12-05T19:23:29.6601380Z   MKL_NUM_THREADS: 1
+2026-12-05T19:23:29.6601658Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T19:23:29.6602036Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-12-05T19:23:29.6602454Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T19:23:29.6602848Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T19:23:29.6603255Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T19:23:29.6603625Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-12-05T19:23:29.6603924Z ##[endgroup]
+2026-12-05T19:23:31.1266064Z WORLD_P4RH_JSON {"consumer": {"attempted_step": 260, "cpu_s": 0.845550622, "last_epoch": 260, "last_owner": "3c64cfd69910456fd4937ceadf62673b0f683196581c9f115f60e7568ff52eb0", "max_residuals": {"enthalpy_res_J": 1.3552606105804443e-05, "max_energy_op": 2.7467249310575426e-06, "signed_step_enthalpy_J": 7.073394954204559e-07, "signed_step_water_kg": 1.0285998855913197e-12, "solid_res_m3": 1.4210854715202004e-14, "water_res_kg": 6.252776074688882e-12}, "peak_rss_kib": 214604, "snapshots": {"250": {"epoch": 250, "owner": "3f389202d6e5cc55441a1106a606ce36bb56018cc8b64436a3c77c69509b2a41", "sidecar_sha256": "10ce915aa77c6468ce1e333269b261a48620f2eabe82d90eb41d3621f4244d83", "territory_sha256": "b136b64c4c304902e2b4d47308174c713fd0990765d930a84558dabaab2161b1", "version": "P4RH-v1"}, "251": {"epoch": 251, "owner": "c4062c4123e7ca06df2b347237d259f78658f5e4643f79047bbd6fcf1040b1bb", "sidecar_sha256": "d8078e7b2804e973a352820b253ed6e919576018b546fd0669d2af89ab4873ef", "territory_sha256": "7a1afedcced5f728c151b4f3583571d544be8bf3f9a4800d1d8409a5f463965d", "version": "P4RH-v1"}, "252": {"epoch": 252, "owner": "8613f6b5b8f4b65c6a7050c159ab3a6454e5ea92da21896e7046fea13f445a53", "sidecar_sha256": "0d776c996aec929b6e3fb42b279193e93c13ca09b81bb46c20b7d3c5470b08fa", "territory_sha256": "dae223257febfde68ba9b074c43d31b6afca0aba75c325334a7f0dacaafdc621", "version": "P4RH-v1"}, "253": {"epoch": 253, "owner": "55eef9e7c5015514375173ae9e23a919bd224ab3ec7d8fa9ec2fe748bc90584f", "sidecar_sha256": "e1797552eb9bfba15164435bad9d1cd73bf8b1e28ee8550a80461831bd87fb0d", "territory_sha256": "d0b968713425c7a319691142eb0765944c5e316e54dbe758cb29f20e3448eab1", "version": "P4RH-v1"}, "254": {"epoch": 254, "owner": "9915b6d518f327e73a9aff5c89e64dbb89b36b47d781807ffdf8ca503e789b03", "sidecar_sha256": "8a5d90b74aecd48ffc95f83a34bc7d7aac059990e81fa92c3df4f29d503ae141", "territory_sha256": "e15d783bed46f6816663afdf0239b7c343fba447d1522a832da26ed735904578", "version": "P4RH-v1"}, "255": {"epoch": 255, "owner": "e6bd430c639bb715124af77039eebb6b281c7b432689058c4cb9adeb1ec1b8df", "sidecar_sha256": "4ac7694e75068a7b3489f9a7429fa6711de4e154b9522cc2689e0be7ba50b366", "territory_sha256": "b44ed59f6b35afee921746a7be13b3413f9e2300ced1d8964dea5b0a570a5fe8", "version": "P4RH-v1"}, "256": {"epoch": 256, "owner": "21531ae729a094498b608419af75611bb356a47468015b09148a53c3fa71f44a", "sidecar_sha256": "91af3e8d38f5791ac0e59bc02880068cc818b98a40bb79d93b834dce8171657c", "territory_sha256": "1fa437333abe4f5c937110a9e8afee5fc6b641712dc6191cb153234ea8d3c5a1", "version": "P4RH-v1"}, "257": {"epoch": 257, "owner": "8f71b5e1767cbf64b8fcdd465190d734ac4938bdb03fc312506c8f0230071062", "sidecar_sha256": "1b9254b5733a2299412614c0d055d3f58702c91e3996f9a4cb9e7805e657cf2b", "territory_sha256": "c99f35efb7c8cd191a47bb5eb05a6c48e190be93e0443dd4881999923cd6cf58", "version": "P4RH-v1"}, "258": {"epoch": 258, "owner": "823ca88bd37d2d014005869d3ba1f8de3f826a9314ab449c23ae0c0e995e8680", "sidecar_sha256": "e6018e38308cd5cf985585238aeaeb24d06dd677c8b723e288588733a0a64a8c", "territory_sha256": "018d5ca658cf81141a04a74ae0780635ff03b6740b14bc81a408a09bb7703700", "version": "P4RH-v1"}, "259": {"epoch": 259, "owner": "1457b41f65f46d6316112d62924a39514e90ffad9afd6f8e5860604559e88ecb", "sidecar_sha256": "ca58b36ff41dac3db8d9597c862af399280ebdc47aa7b73f292d3dc8a474328e", "territory_sha256": "5862b26aa3dc64a5bdfc24053f3d57967471ec3eeadd97d32ebce08af3bcf6a8", "version": "P4RH-v1"}, "260": {"epoch": 260, "owner": "3c64cfd69910456fd4937ceadf62673b0f683196581c9f115f60e7568ff52eb0", "sidecar_sha256": "a0ebadabd9066d4587035ef6048a51cb0b5a6677955b26ef490a8c496c55658b", "territory_sha256": "2f12f2e8ac427a471077a8c4fa32dcf69b7729c20c28086a4bc798d0ba1e9120", "version": "P4RH-v1"}}, "status": "passed", "steps": 10, "wall_s": 0.8458539399999978}, "corruptions_rejected": ["territory", "sidecar", "graph", "epoch", "version"], "producer": {"cases": {"dry": {"attempted_step": 260, "cpu_s": 1.726311313, "last_epoch": 260, "last_owner": "3c64cfd69910456fd4937ceadf62673b0f683196581c9f115f60e7568ff52eb0", "max_residuals": {"enthalpy_res_J": 1.3552606105804443e-05, "max_energy_op": 3.622882104536984e-06, "signed_step_enthalpy_J": 7.67875462770462e-07, "signed_step_water_kg": 1.0285998855913197e-12, "solid_res_m3": 1.4210854715202004e-14, "water_res_kg": 7.02016222930979e-12}, "peak_rss_kib": 226080, "snapshots": {"240": {"epoch": 240, "owner": "ca045421c85ab92540a03e92ff7a5da326bb80764a498e231ca6e3cac0d0f260", "sidecar_sha256": "8ef707b239864ef256f0acc1eba4cafe1d24a919576f144b9374c25689029ad2", "territory_sha256": "de7b42438598b4e9d0d48a389bbe24534709f1663c5a0258933683df006b7cdc", "version": "P4RH-v1"}, "241": {"epoch": 241, "owner": "c94cb0c79aa536cc6d1b2e820c59e682823e2c410fcb6af6f013e002769b168c", "sidecar_sha256": "397e4a0db547427b32391f7e2a683d8cd7908ef348d0afc651c4cde903593d71", "territory_sha256": "16ef6e76e59b4b21ccce9d2f7a1e19a71750c92210c3ce9230d83dd7ac87bacf", "version": "P4RH-v1"}, "242": {"epoch": 242, "owner": "8755ab4191502cf9e15542205f9ee69762e6fd206805bee487bffce5ddf39cd4", "sidecar_sha256": "afaf45788b6d1bc67bf0f656465bfa46db0b2845e7a6c0b38c175cf9aefd244e", "territory_sha256": "8ce1ce903072fd7345e7c354091f9af72796571ab5467c967ab849f30399424f", "version": "P4RH-v1"}, "243": {"epoch": 243, "owner": "3452cb97b6c247af121560aec73579efd39c5f8b8231ea75cc10cee9e372b55a", "sidecar_sha256": "ee5716d5ed47cac6b3c764d9a9a72c918cb9f75a8312b2a0e0076c59de79c6e6", "territory_sha256": "3cfde39991c1be84711565941e0647bbc82a61f0800f6f73695289e0815f5f22", "version": "P4RH-v1"}, "244": {"epoch": 244, "owner": "4ff5a645f959c026cec0a00d81d8173cff0952c01c9c311c2fcd4df002be04bb", "sidecar_sha256": "66a49beeb893ec51b358dd79fa12c3416a39d7b8c26af63d905b70f8e8313566", "territory_sha256": "5ab7d9f171ec39cbb2ca16839a3280c348ad950fc876202db9623fd708d32ddf", "version": "P4RH-v1"}, "245": {"epoch": 245, "owner": "bda46e4711c50efb7dcccba065e0c5de40eeccf87b2529a81fbe5a45788977e8", "sidecar_sha256": "121e5cb530946aa4e750b8503662a15c291e6a3cb0f604ddca5d571b64479e84", "territory_sha256": "757894755cdfd93f7a910c6d2b089bb7b186026a1913d5851a494710fa56ed1c", "version": "P4RH-v1"}, "246": {"epoch": 246, "owner": "e581bc15f6e4d53cd4d4db115d6f3ca42c86192968fc88b9b8d24e0ba9a98c82", "sidecar_sha256": "be7ea59c1e84da5d289ab17b959e51da76e23ba02ac3706ea7cb430eb7f54766", "territory_sha256": "a9ff5df2f0ac1410a109a2480c4d2d020d51dbf4120db7a45b542417c4c152bf", "version": "P4RH-v1"}, "247": {"epoch": 247, "owner": "9e86b221a43b15b044c8dbee7b195dfad70350e2fb3d9381c503abdb2ccfd33e", "sidecar_sha256": "ae21688934090e97817068c065af9ae5b34bd53717613031a15c5b0afc41bf69", "territory_sha256": "4b8eccca669c2e7c0ee6e98f634bd3eb4a01f1a6604f3abcdeb1656d05d65d91", "version": "P4RH-v1"}, "248": {"epoch": 248, "owner": "78ad0c30b749ed53edd998e431e1e18d81c59de7f234373e2f5e8a768581d208", "sidecar_sha256": "1de2c8ec2f4867fddb33b134b2ffb079fe348b58343a23fbe8b8912a7a10c990", "territory_sha256": "376945a2475b2902c689ed12b7baf601895bfeb7da6274adaca786f496f729fe", "version": "P4RH-v1"}, "249": {"epoch": 249, "owner": "2bca0aefe942b03b1584b96f20171287019eb7967d7aa60024f387c67014e467", "sidecar_sha256": "4cd1d8f14ff9dfb77f9eb1509305b64790687e7c6279fb5536a95c375790b63d", "territory_sha256": "9a1c517e1c198a31329c34498d35c53bae0e8e4443d13bdeee5ae302f89c416a", "version": "P4RH-v1"}, "250": {"epoch": 250, "owner": "3f389202d6e5cc55441a1106a606ce36bb56018cc8b64436a3c77c69509b2a41", "sidecar_sha256": "10ce915aa77c6468ce1e333269b261a48620f2eabe82d90eb41d3621f4244d83", "territory_sha256": "b136b64c4c304902e2b4d47308174c713fd0990765d930a84558dabaab2161b1", "version": "P4RH-v1"}, "251": {"epoch": 251, "owner": "c4062c4123e7ca06df2b347237d259f78658f5e4643f79047bbd6fcf1040b1bb", "sidecar_sha256": "d8078e7b2804e973a352820b253ed6e919576018b546fd0669d2af89ab4873ef", "territory_sha256": "7a1afedcced5f728c151b4f3583571d544be8bf3f9a4800d1d8409a5f463965d", "version": "P4RH-v1"}, "252": {"epoch": 252, "owner": "8613f6b5b8f4b65c6a7050c159ab3a6454e5ea92da21896e7046fea13f445a53", "sidecar_sha256": "0d776c996aec929b6e3fb42b279193e93c13ca09b81bb46c20b7d3c5470b08fa", "territory_sha256": "dae223257febfde68ba9b074c43d31b6afca0aba75c325334a7f0dacaafdc621", "version": "P4RH-v1"}, "253": {"epoch": 253, "owner": "55eef9e7c5015514375173ae9e23a919bd224ab3ec7d8fa9ec2fe748bc90584f", "sidecar_sha256": "e1797552eb9bfba15164435bad9d1cd73bf8b1e28ee8550a80461831bd87fb0d", "territory_sha256": "d0b968713425c7a319691142eb0765944c5e316e54dbe758cb29f20e3448eab1", "version": "P4RH-v1"}, "254": {"epoch": 254, "owner": "9915b6d518f327e73a9aff5c89e64dbb89b36b47d781807ffdf8ca503e789b03", "sidecar_sha256": "8a5d90b74aecd48ffc95f83a34bc7d7aac059990e81fa92c3df4f29d503ae141", "territory_sha256": "e15d783bed46f6816663afdf0239b7c343fba447d1522a832da26ed735904578", "version": "P4RH-v1"}, "255": {"epoch": 255, "owner": "e6bd430c639bb715124af77039eebb6b281c7b432689058c4cb9adeb1ec1b8df", "sidecar_sha256": "4ac7694e75068a7b3489f9a7429fa6711de4e154b9522cc2689e0be7ba50b366", "territory_sha256": "b44ed59f6b35afee921746a7be13b3413f9e2300ced1d8964dea5b0a570a5fe8", "version": "P4RH-v1"}, "256": {"epoch": 256, "owner": "21531ae729a094498b608419af75611bb356a47468015b09148a53c3fa71f44a", "sidecar_sha256": "91af3e8d38f5791ac0e59bc02880068cc818b98a40bb79d93b834dce8171657c", "territory_sha256": "1fa437333abe4f5c937110a9e8afee5fc6b641712dc6191cb153234ea8d3c5a1", "version": "P4RH-v1"}, "257": {"epoch": 257, "owner": "8f71b5e1767cbf64b8fcdd465190d734ac4938bdb03fc312506c8f0230071062", "sidecar_sha256": "1b9254b5733a2299412614c0d055d3f58702c91e3996f9a4cb9e7805e657cf2b", "territory_sha256": "c99f35efb7c8cd191a47bb5eb05a6c48e190be93e0443dd4881999923cd6cf58", "version": "P4RH-v1"}, "258": {"epoch": 258, "owner": "823ca88bd37d2d014005869d3ba1f8de3f826a9314ab449c23ae0c0e995e8680", "sidecar_sha256": "e6018e38308cd5cf985585238aeaeb24d06dd677c8b723e288588733a0a64a8c", "territory_sha256": "018d5ca658cf81141a04a74ae0780635ff03b6740b14bc81a408a09bb7703700", "version": "P4RH-v1"}, "259": {"epoch": 259, "owner": "1457b41f65f46d6316112d62924a39514e90ffad9afd6f8e5860604559e88ecb", "sidecar_sha256": "ca58b36ff41dac3db8d9597c862af399280ebdc47aa7b73f292d3dc8a474328e", "territory_sha256": "5862b26aa3dc64a5bdfc24053f3d57967471ec3eeadd97d32ebce08af3bcf6a8", "version": "P4RH-v1"}, "260": {"epoch": 260, "owner": "3c64cfd69910456fd4937ceadf62673b0f683196581c9f115f60e7568ff52eb0", "sidecar_sha256": "a0ebadabd9066d4587035ef6048a51cb0b5a6677955b26ef490a8c496c55658b", "territory_sha256": "2f12f2e8ac427a471077a8c4fa32dcf69b7729c20c28086a4bc798d0ba1e9120", "version": "P4RH-v1"}}, "status": "passed", "steps": 20, "wall_s": 1.727111710999992}, "mixed": {"attempted_step": 260, "cpu_s": 1.7593708110000001, "last_epoch": 260, "last_owner": "9238886e74840297c32f946c130b3374be38203f74c721a2bab03cacbfc0ecf6", "max_residuals": {"enthalpy_res_J": 1.379847526550293e-05, "max_energy_op": 3.299910531495698e-06, "signed_step_enthalpy_J": 8.568167686462402e-07, "signed_step_water_kg": 7.104260144168569e-13, "solid_res_m3": 1.4210854715202004e-14, "water_res_kg": 1.1482370609883219e-11}, "peak_rss_kib": 226464, "snapshots": {"240": {"epoch": 240, "owner": "8d110284bed8202223d8253747c21581f27a18bce4eb9940e486bece19076f4c", "sidecar_sha256": "e944c4aa0b14bef754b74396ecc8bb8b74d302d5b61256161e62d873c4b1d38f", "territory_sha256": "de7b42438598b4e9d0d48a389bbe24534709f1663c5a0258933683df006b7cdc", "version": "P4RH-v1"}, "241": {"epoch": 241, "owner": "27288f064966755ec7c516ebf7ae95dac13f4240ad1548481d59989ffd5f618c", "sidecar_sha256": "b05a9fcd54adc080212a93b04a1ec47359678453bc7dd5cbffbe954b35d82f47", "territory_sha256": "0e24f2c95418e834e38d9b85fa012101783975c516d47a2c333376cf856607b8", "version": "P4RH-v1"}, "242": {"epoch": 242, "owner": "2d790844b18bd2862eb43b7a00d2d7724458662ea85ad82920b866aa29f8f74c", "sidecar_sha256": "62317299eee3d84a719e96e610a8c80cb00af07fa0bb3e88ffe63819e50fd46d", "territory_sha256": "bd09c40b05a00cddcab5c34fcc6ddb61001156498e7a37ffd829c20740480834", "version": "P4RH-v1"}, "243": {"epoch": 243, "owner": "4e785871e34cc43430cded7614560a56fd522475f1bd74485b4367c53f0b319f", "sidecar_sha256": "a33bda3a7d64cacc4c9197b8cd46ae06bd41dc75288e6f0f6a146959420ba12e", "territory_sha256": "0915e32112e9cf9b18a4b3da7a982a051aee17641cd3fa4700ff225bf39e4920", "version": "P4RH-v1"}, "244": {"epoch": 244, "owner": "c61f8ff461f717243f797218eb2504f9cd0d345b8beb5efe6ffaedffdff006f5", "sidecar_sha256": "0826f8dd4f4b60d343a90102c8e8dbab6c11965d8fd3f15270a4df882f2c5589", "territory_sha256": "19c68eafb677d63fe544d1592fce6a9450781366a71face8c5e84b2e113081a0", "version": "P4RH-v1"}, "245": {"epoch": 245, "owner": "377f5c4cf374fb55868b7cb804ec23ad8e6d806d9edb854079a44b0364532569", "sidecar_sha256": "bcd6e28864febe5d238a03a3fad08a12946f43a3ddf2bb5449b845f9c9e93913", "territory_sha256": "6498d0074d44097d25ed86a2503b0b7811009780bc13e8d00a665be9d35a181d", "version": "P4RH-v1"}, "246": {"epoch": 246, "owner": "5bc0c5f7fcc306207a064f13585a41acf8eb93b640138e58c5454bfd6d95d5d3", "sidecar_sha256": "a80337963d124095c3c97dd0825b6351febb4dbafcb8be17ad06907879af1dd3", "territory_sha256": "4d4b937f77b755b4fa715ec024a206d2d009f34a84f70d7a80fbb94d3d96545e", "version": "P4RH-v1"}, "247": {"epoch": 247, "owner": "81d3b8496dc772cf13648047adc285855e5a91a219ab2d18378568d319ca4c92", "sidecar_sha256": "fb3fdb1f58a1b89bc0da6a62db147a0526e1c05f3f4e9255864b30bb896d6a5b", "territory_sha256": "c31d6ecbf00e2730e9ae82a8928badcb7157fc7d283b763b9b437940040de38f", "version": "P4RH-v1"}, "248": {"epoch": 248, "owner": "98628bd74681f9c73babf74dc5bb67e1e0618ac6f074e107cd6436a9bab9f607", "sidecar_sha256": "966e4d48cd19c9346c115ed4cd578826fc76a45a4bda7e16b19bad83625d44cb", "territory_sha256": "130f7e7e3d57ccd0502ab5bd3ba0caf234c96d03fe3f45963e522c4ce59305cb", "version": "P4RH-v1"}, "249": {"epoch": 249, "owner": "e3a13b1add6865c4e9c5d232ac7a7228c3e479c9a66c2f79232f007f6240d6eb", "sidecar_sha256": "db3fe4638be96a898f4ae7a6e16392930c53b6e611e030f04c09103b4ea08114", "territory_sha256": "12e70f075e4d605ff8713159149e78842f7a4e4b76e2938162c5cc4aa1b668aa", "version": "P4RH-v1"}, "250": {"epoch": 250, "owner": "cc89b8340c348580824e3dab35966d5b42ca9273249b9047e9fedb53ca413420", "sidecar_sha256": "c0028a3913d08681f45345f7c201a011711fee01a966ffef3efc7464989ae485", "territory_sha256": "7c4a84cc849cc96a6adc23bbdaf945a3ed60d6b4524b0f45d98a70cc7b665cca", "version": "P4RH-v1"}, "251": {"epoch": 251, "owner": "66526e722d575b98778161ff53830e6ee9edc28a52afefa14eb05ca4c936c936", "sidecar_sha256": "d510b13e95a5a1e25a7c1583de722f1ca9fa298caf6e30cbe398575556b135c6", "territory_sha256": "84a78679b8d745452ab66b3e21eb4ea19d8bfb6926da169985bb61481eb8537d", "version": "P4RH-v1"}, "252": {"epoch": 252, "owner": "daa02ccd4eba5b6f0d87d203cfbbffe6fd3a4f54dee2dc7eec3d03a4409558b3", "sidecar_sha256": "4750fecfb232817c42f1cf13e5950341fcd798d52bba42b4cb9a4b1106a6dca7", "territory_sha256": "ba8887ad7cc8ef68ac8b006a61057adaedd707987634814091c14c596f1c47f7", "version": "P4RH-v1"}, "253": {"epoch": 253, "owner": "29f67952f76fa5a8092730a0acf0a659786515f518fd02428d4c076b1dbd81f5", "sidecar_sha256": "d546e4f462be93ab80be8277700614c58b92e8a432e0adef2fec5b43d8f21504", "territory_sha256": "1b465ff1465c5092cf8142c43196595d84337819dd0624d7b9bf358f7fb235d2", "version": "P4RH-v1"}, "254": {"epoch": 254, "owner": "ef2eb57a8d8fe9f4b1d0d192af953ad1f137f6fbb841764a89935cf2c2f726d0", "sidecar_sha256": "a865acd20609d1f05d5d3b987626eba3af86d3cbd7a7ebb2c89a9f1776863a2e", "territory_sha256": "bf032d03011f756cf4178ec8062c9a58ca8cea5b774e22133b718f0b3493b86d", "version": "P4RH-v1"}, "255": {"epoch": 255, "owner": "f342f69e5a7e1cf9553ff224c46ddef209b65f73c442a0f8c62621bfa11cb93f", "sidecar_sha256": "e13fe3ec568fa4ceecf8e89543fcd11ad5af8c7eebc2ac925c2d73419114a9c4", "territory_sha256": "4437268348d471659e8905967ec62575ad109a176579c19df2a0d143d2fbb556", "version": "P4RH-v1"}, "256": {"epoch": 256, "owner": "6ecb5ae115e18bfe95e6b4aea436f88faa25b79704b55037016641a22e2b8fd4", "sidecar_sha256": "37038569cf974a012be00e856309c44a1cdb61b619a9ed5dad820becf5d2f803", "territory_sha256": "3b54273a2016c8ab9f1592cc53f6484522e3ecbeb63a8bcee14ced8c77b5c001", "version": "P4RH-v1"}, "257": {"epoch": 257, "owner": "5423128c55dc2c2c5c2ef562e0eb365bfca09286b8f4e0adec559d251c5156d0", "sidecar_sha256": "b8263441cb5752a8eb725a07777081962813fbacabca8c30233410733d540acc", "territory_sha256": "78ab0adc338e5056569fa487be2fabaf9e9f120789f952606a7dd78d1563e1be", "version": "P4RH-v1"}, "258": {"epoch": 258, "owner": "bc1f9e8682f16c27f24f7b9e8bcc615614471396b7ed55009793dfc177b79b89", "sidecar_sha256": "ac9b85715f4dee958fb17bbc4defb6c0851d8f849845759d693e53f1808bad04", "territory_sha256": "a2dd9a9de51ca59f4094aa7c3ac356a97a77f80305e9456d4a5d06b981fab07a", "version": "P4RH-v1"}, "259": {"epoch": 259, "owner": "aa2bf75a96bcc6407d2035058ac3eb231504e2fd7d915aa940f4b351ad63bc5e", "sidecar_sha256": "6cf41a0dcbbe1e62ffcf2de55b700e5bbf69109d048125f18b7afb13ebc2454e", "territory_sha256": "cb809b8e4820488607a554a791884f6ba48a5d424c4338a52774a166c972930a", "version": "P4RH-v1"}, "260": {"epoch": 260, "owner": "9238886e74840297c32f946c130b3374be38203f74c721a2bab03cacbfc0ecf6", "sidecar_sha256": "6c3f22894bdcc12da8190938d2c406eaf1653c576f1fa885539b26670e1b023e", "territory_sha256": "619539ff8b194724be702dc6498634c63d00d3663e5aa50977a98308de7cc063", "version": "P4RH-v1"}}, "status": "passed", "steps": 20, "wall_s": 1.7735244950000038}, "no_mix": {"attempted_step": 260, "cpu_s": 1.7074318310000005, "last_epoch": 260, "last_owner": "e7c0453c88556f00c7a1820dbb16398546367bc9c042211412fe7c68c6c8496a", "max_residuals": {"enthalpy_res_J": 1.2561678886413574e-05, "max_energy_op": 3.814697265625e-06, "signed_step_enthalpy_J": 9.103678166866302e-07, "signed_step_water_kg": 7.148536489587787e-13, "solid_res_m3": 1.4210854715202004e-14, "water_res_kg": 7.958078640513122e-12}, "peak_rss_kib": 226208, "snapshots": {"240": {"epoch": 240, "owner": "ca14a518b61b368df5e906a9852941db98ed17ac4af7175d7b651a3c9e1e18d2", "sidecar_sha256": "8dd055a2efb1fe6eff12b6cd1bad8899c84438352c0f1022d34304f950d24444", "territory_sha256": "de7b42438598b4e9d0d48a389bbe24534709f1663c5a0258933683df006b7cdc", "version": "P4RH-v1"}, "241": {"epoch": 241, "owner": "2b3e019347204081ce17d6cafd3e3d3ea27eb3427cb6568a6012d7876671b914", "sidecar_sha256": "87c79534bbf3076e4c60a5859270144b8de4e68eed754fc432915f270f0cc3e8", "territory_sha256": "16ef6e76e59b4b21ccce9d2f7a1e19a71750c92210c3ce9230d83dd7ac87bacf", "version": "P4RH-v1"}, "242": {"epoch": 242, "owner": "7de18df91bead8ac3683a8480c76c59a1637d98c3ed18b64eb2c41d4675d6e51", "sidecar_sha256": "c089fc0387980eceab835e6e1a1aee23207623bac03bd4f45d6fe3d9cef89793", "territory_sha256": "2718bd9c852260936b017cd4cb76c7a0598235c09c641ba67651a44bcd620d2a", "version": "P4RH-v1"}, "243": {"epoch": 243, "owner": "e53411e4b9f4097a6886cac5e311027af7862e230a6a9abf0ca27056349426ec", "sidecar_sha256": "0bb486e6906539a73080d2ea83af6da959158b85d85a9e9657a800b039c35e74", "territory_sha256": "299f9220c363588ccdeec6c117664754f5f3c116fda2e2bccf4e40720d06065c", "version": "P4RH-v1"}, "244": {"epoch": 244, "owner": "2b6c9a9d2e07c9727e8dfd45653c8356b713810a37066095a9cd6fa075d8ab86", "sidecar_sha256": "3771325a1281420b973252b52f406de6cd44f72d2cc7cdf51674047ecf422509", "territory_sha256": "9f6ba62b98f8a6b3d5a9523b2e20972e6fcf3e27844027874dfeb62a792eeaa7", "version": "P4RH-v1"}, "245": {"epoch": 245, "owner": "0e489e7d362cae62f4f56b31c2b78a7e86a7286828f48c3e0d3877473613e789", "sidecar_sha256": "91e54c5c3b45f798bf5245c1645ecd1d358757fcf2eae7f22379c4c7eec3da60", "territory_sha256": "97f80a8673dabb2a2889ac044e3becace4e13f270598ccfc54a8c2995227d439", "version": "P4RH-v1"}, "246": {"epoch": 246, "owner": "66503cfe40c11ef27a5e21fa55ea9c364e0db79cb41c4fb72ae20e44b52f5871", "sidecar_sha256": "b61f45c96a7455cd2019512ef4fa2fb2cc6cf1030fc4bb9e68ea6a654ceb26b2", "territory_sha256": "72304be647c0a69ddef4feb4fd7ee02d3b537fbd5c1b4e12471d0737730ce384", "version": "P4RH-v1"}, "247": {"epoch": 247, "owner": "17ffd1c5cfeba9d36eae7c3df3dff0e066c7958b2ee245de767b08ff4c3ed3b7", "sidecar_sha256": "e4203056c3186853f21c4db277d5aeb78d4429ed754cb0fe1681f8d9e12263c6", "territory_sha256": "d1c50f56c7f9c09c5c8c119ef0f061b8e3cfdce27396c6ec61c98ba3195f5bd7", "version": "P4RH-v1"}, "248": {"epoch": 248, "owner": "6b9b4322870bf2eca41bb3dd2e1e12faa6f3f062ade154b908f49f04a2cd1899", "sidecar_sha256": "493a03b8eae9076f7f9fe92d7ff9ccf5030ee68bd2b1233a757080782436b0a2", "territory_sha256": "48589c3f57f81d1c4723bbfeb8c362392f5731308c4d6889738116e59530f017", "version": "P4RH-v1"}, "249": {"epoch": 249, "owner": "30d488e338a6348cabeed864f49b97db840d7487af39c1a26055cbb091242061", "sidecar_sha256": "b85d837afb6267816adcbe617155e5e505c55cd7ef46e73ce2e2757c23e847f6", "territory_sha256": "478094f422d3ee3ca656f26e0e19da37dd8e9148403553f82ea7786c9d826923", "version": "P4RH-v1"}, "250": {"epoch": 250, "owner": "5cddd4074a0c71ddc65b636f87100631f39ed9805529a934f48ccbb3f9305cb0", "sidecar_sha256": "cbdbc8076708ac6b24aea6700483048420bff4946e24224eccb3aabadb647b1f", "territory_sha256": "bc531a0f5bc95cec52968e52d10a750323a2dcc405ab5b7551762f11f9f0ab52", "version": "P4RH-v1"}, "251": {"epoch": 251, "owner": "b63fe5d7e143c89a14f06a09c462e4cb962fa8750d26bbb64a61d7c2f5db47a9", "sidecar_sha256": "ada1a504486dba9393818533f87313f9e83a6f65dcae0c2686118551bd482926", "territory_sha256": "659cc131a0db42ed74e80d372462ed7d893427d6cbb3c2dde54a8635dfc4329c", "version": "P4RH-v1"}, "252": {"epoch": 252, "owner": "9edfece706d616e77e11d2de166907d68f5ccbf7e5e3eae58f9925c2c0262dc8", "sidecar_sha256": "28a5e923aa11b83b1184e76d6ccf05ad8ebed7b6103d1904e771b05a761c020b", "territory_sha256": "f74e87f779bbad77afb5b3d617f2dd01b59798feb2302dd19112c7122273d9f7", "version": "P4RH-v1"}, "253": {"epoch": 253, "owner": "fff8b5a57b7d5802d5babd1ce374edd6be8565b771b7ea5d97e77bc2174f4ebd", "sidecar_sha256": "8c4fd3f67789dc642de465ba5703fabadabd3d059232cb53aff2ce987d8d583a", "territory_sha256": "112c90d7c76f7871e83e5d14cd20a6162e266b263d2a4f6dd6e7b4f7ed51d496", "version": "P4RH-v1"}, "254": {"epoch": 254, "owner": "6a48729ac174fd412400e8ed25021392e23c924752acd90a0b57563ce6741e88", "sidecar_sha256": "6fc332cd911525985a62ccbe9a5c188daf53a676148bbe80ef7a6797f80a80b6", "territory_sha256": "138e6fea629e871ecfaca3d0dca2141b33cc27a0a2a6d6a241b3b099f796d05b", "version": "P4RH-v1"}, "255": {"epoch": 255, "owner": "1590750be2ca73ba992a69345c5ea9edb42a243edeba2d0179a045abbc061c74", "sidecar_sha256": "1318cb18b771963d0d90d9b9ab18986a7de81e794ff9551cc3c3de8900e5981b", "territory_sha256": "42d6828e2d6e82a66bfd974057a9501d789f4718619f8ce960b699d82767db15", "version": "P4RH-v1"}, "256": {"epoch": 256, "owner": "2a8306fdb67124dfa5c81635314b2fd7088e5f093ba449b02955d8c20f910f49", "sidecar_sha256": "c46c0d7056c3314cf9a925a48184986136e17a44d8994a140ab80668e01cfe4e", "territory_sha256": "4b87a8aced1ea2793e8a59f3331b4712310541cc808fb30bfe99a15f87018575", "version": "P4RH-v1"}, "257": {"epoch": 257, "owner": "879e94f5a1adcaa827c0c7663472469c8bde0c3bb12739a0ee8df816a6e80c24", "sidecar_sha256": "133d5c6a7fba7b6b88c47ed8c26868ab24db878a5a9accf2e44516190c026793", "territory_sha256": "bc2c6103b658228155d1f4cada32701699210e7b825e8725030d3e9c76281b21", "version": "P4RH-v1"}, "258": {"epoch": 258, "owner": "41ff78f0538c19c22bc9c7d7645c9724f226fea7654a02ac670e2e90a74685f9", "sidecar_sha256": "39437ac15ae8d50a87dc0a1df594f433f94db1bf0eaa80ce98dd4b8d199c2f89", "territory_sha256": "b1b2111688cc1654a4168878840794120576c8fcfe6c73a3862a19f9c39309fa", "version": "P4RH-v1"}, "259": {"epoch": 259, "owner": "12d57faf5171772c02b3c8060461683cbeff5336c6ee7052c508855573f0b549", "sidecar_sha256": "450d0d086566944a2769126e9bf24b58753eeefc4c5f4f5927a51f1a67863405", "territory_sha256": "1a615d5f73d7fc62e828b3f362e6f237cdab3bd7a79c09438de43a82d8429fd4", "version": "P4RH-v1"}, "260": {"epoch": 260, "owner": "e7c0453c88556f00c7a1820dbb16398546367bc9c042211412fe7c68c6c8496a", "sidecar_sha256": "af960d545fa7513c1981c28f55670f4c555dc2757dfa6ec7116682f5177efe0f", "territory_sha256": "ce4d41f9a9e06334c559cab3d45fdb3cb4a8ddc0e56756621cc4734378754ee0", "version": "P4RH-v1"}}, "status": "passed", "steps": 20, "wall_s": 1.708348848}, "observed": {"attempted_step": 260, "cpu_s": 1.9079464359999996, "last_epoch": 260, "last_owner": "3c64cfd69910456fd4937ceadf62673b0f683196581c9f115f60e7568ff52eb0", "max_residuals": {"enthalpy_res_J": 1.3552606105804443e-05, "max_energy_op": 3.622882104536984e-06, "signed_step_enthalpy_J": 7.67875462770462e-07, "signed_step_water_kg": 1.0285998855913197e-12, "solid_res_m3": 1.4210854715202004e-14, "water_res_kg": 7.02016222930979e-12}, "peak_rss_kib": 226464, "snapshots": {"240": {"epoch": 240, "owner": "ca045421c85ab92540a03e92ff7a5da326bb80764a498e231ca6e3cac0d0f260", "sidecar_sha256": "8ef707b239864ef256f0acc1eba4cafe1d24a919576f144b9374c25689029ad2", "territory_sha256": "de7b42438598b4e9d0d48a389bbe24534709f1663c5a0258933683df006b7cdc", "version": "P4RH-v1"}, "241": {"epoch": 241, "owner": "c94cb0c79aa536cc6d1b2e820c59e682823e2c410fcb6af6f013e002769b168c", "sidecar_sha256": "397e4a0db547427b32391f7e2a683d8cd7908ef348d0afc651c4cde903593d71", "territory_sha256": "16ef6e76e59b4b21ccce9d2f7a1e19a71750c92210c3ce9230d83dd7ac87bacf", "version": "P4RH-v1"}, "242": {"epoch": 242, "owner": "8755ab4191502cf9e15542205f9ee69762e6fd206805bee487bffce5ddf39cd4", "sidecar_sha256": "afaf45788b6d1bc67bf0f656465bfa46db0b2845e7a6c0b38c175cf9aefd244e", "territory_sha256": "8ce1ce903072fd7345e7c354091f9af72796571ab5467c967ab849f30399424f", "version": "P4RH-v1"}, "243": {"epoch": 243, "owner": "3452cb97b6c247af121560aec73579efd39c5f8b8231ea75cc10cee9e372b55a", "sidecar_sha256": "ee5716d5ed47cac6b3c764d9a9a72c918cb9f75a8312b2a0e0076c59de79c6e6", "territory_sha256": "3cfde39991c1be84711565941e0647bbc82a61f0800f6f73695289e0815f5f22", "version": "P4RH-v1"}, "244": {"epoch": 244, "owner": "4ff5a645f959c026cec0a00d81d8173cff0952c01c9c311c2fcd4df002be04bb", "sidecar_sha256": "66a49beeb893ec51b358dd79fa12c3416a39d7b8c26af63d905b70f8e8313566", "territory_sha256": "5ab7d9f171ec39cbb2ca16839a3280c348ad950fc876202db9623fd708d32ddf", "version": "P4RH-v1"}, "245": {"epoch": 245, "owner": "bda46e4711c50efb7dcccba065e0c5de40eeccf87b2529a81fbe5a45788977e8", "sidecar_sha256": "121e5cb530946aa4e750b8503662a15c291e6a3cb0f604ddca5d571b64479e84", "territory_sha256": "757894755cdfd93f7a910c6d2b089bb7b186026a1913d5851a494710fa56ed1c", "version": "P4RH-v1"}, "246": {"epoch": 246, "owner": "e581bc15f6e4d53cd4d4db115d6f3ca42c86192968fc88b9b8d24e0ba9a98c82", "sidecar_sha256": "be7ea59c1e84da5d289ab17b959e51da76e23ba02ac3706ea7cb430eb7f54766", "territory_sha256": "a9ff5df2f0ac1410a109a2480c4d2d020d51dbf4120db7a45b542417c4c152bf", "version": "P4RH-v1"}, "247": {"epoch": 247, "owner": "9e86b221a43b15b044c8dbee7b195dfad70350e2fb3d9381c503abdb2ccfd33e", "sidecar_sha256": "ae21688934090e97817068c065af9ae5b34bd53717613031a15c5b0afc41bf69", "territory_sha256": "4b8eccca669c2e7c0ee6e98f634bd3eb4a01f1a6604f3abcdeb1656d05d65d91", "version": "P4RH-v1"}, "248": {"epoch": 248, "owner": "78ad0c30b749ed53edd998e431e1e18d81c59de7f234373e2f5e8a768581d208", "sidecar_sha256": "1de2c8ec2f4867fddb33b134b2ffb079fe348b58343a23fbe8b8912a7a10c990", "territory_sha256": "376945a2475b2902c689ed12b7baf601895bfeb7da6274adaca786f496f729fe", "version": "P4RH-v1"}, "249": {"epoch": 249, "owner": "2bca0aefe942b03b1584b96f20171287019eb7967d7aa60024f387c67014e467", "sidecar_sha256": "4cd1d8f14ff9dfb77f9eb1509305b64790687e7c6279fb5536a95c375790b63d", "territory_sha256": "9a1c517e1c198a31329c34498d35c53bae0e8e4443d13bdeee5ae302f89c416a", "version": "P4RH-v1"}, "250": {"epoch": 250, "owner": "3f389202d6e5cc55441a1106a606ce36bb56018cc8b64436a3c77c69509b2a41", "sidecar_sha256": "10ce915aa77c6468ce1e333269b261a48620f2eabe82d90eb41d3621f4244d83", "territory_sha256": "b136b64c4c304902e2b4d47308174c713fd0990765d930a84558dabaab2161b1", "version": "P4RH-v1"}, "251": {"epoch": 251, "owner": "c4062c4123e7ca06df2b347237d259f78658f5e4643f79047bbd6fcf1040b1bb", "sidecar_sha256": "d8078e7b2804e973a352820b253ed6e919576018b546fd0669d2af89ab4873ef", "territory_sha256": "7a1afedcced5f728c151b4f3583571d544be8bf3f9a4800d1d8409a5f463965d", "version": "P4RH-v1"}, "252": {"epoch": 252, "owner": "8613f6b5b8f4b65c6a7050c159ab3a6454e5ea92da21896e7046fea13f445a53", "sidecar_sha256": "0d776c996aec929b6e3fb42b279193e93c13ca09b81bb46c20b7d3c5470b08fa", "territory_sha256": "dae223257febfde68ba9b074c43d31b6afca0aba75c325334a7f0dacaafdc621", "version": "P4RH-v1"}, "253": {"epoch": 253, "owner": "55eef9e7c5015514375173ae9e23a919bd224ab3ec7d8fa9ec2fe748bc90584f", "sidecar_sha256": "e1797552eb9bfba15164435bad9d1cd73bf8b1e28ee8550a80461831bd87fb0d", "territory_sha256": "d0b968713425c7a319691142eb0765944c5e316e54dbe758cb29f20e3448eab1", "version": "P4RH-v1"}, "254": {"epoch": 254, "owner": "9915b6d518f327e73a9aff5c89e64dbb89b36b47d781807ffdf8ca503e789b03", "sidecar_sha256": "8a5d90b74aecd48ffc95f83a34bc7d7aac059990e81fa92c3df4f29d503ae141", "territory_sha256": "e15d783bed46f6816663afdf0239b7c343fba447d1522a832da26ed735904578", "version": "P4RH-v1"}, "255": {"epoch": 255, "owner": "e6bd430c639bb715124af77039eebb6b281c7b432689058c4cb9adeb1ec1b8df", "sidecar_sha256": "4ac7694e75068a7b3489f9a7429fa6711de4e154b9522cc2689e0be7ba50b366", "territory_sha256": "b44ed59f6b35afee921746a7be13b3413f9e2300ced1d8964dea5b0a570a5fe8", "version": "P4RH-v1"}, "256": {"epoch": 256, "owner": "21531ae729a094498b608419af75611bb356a47468015b09148a53c3fa71f44a", "sidecar_sha256": "91af3e8d38f5791ac0e59bc02880068cc818b98a40bb79d93b834dce8171657c", "territory_sha256": "1fa437333abe4f5c937110a9e8afee5fc6b641712dc6191cb153234ea8d3c5a1", "version": "P4RH-v1"}, "257": {"epoch": 257, "owner": "8f71b5e1767cbf64b8fcdd465190d734ac4938bdb03fc312506c8f0230071062", "sidecar_sha256": "1b9254b5733a2299412614c0d055d3f58702c91e3996f9a4cb9e7805e657cf2b", "territory_sha256": "c99f35efb7c8cd191a47bb5eb05a6c48e190be93e0443dd4881999923cd6cf58", "version": "P4RH-v1"}, "258": {"epoch": 258, "owner": "823ca88bd37d2d014005869d3ba1f8de3f826a9314ab449c23ae0c0e995e8680", "sidecar_sha256": "e6018e38308cd5cf985585238aeaeb24d06dd677c8b723e288588733a0a64a8c", "territory_sha256": "018d5ca658cf81141a04a74ae0780635ff03b6740b14bc81a408a09bb7703700", "version": "P4RH-v1"}, "259": {"epoch": 259, "owner": "1457b41f65f46d6316112d62924a39514e90ffad9afd6f8e5860604559e88ecb", "sidecar_sha256": "ca58b36ff41dac3db8d9597c862af399280ebdc47aa7b73f292d3dc8a474328e", "territory_sha256": "5862b26aa3dc64a5bdfc24053f3d57967471ec3eeadd97d32ebce08af3bcf6a8", "version": "P4RH-v1"}, "260": {"epoch": 260, "owner": "3c64cfd69910456fd4937ceadf62673b0f683196581c9f115f60e7568ff52eb0", "sidecar_sha256": "a0ebadabd9066d4587035ef6048a51cb0b5a6677955b26ef490a8c496c55658b", "territory_sha256": "2f12f2e8ac427a471077a8c4fa32dcf69b7729c20c28086a4bc798d0ba1e9120", "version": "P4RH-v1"}}, "status": "passed", "steps": 20, "wall_s": 1.9085238630000134}, "sham": {"attempted_step": 260, "cpu_s": 1.7215177020000008, "last_epoch": 260, "last_owner": "32aa4e371bd9902651deda37b7ea238678951cd3fb2b195df953d884cc1ad9bf", "max_residuals": {"enthalpy_res_J": 1.3049691915512085e-05, "max_energy_op": 3.8642092476948164e-06, "signed_step_enthalpy_J": 8.009374141693115e-07, "signed_step_water_kg": 1.150366355450426e-12, "solid_res_m3": 1.4210854715202004e-14, "water_res_kg": 1.3642420526593924e-11}, "peak_rss_kib": 226464, "snapshots": {"240": {"epoch": 240, "owner": "44e872a3764a9d155ad86571d71565d2a6c13dcbe86bb306e19f3439df5353af", "sidecar_sha256": "f8418947578ef4021ba0672392bf1375662ac18bfe9898afaaa4ee7a27e98cfb", "territory_sha256": "de7b42438598b4e9d0d48a389bbe24534709f1663c5a0258933683df006b7cdc", "version": "P4RH-v1"}, "241": {"epoch": 241, "owner": "97bb8b5e643ca9216b70c987edfbfcccfbf7f9d46dca2432c377f59379a8aa37", "sidecar_sha256": "7baf37aef295ec1c4ff48e63bc4b36ff26edc632d3dd192ea3f9404d4948b9d5", "territory_sha256": "29a80e690712eceb4b4c38faa1238cf71a0bc08c3b4181550857b328f3b1a013", "version": "P4RH-v1"}, "242": {"epoch": 242, "owner": "ce88334cee07db1b5a64a0353d1cf6ea3b0100c0afad395b0fbf98d0967699dd", "sidecar_sha256": "f84ac9a9e61afb96537033ede7132f792ba4f1d0b4c92c605518716223ec3bde", "territory_sha256": "0bbfda3be4fb6941fccdd1e489260016375dca87de0de0323fdee38ea182d86a", "version": "P4RH-v1"}, "243": {"epoch": 243, "owner": "1ed623b6f1e2c8ff4119a8a8c13f0d26a91e7dd36dae91e642a167d5ed251cc0", "sidecar_sha256": "a1e534eccb89087c726b38b37f816cbeb80d69425070aab92f958e9a097d1703", "territory_sha256": "bc5c30985c639a2d1f1f32f622e8463f4c7ced6bd2dee0ec421f60d7d918f966", "version": "P4RH-v1"}, "244": {"epoch": 244, "owner": "601dbd6add3ce6386ea32f65cd92d84635a0d02901762bfc5a0c4d27986eac31", "sidecar_sha256": "ff3882437d7bdd739b4498678b0b27ef3ae2d80939edbe95828a7cf258a97656", "territory_sha256": "e3f1657ea09597c5a16de60420eda8bc4778ea2e3963c21d08448cf8abb95538", "version": "P4RH-v1"}, "245": {"epoch": 245, "owner": "412093f66c1065c9caa33fac4617c3fccff2b95e6fa2fd9f499979b6c61fc357", "sidecar_sha256": "b3d88be269d5a2545f951be6e7907379de85ca1fabec7f942b57e07d4d4314fa", "territory_sha256": "fc633e623b619d72fe2542c7fad499af76cff413800f4bcc777ce0e4496d3495", "version": "P4RH-v1"}, "246": {"epoch": 246, "owner": "08bedf3215d20322b4956a982b0edc9e459eb511a8b3c205cc3e46e3bac7e183", "sidecar_sha256": "b2a2cf7ea6363f64d09480de0177fc1ece1baf1b55ed07a6d333f83da12a2493", "territory_sha256": "58e0cba5d37feb630cd51a8909705c3f3ab5c9b4de3a28970aa337a5eb2f9ee8", "version": "P4RH-v1"}, "247": {"epoch": 247, "owner": "10877ff53c8f2440c878ed9b3b66f18f7fe744b91167a46083e59bea9c3f5ce5", "sidecar_sha256": "c0c2c9de5eef7a2e008b0bd9fe67f8dabeeb6be746d917deb767e18bbb670798", "territory_sha256": "18e19c500699b810dd7ed7d753eeb87299caff1c0a7c088a91beda8854f965c6", "version": "P4RH-v1"}, "248": {"epoch": 248, "owner": "242d970a53ea2816180b502f8efe3b3dd8f3381e3e1a0429c777c85586330169", "sidecar_sha256": "c59058021da93a220aa032bae595c36e1795997b6e9f12d2469f4a3d5bbac845", "territory_sha256": "f4e8b2a8762c47aca190db3d57d3d90d8e1dc01929584921ef88ee61f3f0c842", "version": "P4RH-v1"}, "249": {"epoch": 249, "owner": "982b021112a4d045d2793712c8f8d1e63803731ef2b114803b359286aa87226a", "sidecar_sha256": "ecbf4d89b6cf7b1e0e204a8c544ca4f72c107f24e9e5a69459b9fded2917370e", "territory_sha256": "660a579884323889eae3e238a3388377e141da68313809acc2a952408260249d", "version": "P4RH-v1"}, "250": {"epoch": 250, "owner": "5a6e850449f1586ac9d36a67bd038a901594a76f7900a239757ecc155568e6bd", "sidecar_sha256": "9e72c7af5df0a48ad11f99c1c552e18f5c1163ded53a4c93fe477db7f7470ef2", "territory_sha256": "15a520d266076f9915934c780bd6be4351d2b27ec704e04977ae3fb06446275e", "version": "P4RH-v1"}, "251": {"epoch": 251, "owner": "45347e1bd9292add946e87f0469c9212b1657b69f61040e3433ef07f972bdeda", "sidecar_sha256": "006110ba00004a597e563ffa66cdcadc53d734c9beffbd70ef273fc2a691cf73", "territory_sha256": "02bd5db2b32bcfb542da5c269d512e9d0cea9f7fda77976c1bec426ee20e30da", "version": "P4RH-v1"}, "252": {"epoch": 252, "owner": "7d8c575e11467a9ca4b5251995dac987bf1717db90f2ca44245294b4249ceb03", "sidecar_sha256": "225d1ad2a8abac621513089a30487fc3894181f2da8c51764393e94fc6c19ca1", "territory_sha256": "65574c73c063ca63e6cd3c933f9e0580bf6ac181605fffbfb61ccb8cec8f018b", "version": "P4RH-v1"}, "253": {"epoch": 253, "owner": "67f92d4ad5ba712e44f1decb6631eb2be8763984fa56871c5df280c138aa1f5a", "sidecar_sha256": "f9c92d2dea587be65cdfcaf5ce9f06d313312a802dee5717cd3ff8f8e70a2943", "territory_sha256": "5ffa685de3e9b58c0d52c5a17a30a7d1cc12f2f28957bfa550fbf42912d02335", "version": "P4RH-v1"}, "254": {"epoch": 254, "owner": "fe5588dc5850b226bba28362932ed5c201c44805921957e0dbf1f75289205e3a", "sidecar_sha256": "33cf3ee7ccbc53583774a60bbd891aa2518154448997dceafbbede7bb2fac76f", "territory_sha256": "ccf981b9d4fc3dae08ae499559528efd0de99f595fca637d7126098a77c81ba8", "version": "P4RH-v1"}, "255": {"epoch": 255, "owner": "861093af013639b6cd8a5a97a8adff09973d99fb22b1a3e9f7ddc6f411ee62cf", "sidecar_sha256": "bb15f87e0358b24b4cf221afd2120978ed420464435465fb18ac2432b04e98c8", "territory_sha256": "968baf55a0a68580a9139cd0023cb31212f90f1fd69807801ef8a2e6895ec25f", "version": "P4RH-v1"}, "256": {"epoch": 256, "owner": "30bdb1663dc8b4c6f377a155c266bd3403563575dae3d83394c91d1c5b227ce2", "sidecar_sha256": "bcfd26d99376fca608b81a0d8af26df992ebcce4d5d03ac64fcc1cb75d7aec48", "territory_sha256": "fb3eccb2d18b3b8008c8d7d9f5615fff5cc63d9efd39444140901001c0879f5b", "version": "P4RH-v1"}, "257": {"epoch": 257, "owner": "521dd01ac9bdfd6d6d629c3d533ced9bf20dfd0fa31c4af97a6c7259c89919c8", "sidecar_sha256": "f91184a2d6fd139d303b0020b840a442af3c0263be14edc1fe31e765d9a50e6f", "territory_sha256": "f57a2270f51d98e8421cfd11dedbd9e0751df3f7668ef93cdbd9c81baca701a9", "version": "P4RH-v1"}, "258": {"epoch": 258, "owner": "7cdb7a77aa0b4402c61c6c134fe7846abb7ec714259021b576136ce23a856d66", "sidecar_sha256": "801ed9dc2b99299fcfd5df3d41f78ca92cc5ac2dad386f86d17bc6c978e646b7", "territory_sha256": "547c94d4efd9a44776c6e6c6dd6e1c510dbe3dbb6d9b09c9c8ca1b67000e02c0", "version": "P4RH-v1"}, "259": {"epoch": 259, "owner": "16150d8b72a2ae7a90afb4dd3ccb3e951786ce34e48131106ae7297f4da300bb", "sidecar_sha256": "f7c4cfc64187d929161f1204a3f3866366ad7bde04beb6d6f3b6c1a7a3f720ad", "territory_sha256": "dff53f949d4f41caaac3690b6a1ddc90e2a754b54d6e41e2fc57767eb555cfd0", "version": "P4RH-v1"}, "260": {"epoch": 260, "owner": "32aa4e371bd9902651deda37b7ea238678951cd3fb2b195df953d884cc1ad9bf", "sidecar_sha256": "21f92ad13321a43f8cca276f62e2a3f2f265f83fc3569aacee37f8c949f19628", "territory_sha256": "760142f805cecc6df5d75f4b4782c14c9775aa0d5736ee149c71bdcfc3cea979", "version": "P4RH-v1"}}, "status": "passed", "steps": 20, "wall_s": 1.7556912250000067}}, "effects": {"dry_vs_no_mix": {"max_E_J": 1.4786699563264847, "max_H_m3": 5.721295937011206e-10, "max_relief_m": 1.4146461779773745e-12}, "dry_vs_sham": {"max_E_J": 1334.8603034466505, "max_H_m3": 8.301391616061249e-07, "max_relief_m": 2.194718562442688e-08}, "mixed_vs_sham": {"max_E_J": 77.60051499307156, "max_H_m3": 4.79539090728065e-11, "max_relief_m": 1.6489032361732825e-12}}, "experiment": "P4RH", "feedback": {"first_edge_vapor_kg": 2.7436446113252525e-07, "first_q_range": 4.435822276555966e-05, "max_mass_difference_kg": 5.706170227725595e-10}, "gates": {"C_first_stage_and_surface": true, "active_exchange": true, "complete": true, "local_feedback": true, "observed_exact": true, "parent_verified": true, "same_first_surface": true, "sham": true, "source_immutable": true}, "peak_rss_kib": 229024, "pins": {"e81ra_discharge.py": "8e1a0b7cd73133045696feb034a780b3e915b0d0", "e81rb_integration.py": "74cb68e73b9fdd1c453f4deb3482cf88215dd4dc"}, "reference_differences": {"dry": {"E": 0.0, "H": 0.0, "air_U": 0.0, "air_v": 0.0, "exchange_mass": 0.0, "exchange_mass_enthalpy": 0.0, "exchange_sensible": 0.0}, "mixed": {"E": 0.0, "H": 0.0, "air_U": 0.0, "air_v": 0.0, "exchange_mass": 0.0, "exchange_mass_enthalpy": 0.0, "exchange_sensible": 0.0}, "no_mix": {"E": 0.0, "H": 0.0, "air_U": 0.0, "air_v": 0.0, "exchange_mass": 0.0, "exchange_mass_enthalpy": 0.0, "exchange_sensible": 0.0}, "observed": {"E": 0.0, "H": 0.0, "air_U": 0.0, "air_v": 0.0, "exchange_mass": 0.0, "exchange_mass_enthalpy": 0.0, "exchange_sensible": 0.0}, "sham": {"E": 0.0, "H": 0.0, "air_U": 0.0, "air_v": 0.0, "exchange_mass": 0.0, "exchange_mass_enthalpy": 0.0, "exchange_sensible": 0.0}}, "status": "passed_limited", "wall_s": 10.231593598999993}, "restart_exact": true, "status": "passed_limited"}
+2026-12-05T19:23:31.3233163Z ##[group]Run actions/upload-artifact@v4
+2026-12-05T19:23:31.3233452Z with:
+2026-12-05T19:23:31.3233664Z   name: p4rh-coupled
+2026-12-05T19:23:31.3234021Z   path: p4rh-env/
+p4rh-producer/
+p4rh-checkpoint/
+p4rh-consumer/
+p4rh-comparison.json
+
+2026-12-05T19:23:31.3234492Z   retention-days: 30
+2026-12-05T19:23:31.3234720Z   if-no-files-found: warn
+2026-12-05T19:23:31.3234977Z   compression-level: 6
+2026-12-05T19:23:31.3235203Z   overwrite: false
+2026-12-05T19:23:31.3235458Z   include-hidden-files: false
+2026-12-05T19:23:31.3235705Z env:
+2026-12-05T19:23:31.3235948Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-05T19:23:31.3236479Z   OPENBLAS_NUM_THREADS: 1
+2026-12-05T19:23:31.3236722Z   OMP_NUM_THREADS: 1
+2026-12-05T19:23:31.3236955Z   MKL_NUM_THREADS: 1
+2026-12-05T19:23:31.3237235Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T19:23:31.3237622Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-12-05T19:23:31.3238086Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T19:23:31.3238433Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T19:23:31.3238810Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-05T19:23:31.3239164Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-12-05T19:23:31.3239456Z ##[endgroup]
+2026-12-05T19:23:31.4494692Z (node:2697) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-05T19:23:31.4495501Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-05T19:23:31.5271951Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-05T19:23:31.5273800Z The least common ancestor is /home/runner/work/nilo-worldlab/nilo-worldlab. This will be the root directory of the artifact
+2026-12-05T19:23:31.5274573Z With the provided path, there will be 508 files uploaded
+2026-12-05T19:23:31.5284551Z Artifact name is valid!
+2026-12-05T19:23:31.5284915Z Root directory input is valid!
+2026-12-05T19:23:32.0223938Z Beginning upload of artifact content to blob storage
+2026-12-05T19:23:32.4607047Z (node:2697) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-05T19:23:33.5431204Z Uploaded bytes 8388608
+2026-12-05T19:23:33.6907172Z Uploaded bytes 11986230
+2026-12-05T19:23:33.7818389Z Finished uploading artifact content to blob storage!
+2026-12-05T19:23:33.7819243Z SHA256 digest of uploaded artifact zip is 80852ea987d4fe91d6aef6dc01922ca5bc08f42673ededbec77bf57002c504c5
+2026-12-05T19:23:33.7820285Z Finalizing artifact upload
+2026-12-05T19:23:34.1860588Z Artifact p4rh-coupled.zip successfully finalized. Artifact ID 15949835296
+2026-12-05T19:23:34.1861532Z Artifact p4rh-coupled has been successfully uploaded! Final size is 11986230 bytes. Artifact ID is 15949835296
+2026-12-05T19:23:34.1867949Z Artifact download URL: https://github.com/mxlzz/nilo-worldlab/actions/runs/47559235533/artifacts/15949835296
+2026-12-05T19:23:34.2155243Z Post job cleanup.
+2026-12-05T19:23:34.3030208Z (node:2710) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-05T19:23:34.3030722Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-05T19:23:34.3158352Z Post job cleanup.
+2026-12-05T19:23:34.3832177Z [command]/usr/bin/git version
+2026-12-05T19:23:34.3860788Z git version 2.56.1
+2026-12-05T19:23:34.3885933Z Temporarily overriding HOME='/home/runner/work/_temp/a2e0c20c-545a-4b99-9cfd-81bd21d12b44' before making global git config changes
+2026-12-05T19:23:34.3887022Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-05T19:23:34.3890232Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nilo-worldlab/nilo-worldlab/p4rc-source
+2026-12-05T19:23:34.3917595Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-05T19:23:34.3940266Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-05T19:23:34.4158481Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-05T19:23:34.4182220Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-05T19:23:34.4423157Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-05T19:23:34.4445793Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-05T19:23:34.4717470Z Post job cleanup.
+2026-12-05T19:23:34.5358930Z [command]/usr/bin/git version
+2026-12-05T19:23:34.5385802Z git version 2.56.1
+2026-12-05T19:23:34.5410519Z Temporarily overriding HOME='/home/runner/work/_temp/25e2ba0b-e6da-4c75-a33e-e05c0fd18bc9' before making global git config changes
+2026-12-05T19:23:34.5411476Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-05T19:23:34.5412305Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nilo-worldlab/nilo-worldlab/p4rb-source
+2026-12-05T19:23:34.5439211Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-05T19:23:34.5461588Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-05T19:23:34.5623775Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-05T19:23:34.5644846Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-05T19:23:34.5829576Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-05T19:23:34.5847488Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-05T19:23:34.6103658Z Post job cleanup.
+2026-12-05T19:23:34.6801172Z [command]/usr/bin/git version
+2026-12-05T19:23:34.6830412Z git version 2.56.1
+2026-12-05T19:23:34.6855508Z Temporarily overriding HOME='/home/runner/work/_temp/a0d2379b-8d40-46cc-ab87-8b7eb552f68b' before making global git config changes
+2026-12-05T19:23:34.6856676Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-05T19:23:34.6860002Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nilo-worldlab/nilo-worldlab
+2026-12-05T19:23:34.6888674Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-05T19:23:34.6911710Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-05T19:23:34.7116939Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-05T19:23:34.7136603Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-05T19:23:34.7295963Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-05T19:23:34.7318572Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-05T19:23:34.7608067Z Cleaning up orphan processes
+2026-12-05T19:23:34.7828950Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
