@@ -1,0 +1,86 @@
+name: WorldLab P4RH local coupled atmosphere and territory
+on:
+  push:
+    branches: [research/p4r-air-transport]
+    paths: [.github/workflows/worldlab-p4rh.yml]
+permissions:
+  contents: read
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  integration:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /evidence/P4/P4RG/
+            /evidence/P4/P4RF/
+            /evidence/P7/P72K/
+            /evidence/P3/RBD_SOURCE/
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /research/P4/P4R_H_PROTOCOLO_INTEGRACION_LOCAL.md
+      - uses: actions/checkout@v4
+        with:
+          ref: a3eefd26677aa203bdc5d9381d1f1825f31f681d
+          path: p4rb-source
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /evidence/P4/P4RB/
+      - uses: actions/checkout@v4
+        with:
+          ref: 784b7f5ce99edde676cd985c821f558ddcf5fdeb
+          path: p4rc-source
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /evidence/P4/P4RC/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Profile and dependency preflight
+        run: |
+          test -f evidence/P3/RBD_SOURCE/source.zip
+          test -f evidence/P3/RBD_SOURCE/archive_manifest.json
+          test -f evidence/P7/P72K/p72k-integration.zip
+          test -f evidence/P4/P4RF/p4rf-graph.zip
+          test -f evidence/P4/P4RG/p4rg-local.zip
+          test -f p4rb-source/evidence/P4/P4RB/p4rb-interface.zip
+          test -f p4rc-source/evidence/P4/P4RC/p4rc-coupled.zip
+          test "$(git -C p4rb-source rev-parse HEAD)" = a3eefd26677aa203bdc5d9381d1f1825f31f681d
+          test "$(git -C p4rc-source rev-parse HEAD)" = 784b7f5ce99edde676cd985c821f558ddcf5fdeb
+          python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0
+          mkdir p4rh-env
+          python -m pip freeze > p4rh-env/pip-freeze.txt
+          lscpu > p4rh-env/lscpu.txt
+          python -VV > p4rh-env/python.txt
+          git rev-parse HEAD > p4rh-env/head.txt
+          diff -u experiments/p4rc_reference.py experiments/p4rh_coupled.py > p4rh-env/c-h.diff || test "$?" = 1
+          python -m py_compile experiments/p4rh_coupled.py
+      - name: Coupled local evolution and same-host references
+        run: python experiments/p4rh_coupled.py produce p4rh-producer p4rh-checkpoint
+      - name: Fresh restart
+        run: |
+          rm -rf rbd-upstream
+          python experiments/p4rh_coupled.py consume p4rh-checkpoint p4rh-consumer
+      - name: Compare suffix
+        run: python experiments/p4rh_coupled.py compare p4rh-producer p4rh-consumer p4rh-comparison.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: p4rh-coupled
+          path: |
+            p4rh-env/
+            p4rh-producer/
+            p4rh-checkpoint/
+            p4rh-consumer/
+            p4rh-comparison.json
+          retention-days: 30

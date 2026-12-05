@@ -1,0 +1,58 @@
+[
+  {
+    "old": "\"\"\"P4RC: experimental compound state and localized replacement of G exchange.\"\"\"",
+    "new": "\"\"\"P4RH: reversible local air graph, source-derived P4RC territorial advance.\"\"\""
+  },
+  {
+    "old": "import p4rb_interface as ix",
+    "new": "import p4rg_local as local\nimport p4rb_interface as ix\nimport p4rc_reference as refc"
+  },
+  {
+    "old": "VERSION=\"P4RC-v1\";",
+    "new": "VERSION=\"P4RH-v1\";"
+  },
+  {
+    "old": "sys.path.insert(0,str(VENDOR))",
+    "new": "sys.path.insert(0,str(VENDOR))\nreq(gitblob((VENDOR.parent/\"p4rc_reference.py\").read_bytes())==\"7cd460f249fab696be55336b851634514b367f4c\",\"C source pin\")\nreq(gitblob((VENDOR.parent/\"p4rg_local.py\").read_bytes())==\"19e0c47260718ca5a113eb7f6ed1a4bba4afa88a\",\"G interface pin\")"
+  },
+  {
+    "old": "def parent():\n    p=pathlib.Path(\"evidence/P4/P4RB\")\n    with ix.verified(p,\"p4rb-interface.zip\",\"a7c3720d1df70b9210d5d8f7d995c727fae95752de4c5e34db5ac1b5f7512ebf\",61182,10) as f:\n        r=json.loads(f.read(\"p4rb/result.json\"));req(r==read(p/\"readback.json\") and r[\"status\"]==\"passed_limited\" and all(r[\"gates\"].values()) and read(p/\"supplemental_audit.json\")[\"status\"]==\"passed\",\"RB archive\")\n    p=pathlib.Path(\"evidence/P7/P72K\")\n    with ix.verified(p,\"p72k-integration.zip\",\"87176adaf4362137873a71564aeced713be02d7db6b4bfbccfa05513c4cae4fe\",925119,43) as f:\n        r=json.loads(f.read(\"reference/result.json\"));req(r==read(p/\"readback.json\") and not r[\"failed_preregistered_gates\"],\"G archive\")\n        raw=f.read(\"reference/seed26061109_live/step0240.nc\");req(sha_bytes(raw)==r[\"cases\"][MODE][\"snapshots\"][\"240\"][\"sha256\"]==\"5cedfeff62605994f65e85d437e7f7b7f9c5893f5eb9cca368ffac7a229f957f\",\"G bytes\")\n        with xr.open_dataset(io.BytesIO(raw),engine=\"scipy\") as x:ds=x.load()\n    req(digest(ds)==ORIGIN,\"G origin\");kernel.validate(ds,240);return ds\ndef physical_total(ds,air):\n    c=ds.core.values.astype(bool);return ix.total(ds.W.values[c],ds.H.values[c],ds.E_sensible_J.values[c],air)\ndef transition(ds,kind):\n    before=digest(ds);kernel.validate(ds,240);req(before==ORIGIN,\"origin\")\n    c=ds.core.values.astype(bool);V=total(ds)[c];W=ds.W.values[c];H=ds.H.values[c];E=ds.E_sensible_J.values[c]\n    T=TR+E/(CS*V+CW*W+ix.a.CPW*ix.RHO*H);wet=H*ix.RHO>ix.a.FILM\n    req(np.any(wet) and T[wet].max()>T.min(),\"gradient\")\n    q=.5*(ix.a.qsat(float(T.min()))+ix.a.qsat(float(T[wet].max())));Ta=float(T.max())+1\n    ar=ix.air(135.,0. if kind==\"dry\" else 135.*q/(1-q),Ta)\n    water,enthalpy=physical_total(ds,ar)\n    side={\"version\":VERSION,\"origin\":ORIGIN,\"epoch\":240,\"case\":kind,\"ce\":0. if kind==\"sham\" else ix.a.CE,\"hs\":0. if kind==\"sham\" else 10.,\"air\":ar,\"air_initial\":copy.deepcopy(ar),\"base_water_kg\":water,\"base_enthalpy_J\":enthalpy,\"base_ledger\":{n:float(ds.attrs[n]) for n in LEDGERS},\"internal\":{\"evaporated_kg\":0.,\"condensed_kg\":0.,\"mass_enthalpy_J\":0.,\"sensible_J\":0.}}\n    req(digest(ds)==before,\"transition mutated\");validate_comp(ds,side,240);return side\n",
+    "new": "def parent():\n    p=pathlib.Path(\"evidence/P4/P4RG\")\n    with ix.verified(p,\"p4rg-local.zip\",\"c8a00888c9c5bb72e36a8e0fdabcce176038ece21b73e0fe4ebb6c7b24f7b569\",192627,15) as f:\n        r=json.loads(f.read(\"p4rg/result.json\"));req(r==read(p/\"readback.json\") and r[\"status\"]==\"passed_limited\" and all(r[\"gates\"].values()) and read(p/\"supplemental_audit.json\")[\"status\"]==\"passed\",\"RG archive\")\n    p=pathlib.Path(\"p4rc-source/evidence/P4/P4RC\")\n    with ix.verified(p,\"p4rc-coupled.zip\",\"e93d50f8fa4abcd14e3def1910f9b3e92fd369240618b28bf971669faa62f7dc\",7196254,416) as f:\n        r=json.loads(f.read(\"p4rc-comparison.json\"));req(r==read(p/\"readback.json\") and r[\"status\"]==\"passed_limited\" and r[\"restart_exact\"] and all(r[\"producer\"][\"gates\"].values()) and read(p/\"supplemental_audit.json\")[\"status\"]==\"passed\",\"RC archive\")\n    ds,_,_=local.sources();req(digest(ds)==ORIGIN,\"origin\");return ds\ndef physical_total(ds,air):\n    c=ds.core.values.astype(bool);return local.totals(ds.W.values[c],ds.H.values[c],ds.E_sensible_J.values[c],np.asarray(air[\"v\"]),np.asarray(air[\"U\"]))\ndef expected_geometry(ds,kind):\n    _,ids,edges=local.mapping(ds)\n    return ids.tolist(),[[min(i,j),max(i,j),0. if kind==\"no_mix\" else F] for i,j,F in sorted((min(i,j),max(i,j),F) for i,j,F in edges)]\ndef transition(ds,kind):\n    before=digest(ds);s=refc.transition(ds,\"dry\" if kind==\"no_mix\" else kind);old=s[\"air\"]\n    ids,edges=expected_geometry(ds,kind);D=np.full(len(ids),.6)\n    ar={\"ids\":ids,\"edges\":edges,\"D\":D.tolist(),\"v\":(D/135.*old[\"vapor_kg\"]).tolist(),\"U\":(D/135.*old[\"enthalpy_J\"]).tolist()}\n    req(abs(math.fsum(ar[\"v\"])-old[\"vapor_kg\"])<=1e-10 and abs(math.fsum(ar[\"U\"])-old[\"enthalpy_J\"])<=.001,\"transition split\")\n    s.update(version=VERSION,case=kind,air=ar,air_initial=copy.deepcopy(ar))\n    s[\"base_water_kg\"],s[\"base_enthalpy_J\"]=physical_total(ds,ar)\n    req(digest(ds)==before,\"transition mutated\");validate_comp(ds,s,240);return s\n"
+  },
+  {
+    "old": "case in (\"dry\",\"mixed\",\"sham\")",
+    "new": "case in (\"dry\",\"no_mix\",\"mixed\",\"sham\")"
+  },
+  {
+    "old": "    ar=side[\"air\"];ini=side[\"air_initial\"];ix.fields(V[c],W[c],H[c],E[c],ar)\n    req(ar[\"dry_kg\"]==ini[\"dry_kg\"]==135. and set(ini)==set(ar) and all(math.isfinite(v) for v in ini.values()) and ini[\"vapor_kg\"]>=0 and ini[\"enthalpy_J\"]>0,\"air identity\")\n",
+    "new": "    ar=side[\"air\"];ini=side[\"air_initial\"];ids,edges=expected_geometry(ds,case)\n    for x in (ar,ini):\n        req(set(x)=={\"ids\",\"edges\",\"D\",\"v\",\"U\"} and x[\"ids\"]==ids and x[\"edges\"]==edges and x[\"D\"]==[.6]*225,\"air graph identity\")\n        local.graph.fields(*[np.asarray(x[n]) for n in (\"D\",\"v\",\"U\")])\n    req(len(ini[\"v\"])==225 and len(ini[\"U\"])==225 and len(set(ini[\"v\"]))==len(set(ini[\"U\"]))==1 and (case not in (\"dry\",\"no_mix\") or ini[\"v\"]==[0.]*225),\"initial air identity\")\n"
+  },
+  {
+    "old": "abs(ar[\"vapor_kg\"]-ini[\"vapor_kg\"]-internal[\"evaporated_kg\"]+internal[\"condensed_kg\"])<=1e-10 and abs(ar[\"enthalpy_J\"]-ini[\"enthalpy_J\"]-internal[\"mass_enthalpy_J\"]-internal[\"sensible_J\"])<=.001",
+    "new": "abs(math.fsum(ar[\"v\"])-math.fsum(ini[\"v\"])-internal[\"evaporated_kg\"]+internal[\"condensed_kg\"])<=1e-10 and abs(math.fsum(ar[\"U\"])-math.fsum(ini[\"U\"])-internal[\"mass_enthalpy_J\"]-internal[\"sensible_J\"])<=.001"
+  },
+  {
+    "old": "        ixtr,ev=ix.exchange(Vn[c],Wn[c],Hp[c],Ep[c],self.side[\"air\"],self.side[\"ce\"],self.side[\"hs\"])\n",
+    "new": "        ar=self.side[\"air\"]\n        D,v,U=(np.asarray(ar[n]) for n in (\"D\",\"v\",\"U\"))\n        ixtr,ev=local.stage(Vn[c],Wn[c],Hp[c],Ep[c],D,v,U,ar[\"edges\"],self.side[\"ce\"],self.side[\"hs\"])\n        mass=ixtr[\"mass\"];ef=ixtr[\"sensible\"]+ixtr[\"mass_enthalpy\"]\n        req(np.max(np.abs(1000.*(ixtr[\"H_new\"]-Hp[c])+mass))<=1e-10 and np.max(np.abs(ixtr[\"E_new\"]-Ep[c]+ef))<=.001,\"surface incidence\")\n        req(np.max(np.abs(ixtr[\"v_before_mix\"]-v-mass))<=1e-10 and np.max(np.abs(ixtr[\"U_before_mix\"]-U-ef))<=.001,\"air surface incidence\")\n        dv=[[] for _ in D];du=[[] for _ in D]\n        for i,j,w,e in ixtr[\"edge_flux\"]:\n            i,j=int(i),int(j);dv[i].append(-w);dv[j].append(w);du[i].append(-e);du[j].append(e)\n        req(max(abs(y-x-math.fsum(d)) for x,y,d in zip(ixtr[\"v_before_mix\"],ixtr[\"v_new\"],dv))<=1e-12 and max(abs(y-x-math.fsum(d)) for x,y,d in zip(ixtr[\"U_before_mix\"],ixtr[\"U_new\"],du))<=1e-8,\"air mix incidence\")\n        ev[\"air_final\"]={**ar,\"v\":ixtr[\"v_new\"].tolist(),\"U\":ixtr[\"U_new\"].tolist()}\n"
+  },
+  {
+    "old": "ev[\"local_enthalpy_residual_J\"],ev[\"enthalpy_residual_J\"]",
+    "new": "ev[\"signed_enthalpy_J\"],ev[\"enthalpy_residual_J\"]"
+  },
+  {
+    "old": "side[\"air\"][\"vapor_kg\"]-self.side[\"air\"][\"vapor_kg\"]",
+    "new": "math.fsum(side[\"air\"][\"v\"])-math.fsum(self.side[\"air\"][\"v\"])"
+  },
+  {
+    "old": "side[\"air\"][\"enthalpy_J\"]-self.side[\"air\"][\"enthalpy_J\"]",
+    "new": "math.fsum(side[\"air\"][\"U\"])-math.fsum(self.side[\"air\"][\"U\"])"
+  },
+  {
+    "old": "max(op1,op2,op3,ev[\"local_enthalpy_residual_J\"])",
+    "new": "max(op1,op2,op3,ev[\"signed_enthalpy_J\"])"
+  },
+  {
+    "old": "r.update(steps=len(rows),last_owner=combined(m.ds,m.side)",
+    "new": "if str(m.side[\"epoch\"]) not in snaps:\n        try:snaps[\"last_valid\"]=save(m.ds,m.side,out/\"last_valid\")\n        except Exception as e:r[\"snapshot_error\"]=repr(e)\n    r.update(steps=len(rows),last_owner=combined(m.ds,m.side)"
+  }
+]
