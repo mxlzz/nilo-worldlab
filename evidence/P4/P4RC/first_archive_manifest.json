@@ -1,0 +1,32 @@
+{
+  "artifact_id": 15894001182,
+  "job_id": 145395407487,
+  "job_log_sha256": "cd07abc7e9d4243fbbd44c5b3e41cdbd81f3d03ab5aec95c3e90327983a0bd2c",
+  "members": {
+    "p4rc-env/head.txt": {
+      "bytes": 41,
+      "sha256": "efb676d68e8b7d83dea3be6ff353a043a665b4d1ce58aba29f8c80c4f54277a4"
+    },
+    "p4rc-env/lscpu.txt": {
+      "bytes": 3339,
+      "sha256": "4b1ebe526b12ce9b830b970d257dd9f342e7c06f1ccb5020f2b081d5998ea3c4"
+    },
+    "p4rc-env/pip-freeze.txt": {
+      "bytes": 738,
+      "sha256": "e843bfd70979c3a690ed97ffb9c0d5a0dded08c157d7d8c936455125f066d707"
+    },
+    "p4rc-env/python.txt": {
+      "bytes": 58,
+      "sha256": "22dd6c021d59a35274ef430188eaae413dac583674ce79dc5771b2ad3752c7c6"
+    },
+    "p4rc-producer/result.json": {
+      "bytes": 378,
+      "sha256": "439722a483a535a6fe306a2cd237f060d3b8e57f003349268d528e7a4be948db"
+    }
+  },
+  "physical_steps": 0,
+  "reports_equal": true,
+  "run_id": 47434306874,
+  "zip_bytes": 2696,
+  "zip_sha256": "ad02fbf3dc788951774152675180b87787b594a976ffa42b7cf5094f5dd92235"
+}
