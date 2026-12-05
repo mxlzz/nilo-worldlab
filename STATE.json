@@ -5,8 +5,8 @@
   "status": "running",
   "stage": "E8",
   "current_task": "WL-parallel-coordination",
-  "next_action": "Verificar recuperación P4RC run47451380303: archivo original, retry con mismo protocolo y código, controles, estados, reinicio; archivar resultado. Si falla nuevamente conservar evidencia y distinguir fallo instrumental/físico, sin retry automático ni alterar gates. No ejecutar dependientes. A/B pausadas, no merge ni gasto pago.",
-  "scientific_next": "P4RC_archive_first_and_retry",
+  "next_action": "Verificar P4RC archive47528953857; activar P4RD independiente según protocolo, rama desde P4RA archivada. No dependientes de P4RC antes de archivo. No clima, merge ni gasto pago.",
+  "scientific_next": "P4RC_archive_and_P4RD_bench",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -20,7 +20,7 @@
     "P1": "complete_limited_unilateral_environmental_consequence",
     "P2": "complete_documentary_approved_direction",
     "P3": "complete_limited_reciprocal_hydromorphodynamics",
-    "P4": "complete_limited_live_energy_evaporation_external_atmosphere_P4RA_passed_limited_archived_P4RB_passed_limited_archived_P4RC_instrument_recovery",
+    "P4": "complete_limited_live_energy_evaporation_external_atmosphere_P4RA_passed_limited_archived_P4RB_passed_limited_archived_P4RC_passed_limited_archive_pending_P4RD_preregistered",
     "P5": "complete_limited_grain_class_live_feedback",
     "P6": "complete_limited_integrated_territorial_archive_verified",
     "ARCH": "provisional_retain_A_ARCH03_deferred_BMI_inconclusive_no_jobs"
@@ -409,13 +409,15 @@
     "research/P4/P4R_C_PROTOCOLO_INTEGRACION.md",
     "https://github.com/mxlzz/nilo-worldlab/blob/a3eefd26677aa203bdc5d9381d1f1825f31f681d/evidence/P4/P4RB/supplemental_audit.json",
     "https://github.com/mxlzz/nilo-worldlab/blob/9ad8a0ea4c9a58f837eae8de8ca5b29a0f4b68e5/experiments/p4rc_coupled.py",
-    "https://github.com/mxlzz/nilo-worldlab/blob/6bc8748e3e831cb810e46b723b5dd1292faa64db/evidence/P4/P4RC/INCIDENCE_1.md"
+    "https://github.com/mxlzz/nilo-worldlab/blob/6bc8748e3e831cb810e46b723b5dd1292faa64db/evidence/P4/P4RC/INCIDENCE_1.md",
+    "research/P4/P4R_D_PROTOCOLO_MEZCLA_ESPACIAL.md",
+    "https://github.com/mxlzz/nilo-worldlab/blob/2af846f7ccc0a48296a8fd613ea14a86a9f55d02/evidence/P4/P4RC/READBACK.md"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "abdb978b29a94a7726f8ae20951c07d24700e6bc",
+  "last_confirmed_non_state_write": "800a2dc344059fe75c6abe0723b0060fa5346d38",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -438,14 +440,14 @@
     "simulation": "documentary_pass",
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "active_units": [
     {
       "id": "P4R-C",
       "lane": "capacidades_locales",
       "branch": "research/p4r-moisture",
       "base": "a3eefd26677aa203bdc5d9381d1f1825f31f681d",
-      "phase": "instrument_recovery",
+      "phase": "archive_and_supplemental_audit",
       "previous_unit": "P4R-B",
       "dependencies": [
         "P4RB archived and supplemental audit passed",
@@ -456,10 +458,25 @@
       "budget": "91 attempts, public runner 5min, zero paid",
       "run_id": 47434306874,
       "launch_commit": "9ad8a0ea4c9a58f837eae8de8ca5b29a0f4b68e5",
-      "result": "instrument_failure_missing_checkout_dependency_before_physics",
+      "result": "passed_limited_pending_archive",
       "recovery_commit": "6bc8748e3e831cb810e46b723b5dd1292faa64db",
       "recovery_run_id": 47451380303,
-      "original_failure_job": 145395407487
+      "original_failure_job": 145395407487,
+      "archive_run_id": 47528953857,
+      "archive_launch_commit": "2af846f7ccc0a48296a8fd613ea14a86a9f55d02",
+      "readback_ref": "2af846f7ccc0a48296a8fd613ea14a86a9f55d02:evidence/P4/P4RC/READBACK.md"
+    },
+    {
+      "id": "P4R-D",
+      "lane": "atmosfera_espacial",
+      "branch": "research/p4r-air-transport",
+      "base": "44eecc7931b2bad45cabcc6249865d39a818e68d",
+      "phase": "preregistered",
+      "dependencies": [
+        "P4RA archived and supplemental audit passed"
+      ],
+      "protocol": "research/P4/P4R_D_PROTOCOLO_MEZCLA_ESPACIAL.md",
+      "budget": "2700 bench steps, public runner 5min, zero paid"
     }
   ]
 }
