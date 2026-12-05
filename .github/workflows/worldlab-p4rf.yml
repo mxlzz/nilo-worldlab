@@ -1,0 +1,56 @@
+name: WorldLab P4RF conservative weighted atmospheric graph
+on:
+  push:
+    branches: [research/p4r-air-transport]
+    paths: [.github/workflows/worldlab-p4rf.yml]
+permissions:
+  contents: read
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  graph:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /evidence/P4/P4RD/
+            /research/P4/P4R_F_PROTOCOLO_GRAFO_AIRE.md
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Profile and dependency preflight
+        run: |
+          test -f evidence/P4/P4RD/p4rd-mixing.zip
+          test -f evidence/P4/P4RD/archive_manifest.json
+          python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0
+          mkdir p4rf-env
+          python -m pip freeze > p4rf-env/pip-freeze.txt
+          lscpu > p4rf-env/lscpu.txt
+          python -VV > p4rf-env/python.txt
+          git rev-parse HEAD > p4rf-env/head.txt
+          python -m py_compile experiments/p4rf_graph.py
+      - name: Graph controls and archived two-box reference
+        run: python experiments/p4rf_graph.py produce p4rf-producer p4rf-checkpoint
+      - name: Fresh restart
+        run: python experiments/p4rf_graph.py consume p4rf-checkpoint p4rf-consumer
+      - name: Compare suffix
+        run: python experiments/p4rf_graph.py compare p4rf-producer p4rf-consumer p4rf-comparison.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: p4rf-graph
+          path: |
+            p4rf-env/
+            p4rf-producer/
+            p4rf-checkpoint/
+            p4rf-consumer/
+            p4rf-comparison.json
+          retention-days: 30
