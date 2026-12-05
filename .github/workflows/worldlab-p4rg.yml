@@ -1,0 +1,61 @@
+name: WorldLab P4RG local atmospheric interface on frozen territory
+on:
+  push:
+    branches: [research/p4r-air-transport]
+    paths: [.github/workflows/worldlab-p4rg.yml]
+permissions:
+  contents: read
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  interface:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /evidence/P4/P4RF/
+            /evidence/P7/P72K/
+            /research/P4/P4R_G_PROTOCOLO_INTERFAZ_LOCAL.md
+      - uses: actions/checkout@v4
+        with:
+          ref: a3eefd26677aa203bdc5d9381d1f1825f31f681d
+          path: p4rb-source
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /evidence/P4/P4RB/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Profile and dependency preflight
+        run: |
+          test -f evidence/P4/P4RF/p4rf-graph.zip
+          test -f evidence/P7/P72K/p72k-integration.zip
+          test -f p4rb-source/evidence/P4/P4RB/p4rb-interface.zip
+          test "$(git -C p4rb-source rev-parse HEAD)" = a3eefd26677aa203bdc5d9381d1f1825f31f681d
+          python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0
+          mkdir p4rg-env
+          python -m pip freeze > p4rg-env/pip-freeze.txt
+          lscpu > p4rg-env/lscpu.txt
+          python -VV > p4rg-env/python.txt
+          git rev-parse HEAD > p4rg-env/head.txt
+          git -C p4rb-source rev-parse HEAD > p4rg-env/p4rb-head.txt
+          python -m py_compile experiments/p4rg_local.py
+      - name: Local interface controls without G dynamics
+        run: python experiments/p4rg_local.py p4rg
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: p4rg-local
+          path: |
+            p4rg-env/
+            p4rg/
+          retention-days: 30
