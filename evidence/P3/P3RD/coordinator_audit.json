@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "accepted": 15,
+  "rejected": 6,
+  "max": {
+    "solid": 1.1102230246251565e-16,
+    "water": 1.1102230246251565e-16,
+    "energy": 5.21540641784668e-8,
+    "layer": 1.1102230246251565e-16
+  },
+  "scope": "Independent JS algebra using remaining fractions and E/C directly; compare retained source state, per-layer remap and guards. Same researcher, no SHA rehash or physical advance."
+}
