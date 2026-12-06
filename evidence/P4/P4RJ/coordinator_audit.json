@@ -1,0 +1,107 @@
+{
+  "rows": 2250,
+  "groups": {
+    "dry-261": {
+      "n": 225,
+      "unique": 225,
+      "wet": 223,
+      "ge2": 81,
+      "cross": 0,
+      "fraction": 0.3632286995515695,
+      "match": true
+    },
+    "dry-315": {
+      "n": 225,
+      "unique": 225,
+      "wet": 222,
+      "ge2": 100,
+      "cross": 0,
+      "fraction": 0.45045045045045046,
+      "match": true
+    },
+    "dry-370": {
+      "n": 225,
+      "unique": 225,
+      "wet": 221,
+      "ge2": 115,
+      "cross": 222,
+      "fraction": 0.5203619909502263,
+      "match": true
+    },
+    "dry-425": {
+      "n": 225,
+      "unique": 225,
+      "wet": 222,
+      "ge2": 141,
+      "cross": 225,
+      "fraction": 0.6351351351351351,
+      "match": true
+    },
+    "dry-480": {
+      "n": 225,
+      "unique": 225,
+      "wet": 222,
+      "ge2": 152,
+      "cross": 225,
+      "fraction": 0.6846846846846847,
+      "match": true
+    },
+    "no_mix-261": {
+      "n": 225,
+      "unique": 225,
+      "wet": 223,
+      "ge2": 81,
+      "cross": 0,
+      "fraction": 0.3632286995515695,
+      "match": true
+    },
+    "no_mix-315": {
+      "n": 225,
+      "unique": 225,
+      "wet": 222,
+      "ge2": 100,
+      "cross": 0,
+      "fraction": 0.45045045045045046,
+      "match": true
+    },
+    "no_mix-370": {
+      "n": 225,
+      "unique": 225,
+      "wet": 221,
+      "ge2": 115,
+      "cross": 222,
+      "fraction": 0.5203619909502263,
+      "match": true
+    },
+    "no_mix-425": {
+      "n": 225,
+      "unique": 225,
+      "wet": 222,
+      "ge2": 141,
+      "cross": 222,
+      "fraction": 0.6351351351351351,
+      "match": true
+    },
+    "no_mix-480": {
+      "n": 225,
+      "unique": 225,
+      "wet": 222,
+      "ge2": 152,
+      "cross": 223,
+      "fraction": 0.6846846846846847,
+      "match": true
+    }
+  },
+  "maxT": 0,
+  "maxQ": 0,
+  "maxR": 0,
+  "maxCross": 1.9081958235744878e-17,
+  "monotonic": true,
+  "wetExact": true,
+  "csv_blob": "4acb31f911f039f751d9dbed763b2505e0ec7660",
+  "result_blob": "fee0595c7c0e3b4645d64e7105f277d5be467f78",
+  "head": "5d4c04ef97f85edcf0fdd129fec7deb1d97cef48",
+  "job_log_bytes": 30896,
+  "scope": "Recompute all 2250 retained rows in JS; compare groups, ratios, q and T, crossing, wet; producer rehashed source and retained arrays. Same coordinator, not independent researcher. Git blob verified by API, SHA256 produced in runner; no second SHA256 of CSV.",
+  "status": "passed"
+}
