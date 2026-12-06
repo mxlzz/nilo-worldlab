@@ -1,0 +1,236 @@
+{
+  "status": "passed_readback",
+  "checks": {
+    "audit": true,
+    "budget": true,
+    "launch": true,
+    "exit": true,
+    "rehash": true,
+    "manifest": true,
+    "population": true,
+    "mass": true,
+    "transfer": true,
+    "metrics": true,
+    "gates": true,
+    "geometry": true,
+    "verdict": true
+  },
+  "summary": {
+    "seed26061201_live": {
+      "cap": {
+        "D": 4.746132108447248,
+        "E": 9.492264216894487,
+        "I": 0.8057606976582363,
+        "S": 9.544751268858827
+      },
+      "fixed": {
+        "D": 4.746132108447248,
+        "E": 9.492264216894487,
+        "I": 0.8057606976582363,
+        "S": 9.492264216894487
+      },
+      "inc": 8.68650351923625,
+      "retain": 1,
+      "newNodes": {
+        "D": [],
+        "S": [
+          98
+        ]
+      },
+      "gates": {
+        "increment_positive": true,
+        "D_global_reduction": true,
+        "D_mask_reduction": true,
+        "S_global_preserve": true,
+        "S_mask_preserve": true,
+        "S_member_preserve": true,
+        "D_no_new": true,
+        "S_no_new": false
+      },
+      "transfer": 2.8476792650683462,
+      "pass": false
+    },
+    "seed26061202_live": {
+      "cap": {
+        "D": 4.691745331461227,
+        "E": 9.383490662922455,
+        "I": 0.9260725637213882,
+        "S": 9.383490662922455
+      },
+      "fixed": {
+        "D": 4.691745331461227,
+        "E": 9.383490662922455,
+        "I": 0.9260725637213882,
+        "S": 9.383490662922455
+      },
+      "inc": 8.457418099201067,
+      "retain": 1,
+      "newNodes": {
+        "D": [],
+        "S": []
+      },
+      "gates": {
+        "increment_positive": true,
+        "D_global_reduction": true,
+        "D_mask_reduction": true,
+        "S_global_preserve": true,
+        "S_mask_preserve": true,
+        "S_member_preserve": true,
+        "D_no_new": true,
+        "S_no_new": true
+      },
+      "transfer": 2.815047198876736,
+      "pass": true
+    }
+  },
+  "diagnostic": {
+    "node": 98,
+    "xy": [
+      26,
+      10
+    ],
+    "neighbors": [
+      {
+        "node": 98,
+        "status": 0,
+        "z_E": 1.328359147961912,
+        "z_D": 1.328359147961912,
+        "z_S": 1.3314843747645668,
+        "depth_E": 0,
+        "depth_D": 0,
+        "depth_S": 0.013121762991084918,
+        "donor": null,
+        "S_deposit": {
+          "D_node": 42,
+          "S_node": 98,
+          "classes_m3": [
+            0.003728285161736769,
+            0.0037722591646347794
+          ],
+          "match_key": [
+            6,
+            0.16029426225854437,
+            16,
+            98
+          ],
+          "volume_m3": 0.007500544326371549
+        }
+      },
+      {
+        "node": 81,
+        "status": 0,
+        "z_E": 1.2652559348245163,
+        "z_D": 1.2652559348245163,
+        "z_S": 1.3446061377556517,
+        "depth_E": 0,
+        "depth_D": 0,
+        "depth_S": 0,
+        "donor": null,
+        "S_deposit": {
+          "D_node": 24,
+          "S_node": 81,
+          "classes_m3": [
+            0.09466198866515688,
+            0.09577849836956852
+          ],
+          "match_key": [
+            6,
+            0.2496410013781103,
+            18,
+            81
+          ],
+          "volume_m3": 0.1904404870347254
+        }
+      },
+      {
+        "node": 115,
+        "status": 0,
+        "z_E": 1.3899340461331195,
+        "z_D": 1.3899340461331195,
+        "z_S": 1.3899340461331195,
+        "depth_E": 0,
+        "depth_D": 0,
+        "depth_S": 0,
+        "donor": null,
+        "S_deposit": null
+      },
+      {
+        "node": 97,
+        "status": 0,
+        "z_E": 1.320210418776348,
+        "z_D": 1.320210418776348,
+        "z_S": 1.352242314610191,
+        "depth_E": 0,
+        "depth_D": 0,
+        "depth_S": 0,
+        "donor": null,
+        "S_deposit": {
+          "D_node": 41,
+          "S_node": 97,
+          "classes_m3": [
+            0.03821292004732797,
+            0.03866362995389527
+          ],
+          "match_key": [
+            6,
+            0.20995887113535683,
+            16,
+            97
+          ],
+          "volume_m3": 0.07687655000122326
+        }
+      },
+      {
+        "node": 99,
+        "status": 0,
+        "z_E": 1.3335216413020448,
+        "z_D": 1.3335216413020448,
+        "z_S": 1.360578033313567,
+        "depth_E": 0,
+        "depth_D": 0,
+        "depth_S": 0,
+        "donor": null,
+        "S_deposit": {
+          "D_node": 43,
+          "S_node": 99,
+          "classes_m3": [
+            0.03227731977116097,
+            0.03265802105649287
+          ],
+          "match_key": [
+            6,
+            0.21331908601641247,
+            16,
+            99
+          ],
+          "volume_m3": 0.06493534082765384
+        }
+      }
+    ],
+    "escape_E": 1.328359147961912,
+    "escape_S": 1.3446061377556517,
+    "groups_S": [
+      {
+        "area_m2": 4,
+        "capacity_m3": 0.05248705196433967,
+        "nodes": [
+          98
+        ],
+        "sill": 81,
+        "sill_z": 1.3446061377556517
+      }
+    ]
+  },
+  "scope": "Retrospective local attribution from archived E/D/S arrays, no new queries or physical advances; no alternative controls evaluated. Runner rehashed all inputs/outputs; coordinator not independent SHA256 of outputs.",
+  "source": {
+    "archive": "ca6728b3eadf7362fbdd164e0f79e5b336c0436f",
+    "blobs": {
+      "audit.json": "8cdfb844bb39f50b7b4f51fc88cdc134a7ee8213",
+      "result.json": "b823e34bc1b87f9c94f154fec6124255ce84af5f",
+      "manifest.sha256": "4497503ff038e37d319a047ccba5f5dcb1fdf363",
+      "source_after.log": "0c7f7b180cb62f173f9e4a760891a7416e3800a2",
+      "head.txt": "44bcb363c49b1f07fe2e33ea83550ce263f94ffd",
+      "exit.txt": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    }
+  }
+}
