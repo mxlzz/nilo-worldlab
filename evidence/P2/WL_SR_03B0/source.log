@@ -1,0 +1,47 @@
+From https://github.com/mxlzz/nilo-worldlab
+ * branch            c6572f4cd801c3cbf4d8cc331dc343dab7ce32a3 -> FETCH_HEAD
+From https://github.com/mxlzz/nilo-worldlab
+ * branch            903feb127aefdec363597e6c9871394d55cb0da1 -> FETCH_HEAD
+From https://github.com/mxlzz/nilo-worldlab
+ * branch            5908c71d6e2cd34916f4bd809bce33d42406baa6 -> FETCH_HEAD
+evidence/P2/WL_SR_03A/audit.json: OK
+evidence/P2/WL_SR_03A/audit.log: OK
+evidence/P2/WL_SR_03A/checkpoint/manifest.json: OK
+evidence/P2/WL_SR_03A/checkpoint/owner.nc: OK
+evidence/P2/WL_SR_03A/compare.json: OK
+evidence/P2/WL_SR_03A/compare.log: OK
+evidence/P2/WL_SR_03A/compile.log: OK
+evidence/P2/WL_SR_03A/consumer.log: OK
+evidence/P2/WL_SR_03A/consumer/seed26061202_live/cost.json: OK
+evidence/P2/WL_SR_03A/consumer/seed26061202_live/result.json: OK
+evidence/P2/WL_SR_03A/consumer/seed26061202_live/series.npz: OK
+evidence/P2/WL_SR_03A/consumer/seed26061202_live/source_archive_manifest.json: OK
+evidence/P2/WL_SR_03A/consumer/seed26061202_live/source_manifest.json: OK
+evidence/P2/WL_SR_03A/consumer/seed26061202_live/step0480.nc: OK
+evidence/P2/WL_SR_03A/consumer/seed26061202_live/upstream_license.md: OK
+evidence/P2/WL_SR_03A/exit.txt: OK
+evidence/P2/WL_SR_03A/geometry.log: OK
+evidence/P2/WL_SR_03A/geometry/partial.json: OK
+evidence/P2/WL_SR_03A/geometry/result.json: OK
+evidence/P2/WL_SR_03A/head.txt: OK
+evidence/P2/WL_SR_03A/install.log: OK
+evidence/P2/WL_SR_03A/lscpu.txt: OK
+evidence/P2/WL_SR_03A/pip-freeze.txt: OK
+evidence/P2/WL_SR_03A/producer.log: OK
+evidence/P2/WL_SR_03A/python.txt: OK
+evidence/P2/WL_SR_03A/reference/partial.json: OK
+evidence/P2/WL_SR_03A/reference/result.json: OK
+evidence/P2/WL_SR_03A/reference/seed26061201_live/series.npz: OK
+evidence/P2/WL_SR_03A/reference/seed26061201_live/step0000.nc: OK
+evidence/P2/WL_SR_03A/reference/seed26061201_live/step0240.nc: OK
+evidence/P2/WL_SR_03A/reference/seed26061201_live/step0480.nc: OK
+evidence/P2/WL_SR_03A/reference/seed26061202_live/series.npz: OK
+evidence/P2/WL_SR_03A/reference/seed26061202_live/step0000.nc: OK
+evidence/P2/WL_SR_03A/reference/seed26061202_live/step0240.nc: OK
+evidence/P2/WL_SR_03A/reference/seed26061202_live/step0480.nc: OK
+evidence/P2/WL_SR_03A/reference/source_archive_manifest.json: OK
+evidence/P2/WL_SR_03A/reference/source_manifest.json: OK
+evidence/P2/WL_SR_03A/reference/upstream_license.md: OK
+evidence/P2/WL_SR_03A/source.log: OK
+4f884f1a2535ddc03e4e5d7f7854f7858132af11
+4cfcdf6cb86cb1e802cedc542f0b352aef56311e
