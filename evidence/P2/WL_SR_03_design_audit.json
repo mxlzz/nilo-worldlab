@@ -1,0 +1,40 @@
+{
+  "status": "passed_documentary_design",
+  "base": "87e0745ad7cc7baa29e43db030ba7f36a7350d5b",
+  "scope": "Autoverificación documental, no experimentos ni confirmación de factibilidad",
+  "checks": {
+    "state_and_ci": true,
+    "objective_alignment": true,
+    "prior_negative_retained": true,
+    "existing_provider_selected": true,
+    "formation_and_function_separated": true,
+    "seeds_fixed_before_outcomes": true,
+    "material_control_and_sham_defined": true,
+    "clock_budget_and_gates_defined": true,
+    "dependencies_and_stop_rules_defined": true,
+    "chat_monitor_already_current": true,
+    "prior_count_corrected": true
+  },
+  "sources": {
+    "research/P7/P7.2_PROTOCOLO_RETENCION.md": "de0d88bdd394e16904d610028e717195b965f7f6",
+    "research/P7/P7.2D_READBACK.md": "2ead869ff60bfcc393a20cd8cd4896e1c6358707",
+    "research/P7/P7.2K_READBACK.md": "402711cf33ad938766a598da847bc473b98b9729",
+    "research/P3/P3R_Q_DICTAMEN.md": "71bdabdfcab00ab554e6291a30dbd97997a36008",
+    "research/P3/P3R_T_PROTOCOLO_CAUSAL_SIN_MEZCLA.md": "2cbaaffaccfa287c66723f49a4597b1533c9f812",
+    "research/P3/P3R_T_DICTAMEN.md": "5d0d6cc8b78abb078d41010f4aa43f751dc9319b",
+    "experiments/p72k_integration.py": "e724c7fb1d4f6c2ecd1ea7070f5c60526377eb71",
+    "experiments/p3rt_spill.py@4de656d66ce4ffc6102b10cf40ed6b9e3c7dfb9c": "ad6a26dc8e041ef91cccadf905494c78f6ea2476",
+    "research/P2/WL_SR_02_DICTAMEN.md": "d4b140b5f9fca93952230424d91313f59da87b54",
+    "evidence/P2/WL_SR_02_coordinator_readback.json": "209c476698ba8e53d139bd64c315ed922b73e906"
+  },
+  "prior_count": {
+    "reported": 14,
+    "actual": 15,
+    "passed": 15,
+    "physical_gates_unchanged": true
+  },
+  "decision": "GO preparation SR-03A only; B0 and C conditional; no integration",
+  "physical_advances": 0,
+  "jobs": 0,
+  "paid_cost": 0
+}
