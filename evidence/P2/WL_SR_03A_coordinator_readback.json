@@ -1,0 +1,93 @@
+{
+  "status": "passed_readback",
+  "checks": {
+    "audit": true,
+    "launch": true,
+    "exit": true,
+    "budget": true,
+    "population": true,
+    "restart": true,
+    "controls": true,
+    "snapshot_hashes": true,
+    "metrics": true,
+    "immutability": true,
+    "groups": true,
+    "signal": true,
+    "manifest": true
+  },
+  "summary": {
+    "seed26061201_live": [
+      {
+        "step": 0,
+        "cap": 0.8057606976582363,
+        "area": 28,
+        "hin": 1.12,
+        "hout": 34.87999999999996,
+        "groups": 1,
+        "depth_max": 0.044579122760143974
+      },
+      {
+        "step": 240,
+        "cap": 4.086743834803899,
+        "area": 80,
+        "hin": 14.319523847155756,
+        "hout": 20.191425989057926,
+        "groups": 2,
+        "depth_max": 0.11641566004787718
+      },
+      {
+        "step": 480,
+        "cap": 9.492264216894487,
+        "area": 140,
+        "hin": 22.317849926077628,
+        "hout": 9.218141601894828,
+        "groups": 1,
+        "depth_max": 0.16506703945327206
+      }
+    ],
+    "seed26061202_live": [
+      {
+        "step": 0,
+        "cap": 0.9260725637213882,
+        "area": 28,
+        "hin": 1.12,
+        "hout": 34.87999999999996,
+        "groups": 1,
+        "depth_max": 0.04968209333497975
+      },
+      {
+        "step": 240,
+        "cap": 3.92005380314486,
+        "area": 76,
+        "hin": 13.463970956110954,
+        "hout": 21.077967339580542,
+        "groups": 2,
+        "depth_max": 0.12038362372893996
+      },
+      {
+        "step": 480,
+        "cap": 9.383490662922455,
+        "area": 132,
+        "hin": 21.32433426785629,
+        "hout": 10.367644504556122,
+        "groups": 2,
+        "depth_max": 0.17351199577638576
+      }
+    ]
+  },
+  "source": {
+    "archive_commit": "c6572f4cd801c3cbf4d8cc331dc343dab7ce32a3",
+    "blobs": {
+      "audit.json": "e253d2afe3f19dcc3e282df25e53608d349514bb",
+      "geometry/result.json": "71c13d3c1fe2ef1b86c7c7b7e9463207a2e718ba",
+      "reference/result.json": "0aa6d4527984e6fad0d46e0a0bbca9905e245423",
+      "compare.json": "a5d395b37537af9ded9604f0cb0c60f4c933ccd2",
+      "consumer/seed26061202_live/result.json": "e29d0a8429091ade68fcf30cdbac1cf202b7ad45",
+      "manifest.sha256": "300b7c9630a47cc7a3a79cf1e5fb2177d068867e",
+      "exit.txt": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "head.txt": "9518036a1c21d94a4cd16ce37a88f661d9870cac",
+      "checkpoint/manifest.json": "c6dd34fa737c1fe06005fc82ad015fabf5c78d18"
+    }
+  },
+  "scope": "Coordinator recomputes geometry summaries and directional gate from archived arrays, compares manifest SHA declarations; runner rehashed files, no independent binary rehash in coordinator. Autoverification."
+}
