@@ -5,7 +5,7 @@
   "status": "running",
   "stage": "E8",
   "current_task": "P3RO_isolated_kinwave_tolerance_recovery",
-  "next_action": "P3RO preparado en rama aislada; lanzar workflow una vez y verificar preflight, G-I/G-A/discriminación y evidencia.",
+  "next_action": "Verificar P3RO run47704597855, rama research/p3r-isolated-kinwave; cotejar preflight, aislamiento, G-I/G-A/discriminación, restart, manifiesto y auditoría. No repetir ni acoplar GDP antes de dictamen.",
   "scientific_next": "P3RO_isolated_kinwave_tolerance_recovery",
   "scientific_state": {
     "E0_E6": "provisional_limited",
@@ -494,7 +494,7 @@
     "research/P3/P3R_M_DICTAMEN_FALLO.md",
     "research/P3/P3R_N_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "22f48018ef61909b7b8933e77cd268933aad6609",
+  "last_confirmed_non_state_write": "8cb09d6d5704962a5e9a3b1ed556798e4efb6511",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -527,9 +527,11 @@
       "dependencies": [
         "P3RN"
       ],
-      "phase": "prepared_pending_workflow",
+      "phase": "running",
       "budget": "8770 owner advances + 3 preflight calls, 1 public runner 5min, zero paid",
-      "next_action": "Launch once; verify isolation preflight, full trajectories, analytic reference, restart and audit."
+      "next_action": "Inspect run 47704597855 and immutable archive; verify preflight, isolation, full analytic gates, restart and audit. Do not repeat.",
+      "launch_commit": "9fa97d44ee835d5defee9b7e392cc22e9c8fc1ab",
+      "run_id": 47704597855
     }
   ]
 }
