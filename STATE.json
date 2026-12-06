@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "P3RJ_dry_start_surface_drainage_preflight",
-  "next_action": "Verificar P3RJ run47687269949, rama research/p3r-dry-drainage, cotejar logs, manifiesto, gates, restart y auditoría; no repetir ni acoplar GDP antes del cierre.",
-  "scientific_next": "P3RJ_dry_start_surface_drainage_preflight",
+  "current_task": "P3RK_surface_drainage_temporal_resolution",
+  "next_action": "Prerregistrar P3RK diagnóstico/refinamiento temporal prospectivo de OverlandFlow con geometría y pulso P3RJ, contrastar .1/.05/.025s u otra resolución justificada antes de cálculo, métricas y gate de convergencia; no elegir por mayor exportación. CFL no garantiza precisión. No acoplar GDP antes de decidir reloj, ni G/merge/pago.",
+  "scientific_next": "P3RK_surface_drainage_temporal_resolution",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -19,7 +19,7 @@
     "P1_D": "passed_retrospective_functional_audit",
     "P1": "complete_limited_unilateral_environmental_consequence",
     "P2": "complete_documentary_approved_direction",
-    "P3": "complete_limited_reciprocal_hydromorphodynamics_P3RA_passed_limited_archived_lateral_groundwater_return_P3RB_passed_limited_archived_inventory_enthalpy_replay_P3RC_passed_limited_archived_disjoint_infiltration_recharge_return_energy_P3RD_passed_limited_archived_topdown_remap_P3RE_passed_limited_archived_surface_class_access_contract_P3RF_passed_limited_archived_live_stratified_groundwater_surface_feedback_P3RG_passed_limited_archived_origin_diagnostic_P3RH_completed_limited_archived_H1M_supported_H1P_not_supported_P3RI_documentary_pass_archived",
+    "P3": "complete_limited_reciprocal_hydromorphodynamics_P3RA_passed_limited_archived_lateral_groundwater_return_P3RB_passed_limited_archived_inventory_enthalpy_replay_P3RC_passed_limited_archived_disjoint_infiltration_recharge_return_energy_P3RD_passed_limited_archived_topdown_remap_P3RE_passed_limited_archived_surface_class_access_contract_P3RF_passed_limited_archived_live_stratified_groundwater_surface_feedback_P3RG_passed_limited_archived_origin_diagnostic_P3RH_completed_limited_archived_H1M_supported_H1P_not_supported_P3RI_documentary_pass_archived_P3RJ_passed_limited_archived_time_step_sensitivity_open",
     "P4": "complete_limited_live_energy_evaporation_external_atmosphere_P4RA_passed_limited_archived_P4RB_passed_limited_archived_P4RC_passed_limited_archived_P4RD_passed_limited_archived_P4RE_passed_limited_archived_P4RF_passed_limited_archived_P4RG_passed_limited_archived_P4RH_passed_limited_archived_P4RI_completed_limited_F_R_not_supported_archived_dry_horizon_paused_P4RJ_completed_limited_H1J_not_supported_archived_thermal_screen_paused",
     "P5": "complete_limited_grain_class_live_feedback_P5RA_passed_limited_archived_finite_rock_regolith_P5RB_completed_limited_H1B_not_supported_archived_weathering_integration_paused",
     "P6": "complete_limited_integrated_territorial_archive_verified",
@@ -455,7 +455,9 @@
     "research/P3/P3R_I_PROTOCOLO_COMPATIBILIDAD_DRENAJE.md",
     "evidence/P3/P3RI/result.json",
     "evidence/P3/P3RI/coordinator_audit.json",
-    "research/P3/P3R_J_PROTOCOLO_DRENAJE_SECO.md"
+    "research/P3/P3R_J_PROTOCOLO_DRENAJE_SECO.md",
+    "https://github.com/mxlzz/nilo-worldlab/tree/d7ddee8b78421fa78893a029f0688ebb697d61f3/evidence/P3/P3RJ",
+    "evidence/P3/P3RJ_coordinator_readback.json"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -473,9 +475,10 @@
     "research/P3/P3R_F_DICTAMEN.md",
     "research/P3/P3R_G_DICTAMEN.md",
     "research/P3/P3R_H_DICTAMEN.md",
-    "research/P3/P3R_I_DICTAMEN.md"
+    "research/P3/P3R_I_DICTAMEN.md",
+    "research/P3/P3R_J_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "d6d376af50fdda0d91b619cc2d498530284176a3",
+  "last_confirmed_non_state_write": "43a06b01cf1b62d605cc1a2d0ac985897db80a63",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -499,21 +502,5 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-06",
-  "active_units": [
-    {
-      "id": "P3RJ",
-      "branch": "research/p3r-dry-drainage",
-      "base": "4de273896a9df2f608a8a6f0ca3d63a56228772d",
-      "protocol": "research/P3/P3R_J_PROTOCOLO_DRENAJE_SECO.md",
-      "dependencies": [
-        "P3RI",
-        "E81RA"
-      ],
-      "phase": "running",
-      "budget": "1860 owner advances, 1 public runner 5min, zero paid",
-      "next_action": "Inspect run 47687269949 and branch archive; audit and close or diagnose; do not repeat.",
-      "launch_commit": "6ce4c7b3aea22686a68d8f2dfd010c72246ca305",
-      "run_id": 47687269949
-    }
-  ]
+  "active_units": []
 }
