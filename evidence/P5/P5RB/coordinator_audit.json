@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "evaluations": 6750,
+  "groups": 10,
+  "max_relief_difference_m": 2.5849394142282115e-26,
+  "max_mass_difference_kg": 1.0842021724855044e-19,
+  "source_blob": "4acb31f911f039f751d9dbed763b2505e0ec7660",
+  "method": "Independent log1p series x-x^2/2+x^3/3 for tiny x; compare aggregate maxima/mass and threshold counts; same researcher, no independent SHA256."
+}
