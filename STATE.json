@@ -5,7 +5,7 @@
   "status": "running",
   "stage": "E8",
   "current_task": "P3RK_surface_drainage_temporal_resolution",
-  "next_action": "P3RK preparado en rama aislada; lanzar workflow una vez y verificar evidencia, integridad y concordancia antes de elegir reloj.",
+  "next_action": "Verificar P3RK run47687987980, rama research/p3r-temporal-resolution; cotejar logs, manifiesto, G-I/G-C, restart y auditoría; no repetir ni acoplar GDP antes de decidir resolución.",
   "scientific_next": "P3RK_surface_drainage_temporal_resolution",
   "scientific_state": {
     "E0_E6": "provisional_limited",
@@ -479,7 +479,7 @@
     "research/P3/P3R_I_DICTAMEN.md",
     "research/P3/P3R_J_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "94d624b340a6116a314cb86da6677f36e44a4d31",
+  "last_confirmed_non_state_write": "25831580855046eadaa43d9cc80852e779af423f",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -512,9 +512,11 @@
       "dependencies": [
         "P3RJ"
       ],
-      "phase": "prepared_pending_workflow",
+      "phase": "running",
       "budget": "15760 owner advances, 1 public runner 5min, zero paid",
-      "next_action": "Launch branch workflow once and inspect CI, retained evidence and audit; no repeat without diagnosis."
+      "next_action": "Inspect run 47687987980 and immutable branch archive; distinguish integrity and convergence, audit and close or diagnose; do not repeat.",
+      "launch_commit": "2480a9518dc5a42893070866d7f591909250eece",
+      "run_id": 47687987980
     }
   ]
 }
