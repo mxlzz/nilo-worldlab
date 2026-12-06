@@ -1,0 +1,115 @@
+{
+  "status": "passed_limited",
+  "archive_commit": "d7ddee8b78421fa78893a029f0688ebb697d61f3",
+  "run_id": 47687269949,
+  "source_blobs": {
+    "audit": "ac6c23ced61b84ec84ea260561915693a34684ef",
+    "producer": "1f5601765cd287cd4a44fe9419379a5d8c304979",
+    "consumer": "e6c2c019a5c7295112ca021502c0d39d0a196c93"
+  },
+  "verified_observed_blob": "129a132670590446d32b742796a44360ba58e9db",
+  "verified_restart_final_blob": "bbe6380484db54240f066911e0bbc6e639d9c8ab",
+  "manifest_files": 31,
+  "checks": {
+    "producer_pass": true,
+    "audit_pass": true,
+    "source_match": true,
+    "dry": true,
+    "closed": true,
+    "open": true,
+    "restart": true,
+    "counts": true,
+    "local": true,
+    "balance": true,
+    "exact_obs_and_final_blobs": true
+  },
+  "rows": {
+    "pulse01_1": {
+      "blob": "07e27532f9ad6d9de978059a8f957440fe7ba44b",
+      "step": 1,
+      "t_s": 0.1,
+      "out_m3": 5.592496817247422e-7,
+      "H7_m3": 0.00011344059095482526,
+      "limited_nodes": [],
+      "corrections": 0,
+      "qmax": 0.0000027962484086237113,
+      "cfl": 83.7280741451589
+    },
+    "pulse01_10": {
+      "blob": "07e27532f9ad6d9de978059a8f957440fe7ba44b",
+      "step": 10,
+      "t_s": 1,
+      "out_m3": 0.0000011985465676568123,
+      "H7_m3": 0.000112798282235882,
+      "limited_nodes": [],
+      "corrections": 0,
+      "qmax": 1.9546332270362766e-7,
+      "cfl": 84.15818241894817
+    },
+    "pulse1_1": {
+      "blob": "129a132670590446d32b742796a44360ba58e9db",
+      "step": 1,
+      "t_s": 1,
+      "out_m3": 0.00005592496817247422,
+      "H7_m3": 0.000058059095482525804,
+      "limited_nodes": [],
+      "corrections": 0,
+      "qmax": 0.00002796248408623711,
+      "cfl": 83.7280741451589
+    },
+    "pulse01_600": {
+      "blob": "07e27532f9ad6d9de978059a8f957440fe7ba44b",
+      "step": 600,
+      "t_s": 60,
+      "out_m3": 0.000027118413711771435,
+      "H7_m3": 0.00008671462231241793,
+      "limited_nodes": [],
+      "corrections": 0,
+      "qmax": 1.7625990535859848e-7,
+      "cfl": 95.98172928915464
+    },
+    "pulse1_60": {
+      "blob": "129a132670590446d32b742796a44360ba58e9db",
+      "step": 60,
+      "t_s": 60,
+      "out_m3": 0.00009718285665457747,
+      "H7_m3": 0.000016771837621051254,
+      "limited_nodes": [],
+      "corrections": 0,
+      "qmax": 1.2588903577937829e-9,
+      "cfl": 218.2720975488067
+    },
+    "pulse01_1200": {
+      "blob": "07e27532f9ad6d9de978059a8f957440fe7ba44b",
+      "step": 1200,
+      "t_s": 120,
+      "out_m3": 0.00004464561932768712,
+      "H7_m3": 0.00006908622851596464,
+      "limited_nodes": [],
+      "corrections": 0,
+      "qmax": 1.2081861612672394e-7,
+      "cfl": 107.53539363777644
+    },
+    "pulse1_120": {
+      "blob": "129a132670590446d32b742796a44360ba58e9db",
+      "step": 120,
+      "t_s": 120,
+      "out_m3": 0.00010109465955291656,
+      "H7_m3": 0.000012851808809609895,
+      "limited_nodes": [],
+      "corrections": 0,
+      "qmax": 1.3472288458258022e-9,
+      "cfl": 249.3412382624
+    }
+  },
+  "derived": {
+    "export_fraction_dt01": 0.39162823971655364,
+    "export_fraction_dt1": 0.8867952592361101,
+    "export_ratio_dt1_to_dt01": 2.264380270120307,
+    "first_second_ratio": 46.660655231618485,
+    "first_step_ratio": 100,
+    "physical_owner_steps": 1860,
+    "dry_skips": 120
+  },
+  "scope": "Coordinator readback of immutable summary, manifest inventory, selected rows and actual Git blob identity; no independent full SHA256 rehash; producer and solver-free auditor same researcher. Time-step comparison descriptive, no retroactive convergence gate."
+}
