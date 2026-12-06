@@ -1,0 +1,62 @@
+name: WorldLab P4RI bounded local vapor horizon
+on:
+  push:
+    branches: [research/p4r-air-transport]
+    paths: [.github/workflows/worldlab-p4ri.yml]
+permissions:
+  contents: read
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  horizon:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /evidence/P4/P4RH/
+            /evidence/P3/RBD_SOURCE/
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /research/P4/P4R_I_PROTOCOLO_HORIZONTE_LOCAL.md
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Profile and preflight
+        run: |
+          test -f evidence/P3/RBD_SOURCE/source.zip
+          test -f evidence/P3/RBD_SOURCE/archive_manifest.json
+          test -f evidence/P4/P4RH/p4rh-coupled.zip
+          python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0
+          mkdir p4ri-env
+          python -m pip freeze > p4ri-env/pip-freeze.txt
+          lscpu > p4ri-env/lscpu.txt
+          python -VV > p4ri-env/python.txt
+          git rev-parse HEAD > p4ri-env/head.txt
+          diff -u experiments/p4rh_coupled.py experiments/p4ri_coupled.py > p4ri-env/h-i.diff || test "$?" = 1
+          python -m py_compile experiments/p4ri_coupled.py experiments/p4ri_horizon.py
+      - name: Evolve matched dry trajectories
+        run: python experiments/p4ri_horizon.py produce p4ri-producer p4ri-checkpoint
+      - name: Fresh restart
+        run: |
+          rm -rf rbd-upstream
+          python experiments/p4ri_horizon.py consume p4ri-checkpoint p4ri-consumer
+      - name: Compare suffix and outcomes
+        run: python experiments/p4ri_horizon.py compare p4ri-producer p4ri-consumer p4ri-comparison.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: p4ri-horizon
+          path: |
+            p4ri-env/
+            p4ri-producer/
+            p4ri-checkpoint/
+            p4ri-consumer/
+            p4ri-comparison.json
+          retention-days: 30
