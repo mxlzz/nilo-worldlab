@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "P3RE_prospective_stratified_RBD_contract_review",
-  "next_action": "Revisar compatibilidad de flujos brutos RBD con extracción superior, clases por estrato y GDP con geometría variable. Comparar MaterialLayers/EventLayers y cierre mínimo de dos capas; establecer nuevo estado prospectivo, sin reconstruir G ni adoptar arquitectura. P3RD archivada. Sin merge/pago.",
-  "scientific_next": "P3RE_prospective_stratified_RBD_contract_review",
+  "current_task": "P3RF_live_stratified_hydromorphodynamic_bench",
+  "next_action": "Prerregistrar banco vivo prospectivo mínimo con OverlandFlow/RBD existentes, propietario por estrato/clase, disponibilidad superficial P3RE, U/S/H y E, GDP según geometría representable, ablations/fork/restart. No reconstruir G histórico, no congelar arquitectura ni integrar en main. P3RD/E archivados; sin merge/pago.",
+  "scientific_next": "P3RF_live_stratified_hydromorphodynamic_bench",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -19,7 +19,7 @@
     "P1_D": "passed_retrospective_functional_audit",
     "P1": "complete_limited_unilateral_environmental_consequence",
     "P2": "complete_documentary_approved_direction",
-    "P3": "complete_limited_reciprocal_hydromorphodynamics_P3RA_passed_limited_archived_lateral_groundwater_return_P3RB_passed_limited_archived_inventory_enthalpy_replay_P3RC_passed_limited_archived_disjoint_infiltration_recharge_return_energy_P3RD_passed_limited_archived_topdown_remap",
+    "P3": "complete_limited_reciprocal_hydromorphodynamics_P3RA_passed_limited_archived_lateral_groundwater_return_P3RB_passed_limited_archived_inventory_enthalpy_replay_P3RC_passed_limited_archived_disjoint_infiltration_recharge_return_energy_P3RD_passed_limited_archived_topdown_remap_P3RE_passed_limited_archived_surface_class_access_contract",
     "P4": "complete_limited_live_energy_evaporation_external_atmosphere_P4RA_passed_limited_archived_P4RB_passed_limited_archived_P4RC_passed_limited_archived_P4RD_passed_limited_archived_P4RE_passed_limited_archived_P4RF_passed_limited_archived_P4RG_passed_limited_archived_P4RH_passed_limited_archived_P4RI_completed_limited_F_R_not_supported_archived_dry_horizon_paused_P4RJ_completed_limited_H1J_not_supported_archived_thermal_screen_paused",
     "P5": "complete_limited_grain_class_live_feedback_P5RA_passed_limited_archived_finite_rock_regolith_P5RB_completed_limited_H1B_not_supported_archived_weathering_integration_paused",
     "P6": "complete_limited_integrated_territorial_archive_verified",
@@ -444,7 +444,9 @@
     "evidence/P3/P3RB/coordinator_audit.json",
     "https://github.com/mxlzz/nilo-worldlab/tree/09bfed6288f61a3b75555d64e8f9e38990a96360/evidence/P3/P3RC",
     "evidence/P3/P3RD/result.json",
-    "evidence/P3/P3RD/coordinator_audit.json"
+    "evidence/P3/P3RD/coordinator_audit.json",
+    "evidence/P3/P3RE/result.json",
+    "evidence/P3/P3RE/coordinator_audit.json"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -457,9 +459,10 @@
     "research/P3/P3R_A_DICTAMEN.md",
     "research/P3/P3R_B_DICTAMEN.md",
     "research/P3/P3R_C_DICTAMEN.md",
-    "research/P3/P3R_D_DICTAMEN.md"
+    "research/P3/P3R_D_DICTAMEN.md",
+    "research/P3/P3R_E_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "3df6ce906780c0afc3afab062a1c3d7b151643f1",
+  "last_confirmed_non_state_write": "f9dd0f22bfb1b827ed643fdd33909c2c7d991f7f",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
