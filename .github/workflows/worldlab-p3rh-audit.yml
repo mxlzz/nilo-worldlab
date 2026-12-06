@@ -1,0 +1,27 @@
+name: WorldLab P3RH archive-only audit
+on:
+  push:
+    branches: [research/p3r-hydrological-memory]
+    paths: [.github/workflows/worldlab-p3rh-audit.yml]
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Audit retained rows only
+        run: |
+          set -euo pipefail
+          d=evidence/P3/P3RH_retry
+          status=0
+          node experiments/p3rh_audit.mjs "$d" > "$d/audit_corrected.log" 2>&1 || status=$?
+          cat "$d/audit_corrected.log"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$d/audit_corrected.log"
+          if test -f "$d/coordinator_audit.json"; then git add "$d/coordinator_audit.json"; fi
+          git commit -m "evidence: retain P3RH corrected archive-only audit"
+          git push origin HEAD:refs/heads/research/p3r-hydrological-memory
+          exit "$status"

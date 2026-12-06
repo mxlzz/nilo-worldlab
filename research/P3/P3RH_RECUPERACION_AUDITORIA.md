@@ -1,0 +1,2 @@
+# P3RH audit-only recovery
+Retry run47672053122 completed all2440 producer and60 consumer physical advances, comparison diagnostic_passed and exact restart, H1M=true H1P=false; CI FAILURE solely JS audit ReferenceError in destructured [key,u,v] shadowing outer net flux v within initializer. Rename destructured v→expected, no calculation/gate change. Archive job only reads retained rows, no simulation, no third physical retry, no paid cost. Preserve original audit.log and full retry job log. Scientific closure only after corrected audit result and readback.
