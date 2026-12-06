@@ -1,0 +1,332 @@
+{
+  "checks": {
+    "closed_immutable": true,
+    "closed_input": true,
+    "closed_reject": true,
+    "connected_curves": true,
+    "connected_geometry": true,
+    "connected_immutable": true,
+    "connected_input": true,
+    "connected_map": true,
+    "connected_repeat": true,
+    "raised_curves": true,
+    "raised_geometry": true,
+    "raised_immutable": true,
+    "raised_input": true,
+    "raised_map": true,
+    "raised_repeat": true,
+    "separate_curves": true,
+    "separate_geometry": true,
+    "separate_immutable": true,
+    "separate_input": true,
+    "separate_map": true,
+    "separate_repeat": true,
+    "sill_controls": true,
+    "single_curves": true,
+    "single_geometry": true,
+    "single_immutable": true,
+    "single_input": true,
+    "single_map": true,
+    "single_repeat": true,
+    "slope_curves": true,
+    "slope_geometry": true,
+    "slope_immutable": true,
+    "slope_input": true,
+    "slope_map": true,
+    "slope_repeat": true,
+    "source_budget": true,
+    "stock_contrast": true
+  },
+  "details": {
+    "connected": {
+      "capacity_m3": 0.140625,
+      "groups": [
+        {
+          "area_m2": 20.0,
+          "capacity_m3": 0.140625,
+          "curve": [
+            {
+              "level": 1.0,
+              "volume_m3": 0.0,
+              "wet_area_m2": 0
+            },
+            {
+              "level": 1.00390625,
+              "volume_m3": 0.0,
+              "wet_area_m2": 0
+            },
+            {
+              "level": 1.0078125,
+              "volume_m3": 0.015625,
+              "wet_area_m2": 4.0
+            },
+            {
+              "level": 1.01171875,
+              "volume_m3": 0.0625,
+              "wet_area_m2": 12.0
+            },
+            {
+              "level": 1.015625,
+              "volume_m3": 0.140625,
+              "wet_area_m2": 20.0
+            },
+            {
+              "level": 1.01953125,
+              "volume_m3": 0.140625,
+              "wet_area_m2": 20.0
+            },
+            {
+              "level": 1.0234375,
+              "volume_m3": 0.140625,
+              "wet_area_m2": 20.0
+            },
+            {
+              "level": 1.03125,
+              "volume_m3": 0.140625,
+              "wet_area_m2": 20.0
+            }
+          ],
+          "nodes": [
+            20,
+            21,
+            22,
+            23,
+            24
+          ],
+          "sill": 19,
+          "sill_z": 1.015625
+        }
+      ]
+    },
+    "geometric_excess_m3": {
+      "raised": 0,
+      "single": 0.00875
+    },
+    "raised": {
+      "capacity_m3": 0.046875,
+      "groups": [
+        {
+          "area_m2": 4.0,
+          "capacity_m3": 0.046875,
+          "curve": [
+            {
+              "level": 1.0,
+              "volume_m3": 0.0,
+              "wet_area_m2": 0
+            },
+            {
+              "level": 1.00390625,
+              "volume_m3": 0.0,
+              "wet_area_m2": 0
+            },
+            {
+              "level": 1.0078125,
+              "volume_m3": 0.0,
+              "wet_area_m2": 0
+            },
+            {
+              "level": 1.01171875,
+              "volume_m3": 0.015625,
+              "wet_area_m2": 4.0
+            },
+            {
+              "level": 1.015625,
+              "volume_m3": 0.03125,
+              "wet_area_m2": 4.0
+            },
+            {
+              "level": 1.01953125,
+              "volume_m3": 0.046875,
+              "wet_area_m2": 4.0
+            },
+            {
+              "level": 1.0234375,
+              "volume_m3": 0.046875,
+              "wet_area_m2": 4.0
+            },
+            {
+              "level": 1.03125,
+              "volume_m3": 0.046875,
+              "wet_area_m2": 4.0
+            }
+          ],
+          "nodes": [
+            20
+          ],
+          "sill": 19,
+          "sill_z": 1.01953125
+        }
+      ]
+    },
+    "separate": {
+      "capacity_m3": 0.15625,
+      "groups": [
+        {
+          "area_m2": 8.0,
+          "capacity_m3": 0.046875,
+          "curve": [
+            {
+              "level": 1.0,
+              "volume_m3": 0.0,
+              "wet_area_m2": 0
+            },
+            {
+              "level": 1.00390625,
+              "volume_m3": 0.0,
+              "wet_area_m2": 0
+            },
+            {
+              "level": 1.0078125,
+              "volume_m3": 0.0,
+              "wet_area_m2": 0
+            },
+            {
+              "level": 1.01171875,
+              "volume_m3": 0.015625,
+              "wet_area_m2": 4.0
+            },
+            {
+              "level": 1.015625,
+              "volume_m3": 0.046875,
+              "wet_area_m2": 8.0
+            },
+            {
+              "level": 1.01953125,
+              "volume_m3": 0.046875,
+              "wet_area_m2": 8.0
+            },
+            {
+              "level": 1.0234375,
+              "volume_m3": 0.046875,
+              "wet_area_m2": 8.0
+            },
+            {
+              "level": 1.03125,
+              "volume_m3": 0.046875,
+              "wet_area_m2": 8.0
+            }
+          ],
+          "nodes": [
+            20,
+            21
+          ],
+          "sill": 19,
+          "sill_z": 1.015625
+        },
+        {
+          "area_m2": 8.0,
+          "capacity_m3": 0.109375,
+          "curve": [
+            {
+              "level": 1.0,
+              "volume_m3": 0.0,
+              "wet_area_m2": 0
+            },
+            {
+              "level": 1.00390625,
+              "volume_m3": 0.0,
+              "wet_area_m2": 0
+            },
+            {
+              "level": 1.0078125,
+              "volume_m3": 0.0,
+              "wet_area_m2": 0
+            },
+            {
+              "level": 1.01171875,
+              "volume_m3": 0.015625,
+              "wet_area_m2": 4.0
+            },
+            {
+              "level": 1.015625,
+              "volume_m3": 0.046875,
+              "wet_area_m2": 8.0
+            },
+            {
+              "level": 1.01953125,
+              "volume_m3": 0.078125,
+              "wet_area_m2": 8.0
+            },
+            {
+              "level": 1.0234375,
+              "volume_m3": 0.109375,
+              "wet_area_m2": 8.0
+            },
+            {
+              "level": 1.03125,
+              "volume_m3": 0.109375,
+              "wet_area_m2": 8.0
+            }
+          ],
+          "nodes": [
+            23,
+            24
+          ],
+          "sill": 25,
+          "sill_z": 1.0234375
+        }
+      ]
+    },
+    "single": {
+      "capacity_m3": 0.03125,
+      "groups": [
+        {
+          "area_m2": 4.0,
+          "capacity_m3": 0.03125,
+          "curve": [
+            {
+              "level": 1.0,
+              "volume_m3": 0.0,
+              "wet_area_m2": 0
+            },
+            {
+              "level": 1.00390625,
+              "volume_m3": 0.0,
+              "wet_area_m2": 0
+            },
+            {
+              "level": 1.0078125,
+              "volume_m3": 0.0,
+              "wet_area_m2": 0
+            },
+            {
+              "level": 1.01171875,
+              "volume_m3": 0.015625,
+              "wet_area_m2": 4.0
+            },
+            {
+              "level": 1.015625,
+              "volume_m3": 0.03125,
+              "wet_area_m2": 4.0
+            },
+            {
+              "level": 1.01953125,
+              "volume_m3": 0.03125,
+              "wet_area_m2": 4.0
+            },
+            {
+              "level": 1.0234375,
+              "volume_m3": 0.03125,
+              "wet_area_m2": 4.0
+            },
+            {
+              "level": 1.03125,
+              "volume_m3": 0.03125,
+              "wet_area_m2": 4.0
+            }
+          ],
+          "nodes": [
+            20
+          ],
+          "sill": 19,
+          "sill_z": 1.015625
+        }
+      ]
+    },
+    "slope": {
+      "capacity_m3": 0,
+      "groups": []
+    }
+  },
+  "status": "passed_limited"
+}
