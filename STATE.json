@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "P5RA_run_archive_audit",
-  "next_action": "Consultar run47653219911; verificar datos completos, gates, oráculo, inventario finito y reinicio; archivar log job y auditoría antes de cierre. Si positivo, estudiar compatibilidad con G y escala temporal, no integrar sin protocolo ni decisión de reloj. Si negativo, preservar y distinguir instrumento de física. Sin merge, arquitectura definitiva ni gasto pago.",
-  "scientific_next": "P5RA_run_archive_audit",
+  "current_task": "P5RB_compatibility_inventory_clock_review",
+  "next_action": "Revisar compatibilidad P5RA con owner G (rock no finito ni energía del lecho), tiempos nominales y ley existente. No inventar estado retrospectivo, ni acelerar reloj o integrar. Si procede, diseñar evaluación prospectiva mínima de demanda y representabilidad sobre estado archivado o contrato de inicialización nuevo; revisar alternativa de erosión directa si escalas incompatibles.",
+  "scientific_next": "P5RB_compatibility_inventory_clock_review",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -21,7 +21,7 @@
     "P2": "complete_documentary_approved_direction",
     "P3": "complete_limited_reciprocal_hydromorphodynamics",
     "P4": "complete_limited_live_energy_evaporation_external_atmosphere_P4RA_passed_limited_archived_P4RB_passed_limited_archived_P4RC_passed_limited_archived_P4RD_passed_limited_archived_P4RE_passed_limited_archived_P4RF_passed_limited_archived_P4RG_passed_limited_archived_P4RH_passed_limited_archived_P4RI_completed_limited_F_R_not_supported_archived_dry_horizon_paused_P4RJ_completed_limited_H1J_not_supported_archived_thermal_screen_paused",
-    "P5": "complete_limited_grain_class_live_feedback_P5RA_active",
+    "P5": "complete_limited_grain_class_live_feedback_P5RA_passed_limited_archived_finite_rock_regolith",
     "P6": "complete_limited_integrated_territorial_archive_verified",
     "ARCH": "provisional_retain_A_ARCH03_deferred_BMI_inconclusive_no_jobs"
   },
@@ -435,16 +435,18 @@
     "research/P4/P4R_I_PROTOCOLO_HORIZONTE_LOCAL.md",
     "https://github.com/mxlzz/nilo-worldlab/blob/b808e9388daa6d6a5aa17bfa61c7aed594478cc8/experiments/p4ri_horizon.py",
     "https://github.com/mxlzz/nilo-worldlab/tree/e2367557afafb567c5c69bc9caeab576c0159102/evidence/P4/P4RI",
-    "https://github.com/mxlzz/nilo-worldlab/tree/95ca89b9396ba00dd0441f480f587c55ab9a72a9/evidence/P4/P4RJ"
+    "https://github.com/mxlzz/nilo-worldlab/tree/95ca89b9396ba00dd0441f480f587c55ab9a72a9/evidence/P4/P4RJ",
+    "https://github.com/mxlzz/nilo-worldlab/tree/d2c88894d4a9c97762ec3b27deba3b60d16d7036/evidence/P5/P5RA"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
     "research/P4/P4R_I_DICTAMEN.md",
     "research/P4/P4R_J_DICTAMEN.md",
-    "research/P2/AUDITORIA_GLOBAL_POST_P4RJ.md"
+    "research/P2/AUDITORIA_GLOBAL_POST_P4RJ.md",
+    "research/P5/P5R_A_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "e91cbb586218c21ee12522c8e46a10462f33d0b0",
+  "last_confirmed_non_state_write": "2cc263c23b4eee777c232c8aefe816769d532c59",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -468,20 +470,5 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-06",
-  "active_units": [
-    {
-      "id": "P5R-A",
-      "lane": "finite_rock_weathering",
-      "branch": "research/p5r-finite-rock",
-      "base": "2512e35d2f95bba446e99e9c8d7b79f78b1d2d53",
-      "phase": "bench_running",
-      "dependencies": [
-        "P4RJ archived and global priority audit; isolated provider bench"
-      ],
-      "protocol": "research/P5/P5R_A_PROTOCOLO_ROCA_FINITA.md",
-      "budget": "72 advances, public runner 5min, zero paid",
-      "run_id": 47653219911,
-      "launch_commit": "9251c56abaf81fbd4c3c284cc31ae4a39ec72cd8"
-    }
-  ]
+  "active_units": []
 }
