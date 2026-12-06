@@ -1,0 +1,175 @@
+{
+  "status": "passed",
+  "checks": {
+    "active_fork": true,
+    "controls": true,
+    "count": true,
+    "observation": true,
+    "restart": true,
+    "gates": true,
+    "source": true,
+    "job_log": true
+  },
+  "physical_advances": 274,
+  "unique_rows_recomputed": 182,
+  "duplicate_rows_verified": 92,
+  "source_commit": "ff05558d562e293257b444da3daeba42a9bc1bce",
+  "active_fork_audit_commit": "4a6016f7dce8744ce091e4b045d3361cd291982c",
+  "controls_audit_commit": "148b446c3427027105114336fdc718420d741e2c",
+  "source_blob_shas": {
+    "comparison": "01368ba441b566b96b1400cebca4955cac905a23",
+    "checkpoint": "48968929281dbaca2a2a11860177a4dde8c5c5b9",
+    "active_fork": "b230aced8e188fe82764af092bb2753d9c31d3be",
+    "controls": "471da688e3bd9b80f127e9d55621681d01298d61",
+    "source_manifest": "0a7cbd25f6fbe52462e6a143263eda5662d62200",
+    "source_archive_manifest": "86bb8933925d8eba511a8974e5c9a6f4dfd465cc"
+  },
+  "row_blobs": [
+    {
+      "path": "evidence/P3/P3RF/consumer/suffix/rows-031.json",
+      "sha": "1d553f3fbc6a979f9639547713d38793a56329a3",
+      "bytes": 213928
+    },
+    {
+      "path": "evidence/P3/P3RF/consumer/suffix/rows-041.json",
+      "sha": "ec9a0537f2817593d0212cf50098f7e5d0ec7ab1",
+      "bytes": 214035
+    },
+    {
+      "path": "evidence/P3/P3RF/consumer/suffix/rows-051.json",
+      "sha": "06d22e109e48cee76b9e1f3486d61a24bd9ba57a",
+      "bytes": 214350
+    },
+    {
+      "path": "evidence/P3/P3RF/producer/active/rows-001.json",
+      "sha": "70b87abbeeed1cacb48599347e9776ecc5d1b508",
+      "bytes": 210266
+    },
+    {
+      "path": "evidence/P3/P3RF/producer/active/rows-011.json",
+      "sha": "3e7e867f15b6bc6e7dadfd7079234ef5f95e026f",
+      "bytes": 212475
+    },
+    {
+      "path": "evidence/P3/P3RF/producer/active/rows-021.json",
+      "sha": "c8758ba340971be9425080d0f9036e6744b3a583",
+      "bytes": 213467
+    },
+    {
+      "path": "evidence/P3/P3RF/producer/active/rows-031.json",
+      "sha": "1d553f3fbc6a979f9639547713d38793a56329a3",
+      "bytes": 213928
+    },
+    {
+      "path": "evidence/P3/P3RF/producer/active/rows-041.json",
+      "sha": "ec9a0537f2817593d0212cf50098f7e5d0ec7ab1",
+      "bytes": 214035
+    },
+    {
+      "path": "evidence/P3/P3RF/producer/active/rows-051.json",
+      "sha": "06d22e109e48cee76b9e1f3486d61a24bd9ba57a",
+      "bytes": 214350
+    },
+    {
+      "path": "evidence/P3/P3RF/producer/fork_K0/rows-031.json",
+      "sha": "44422d8b70405853810db7816337cc8b6deab3fe",
+      "bytes": 40763
+    },
+    {
+      "path": "evidence/P3/P3RF/producer/fork_active/rows-031.json",
+      "sha": "cc200be58b3374fc983540c22794773465ce4acf",
+      "bytes": 42760
+    },
+    {
+      "path": "evidence/P3/P3RF/producer/no_gw/rows-001.json",
+      "sha": "f3e67ee488a5936b241913f0375f439bfdb93e04",
+      "bytes": 199414
+    },
+    {
+      "path": "evidence/P3/P3RF/producer/no_gw/rows-011.json",
+      "sha": "eaf57c52e954aabc16fd8aeb94b787cc2d8a7e35",
+      "bytes": 202943
+    },
+    {
+      "path": "evidence/P3/P3RF/producer/no_gw/rows-021.json",
+      "sha": "edfe56b87000d88e3e86f407dad2a13e435479ee",
+      "bytes": 203819
+    },
+    {
+      "path": "evidence/P3/P3RF/producer/no_gw/rows-031.json",
+      "sha": "4e2616aa18fc439ad548b2a95be22aa1af15e5fe",
+      "bytes": 203918
+    },
+    {
+      "path": "evidence/P3/P3RF/producer/no_gw/rows-041.json",
+      "sha": "4878c1a3319a4a42c23c4c307ccf45a7a491bf33",
+      "bytes": 204303
+    },
+    {
+      "path": "evidence/P3/P3RF/producer/no_gw/rows-051.json",
+      "sha": "526896e2e60520bae5ab52b4de884379237fcb79",
+      "bytes": 204664
+    },
+    {
+      "path": "evidence/P3/P3RF/producer/no_sediment/rows-001.json",
+      "sha": "5b24268a12a88a965611763c6a348b26a9dbbdd2",
+      "bytes": 191032
+    },
+    {
+      "path": "evidence/P3/P3RF/producer/no_sediment/rows-011.json",
+      "sha": "4713d1e0a1bd62ec3f49893a3742a400bd1cf264",
+      "bytes": 191937
+    },
+    {
+      "path": "evidence/P3/P3RF/producer/no_sediment/rows-021.json",
+      "sha": "aaa55767263ba984c31e0f2be6237ca5720ac773",
+      "bytes": 194392
+    },
+    {
+      "path": "evidence/P3/P3RF/producer/no_sediment/rows-031.json",
+      "sha": "c8f440f9e162032e0ff8fc019cace8940f5db5cc",
+      "bytes": 194852
+    },
+    {
+      "path": "evidence/P3/P3RF/producer/no_sediment/rows-041.json",
+      "sha": "58bf764f86805d12d73e9bda2b06f7a70130ff17",
+      "bytes": 194368
+    },
+    {
+      "path": "evidence/P3/P3RF/producer/no_sediment/rows-051.json",
+      "sha": "f010c421d21d0cf0fd9d64f27ca83503fea1b5f3",
+      "bytes": 194189
+    },
+    {
+      "path": "evidence/P3/P3RF/producer/observed/rows-001.json",
+      "sha": "70b87abbeeed1cacb48599347e9776ecc5d1b508",
+      "bytes": 210266
+    },
+    {
+      "path": "evidence/P3/P3RF/producer/observed/rows-011.json",
+      "sha": "3e7e867f15b6bc6e7dadfd7079234ef5f95e026f",
+      "bytes": 212475
+    },
+    {
+      "path": "evidence/P3/P3RF/producer/observed/rows-021.json",
+      "sha": "c8758ba340971be9425080d0f9036e6744b3a583",
+      "bytes": 213467
+    },
+    {
+      "path": "evidence/P3/P3RF/producer/observed/rows-031.json",
+      "sha": "1d553f3fbc6a979f9639547713d38793a56329a3",
+      "bytes": 213928
+    },
+    {
+      "path": "evidence/P3/P3RF/producer/observed/rows-041.json",
+      "sha": "ec9a0537f2817593d0212cf50098f7e5d0ec7ab1",
+      "bytes": 214035
+    },
+    {
+      "path": "evidence/P3/P3RF/producer/observed/rows-051.json",
+      "sha": "06d22e109e48cee76b9e1f3486d61a24bd9ba57a",
+      "bytes": 214350
+    }
+  ],
+  "scope": "Autoverificación: recálculo numérico separado en JS de 182 filas distintas, 92 comprobadas por igualdad de blobs o comparación exacta del fork; sin repetir solvers nativos ni rehash SHA256 independiente. Primera lectura agregada excedió máximo de llamadas de herramienta, recuperada en dos lotes sin pérdida de evidencia. No constituye auditoría externa."
+}
