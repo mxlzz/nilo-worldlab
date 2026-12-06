@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "WL-parallel-coordination",
-  "next_action": "Verificar P4RH run47559235533 y logs/artefacto, balances/guard/dominio, comparaciones C, feedback y restart; preservar negativo si falla, corregir sólo instrumento causalmente identificado conforme protocolo. Si positivo archivo y auditoría antes de horizonte. No merge, arquitectura definitiva, clima ni gasto pago.",
-  "scientific_next": "P4RH_run_and_archive",
+  "current_task": "P4RI_design",
+  "next_action": "Evaluar valor causal de retorno atmosférico o heterogeneidad funcional usando P4RE y P4RH archivados. Prerregistrar controles, límites y costo antes de cualquier ejecución; no extender horizonte por inercia. Sin merge, clima, arquitectura definitiva ni gasto pago.",
+  "scientific_next": "P4RI_design",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -20,7 +20,7 @@
     "P1": "complete_limited_unilateral_environmental_consequence",
     "P2": "complete_documentary_approved_direction",
     "P3": "complete_limited_reciprocal_hydromorphodynamics",
-    "P4": "complete_limited_live_energy_evaporation_external_atmosphere_P4RA_passed_limited_archived_P4RB_passed_limited_archived_P4RC_passed_limited_archived_P4RD_passed_limited_archived_P4RE_passed_limited_archived_P4RF_passed_limited_archived_P4RG_passed_limited_archived_P4RH_active",
+    "P4": "complete_limited_live_energy_evaporation_external_atmosphere_P4RA_passed_limited_archived_P4RB_passed_limited_archived_P4RC_passed_limited_archived_P4RD_passed_limited_archived_P4RE_passed_limited_archived_P4RF_passed_limited_archived_P4RG_passed_limited_archived_P4RH_passed_limited_archived",
     "P5": "complete_limited_grain_class_live_feedback",
     "P6": "complete_limited_integrated_territorial_archive_verified",
     "ARCH": "provisional_retain_A_ARCH03_deferred_BMI_inconclusive_no_jobs"
@@ -427,13 +427,17 @@
     "https://github.com/mxlzz/nilo-worldlab/blob/963128f873a46dc151abeadfade8b2d572aaf675/evidence/P4/P4RG/READBACK.md",
     "research/P4/P4R_H_PROTOCOLO_INTEGRACION_LOCAL.md",
     "https://github.com/mxlzz/nilo-worldlab/blob/9bc26544d12ef2ba18b23d9489f894e750239c9b/evidence/P4/P4RG/supplemental_audit.json",
-    "https://github.com/mxlzz/nilo-worldlab/blob/b32d2c0c85f774b9aab5ff31ed765104552dc5a3/experiments/p4rh_coupled.py"
+    "https://github.com/mxlzz/nilo-worldlab/blob/b32d2c0c85f774b9aab5ff31ed765104552dc5a3/experiments/p4rh_coupled.py",
+    "https://github.com/mxlzz/nilo-worldlab/blob/1ae2c1a4af7a9e8237e8fb0bf9940643e6bb5d61/evidence/P4/P4RH/archive_manifest.json",
+    "https://github.com/mxlzz/nilo-worldlab/blob/1ae2c1a4af7a9e8237e8fb0bf9940643e6bb5d61/evidence/P4/P4RH/readback.json",
+    "https://github.com/mxlzz/nilo-worldlab/blob/1ae2c1a4af7a9e8237e8fb0bf9940643e6bb5d61/evidence/P4/P4RH/supplemental_audit.json",
+    "https://github.com/mxlzz/nilo-worldlab/blob/1ae2c1a4af7a9e8237e8fb0bf9940643e6bb5d61/evidence/P4/P4RH/INCIDENCE_ARCHIVE_1.md"
   ],
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "b230b03764159b4ce6b74d02b09f622765eb24f9",
+  "last_confirmed_non_state_write": "5273a18708496a6badaaf49230abe46f457a7a01",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -456,22 +460,6 @@
     "simulation": "documentary_pass",
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
-  "updated_at": "2026-12-05",
-  "active_units": [
-    {
-      "id": "P4R-H",
-      "lane": "atmosfera_espacial",
-      "branch": "research/p4r-air-transport",
-      "base": "9bc26544d12ef2ba18b23d9489f894e750239c9b",
-      "phase": "integration_queued",
-      "dependencies": [
-        "P4RG archived and supplemental audit passed",
-        "P4RC archived and supplemental audit passed"
-      ],
-      "protocol": "research/P4/P4R_H_PROTOCOLO_INTEGRACION_LOCAL.md",
-      "budget": "113 advances, public runner 5min, zero paid",
-      "run_id": 47559235533,
-      "launch_commit": "b32d2c0c85f774b9aab5ff31ed765104552dc5a3"
-    }
-  ]
+  "updated_at": "2026-12-06",
+  "active_units": []
 }
