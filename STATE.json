@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "P3RO_isolated_kinwave_tolerance_recovery",
-  "next_action": "Verificar P3RO run47704597855, rama research/p3r-isolated-kinwave; cotejar preflight, aislamiento, G-I/G-A/discriminación, restart, manifiesto y auditoría. No repetir ni acoplar GDP antes de dictamen.",
-  "scientific_next": "P3RO_isolated_kinwave_tolerance_recovery",
+  "current_task": "P3RP_territorial_applicability_and_retention_review",
+  "next_action": "Revisión documental P3RP de aplicabilidad territorial de cinemática somera, microrelieve/retención/conectividad, alternativas existentes y valor marginal de banco discriminante o pausa. No repetir banco ideal; no elegir ley territorial sin evidencia ni acoplar GDP/G; sin merge/pago.",
+  "scientific_next": "P3RP_territorial_applicability_and_retention_review",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -19,7 +19,7 @@
     "P1_D": "passed_retrospective_functional_audit",
     "P1": "complete_limited_unilateral_environmental_consequence",
     "P2": "complete_documentary_approved_direction",
-    "P3": "complete_limited_reciprocal_hydromorphodynamics_P3RA_passed_limited_archived_lateral_groundwater_return_P3RB_passed_limited_archived_inventory_enthalpy_replay_P3RC_passed_limited_archived_disjoint_infiltration_recharge_return_energy_P3RD_passed_limited_archived_topdown_remap_P3RE_passed_limited_archived_surface_class_access_contract_P3RF_passed_limited_archived_live_stratified_groundwater_surface_feedback_P3RG_passed_limited_archived_origin_diagnostic_P3RH_completed_limited_archived_H1M_supported_H1P_not_supported_P3RI_documentary_pass_archived_P3RJ_passed_limited_archived_time_step_sensitivity_open_P3RK_negative_convergence_archived_integrity_passed_P3RL_documentary_diagnosis_archived_regime_gap_open_P3RM_instrument_failure_archived_partial_subcutoff_root_tolerance_hypothesis_P3RN_root_tolerance_cause_confirmed_limited_archived",
+    "P3": "complete_limited_reciprocal_hydromorphodynamics_P3RA_passed_limited_archived_lateral_groundwater_return_P3RB_passed_limited_archived_inventory_enthalpy_replay_P3RC_passed_limited_archived_disjoint_infiltration_recharge_return_energy_P3RD_passed_limited_archived_topdown_remap_P3RE_passed_limited_archived_surface_class_access_contract_P3RF_passed_limited_archived_live_stratified_groundwater_surface_feedback_P3RG_passed_limited_archived_origin_diagnostic_P3RH_completed_limited_archived_H1M_supported_H1P_not_supported_P3RI_documentary_pass_archived_P3RJ_passed_limited_archived_time_step_sensitivity_open_P3RK_negative_convergence_archived_integrity_passed_P3RL_documentary_diagnosis_archived_regime_gap_open_P3RM_instrument_failure_archived_partial_subcutoff_root_tolerance_hypothesis_P3RN_root_tolerance_cause_confirmed_limited_archived_P3RO_isolated_constitutive_reference_passed_limited_archived",
     "P4": "complete_limited_live_energy_evaporation_external_atmosphere_P4RA_passed_limited_archived_P4RB_passed_limited_archived_P4RC_passed_limited_archived_P4RD_passed_limited_archived_P4RE_passed_limited_archived_P4RF_passed_limited_archived_P4RG_passed_limited_archived_P4RH_passed_limited_archived_P4RI_completed_limited_F_R_not_supported_archived_dry_horizon_paused_P4RJ_completed_limited_H1J_not_supported_archived_thermal_screen_paused",
     "P5": "complete_limited_grain_class_live_feedback_P5RA_passed_limited_archived_finite_rock_regolith_P5RB_completed_limited_H1B_not_supported_archived_weathering_integration_paused",
     "P6": "complete_limited_integrated_territorial_archive_verified",
@@ -469,7 +469,9 @@
     "research/P3/P3R_N_PROTOCOLO_TOLERANCIA_RAIZ.md",
     "https://github.com/mxlzz/nilo-worldlab/tree/2b16a195dcfba8e976eefb48d9c61566cb010ff5/evidence/P3/P3RN",
     "evidence/P3/P3RN_coordinator_readback.json",
-    "research/P3/P3R_O_PROTOCOLO_RECUPERACION_AISLADA.md"
+    "research/P3/P3R_O_PROTOCOLO_RECUPERACION_AISLADA.md",
+    "https://github.com/mxlzz/nilo-worldlab/tree/3db9690f1c0895fdac00866865894b2f9f7c86ae/evidence/P3/P3RO",
+    "evidence/P3/P3RO_coordinator_readback.json"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -492,9 +494,10 @@
     "research/P3/P3R_K_DICTAMEN.md",
     "research/P3/P3R_L_DICTAMEN.md",
     "research/P3/P3R_M_DICTAMEN_FALLO.md",
-    "research/P3/P3R_N_DICTAMEN.md"
+    "research/P3/P3R_N_DICTAMEN.md",
+    "research/P3/P3R_O_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "8cb09d6d5704962a5e9a3b1ed556798e4efb6511",
+  "last_confirmed_non_state_write": "f20de9f5217b8ac373e7c26041e7727479bdbe8b",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -518,20 +521,5 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-06",
-  "active_units": [
-    {
-      "id": "P3RO",
-      "branch": "research/p3r-isolated-kinwave",
-      "base": "ab60ab8098808021fdbaada22df8e5dde8be201f",
-      "protocol": "research/P3/P3R_O_PROTOCOLO_RECUPERACION_AISLADA.md",
-      "dependencies": [
-        "P3RN"
-      ],
-      "phase": "running",
-      "budget": "8770 owner advances + 3 preflight calls, 1 public runner 5min, zero paid",
-      "next_action": "Inspect run 47704597855 and immutable archive; verify preflight, isolation, full analytic gates, restart and audit. Do not repeat.",
-      "launch_commit": "9fa97d44ee835d5defee9b7e392cc22e9c8fc1ab",
-      "run_id": 47704597855
-    }
-  ]
+  "active_units": []
 }
