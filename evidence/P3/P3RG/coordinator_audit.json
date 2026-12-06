@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "checks": {
+    "mixed": true,
+    "displacement": true,
+    "single": true,
+    "source": true,
+    "hypothesis": true
+  },
+  "rows": 180,
+  "unique_origin_rows_recalculated": 120,
+  "single_control_rows_verified": 60,
+  "single_max": {
+    "stock": 1.9984014443252818e-15,
+    "flow": 4.336808689942018e-19,
+    "global": 2.50416007374632e-14,
+    "ledger": 2.203098814490545e-16
+  },
+  "mixed": {
+    "state": 4.440892098500626e-16,
+    "flow": 2.7755575615628914e-17,
+    "stock": 1.6653345369377348e-15,
+    "global": 2.1316282072803006e-14,
+    "cumulative": 2.7755575615628914e-17
+  },
+  "displacement": {
+    "state": 4.440892098500626e-16,
+    "stock": 1.7763568394002505e-15,
+    "flow": 1.0842021724855044e-19,
+    "global": 2.4868995751603507e-14,
+    "cumulative": 4.336808689942018e-19
+  },
+  "source_commit": "118d15669bc16f66bb3d22ea582103843c5a6b5e",
+  "result_commit": "e6193985f7c07026deb18bb5c8e52f75b29392f2",
+  "scope": "Autoverificación JS: dos recálculos de etiquetas por celda y control de etiqueta única cotejado con stocks/ledger originales; no rerun físico, no rehash SHA256 independiente. Lectura anterior completó recálculo y excedió llamadas al guardar; recuperar informe de salida sin nueva simulación. Mezcla supuesta, no historia molecular."
+}
