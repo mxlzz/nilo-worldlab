@@ -1,0 +1,79 @@
+{
+  "protocol_commit": "244e8100f7b95965668df611ff61a02a379f032c",
+  "source": "235e98a19b9c1676672579ea53ed25151fcdcac3",
+  "source_blobs": {
+    "evidence/P3/P3RH_retry/producer/result.json": "74c69103c2725b03730d93dcb78f2bba751bcdfd",
+    "evidence/P3/P3RH_retry/producer/active/result.json": "7a597892c025fd010535a98416614b3ed78af846",
+    "evidence/P3/P3RH_retry/producer/no_gw/result.json": "d411fb711f65d4ac9ffd124c0ca5212470ca1264",
+    "evidence/P3/P3RH_retry/producer/no_rain/result.json": "5a05a4a3159d145485173d0224e935cd9ef710a9"
+  },
+  "status": "documentary_pass",
+  "physical_advances": 0,
+  "jobs": 0,
+  "params": {
+    "A": 4,
+    "film": 1e-8,
+    "n": 0.03,
+    "slopes": [
+      0.01,
+      0.1
+    ],
+    "window_s": 480
+  },
+  "raw": {
+    "H12_final_m3": 0.000114001174005951,
+    "post_O12_m3": 0.000111766902976429,
+    "post_label_O12_m3": 6.2195576484717114e-15,
+    "no_gw_H12_m3": 0,
+    "no_rain_H12_m3": 0,
+    "no_gw_O12_m3": 0,
+    "no_rain_O12_m3": 0
+  },
+  "derived": {
+    "H12_depth_m": 0.00002850029350148775,
+    "post_O12_equivalent_m": 0.00002794172574410725,
+    "depth_over_film": 2850.029350148775,
+    "equivalent_over_film": 2794.172574410725,
+    "label_fraction": 5.564757976503456e-11,
+    "mean_return_m3_s": 2.3284771453422708e-7,
+    "manning_final": [
+      {
+        "s": 0.01,
+        "u_m_s": 0.0031101282657428953,
+        "t_2m_s": 643.0602949818449,
+        "t_4m_s": 1286.1205899636898,
+        "distance_480m": 1.4928615675565897
+      },
+      {
+        "s": 0.1,
+        "u_m_s": 0.009835089135016982,
+        "t_2m_s": 203.35352049623765,
+        "t_4m_s": 406.7070409924753,
+        "distance_480m": 4.720842784808151
+      }
+    ],
+    "manning_equivalent": [
+      {
+        "s": 0.01,
+        "u_m_s": 0.00306935811495649,
+        "t_2m_s": 651.6020370038676,
+        "t_4m_s": 1303.2040740077352,
+        "distance_480m": 1.4732918951791152
+      },
+      {
+        "s": 0.1,
+        "u_m_s": 0.009706162597983438,
+        "t_2m_s": 206.05465649375398,
+        "t_4m_s": 412.10931298750796,
+        "distance_480m": 4.65895804703205
+      }
+    ]
+  },
+  "checks": {
+    "controls_zero": true,
+    "source_H1M": true,
+    "source_H1P_negative": true,
+    "final_steps": true
+  },
+  "limits": "Uniform Manning scaling only; no dynamic solution, no upper bound, no calibrated travel time. Closed history is not open-boundary forcing."
+}
