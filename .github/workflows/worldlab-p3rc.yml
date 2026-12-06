@@ -1,0 +1,52 @@
+name: WorldLab P3RC disjoint reservoirs
+on:
+  push:
+    branches: [research/p3r-three-stocks]
+    paths: [.github/workflows/worldlab-p3rc.yml]
+permissions:
+  contents: write
+jobs:
+  bench:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Native GDP coupled reservoir bench
+        run: |
+          set -euo pipefail
+          d=evidence/P3/P3RC
+          mkdir -p "$d"
+          python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0 2>&1 | tee "$d/install.log"
+          python -m pip freeze > "$d/pip-freeze.txt"
+          lscpu > "$d/lscpu.txt"
+          python -VV > "$d/python.txt"
+          git rev-parse HEAD > "$d/head.txt"
+          status=0
+          python experiments/p3rc_three_stocks.py produce "$d/producer" "$d/checkpoint.json" > "$d/producer.log" 2>&1 || status=$?
+          cat "$d/producer.log"
+          if test "$status" = 0; then
+            root=$(pwd)
+            scratch=$(mktemp -d)
+            cp "$d/checkpoint.json" "$scratch/checkpoint.json"
+            (cd "$scratch"; python "$root/experiments/p3rc_three_stocks.py" consume checkpoint.json consumer) > "$d/consumer.log" 2>&1 || status=$?
+            cat "$d/consumer.log"
+            if test -d "$scratch/consumer"; then cp -r "$scratch/consumer" "$d/consumer"; fi
+            if test "$status" = 0; then
+              python experiments/p3rc_three_stocks.py compare "$d/producer" "$d/consumer" "$d/comparison.json" > "$d/compare.log" 2>&1 || status=$?
+              cat "$d/compare.log"
+            fi
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$d"
+          git commit -m "evidence: retain P3RC coupled reservoir experiment"
+          git push origin HEAD:refs/heads/research/p3r-three-stocks
+          exit "$status"
