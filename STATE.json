@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "P3RA_run_archive_audit",
-  "next_action": "Consultar run47658362929 y evidencia; verificar GDP, balances, controles, seepage integral independiente, endpoint no equivalente a volumen, restart. Archivar job completo, auditar y cerrar o diagnosticar fallo. No acople G/GA ni reinterpretación de W, sin merge/pago.",
-  "scientific_next": "P3RA_run_archive_audit",
+  "current_task": "P3RB_saturated_unsaturated_inventory_review",
+  "next_action": "Evaluar contrato explícito de stocks saturado/no saturado, infiltración GA, retorno y entalpía. No reconstruir perfil de W histórico; distinguir nuevo estado prospectivo y cierre constitutivo, comparar alternativas existentes; definir ensayo discriminable antes de implementar. P3RA archivada, P5RB pausa geológica reversible. Sin merge/pago.",
+  "scientific_next": "P3RB_saturated_unsaturated_inventory_review",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -19,7 +19,7 @@
     "P1_D": "passed_retrospective_functional_audit",
     "P1": "complete_limited_unilateral_environmental_consequence",
     "P2": "complete_documentary_approved_direction",
-    "P3": "complete_limited_reciprocal_hydromorphodynamics_P3RA_active",
+    "P3": "complete_limited_reciprocal_hydromorphodynamics_P3RA_passed_limited_archived_lateral_groundwater_return",
     "P4": "complete_limited_live_energy_evaporation_external_atmosphere_P4RA_passed_limited_archived_P4RB_passed_limited_archived_P4RC_passed_limited_archived_P4RD_passed_limited_archived_P4RE_passed_limited_archived_P4RF_passed_limited_archived_P4RG_passed_limited_archived_P4RH_passed_limited_archived_P4RI_completed_limited_F_R_not_supported_archived_dry_horizon_paused_P4RJ_completed_limited_H1J_not_supported_archived_thermal_screen_paused",
     "P5": "complete_limited_grain_class_live_feedback_P5RA_passed_limited_archived_finite_rock_regolith_P5RB_completed_limited_H1B_not_supported_archived_weathering_integration_paused",
     "P6": "complete_limited_integrated_territorial_archive_verified",
@@ -438,7 +438,8 @@
     "https://github.com/mxlzz/nilo-worldlab/tree/95ca89b9396ba00dd0441f480f587c55ab9a72a9/evidence/P4/P4RJ",
     "https://github.com/mxlzz/nilo-worldlab/tree/d2c88894d4a9c97762ec3b27deba3b60d16d7036/evidence/P5/P5RA",
     "evidence/P5/P5RB/result.json",
-    "evidence/P5/P5RB/coordinator_audit.json"
+    "evidence/P5/P5RB/coordinator_audit.json",
+    "https://github.com/mxlzz/nilo-worldlab/tree/b362f48471a78766e63cf998ec6be58da852882d/evidence/P3/P3RA"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -447,9 +448,10 @@
     "research/P4/P4R_J_DICTAMEN.md",
     "research/P2/AUDITORIA_GLOBAL_POST_P4RJ.md",
     "research/P5/P5R_A_DICTAMEN.md",
-    "research/P5/P5R_B_DICTAMEN.md"
+    "research/P5/P5R_B_DICTAMEN.md",
+    "research/P3/P3R_A_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "859667b3eb98a76432186ad823e8fc1f46f8bc57",
+  "last_confirmed_non_state_write": "04f7c829cbe51ad4716bfceae5f57b67f60c6c8b",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -473,20 +475,5 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-06",
-  "active_units": [
-    {
-      "id": "P3R-A",
-      "lane": "groundwater_lateral_return",
-      "branch": "research/p3r-groundwater",
-      "base": "88a1810060eccf91832a12a5f0772583ea8e92a4",
-      "phase": "bench_running",
-      "dependencies": [
-        "P5RB archived; independent new shallow aquifer bench"
-      ],
-      "protocol": "research/P3/P3R_A_PROTOCOLO_ACUIFERO.md",
-      "budget": "90 advances, public runner 5min, zero paid",
-      "run_id": 47658362929,
-      "launch_commit": "0fc6b9bd37b3caa3d4357ea0d1e730907dabba0b"
-    }
-  ]
+  "active_units": []
 }
