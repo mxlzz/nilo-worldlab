@@ -1,0 +1,2 @@
+# P3RF implementation note before launch
+Finite lower stock represented at or below b under inverse floating-point head (SC nextafter only if SC/(phi*A)>b); U retention min(proportional remaining, new geometric capacity) before computing released amount. Neither is residual correction; all gates and physical parameters unchanged. Source reused from pinned RBD archive, producer and consumer independently extract in separate working directories. Each row committed to evidence chunks of 10 before next step, including partial prefix on failure. No extra physical advance.
