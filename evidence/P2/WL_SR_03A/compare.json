@@ -1,0 +1,17 @@
+{
+  "seed26061202_live": {
+    "controls": {
+      "E": true,
+      "capacity": true,
+      "clock": true,
+      "duplicate": true,
+      "file": true,
+      "negative_class": true,
+      "q": true
+    },
+    "limited_steps": 76,
+    "owner_sha": "296e9c77886a8ee24bbfb25347ec1cdb7caa6b58ba5fe0984e797d16072ea444",
+    "steps": 240,
+    "suffix_exact": true
+  }
+}

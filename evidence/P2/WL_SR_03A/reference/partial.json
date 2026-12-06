@@ -1,0 +1,170 @@
+{
+  "attempted_advances": 960,
+  "cases": {
+    "seed26061201_live": {
+      "last": {
+        "T_max_K": 299.99758813283984,
+        "T_mean_K": 299.9901663198029,
+        "T_min_K": 299.98538255387325,
+        "class_res": 1.4210854715202004e-13,
+        "deposition": 1.067173964723355,
+        "energy_res": 0.000265748065430671,
+        "erosion": 1.0671739647233454,
+        "evap_local_K": 5.684341886080802e-14,
+        "exner_local": 3.2196467714145696e-16,
+        "flow_local": 2.507217523872729e-17,
+        "ga_local": 2.220446049250313e-16,
+        "inc": 0.0,
+        "infiltration": 0.10612165100924978,
+        "legacy_invalid_nodes": 1,
+        "limited_links": 18,
+        "limited_nodes": 6,
+        "longwave_in_J": 15353186.616577445,
+        "longwave_out_J": 18849297.080108084,
+        "max_dz": 0.10048028879838955,
+        "max_energy_op": 1.9073486328125e-06,
+        "max_overdraw_m3": 0.0,
+        "min_F": -0.005385982827925455,
+        "min_H_m3": 1.4392833499829977e-68,
+        "min_class_m3": 0.05154742681152203,
+        "out": 5.328920293734231,
+        "owner_sha": "7cedbe9524b509b709c200987d61b80cc015eed9a3365b7cb429f018c00d722f",
+        "pore_local": 2.220446049250313e-16,
+        "proposal_removed_m3": 6.16975012992542e-05,
+        "rain": 0.16200000000000042,
+        "rain_J": 18181745.999999978,
+        "release": 0.8108819922858337,
+        "sensible_in_J": 0.0,
+        "sensible_out_J": 2159332.373093953,
+        "shortwave_J": 5184000.0,
+        "solid_out": 0.0,
+        "solid_out_J": 0.0,
+        "solid_res": 0.0,
+        "step": 480,
+        "vapor_kg": 1.8485195699097938,
+        "vapor_latent_J": 4528872.9462790005,
+        "vapor_sensible_J": 207453.35008354933,
+        "water_out_J": 598079009.7793005,
+        "water_res": 0.0
+      },
+      "limited_steps": 321,
+      "max_residuals": {
+        "class_res": 2.0605739337042905e-13,
+        "energy_res": 0.000265748065430671,
+        "max_energy_op": 5.621061063720845e-06,
+        "solid_res": 1.4210854715202004e-14,
+        "water_res": 2.842170943040401e-14
+      },
+      "measures": {
+        "elevation_std_m": 0.23109760786824324,
+        "fine_change": 0.08662298591839779,
+        "max_dz_m": 0.10048028879838955,
+        "rms_dz_m": 0.010707098222808775
+      },
+      "snapshots": {
+        "0": {
+          "owner_sha": "0a2a81586b9af48e21510e22446bda446385a46be0cb29f323a2055c78a2f18e",
+          "sha256": "469960d9dd548982e29d3ceaa3a916cb256482f7310791d4ca5b3e0576e2a514"
+        },
+        "240": {
+          "owner_sha": "4cfb955ddfc6fe43e57182fd7e4aa1a49adfe8f755e32bdae1d8586f28a6dd58",
+          "sha256": "1618d132e390bd45231935d49182e34cfb1a25fb2a0ba2794006019eee106863"
+        },
+        "480": {
+          "owner_sha": "7cedbe9524b509b709c200987d61b80cc015eed9a3365b7cb429f018c00d722f",
+          "sha256": "840e5c8449554c3555605007273dc070effe2a37e20d79b4dc48b7b7aed417ed"
+        }
+      },
+      "steps": 480,
+      "wall_seconds": 21.54481204299998
+    },
+    "seed26061202_live": {
+      "last": {
+        "T_max_K": 299.9976324483961,
+        "T_mean_K": 299.9900769775347,
+        "T_min_K": 299.9854880603749,
+        "class_res": 1.5631940186722204e-13,
+        "deposition": 0.9377703707953076,
+        "energy_res": 0.00026728614466264844,
+        "erosion": 0.9377703707953008,
+        "evap_local_K": 5.684341886080802e-14,
+        "exner_local": 3.108624468950388e-16,
+        "flow_local": 2.528901567322439e-17,
+        "ga_local": 2.220446049250313e-16,
+        "inc": 0.0,
+        "infiltration": 0.10711646729313741,
+        "legacy_invalid_nodes": 1,
+        "limited_links": 2,
+        "limited_nodes": 1,
+        "longwave_in_J": 15353186.616577445,
+        "longwave_out_J": 18849294.08936624,
+        "max_dz": 0.0993221893391738,
+        "max_energy_op": 2.448057784931734e-06,
+        "max_overdraw_m3": 0.0,
+        "min_F": -0.0051700978555906385,
+        "min_H_m3": 5.591487451913573e-07,
+        "min_class_m3": 0.055122018525519664,
+        "out": 5.02941921031624,
+        "owner_sha": "296e9c77886a8ee24bbfb25347ec1cdb7caa6b58ba5fe0984e797d16072ea444",
+        "pore_local": 2.220446049250313e-16,
+        "proposal_removed_m3": 1.51700703462852e-06,
+        "rain": 0.16200000000000042,
+        "rain_J": 18181745.999999978,
+        "release": 0.6683881725034583,
+        "sensible_in_J": 0.0,
+        "sensible_out_J": 2159327.232146039,
+        "shortwave_J": 5184000.0,
+        "solid_out": 0.0,
+        "solid_out_J": 0.0,
+        "solid_res": 0.0,
+        "step": 480,
+        "vapor_kg": 1.8737224816480322,
+        "vapor_latent_J": 4590620.080037672,
+        "vapor_sensible_J": 210281.28891438275,
+        "water_out_J": 564461202.0466634,
+        "water_res": -1.4210854715202004e-14
+      },
+      "limited_steps": 76,
+      "max_residuals": {
+        "class_res": 2.1316282072803006e-13,
+        "energy_res": 0.0002673551789484918,
+        "max_energy_op": 5.7220458984375e-06,
+        "solid_res": 1.4210854715202004e-14,
+        "water_res": 2.842170943040401e-14
+      },
+      "measures": {
+        "elevation_std_m": 0.20731811164033612,
+        "fine_change": 0.08216838807839055,
+        "max_dz_m": 0.0993221893391738,
+        "rms_dz_m": 0.01051130247221686
+      },
+      "snapshots": {
+        "0": {
+          "owner_sha": "f317b9521638cf1197487ae44f715de29a1cc5c3f746b36f96d996a14378fec1",
+          "sha256": "90f715f65d2d6c6aff39d582e6c26e1abbba26f55a81524209b76bae940b1198"
+        },
+        "240": {
+          "owner_sha": "ce30d52837ad002e1fb9a9c480795580c2ff131186e81db8372eab58cf431e4f",
+          "sha256": "b8a9b123143ca47e659cd8d784a0077d1959dc6ecf2ec59e85c2215a88c71c38"
+        },
+        "480": {
+          "owner_sha": "296e9c77886a8ee24bbfb25347ec1cdb7caa6b58ba5fe0984e797d16072ea444",
+          "sha256": "653fdb659631c4de0cae1f297553b0f74f76624e52e6e06155cf52930a018235"
+        }
+      },
+      "steps": 480,
+      "wall_seconds": 21.594225192999943
+    }
+  },
+  "experiment": "WL-SR-03A",
+  "failed_preregistered_gates": [],
+  "prior_archive": {
+    "members": 43,
+    "zip_sha256": "87176adaf4362137873a71564aeced713be02d7db6b4bfbccfa05513c4cae4fe"
+  },
+  "schema_controls": {
+    "infiltration_K_m_s": true,
+    "infiltration_model": true,
+    "thermal_schema": true
+  }
+}
