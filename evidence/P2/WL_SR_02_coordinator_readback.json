@@ -1,0 +1,136 @@
+{
+  "status": "passed_readback",
+  "checks": {
+    "ci_head": true,
+    "exit": true,
+    "audit_118": true,
+    "budget": true,
+    "source": true,
+    "archive_rehash_report": true,
+    "population": true,
+    "snapshot_hashes": true,
+    "numeric": true,
+    "comparisons": true,
+    "groups": true,
+    "immutable": true,
+    "partition": true,
+    "signal": true,
+    "manifest_inventory": true
+  },
+  "signals": 13,
+  "transitions": 13,
+  "summary": {
+    "seed26061109": [
+      {
+        "step": 0,
+        "cap": 0.7963485584970238,
+        "area": 28,
+        "hin": 1.12,
+        "hout": 34.87999999999996,
+        "groups": 1,
+        "depth_max": 0.04653043299423354
+      },
+      {
+        "step": 240,
+        "cap": 4.164246813892904,
+        "area": 80,
+        "hin": 13.874618227457521,
+        "hout": 20.395556574233005,
+        "groups": 2,
+        "depth_max": 0.12777119530140468
+      },
+      {
+        "step": 480,
+        "cap": 9.762114137815832,
+        "area": 132,
+        "hin": 21.273208533433884,
+        "hout": 10.093451245378294,
+        "groups": 1,
+        "depth_max": 0.18489816420125949
+      }
+    ],
+    "seed26061110": [
+      {
+        "step": 0,
+        "cap": 0.29658365432827427,
+        "area": 16,
+        "hin": 0.64,
+        "hout": 35.35999999999995,
+        "groups": 2,
+        "depth_max": 0.03907312407904939
+      },
+      {
+        "step": 240,
+        "cap": 2.926423372367889,
+        "area": 64,
+        "hin": 11.27396907229818,
+        "hout": 23.074255359176217,
+        "groups": 2,
+        "depth_max": 0.10075578394179519
+      },
+      {
+        "step": 480,
+        "cap": 8.398910269897378,
+        "area": 140,
+        "hin": 21.11519493256829,
+        "hout": 10.259789146085671,
+        "groups": 2,
+        "depth_max": 0.16127647536265233
+      }
+    ],
+    "seed26061111_rc": [
+      {
+        "step": 240,
+        "cap": 13.103432084106226,
+        "area": 228,
+        "hin": 38.06402407388184,
+        "hout": 290.55917490450156,
+        "groups": 3,
+        "depth_max": 0.19040864076085673
+      },
+      {
+        "step": 300,
+        "cap": 18.20382543894401,
+        "area": 280,
+        "hin": 51.61557872711189,
+        "hout": 277.41419242894415,
+        "groups": 3,
+        "depth_max": 0.2213558776655753
+      },
+      {
+        "step": 360,
+        "cap": 24.279944486402307,
+        "area": 348,
+        "hin": 68.19024229417548,
+        "hout": 260.9641617198525,
+        "groups": 3,
+        "depth_max": 0.24850603808390348
+      },
+      {
+        "step": 420,
+        "cap": 31.291898950959695,
+        "area": 388,
+        "hin": 82.91612736426762,
+        "hout": 246.10674790504066,
+        "groups": 2,
+        "depth_max": 0.2728447396392224
+      },
+      {
+        "step": 480,
+        "cap": 38.690503662718235,
+        "area": 440,
+        "hin": 98.89133001977933,
+        "hout": 229.76120335403306,
+        "groups": 2,
+        "depth_max": 0.29543579491919847
+      }
+    ]
+  },
+  "source": {
+    "archive_commit": "903feb127aefdec363597e6c9871394d55cb0da1",
+    "producer_blob": "0cfb9453fcb63c315e7e5eadf85eb2f5e89ad097",
+    "audit_blob": "0b6a47f57251d83051a7901c84bca2fd8951c3ee",
+    "manifest_blob": "aceb168e1d79078a28d3d6104202ee09764aec1d"
+  },
+  "scope": "Readback coordinator recalculates geometry metrics and fixed signal from archived arrays; no independent SHA256 rehash of output files in coordinator; runner verified 13 output files and both input ZIPs, all 79 members. Same investigator autoverification; no additional physics."
+}
