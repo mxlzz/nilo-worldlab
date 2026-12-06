@@ -1,5 +1,5 @@
 {
-  "status": "readback_failure",
+  "status": "verified_passed_limited",
   "archive_commit": "5908c71d6e2cd34916f4bd809bce33d42406baa6",
   "run_id": 47705811810,
   "blobs": {
@@ -9,7 +9,7 @@
   },
   "checks": {
     "manifest": true,
-    "audit": false,
+    "audit": true,
     "source": true,
     "budget": true,
     "topology": true,
@@ -94,5 +94,10 @@
       "groups": []
     }
   },
-  "scope": "Autoverificación coordinador, recálculo de profundidades, capacidades y curvas a partir de inputs y salidas nativas, contraste de fixtures y archivo; no rehash SHA256 completo ni auditor independiente; cero dinámica."
+  "scope": "Autoverificación coordinador, recálculo de profundidades, capacidades y curvas a partir de inputs y salidas nativas, contraste de fixtures y archivo; no rehash SHA256 completo ni auditor independiente; cero dinámica.",
+  "audit_count": 36,
+  "correction": {
+    "previous_commit": "b73545fc3765c2104c2151e7e30f539da537359a",
+    "reason": "Coordinator incorrectly counted 33 instead of 36 checks; all native audit checks true, no physical gate or result changed."
+  }
 }
