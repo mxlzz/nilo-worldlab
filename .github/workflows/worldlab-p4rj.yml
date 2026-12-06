@@ -1,0 +1,41 @@
+name: WorldLab P4RJ thermal capacity screen
+on:
+  push:
+    branches: [research/p4r-air-transport]
+    paths: [.github/workflows/worldlab-p4rj.yml]
+permissions:
+  contents: write
+jobs:
+  screen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Run read-only screen and retain evidence
+        run: |
+          set -euo pipefail
+          d=evidence/P4/P4RJ
+          mkdir -p "$d"
+          python -m pip install --only-binary=:all: numpy==2.5.5 2>&1 | tee "$d/install.log"
+          python -m pip freeze > "$d/pip-freeze.txt"
+          lscpu > "$d/lscpu.txt"
+          python -VV > "$d/python.txt"
+          git rev-parse HEAD > "$d/head.txt"
+          status=0
+          python experiments/p4rj_thermal_screen.py > "$d/screen.log" 2>&1 || status=$?
+          cat "$d/screen.log"
+          test -f "$d/result.json"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$d"
+          git commit -m "evidence: retain P4RJ retrospective thermal screen"
+          git push origin HEAD:refs/heads/research/p4r-air-transport
+          exit "$status"
