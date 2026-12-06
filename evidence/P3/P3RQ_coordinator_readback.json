@@ -1,0 +1,98 @@
+{
+  "status": "readback_failure",
+  "archive_commit": "5908c71d6e2cd34916f4bd809bce33d42406baa6",
+  "run_id": 47705811810,
+  "blobs": {
+    "result": "00ddca56541f794d6a84abacf627fa04889af355",
+    "audit": "c671785771b06e921f8306afe927ecc78e1a3838",
+    "manifest": "23340c96b2a90101a2c71d045f65ffc1bd243d8c"
+  },
+  "checks": {
+    "manifest": true,
+    "audit": false,
+    "source": true,
+    "budget": true,
+    "topology": true,
+    "capacity": true,
+    "depth": true,
+    "curve": true,
+    "immutable": true,
+    "repeat": true,
+    "closed": true,
+    "controls": true,
+    "stock_contrast": true
+  },
+  "metrics": {
+    "connected": {
+      "count": 1,
+      "total_capacity_m3": 0.140625,
+      "groups": [
+        {
+          "nodes": [
+            20,
+            21,
+            22,
+            23,
+            24
+          ],
+          "sill": 19,
+          "capacity_m3": 0.140625
+        }
+      ]
+    },
+    "raised": {
+      "count": 1,
+      "total_capacity_m3": 0.046875,
+      "groups": [
+        {
+          "nodes": [
+            20
+          ],
+          "sill": 19,
+          "capacity_m3": 0.046875
+        }
+      ]
+    },
+    "separate": {
+      "count": 2,
+      "total_capacity_m3": 0.15625,
+      "groups": [
+        {
+          "nodes": [
+            20,
+            21
+          ],
+          "sill": 19,
+          "capacity_m3": 0.046875
+        },
+        {
+          "nodes": [
+            23,
+            24
+          ],
+          "sill": 25,
+          "capacity_m3": 0.109375
+        }
+      ]
+    },
+    "single": {
+      "count": 1,
+      "total_capacity_m3": 0.03125,
+      "groups": [
+        {
+          "nodes": [
+            20
+          ],
+          "sill": 19,
+          "capacity_m3": 0.03125
+        }
+      ]
+    },
+    "slope": {
+      "count": 0,
+      "total_capacity_m3": 0,
+      "groups": []
+    }
+  },
+  "scope": "Autoverificación coordinador, recálculo de profundidades, capacidades y curvas a partir de inputs y salidas nativas, contraste de fixtures y archivo; no rehash SHA256 completo ni auditor independiente; cero dinámica."
+}
