@@ -5,7 +5,7 @@
   "status": "running",
   "stage": "E8",
   "current_task": "P3RM_ideal_drainage_constitutive_reference",
-  "next_action": "P3RM preparado en rama aislada; lanzar workflow una vez y verificar evidencia, integridad, precisión analítica y discriminación.",
+  "next_action": "Verificar P3RM run47689007462, rama research/p3r-constitutive-reference; cotejar logs, manifiesto, G-I/G-A/discriminación, restart y auditoría; no repetir ni acoplar GDP antes de dictamen.",
   "scientific_next": "P3RM_ideal_drainage_constitutive_reference",
   "scientific_state": {
     "E0_E6": "provisional_limited",
@@ -486,7 +486,7 @@
     "research/P3/P3R_K_DICTAMEN.md",
     "research/P3/P3R_L_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "c5dbc29026a510a4cd1f7b96b719cdcdd05308c0",
+  "last_confirmed_non_state_write": "e6c6d57af432fc453b80e28df0a2d0effc5f49bd",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -519,9 +519,11 @@
       "dependencies": [
         "P3RL"
       ],
-      "phase": "prepared_pending_workflow",
+      "phase": "running",
       "budget": "8770 owner advances, 1 public runner 5min, zero paid",
-      "next_action": "Launch branch workflow once; inspect native topology, ledger, analytic accuracy and discrimination, restart and archive."
+      "next_action": "Inspect run 47689007462 and immutable branch archive; verify integrity, analytic accuracy and discrimination; do not repeat.",
+      "launch_commit": "6a68e3aaa9e9b96b02d7d130b8aa8de9e9a77407",
+      "run_id": 47689007462
     }
   ]
 }
