@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-worldlab",
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
-  "status": "running",
+  "status": "ready",
   "stage": "E8",
-  "current_task": "WL_SR_02_retrospective_depression_geometry_screen",
-  "next_action": "Releer run47711027020 y rama research/wl-sr-02; si terminal, verificar evidencia retenida, gates, manifest y señal WL-SR-02; emitir dictamen sin modificar gates, no repetir si activo. Si señal, diseñar contraste funcional prospectivo; si sin señal, pausa y evaluar otra brecha; si fallo instrumental, preservar y diagnóstico acotado.",
-  "scientific_next": "WL_SR_02_retrospective_depression_geometry_screen",
+  "current_task": "WL_SR_03_prospective_geometric_function_design",
+  "next_action": "Diseñar documentalmente WL-SR-03 contraste causal prospectivo de función hidrológica de geometría formada: revisar P7.2 negativos/inconclusos, Q/R/T, contratos G y opciones existentes; semillas nuevas fijadas antes de resultados, misma masa H y forzantes, controles geométricos conservativos y sham si representable, sill/frontera/retención efectiva, balances y reloj. Decidir GO/NO-GO diseño antes de ejecutar. No repetir P7.2 ni adoptar theta1/GDP/G; no merge/pago/arquitectura definitiva.",
+  "scientific_next": "WL_SR_03_prospective_geometric_function_design",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -488,7 +488,10 @@
     "research/P2/WL_SR_01_REVISION_CAPACIDADES.md",
     "evidence/P2/WL_SR_01_review_audit.json",
     "research/P2/WL_SR_02_PROTOCOLO_CRIBADO_GEOMETRICO.md",
-    "https://github.com/mxlzz/nilo-worldlab/actions/runs/47711027020"
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/47711027020",
+    "research/P2/WL_SR_02_DICTAMEN.md",
+    "evidence/P2/WL_SR_02_coordinator_readback.json",
+    "https://github.com/mxlzz/nilo-worldlab/tree/903feb127aefdec363597e6c9871394d55cb0da1/evidence/P2/WL_SR_02"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -518,9 +521,10 @@
     "research/P3/P3R_R_DICTAMEN.md",
     "research/P3/P3R_S_DICTAMEN.md",
     "research/P3/P3R_T_DICTAMEN.md",
-    "research/P2/WL_SR_01_REVISION_CAPACIDADES.md"
+    "research/P2/WL_SR_01_REVISION_CAPACIDADES.md",
+    "research/P2/WL_SR_02_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "851bdbbadbd349cf18ec949f22f99e8239483e42",
+  "last_confirmed_non_state_write": "6152598d52a011eee1d8ad081964fe514fd40a80",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -544,28 +548,5 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-06",
-  "active_units": [
-    {
-      "id": "WL-SR-02",
-      "branch": "research/wl-sr-02",
-      "base": "c30f43430bd581da1c2ea9c7473a940d31d074d9",
-      "protocol": "research/P2/WL_SR_02_PROTOCOLO_CRIBADO_GEOMETRICO.md",
-      "dependencies": [
-        "WL-SR-01",
-        "P3RQ",
-        "P72K",
-        "E81RC"
-      ],
-      "phase": "in_progress",
-      "run_id": 47711027020,
-      "head_sha": "f947ed0b6d610741adf504f86ecd6751a472ee4c",
-      "budget": {
-        "physical_advances": 0,
-        "max_geometry_queries": 26,
-        "runner_minutes": 5,
-        "paid_cost": 0
-      },
-      "next_action": "Releer run47711027020 y rama research/wl-sr-02; si terminal, verificar evidencia retenida, gates, manifest y señal WL-SR-02; emitir dictamen sin modificar gates, no repetir si activo. Si señal, diseñar contraste funcional prospectivo; si sin señal, pausa y evaluar otra brecha; si fallo instrumental, preservar y diagnóstico acotado."
-    }
-  ]
+  "active_units": []
 }
