@@ -1,0 +1,10 @@
+{
+  "corruptions_rejected": [
+    "hash",
+    "epoch",
+    "version",
+    "negative"
+  ],
+  "owner": "68ac1aa8427dc6e50d494c18cd9f20575cffc4e8d05ebff143cf2449fd17260d",
+  "steps": 10
+}
