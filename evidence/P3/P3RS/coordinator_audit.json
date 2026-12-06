@@ -1,0 +1,17 @@
+{
+  "status": "passed_documentary",
+  "result_commit": "10d36edfaa319408b9e5c6945d8cff19d513043a",
+  "result_blob": "6e07bad341223ad65dc17aec2918388bed23a506",
+  "checks": {
+    "count": true,
+    "source": true,
+    "q": true,
+    "h": true,
+    "increment": true,
+    "sill_sign": true,
+    "sill_ratio": true,
+    "cutoff": true,
+    "theta1": true
+  },
+  "scope": "Autoverificación de términos almacenados y signos; no reconstrucción independiente de las trayectorias."
+}
