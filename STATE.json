@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "P4R_post_I_capacity_priority_review",
-  "next_action": "Auditar brecha física transversal: temperatura superficial versus capacidad térmica de columna, retorno conservativo bajo contrastes térmicos reales del modelo, o alternativa de mayor valor. Revisar P4, M3/M8B, E81R y límites de representación; comparar alternativas existentes, no extender horizonte seco ni repetir fractura. Sólo protocolo nuevo si pregunta discriminable; sin integración/merge/arquitectura definitiva ni gasto pago.",
-  "scientific_next": "P4R_post_I_capacity_priority_review",
+  "current_task": "P4RJ_screen_and_archive",
+  "next_action": "Consultar run47641885099, verificar evidence/P4/P4RJ/result.json/cells.csv y entorno, cotejar 2250 filas y gates, retener log completo, distinguir cribado H1-J de evidencia física. Si apoyada, diseñar banco térmico aislado, sin cambio de física territorial; si negativa, revisar prioridad. Sin merge ni gasto pago.",
+  "scientific_next": "P4RJ_screen_and_archive",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -20,7 +20,7 @@
     "P1": "complete_limited_unilateral_environmental_consequence",
     "P2": "complete_documentary_approved_direction",
     "P3": "complete_limited_reciprocal_hydromorphodynamics",
-    "P4": "complete_limited_live_energy_evaporation_external_atmosphere_P4RA_passed_limited_archived_P4RB_passed_limited_archived_P4RC_passed_limited_archived_P4RD_passed_limited_archived_P4RE_passed_limited_archived_P4RF_passed_limited_archived_P4RG_passed_limited_archived_P4RH_passed_limited_archived_P4RI_completed_limited_F_R_not_supported_archived_dry_horizon_paused",
+    "P4": "complete_limited_live_energy_evaporation_external_atmosphere_P4RA_passed_limited_archived_P4RB_passed_limited_archived_P4RC_passed_limited_archived_P4RD_passed_limited_archived_P4RE_passed_limited_archived_P4RF_passed_limited_archived_P4RG_passed_limited_archived_P4RH_passed_limited_archived_P4RI_completed_limited_F_R_not_supported_archived_dry_horizon_paused_P4RJ_active",
     "P5": "complete_limited_grain_class_live_feedback",
     "P6": "complete_limited_integrated_territorial_archive_verified",
     "ARCH": "provisional_retain_A_ARCH03_deferred_BMI_inconclusive_no_jobs"
@@ -441,7 +441,7 @@
     "evidence/MIGRATION_VERIFICATION.md",
     "research/P4/P4R_I_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "fd81a376d94b5ff377e47df7709a855ab07c6084",
+  "last_confirmed_non_state_write": "7dcb98be5017c8898354cb0288d5ab29fa8e5d0d",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -465,5 +465,20 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-06",
-  "active_units": []
+  "active_units": [
+    {
+      "id": "P4R-J",
+      "lane": "thermal_surface_capacity",
+      "branch": "research/p4r-air-transport",
+      "base": "e2367557afafb567c5c69bc9caeab576c0159102",
+      "phase": "screen_queued",
+      "dependencies": [
+        "P4RI archived and supplemental audit passed"
+      ],
+      "protocol": "research/P4/P4R_J_PROTOCOLO_CRIBADO_TERMICO.md",
+      "budget": "0 physical advances; 2250 cell samples, public runner 5min, zero paid",
+      "run_id": 47641885099,
+      "launch_commit": "5d4c04ef97f85edcf0fdd129fec7deb1d97cef48"
+    }
+  ]
 }
