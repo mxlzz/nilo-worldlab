@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-worldlab",
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
-  "status": "ready",
+  "status": "running",
   "stage": "E8",
   "current_task": "WL_SR_02_retrospective_depression_geometry_screen",
-  "next_action": "Prerregistrar WL-SR-02 cribado geométrico retrospectivo de todos seis snapshots live P72K y cinco E81RC; inicial E81RB si identificado/rehash. DFR D4 copia y minimax independiente, contraste Q, máscaras/capacidad/sill/cambios/H real, sin afirmar función ni E7; cero avances físicos, un runner público acotado si necesario. No reabrir líneas pausadas ni integrar theta/GDP/G; sin merge/pago/arquitectura definitiva.",
+  "next_action": "Releer run47711027020 y rama research/wl-sr-02; si terminal, verificar evidencia retenida, gates, manifest y señal WL-SR-02; emitir dictamen sin modificar gates, no repetir si activo. Si señal, diseñar contraste funcional prospectivo; si sin señal, pausa y evaluar otra brecha; si fallo instrumental, preservar y diagnóstico acotado.",
   "scientific_next": "WL_SR_02_retrospective_depression_geometry_screen",
   "scientific_state": {
     "E0_E6": "provisional_limited",
@@ -486,7 +486,9 @@
     "https://github.com/mxlzz/nilo-worldlab/tree/4de656d66ce4ffc6102b10cf40ed6b9e3c7dfb9c/evidence/P3/P3RT",
     "evidence/P3/P3RT_coordinator_readback.json",
     "research/P2/WL_SR_01_REVISION_CAPACIDADES.md",
-    "evidence/P2/WL_SR_01_review_audit.json"
+    "evidence/P2/WL_SR_01_review_audit.json",
+    "research/P2/WL_SR_02_PROTOCOLO_CRIBADO_GEOMETRICO.md",
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/47711027020"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -518,7 +520,7 @@
     "research/P3/P3R_T_DICTAMEN.md",
     "research/P2/WL_SR_01_REVISION_CAPACIDADES.md"
   ],
-  "last_confirmed_non_state_write": "627c0a531061112a10f4a4ba7925cebc3a35e7ad",
+  "last_confirmed_non_state_write": "851bdbbadbd349cf18ec949f22f99e8239483e42",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -542,5 +544,28 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-06",
-  "active_units": []
+  "active_units": [
+    {
+      "id": "WL-SR-02",
+      "branch": "research/wl-sr-02",
+      "base": "c30f43430bd581da1c2ea9c7473a940d31d074d9",
+      "protocol": "research/P2/WL_SR_02_PROTOCOLO_CRIBADO_GEOMETRICO.md",
+      "dependencies": [
+        "WL-SR-01",
+        "P3RQ",
+        "P72K",
+        "E81RC"
+      ],
+      "phase": "in_progress",
+      "run_id": 47711027020,
+      "head_sha": "f947ed0b6d610741adf504f86ecd6751a472ee4c",
+      "budget": {
+        "physical_advances": 0,
+        "max_geometry_queries": 26,
+        "runner_minutes": 5,
+        "paid_cost": 0
+      },
+      "next_action": "Releer run47711027020 y rama research/wl-sr-02; si terminal, verificar evidencia retenida, gates, manifest y señal WL-SR-02; emitir dictamen sin modificar gates, no repetir si activo. Si señal, diseñar contraste funcional prospectivo; si sin señal, pausa y evaluar otra brecha; si fallo instrumental, preservar y diagnóstico acotado."
+    }
+  ]
 }
