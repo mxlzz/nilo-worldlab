@@ -1,0 +1,55 @@
+{
+  "status": "passed_documentary",
+  "review_commit": "91be66e1bbc575ff703c67a1b4042bc83761a70b",
+  "review_blob": "12f6dc5c0d6d895b4d4a0335e5e78719fc2a3923",
+  "checks": {
+    "review_readback": true,
+    "source_inventory": true,
+    "p72k_snapshots": true,
+    "e81rc_snapshots": true,
+    "no_physics": true
+  },
+  "refs": {
+    "research/P6/P6_DICTAMEN.md": "a3bb04f79424855e0ac6782a1a9d60306a766292",
+    "research/P7/P7.2K_READBACK.md": "402711cf33ad938766a598da847bc473b98b9729",
+    "research/E8/E81R_AUDITORIA_PRIORIDAD.md": "4d032b189c5cc7d3a8136ffaca717858f6b4995b",
+    "research/P3/P3R_F_DICTAMEN.md": "4cd8d1626058629af961912f5d846b02059a7fe4",
+    "research/P3/P3R_H_DICTAMEN.md": "427675cf3bc42cc54bbdaed0f4f20140cb008a91",
+    "research/P3/P3R_T_DICTAMEN.md": "5d0d6cc8b78abb078d41010f4aa43f751dc9319b",
+    "research/P4/P4R_I_DICTAMEN.md": "cbe899898ffaff1672fe47800438d6249b8f73ab",
+    "research/P4/P4R_J_DICTAMEN.md": "0060f7aea12ed3298f5c0285d62d887b9b199452",
+    "research/P5/P5R_A_DICTAMEN.md": "a177f174ef113a1db2dc5871535b9e25acf882ce",
+    "research/P5/P5R_B_DICTAMEN.md": "40a5d4ca08853282ebe765a6fa7241d13e8db38f",
+    "research/E8/E8.3_M8A_READBACK.md": "21d2e2227700850d982849452be37c07f3915409",
+    "research/E8/E8.3_M8B_READBACK.md": "247ef1c70e960a5d130a72cf44f86c48bee74474",
+    "research/E8/E8.2_READBACK.md": "5ca62c07b8a847203ef5453635af199c78b43e19",
+    "research/ARCH/ARCH_DICTAMEN_PROVISIONAL.md": "d825ffd0ca56aa646e3182c2253338a2ef694ba1",
+    "research/P7/P7.2_PROTOCOLO_RETENCION.md": "de0d88bdd394e16904d610028e717195b965f7f6"
+  },
+  "archives": {
+    "P72K": {
+      "commit": "a839e0b39526bbefd84a772135ecc3c83766d099",
+      "manifest_blob": "68d651407c5ed40b2ed80986939d772c8906adb2",
+      "snapshots": [
+        "reference/seed26061109_live/step0000.nc",
+        "reference/seed26061109_live/step0240.nc",
+        "reference/seed26061109_live/step0480.nc",
+        "reference/seed26061110_live/step0000.nc",
+        "reference/seed26061110_live/step0240.nc",
+        "reference/seed26061110_live/step0480.nc"
+      ]
+    },
+    "E81RC": {
+      "commit": "925ab40a433a80acc1bd78325494f31031848f67",
+      "manifest_blob": "238e9e193c54937c33bf423fd823859307d9f687",
+      "snapshots": [
+        "e81rc-producer/trajectory/step240.nc",
+        "e81rc-producer/trajectory/step300.nc",
+        "e81rc-producer/trajectory/step360.nc",
+        "e81rc-producer/trajectory/step420.nc",
+        "e81rc-producer/trajectory/step480.nc"
+      ]
+    }
+  },
+  "scope": "Autoverificación documental; fuentes leídas durante revisión, inventario declarado en manifiestos, no rehash binarios ni nuevos avances. Primera llamada agrupada de auditoría excedió límite de herramientas; recuperada por lotes sin escribir resultado anterior."
+}
