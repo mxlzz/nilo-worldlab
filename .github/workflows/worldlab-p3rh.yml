@@ -22,7 +22,7 @@ jobs:
       - name: Rain pulse and recovery with retention
         run: |
           set -euo pipefail
-          d=evidence/P3/P3RH
+          d=evidence/P3/P3RH_retry
           mkdir -p "$d"
           python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0 2>&1 | tee "$d/install.log"
           python -m pip freeze > "$d/pip-freeze.txt"
@@ -52,6 +52,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add "$d"
-          git commit -m "evidence: retain P3RH pulse memory experiment"
+          git commit -m "evidence: retain P3RH retry after representable volume correction"
           git push origin HEAD:refs/heads/research/p3r-hydrological-memory
           exit "$status"

@@ -33,17 +33,17 @@ def observe(s):
     d=digest(s);U,*_=validate(s);U[:]=-1;req(digest(s)==d,"observe")
 def frac(label,stock,vol):
     req(np.all(vol>=0) and np.all(vol<=stock+1e-13),"label donor")
-    return np.divide(label,stock,out=np.zeros_like(stock),where=stock>0)*vol
+    return label*np.divide(vol,stock,out=np.zeros_like(stock),where=stock>0)
 def advance(s,observed=False,disable_gw=False):
     U,S,H,lU,lS,lH,_,_=validate(s);before=digest(s);k=s["step"]+1
     if observed:observe(s)
     rain=np.zeros(N)
     if s["mode"]!="no_rain" and k<=PULSE:rain[7]=72/3.6e6*A*DT
     H0=H+rain;lH0=lH+rain
-    Ui=np.minimum(UC,U+np.minimum(H0,np.where(CORE,KI*A*DT,0.)));I=Ui-U;Hi=H0-I
+    I=np.minimum(np.minimum(H0,np.maximum(UC-U,0.)),np.where(CORE,KI*A*DT,0.));Ui=U+I;Hi=H0-I
     lI=frac(lH0,H0,I);lHi=lH0-lI;lUi=lU+lI
     prop=np.divide(Ui,UC,out=np.zeros_like(Ui),where=UC>0)*KR*A*DT
-    Sr=np.minimum(SC,S+np.minimum(Ui,prop));D=Sr-S;Ur=Ui-D
+    D=np.minimum(np.minimum(Ui,np.maximum(SC-S,0.)),prop);Sr=S+D;Ur=Ui-D
     lD=frac(lUi,Ui,D);lUr=lUi-lD;lSr=lS+lD
     req(all(np.all(x>=0) for x in (I,Hi,D,Ur,lHi,lUr)),"vertical bounds")
     h=Sr/(PHI*A);req(np.all(h<=B),"GDP preflight")
