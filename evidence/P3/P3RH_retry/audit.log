@@ -1,0 +1,12 @@
+file:///home/runner/work/nilo-worldlab/nilo-worldlab/experiments/p3rh_audit.mjs:10
+let R=zero(),O=zero(),lR=zero(),lO=zero();for(let i=0;i<N;i++){let v=net[i]/(A*dt),J=v>0?Math.log1p(Math.exp((h[i]/P.B[i]-1)/P.r)*Math.expm1(v*dt/(phi*P.B[i]*P.r))):0,hn=h[i]+v*dt/phi-P.B[i]*P.r*J;R[i]=A*phi*P.B[i]*P.r*J;let sg=Sr[i]+net[i],ls=lSr[i]+ld[i];lR[i]=part(ls,sg,R[i]);let um=Ur[i]+R[i],lum=lUr[i]+lR[i];O[i]=Math.max(0,um-UC[i]);lO[i]=part(lum,um,O[i]);for(let [key,u,v] of [['I',I[i],r.I[i]],['D',D[i],r.D[i]],['R',R[i],r.R[i]],['O',O[i],r.O[i]],['lI',lI[i],r.lI[i]],['lD',lD[i],r.lD[i]],['lR',lR[i],r.lR[i]],['lO',lO[i],r.lO[i]],['h',hn,r.h[i]],['endpoint',Math.max(0,v)*Math.exp((hn/P.B[i]-1)/P.r),r.endpoint[i]],['U',Math.min(UC[i],um),n.U[i]],['S',phi*A*hn,n.S[i]],['H',Hi[i]+O[i],n.H[i]],['lU',lum-lO[i],n.lU[i]],['lS',ls-lR[i],n.lS[i]],['lH',lHi[i]+lO[i],n.lH[i]]])err(key,u,v);
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      ^
+
+ReferenceError: Cannot access 'v' before initialization
+    at check (file:///home/runner/work/nilo-worldlab/nilo-worldlab/experiments/p3rh_audit.mjs:10:583)
+    at file:///home/runner/work/nilo-worldlab/nilo-worldlab/experiments/p3rh_audit.mjs:16:21
+    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+
+Node.js v22.23.5
