@@ -1,0 +1,70 @@
+{
+  "checks": {
+    "closed_default_contract": true,
+    "closed_tight_contract": true,
+    "dry_closed": true,
+    "dry_default_contract": true,
+    "dry_tight_contract": true,
+    "eight_calls": true,
+    "micro_default_contract": true,
+    "micro_reproduces": true,
+    "micro_tight_contract": true,
+    "reference": true,
+    "sources": true,
+    "sub_control": true,
+    "sub_default_contract": true,
+    "sub_tight_contract": true,
+    "tight_recovery": true
+  },
+  "details": {
+    "closed_default": {
+      "constitutive": 0.0,
+      "continuity": 0.0,
+      "reference_depth_error": 0.0,
+      "root": 0.0
+    },
+    "closed_tight": {
+      "constitutive": 0.0,
+      "continuity": 0.0,
+      "reference_depth_error": 0.0,
+      "root": 0.0
+    },
+    "dry_default": {
+      "constitutive": 0.0,
+      "continuity": 0.0,
+      "reference_depth_error": 0.0,
+      "root": 0.0
+    },
+    "dry_tight": {
+      "constitutive": 0.0,
+      "continuity": 0.0,
+      "reference_depth_error": 0.0,
+      "root": 0.0
+    },
+    "micro_default": {
+      "constitutive": 2.117582368135751e-22,
+      "continuity": 3.1904051069845535e-11,
+      "reference_depth_error": 7.911383255730957e-12,
+      "root": 3.190405107365718e-11
+    },
+    "micro_tight": {
+      "constitutive": 1.0587911840678754e-22,
+      "continuity": 1.3552527156068805e-20,
+      "reference_depth_error": 3.3881317890172014e-21,
+      "root": 7.940933880509066e-21
+    },
+    "sub_default": {
+      "constitutive": 1.0339757656912846e-25,
+      "continuity": 7.704357535989292e-14,
+      "reference_depth_error": 1.9250246000551534e-14,
+      "root": 7.704357531108927e-14
+    },
+    "sub_tight": {
+      "constitutive": 1.0339757656912846e-25,
+      "continuity": 0.0,
+      "reference_depth_error": 2.2234614865425384e-21,
+      "root": 6.79322078059174e-23
+    }
+  },
+  "status": "confirmed_limited"
+}
