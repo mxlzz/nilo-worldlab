@@ -1,0 +1,10 @@
+{
+  "corruptions_rejected": [
+    "byte",
+    "epoch",
+    "version",
+    "negative"
+  ],
+  "owner": "8794f3feeb909f45c49fcb9a8f26c990dcba3586badbfa7a42cac2acd516df9f",
+  "steps": 10
+}
