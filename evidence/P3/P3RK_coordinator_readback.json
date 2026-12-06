@@ -1,0 +1,63 @@
+{
+  "status": "verified_negative_convergence",
+  "archive_commit": "d5e9c53ababa6554936f434f35c427d89b081271",
+  "run_id": 47687987980,
+  "blobs": {
+    "audit": "0a6c01a9fde5c2d11bfb1601c0f12e2aa3578ad7",
+    "producer": "f59deaaa01493b4145e4b3e2c74c440140623ed9",
+    "consumer": "3a2109630ab6427e694e448e039ab924a48a040e",
+    "manifest": "89349354f52a840cf4113f5079ee102596be4882",
+    "common": "17e0682d81d82374e1ce0ad42830e66ec8495ffc"
+  },
+  "checks": {
+    "integrity": true,
+    "expected_negative": true,
+    "metrics_match": true,
+    "absolute_thresholds": true,
+    "monotonic_fail": true,
+    "operator": true,
+    "budget": true,
+    "manifest": true,
+    "restart_sample_blob_equal": true,
+    "restart_final_owner_equal": true,
+    "corruptions": true,
+    "conservation": true
+  },
+  "coarse": {
+    "dO": 0.004889833457318654,
+    "dH": 0.00612048916875697,
+    "dF": 0.003909577457408753,
+    "tO": 20,
+    "tH": 94
+  },
+  "fine": {
+    "dO": 0.004524346466778381,
+    "dH": 0.00575735805321665,
+    "dF": 0.004524346466778381,
+    "tO": 120,
+    "tH": 120
+  },
+  "wide": {
+    "dO": 0.008691892605671176,
+    "dH": 0.011836681487517077,
+    "dF": 0.008433923924187134,
+    "tO": 83,
+    "tH": 120
+  },
+  "final_difference_m3": {
+    "coarse": 4.456918301445979e-7,
+    "fine": 5.157754972127354e-7
+  },
+  "final_error_increase_fraction": 0.15724691889775055,
+  "final_export_fraction": {
+    "pulse01": 0.39162823971655364,
+    "pulse005": 0.3877186622591449,
+    "pulse0025": 0.3831943157923665
+  },
+  "restart_samples": {
+    "first": "a282ed8f2c94c354b3913dcf44a0c9459ad0fbcf",
+    "last": "d2ce79aa54c2c0da41b163d4599e8715be5e6f19",
+    "final_owner": "2c4e7a9149891892632a147bb4a02fd06f207a0bacbe2bd12642fc5dd8aa6393"
+  },
+  "scope": "Coordinator recomputation of 120 common times, manifest inventory and sample chunk blob identity; same investigator, no independent full SHA256 rehash; no extra advances."
+}
