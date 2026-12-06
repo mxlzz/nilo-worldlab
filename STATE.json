@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "ready",
   "stage": "E8",
-  "current_task": "WL_SR_03_prospective_geometric_function_design",
-  "next_action": "Diseñar documentalmente WL-SR-03 contraste causal prospectivo de función hidrológica de geometría formada: revisar P7.2 negativos/inconclusos, Q/R/T, contratos G y opciones existentes; semillas nuevas fijadas antes de resultados, misma masa H y forzantes, controles geométricos conservativos y sham si representable, sill/frontera/retención efectiva, balances y reloj. Decidir GO/NO-GO diseño antes de ejecutar. No repetir P7.2 ni adoptar theta1/GDP/G; no merge/pago/arquitectura definitiva.",
-  "scientific_next": "WL_SR_03_prospective_geometric_function_design",
+  "current_task": "WL_SR_03A_prospective_territory_formation",
+  "next_action": "Preparar prerregistro técnico y arnés SR-03A conforme diseño WL_SR_03_DISENO_CONTRASTE_FUNCIONAL.md; dos semillas fijadas26061201/26061202, P72K G intacto, 480 pasos cada una +240 restart máximo1200; comprobar fuente RBD/J, perfil, archivo, DFR/minimax/BFS y señal prospectiva 2/2. Lanzar un runner público5min cero pago tras verificar controles; B0/C condicionadas, no seleccionar semillas, no integrar theta1/GDP/G ni merge.",
+  "scientific_next": "WL_SR_03A_prospective_territory_formation",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -491,7 +491,9 @@
     "https://github.com/mxlzz/nilo-worldlab/actions/runs/47711027020",
     "research/P2/WL_SR_02_DICTAMEN.md",
     "evidence/P2/WL_SR_02_coordinator_readback.json",
-    "https://github.com/mxlzz/nilo-worldlab/tree/903feb127aefdec363597e6c9871394d55cb0da1/evidence/P2/WL_SR_02"
+    "https://github.com/mxlzz/nilo-worldlab/tree/903feb127aefdec363597e6c9871394d55cb0da1/evidence/P2/WL_SR_02",
+    "research/P2/WL_SR_03_DISENO_CONTRASTE_FUNCIONAL.md",
+    "evidence/P2/WL_SR_03_design_audit.json"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -522,9 +524,11 @@
     "research/P3/P3R_S_DICTAMEN.md",
     "research/P3/P3R_T_DICTAMEN.md",
     "research/P2/WL_SR_01_REVISION_CAPACIDADES.md",
-    "research/P2/WL_SR_02_DICTAMEN.md"
+    "research/P2/WL_SR_02_DICTAMEN.md",
+    "research/P2/WL_SR_03_DISENO_CONTRASTE_FUNCIONAL.md",
+    "evidence/P2/WL_SR_03_design_audit.json"
   ],
-  "last_confirmed_non_state_write": "6152598d52a011eee1d8ad081964fe514fd40a80",
+  "last_confirmed_non_state_write": "db0028eab1663f273c179787d35fa2863aebacda",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
