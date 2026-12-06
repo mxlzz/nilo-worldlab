@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "result_commit": "72fde2a33a9bf0d5d2e28b72840e4558dff239e9",
+  "result_blob": "8e0d540dcafbb92149bcc57b67c6657f6b85c5ef",
+  "checks": {
+    "interval_identity": true,
+    "sign_cancellation": true,
+    "initial_first_ratio": true,
+    "friction_inverse": true,
+    "manning_inverse": true,
+    "laminar_inverse": true,
+    "threshold_scale": true,
+    "zero_steps": true
+  },
+  "derived": {
+    "manning_to_ideal_laminar_initial": 37.02600919623104,
+    "manning_to_ideal_laminar_final_fine": 70.62074335853806,
+    "dt_fine_to_linearized_relaxation_initial": 4.987634661195673,
+    "dt_fine_to_linearized_relaxation_final": 6.8879424549839445
+  },
+  "scope": "Autoverificación inversa y signos; no repetición de simulación, no rehash independiente; no prueba causal exclusiva."
+}
