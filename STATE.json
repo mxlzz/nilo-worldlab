@@ -5,7 +5,7 @@
   "status": "running",
   "stage": "E8",
   "current_task": "P3RN_native_root_tolerance_diagnostic",
-  "next_action": "Prerregistrar P3RN diagnóstico de un paso nativo sub .5µm y micro28.5µm Manning, registrar valores antes de guard, contrastar residual default con referencia acotada SciPy y tolerancia explícita; no repetir M ni relajar gate. Si confirma causa, valorar adaptador aislado prospectivo sin modificar fuente; sin GDP/merge/pago.",
+  "next_action": "P3RN preparado en rama aislada; lanzar workflow una vez y verificar diagnóstico de tolerancia, controles y evidencia.",
   "scientific_next": "P3RN_native_root_tolerance_diagnostic",
   "scientific_state": {
     "E0_E6": "provisional_limited",
@@ -465,7 +465,8 @@
     "evidence/P3/P3RL/coordinator_audit.json",
     "research/P3/P3R_M_PROTOCOLO_REFERENCIA_CONSTITUTIVA.md",
     "https://github.com/mxlzz/nilo-worldlab/tree/6ad6397186b42eeb2c056e0621a99136f4e1c467/evidence/P3/P3RM",
-    "evidence/P3/P3RM_failure_readback.json"
+    "evidence/P3/P3RM_failure_readback.json",
+    "research/P3/P3R_N_PROTOCOLO_TOLERANCIA_RAIZ.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -489,7 +490,7 @@
     "research/P3/P3R_L_DICTAMEN.md",
     "research/P3/P3R_M_DICTAMEN_FALLO.md"
   ],
-  "last_confirmed_non_state_write": "074dd188826a7bd06c7ae2d5e22d5b06b5bc7e13",
+  "last_confirmed_non_state_write": "0c628b0ed48bfb39790e9296e67f4cf1bcb643e7",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -513,5 +514,18 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-06",
-  "active_units": []
+  "active_units": [
+    {
+      "id": "P3RN",
+      "branch": "research/p3r-root-tolerance",
+      "base": "2097a28170bfbce115b96d46f896c28bbda23c27",
+      "protocol": "research/P3/P3R_N_PROTOCOLO_TOLERANCIA_RAIZ.md",
+      "dependencies": [
+        "P3RM_failure"
+      ],
+      "phase": "prepared_pending_workflow",
+      "budget": "8 independent native calls, 1 public runner 5min, zero paid",
+      "next_action": "Launch once; inspect native rejected and corrected step, reference and audit."
+    }
+  ]
 }
