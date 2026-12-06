@@ -1,0 +1,67 @@
+name: WorldLab WL-SR-02 retrospective geometry
+on:
+  push:
+    branches: [research/wl-sr-02]
+    paths: [.github/workflows/worldlab-wl-sr-02.yml]
+permissions:
+  contents: write
+jobs:
+  screen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Verify inputs, run and archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/P2/WL_SR_02
+          mkdir -p "$d" inputs/P72K inputs/E81RC
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          lscpu > "$d/lscpu.txt"
+          status=0
+          (
+            set -e
+            for sha in a839e0b39526bbefd84a772135ecc3c83766d099 925ab40a433a80acc1bd78325494f31031848f67 5908c71d6e2cd34916f4bd809bce33d42406baa6; do
+              git fetch --depth=1 origin "$sha"
+            done
+            git show a839e0b39526bbefd84a772135ecc3c83766d099:evidence/P7/P72K/p72k-integration.zip > inputs/P72K/p72k-integration.zip
+            git show a839e0b39526bbefd84a772135ecc3c83766d099:evidence/P7/P72K/archive_manifest.json > inputs/P72K/archive_manifest.json
+            git show 925ab40a433a80acc1bd78325494f31031848f67:evidence/E8/E81RC/e81rc-horizon.zip > inputs/E81RC/e81rc-horizon.zip
+            git show 925ab40a433a80acc1bd78325494f31031848f67:evidence/E8/E81RC/archive_manifest.json > inputs/E81RC/archive_manifest.json
+            git show 5908c71d6e2cd34916f4bd809bce33d42406baa6:experiments/p3rq_geometry.py > experiments/p3rq_geometry.py
+            test "$(git hash-object experiments/p3rq_geometry.py)" = "$(git rev-parse 5908c71d6e2cd34916f4bd809bce33d42406baa6:experiments/p3rq_geometry.py)"
+          ) > "$d/fetch.log" 2>&1 || status=$?
+          if test "$status" = 0; then
+            python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0 > "$d/install.log" 2>&1 || status=$?
+          fi
+          python -m pip freeze > "$d/pip-freeze.txt"
+          if test "$status" = 0; then
+            python -m py_compile experiments/wl_sr02_geometry.py experiments/wl_sr02_audit.py > "$d/compile.log" 2>&1 || status=$?
+          fi
+          if test "$status" = 0; then
+            python experiments/wl_sr02_geometry.py inputs "$d" > "$d/producer.log" 2>&1 || status=$?
+            cat "$d/producer.log"
+          fi
+          if test "$status" = 0; then
+            python experiments/wl_sr02_audit.py "$d" > "$d/audit.log" 2>&1 || status=$?
+            cat "$d/audit.log"
+          fi
+          printf '%s\n' "$status" > "$d/exit.txt"
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          git config user.name "worldlab-ci"
+          git config user.email "worldlab-ci@users.noreply.github.com"
+          git add "$d"
+          git commit -m "Archive WL-SR-02 retrospective geometry evidence (status $status)"
+          git push origin HEAD:research/wl-sr-02
+          exit "$status"
