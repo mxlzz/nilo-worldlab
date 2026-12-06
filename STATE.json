@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "P3RM_ideal_drainage_constitutive_reference",
-  "next_action": "Verificar P3RM run47689007462, rama research/p3r-constitutive-reference; cotejar logs, manifiesto, G-I/G-A/discriminación, restart y auditoría; no repetir ni acoplar GDP antes de dictamen.",
-  "scientific_next": "P3RM_ideal_drainage_constitutive_reference",
+  "current_task": "P3RN_native_root_tolerance_diagnostic",
+  "next_action": "Prerregistrar P3RN diagnóstico de un paso nativo sub .5µm y micro28.5µm Manning, registrar valores antes de guard, contrastar residual default con referencia acotada SciPy y tolerancia explícita; no repetir M ni relajar gate. Si confirma causa, valorar adaptador aislado prospectivo sin modificar fuente; sin GDP/merge/pago.",
+  "scientific_next": "P3RN_native_root_tolerance_diagnostic",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -19,7 +19,7 @@
     "P1_D": "passed_retrospective_functional_audit",
     "P1": "complete_limited_unilateral_environmental_consequence",
     "P2": "complete_documentary_approved_direction",
-    "P3": "complete_limited_reciprocal_hydromorphodynamics_P3RA_passed_limited_archived_lateral_groundwater_return_P3RB_passed_limited_archived_inventory_enthalpy_replay_P3RC_passed_limited_archived_disjoint_infiltration_recharge_return_energy_P3RD_passed_limited_archived_topdown_remap_P3RE_passed_limited_archived_surface_class_access_contract_P3RF_passed_limited_archived_live_stratified_groundwater_surface_feedback_P3RG_passed_limited_archived_origin_diagnostic_P3RH_completed_limited_archived_H1M_supported_H1P_not_supported_P3RI_documentary_pass_archived_P3RJ_passed_limited_archived_time_step_sensitivity_open_P3RK_negative_convergence_archived_integrity_passed_P3RL_documentary_diagnosis_archived_regime_gap_open",
+    "P3": "complete_limited_reciprocal_hydromorphodynamics_P3RA_passed_limited_archived_lateral_groundwater_return_P3RB_passed_limited_archived_inventory_enthalpy_replay_P3RC_passed_limited_archived_disjoint_infiltration_recharge_return_energy_P3RD_passed_limited_archived_topdown_remap_P3RE_passed_limited_archived_surface_class_access_contract_P3RF_passed_limited_archived_live_stratified_groundwater_surface_feedback_P3RG_passed_limited_archived_origin_diagnostic_P3RH_completed_limited_archived_H1M_supported_H1P_not_supported_P3RI_documentary_pass_archived_P3RJ_passed_limited_archived_time_step_sensitivity_open_P3RK_negative_convergence_archived_integrity_passed_P3RL_documentary_diagnosis_archived_regime_gap_open_P3RM_instrument_failure_archived_partial_subcutoff_root_tolerance_hypothesis",
     "P4": "complete_limited_live_energy_evaporation_external_atmosphere_P4RA_passed_limited_archived_P4RB_passed_limited_archived_P4RC_passed_limited_archived_P4RD_passed_limited_archived_P4RE_passed_limited_archived_P4RF_passed_limited_archived_P4RG_passed_limited_archived_P4RH_passed_limited_archived_P4RI_completed_limited_F_R_not_supported_archived_dry_horizon_paused_P4RJ_completed_limited_H1J_not_supported_archived_thermal_screen_paused",
     "P5": "complete_limited_grain_class_live_feedback_P5RA_passed_limited_archived_finite_rock_regolith_P5RB_completed_limited_H1B_not_supported_archived_weathering_integration_paused",
     "P6": "complete_limited_integrated_territorial_archive_verified",
@@ -463,7 +463,9 @@
     "evidence/P3/P3RK_coordinator_readback.json",
     "evidence/P3/P3RL/result.json",
     "evidence/P3/P3RL/coordinator_audit.json",
-    "research/P3/P3R_M_PROTOCOLO_REFERENCIA_CONSTITUTIVA.md"
+    "research/P3/P3R_M_PROTOCOLO_REFERENCIA_CONSTITUTIVA.md",
+    "https://github.com/mxlzz/nilo-worldlab/tree/6ad6397186b42eeb2c056e0621a99136f4e1c467/evidence/P3/P3RM",
+    "evidence/P3/P3RM_failure_readback.json"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -484,9 +486,10 @@
     "research/P3/P3R_I_DICTAMEN.md",
     "research/P3/P3R_J_DICTAMEN.md",
     "research/P3/P3R_K_DICTAMEN.md",
-    "research/P3/P3R_L_DICTAMEN.md"
+    "research/P3/P3R_L_DICTAMEN.md",
+    "research/P3/P3R_M_DICTAMEN_FALLO.md"
   ],
-  "last_confirmed_non_state_write": "e6c6d57af432fc453b80e28df0a2d0effc5f49bd",
+  "last_confirmed_non_state_write": "074dd188826a7bd06c7ae2d5e22d5b06b5bc7e13",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -510,20 +513,5 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-06",
-  "active_units": [
-    {
-      "id": "P3RM",
-      "branch": "research/p3r-constitutive-reference",
-      "base": "421e7bed2bb5db9bf65d09f46ffda2d75973f7b7",
-      "protocol": "research/P3/P3R_M_PROTOCOLO_REFERENCIA_CONSTITUTIVA.md",
-      "dependencies": [
-        "P3RL"
-      ],
-      "phase": "running",
-      "budget": "8770 owner advances, 1 public runner 5min, zero paid",
-      "next_action": "Inspect run 47689007462 and immutable branch archive; verify integrity, analytic accuracy and discrimination; do not repeat.",
-      "launch_commit": "6a68e3aaa9e9b96b02d7d130b8aa8de9e9a77407",
-      "run_id": 47689007462
-    }
-  ]
+  "active_units": []
 }
