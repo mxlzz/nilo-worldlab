@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "accepted": 5,
+  "rejected": 3,
+  "max": {
+    "factor": 0,
+    "amount": 0,
+    "layer": 0,
+    "water": 0,
+    "energy": 0,
+    "relief": 0
+  },
+  "scope": "Separate JS recalculation of all fixtures including guards, per-class gross allocation, water and enthalpy; same researcher, no native RBD run."
+}
