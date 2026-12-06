@@ -1,0 +1,50 @@
+name: WorldLab P3RQ depression geometry
+on:
+  push:
+    branches: [research/p3r-depression-geometry]
+    paths: [.github/workflows/worldlab-p3rq.yml]
+permissions:
+  contents: write
+jobs:
+  bench:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Geometry and archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/P3/P3RQ
+          mkdir -p "$d"
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          lscpu > "$d/lscpu.txt"
+          status=0
+          python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0 > "$d/install.log" 2>&1 || status=$?
+          python -m pip freeze > "$d/pip-freeze.txt"
+          if test "$status" = 0; then
+            python experiments/p3rq_geometry.py "$d" > "$d/producer.log" 2>&1 || status=$?
+            cat "$d/producer.log"
+          fi
+          if test "$status" = 0; then
+            python experiments/p3rq_audit.py "$d" > "$d/audit.log" 2>&1 || status=$?
+            cat "$d/audit.log"
+          fi
+          printf '%s\n' "$status" > "$d/exit.txt"
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          git config user.name "worldlab-ci"
+          git config user.email "worldlab-ci@users.noreply.github.com"
+          git add "$d"
+          git commit -m "Archive P3RQ depression geometry evidence (status $status)"
+          git push origin HEAD:research/p3r-depression-geometry
+          exit "$status"
