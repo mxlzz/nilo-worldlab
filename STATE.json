@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "P3RH_run_archive_audit",
-  "next_action": "Consultar run47671833689, verificar H1-M/H1-P separadas, gates y auditoría; archivar job completo, comprobar datos retenidos y cerrar o diagnosticar fallo. No G histórico, sin merge/pago.",
-  "scientific_next": "P3RH_run_archive_audit",
+  "current_task": "P3RH_retry_archive_audit",
+  "next_action": "Consultar retry47672053122; verificar H1-M/H1-P separadas, gates y auditoría, conservar ambos runs. Si falla, no relanzar automáticamente. No merge/pago.",
+  "scientific_next": "P3RH_retry_archive_audit",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -467,7 +467,7 @@
     "research/P3/P3R_F_DICTAMEN.md",
     "research/P3/P3R_G_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "2d0c51f148614f042700b1cd9198f93af650d219",
+  "last_confirmed_non_state_write": "3bd4312d6dc2f748600bc50a81c2253472b234d5",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -497,14 +497,16 @@
       "lane": "hydrological_memory",
       "branch": "research/p3r-hydrological-memory",
       "base": "c5c3470cd89de96f9b63636accab00d080f0a110",
-      "phase": "bench_running",
+      "phase": "instrument_retry_running",
       "dependencies": [
         "P3RG archived"
       ],
       "protocol": "research/P3/P3R_H_PROTOCOLO_MEMORIA_HIDROLOGICA.md",
-      "budget": "2500 advances max, public runner 5min, zero paid",
-      "run_id": 47671833689,
-      "launch_commit": "3673a0fee9fe6e0b4f0783e6c17750186e95b011"
+      "budget": "2500 retry advances + 2 failed-prefix advances; sole free retry",
+      "run_id": 47672053122,
+      "launch_commit": "731f18d89e5c6f47f7306d98d61f8ef9aa297890",
+      "failed_run_id": 47671833689,
+      "failed_evidence": "f19acd6f5e448420b07b3b7123dff6240e30b3fd"
     }
   ]
 }
