@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-worldlab",
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
-  "status": "ready",
+  "status": "running",
   "stage": "E8",
   "current_task": "WL_SR_03B0_geometric_control_feasibility",
-  "next_action": "Preparar prerregistro técnico y ejecutar B0 según diseño WL_SR_03_DISENO_CONTRASTE_FUNCIONAL.md, usando owner0/480 de ambas semillas archivo c6572f4cd801c3cbf4d8cc331dc343dab7ce32a3. Verificar hashes, donantes D/S idénticos, sólido por clase, media z, receptores, DFR/minimax/BFS y gates G-CTRL sin alterar ni seleccionar. C sólo si ambos pasan; si no, inconcluso y evaluar otra brecha. Cero avances físicos/pago, sin merge/Theta/GDP/G.",
+  "next_action": "Releer run47718967522 y rama research/wl-sr-03b0; verificar archivo, rehash A, integridad, reconstrucción donantes/receptores, G-CTRL y 2/2 controles. Si ambos pasan GO preparar C, si no inconcluso sin C ni ajustar diseño; si fallo instrumental preservar y diagnosticar. No duplicar activo ni integrar Theta/GDP/G/merge.",
   "scientific_next": "WL_SR_03B0_geometric_control_feasibility",
   "scientific_state": {
     "E0_E6": "provisional_limited",
@@ -498,7 +498,9 @@
     "https://github.com/mxlzz/nilo-worldlab/actions/runs/47718287354",
     "research/P2/WL_SR_03A_DICTAMEN.md",
     "evidence/P2/WL_SR_03A_coordinator_readback.json",
-    "https://github.com/mxlzz/nilo-worldlab/tree/c6572f4cd801c3cbf4d8cc331dc343dab7ce32a3/evidence/P2/WL_SR_03A"
+    "https://github.com/mxlzz/nilo-worldlab/tree/c6572f4cd801c3cbf4d8cc331dc343dab7ce32a3/evidence/P2/WL_SR_03A",
+    "research/P2/WL_SR_03B0_PROTOCOLO_CONTROLES.md",
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/47718967522"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -535,7 +537,7 @@
     "research/P2/WL_SR_03A_DICTAMEN.md",
     "evidence/P2/WL_SR_03A_coordinator_readback.json"
   ],
-  "last_confirmed_non_state_write": "f150547764bfcec0bbda81e8a3dc1289c64b9000",
+  "last_confirmed_non_state_write": "95ce6921eede20eb912d98305668fc93f173c8f6",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -559,5 +561,28 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-06",
-  "active_units": []
+  "active_units": [
+    {
+      "id": "WL-SR-03B0",
+      "branch": "research/wl-sr-03b0",
+      "base": "2eee0611873b8b4f0848364841d4c94aef885a72",
+      "protocol": "research/P2/WL_SR_03B0_PROTOCOLO_CONTROLES.md",
+      "dependencies": [
+        "WL-SR-03",
+        "WL-SR-03A",
+        "WL-SR-02",
+        "P3RQ"
+      ],
+      "phase": "queued",
+      "run_id": 47718967522,
+      "head_sha": "3d63407fa9691fdcbdbbb93ea27a88b25755111c",
+      "budget": {
+        "max_physical_advances": 0,
+        "max_geometry_queries": 14,
+        "runner_minutes": 5,
+        "paid_cost": 0
+      },
+      "next_action": "Releer run47718967522 y rama research/wl-sr-03b0; verificar archivo, rehash A, integridad, reconstrucción donantes/receptores, G-CTRL y 2/2 controles. Si ambos pasan GO preparar C, si no inconcluso sin C ni ajustar diseño; si fallo instrumental preservar y diagnosticar. No duplicar activo ni integrar Theta/GDP/G/merge."
+    }
+  ]
 }
