@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "P3RI_pulse_memory_surface_drainage_compatibility",
-  "next_action": "Evaluar transferencia prospectiva de memoria de pulso P3RH a drenaje superficial con salida y geometría territorial, distinguir descarga de acumulación cerrada y H1-P no confirmada; comparar tiempos/contratos y proveedores existentes, no prolongar H para forzar positivo ni integrar G histórico por inercia. P3RH archivada, sin merge/pago.",
-  "scientific_next": "P3RI_pulse_memory_surface_drainage_compatibility",
+  "current_task": "P3RJ_dry_start_surface_drainage_preflight",
+  "next_action": "Prerregistrar y ejecutar preflight aislado Landlab2.11 OverlandFlow seco/húmedo con frontera y salida, fuente puntual conocida, cero agua, cerrado, CFL, película no material, cache, balance, limitador representable E81RA y restart. Evaluar reloj .1s/1s y subpasos; no acople vivo GDP hasta pasar instrumento. P3RI archivada, no repetir H, no merge/pago.",
+  "scientific_next": "P3RJ_dry_start_surface_drainage_preflight",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -19,7 +19,7 @@
     "P1_D": "passed_retrospective_functional_audit",
     "P1": "complete_limited_unilateral_environmental_consequence",
     "P2": "complete_documentary_approved_direction",
-    "P3": "complete_limited_reciprocal_hydromorphodynamics_P3RA_passed_limited_archived_lateral_groundwater_return_P3RB_passed_limited_archived_inventory_enthalpy_replay_P3RC_passed_limited_archived_disjoint_infiltration_recharge_return_energy_P3RD_passed_limited_archived_topdown_remap_P3RE_passed_limited_archived_surface_class_access_contract_P3RF_passed_limited_archived_live_stratified_groundwater_surface_feedback_P3RG_passed_limited_archived_origin_diagnostic_P3RH_completed_limited_archived_H1M_supported_H1P_not_supported",
+    "P3": "complete_limited_reciprocal_hydromorphodynamics_P3RA_passed_limited_archived_lateral_groundwater_return_P3RB_passed_limited_archived_inventory_enthalpy_replay_P3RC_passed_limited_archived_disjoint_infiltration_recharge_return_energy_P3RD_passed_limited_archived_topdown_remap_P3RE_passed_limited_archived_surface_class_access_contract_P3RF_passed_limited_archived_live_stratified_groundwater_surface_feedback_P3RG_passed_limited_archived_origin_diagnostic_P3RH_completed_limited_archived_H1M_supported_H1P_not_supported_P3RI_documentary_pass_archived",
     "P4": "complete_limited_live_energy_evaporation_external_atmosphere_P4RA_passed_limited_archived_P4RB_passed_limited_archived_P4RC_passed_limited_archived_P4RD_passed_limited_archived_P4RE_passed_limited_archived_P4RF_passed_limited_archived_P4RG_passed_limited_archived_P4RH_passed_limited_archived_P4RI_completed_limited_F_R_not_supported_archived_dry_horizon_paused_P4RJ_completed_limited_H1J_not_supported_archived_thermal_screen_paused",
     "P5": "complete_limited_grain_class_live_feedback_P5RA_passed_limited_archived_finite_rock_regolith_P5RB_completed_limited_H1B_not_supported_archived_weathering_integration_paused",
     "P6": "complete_limited_integrated_territorial_archive_verified",
@@ -451,7 +451,10 @@
     "evidence/P3/P3RG/result.json",
     "evidence/P3/P3RG/coordinator_audit.json",
     "https://github.com/mxlzz/nilo-worldlab/tree/e22770e9644376f4a09ba59a076aca30be2a77f9/evidence/P3/P3RH_retry",
-    "https://github.com/mxlzz/nilo-worldlab/tree/e22770e9644376f4a09ba59a076aca30be2a77f9/evidence/P3/P3RH"
+    "https://github.com/mxlzz/nilo-worldlab/tree/e22770e9644376f4a09ba59a076aca30be2a77f9/evidence/P3/P3RH",
+    "research/P3/P3R_I_PROTOCOLO_COMPATIBILIDAD_DRENAJE.md",
+    "evidence/P3/P3RI/result.json",
+    "evidence/P3/P3RI/coordinator_audit.json"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -468,9 +471,10 @@
     "research/P3/P3R_E_DICTAMEN.md",
     "research/P3/P3R_F_DICTAMEN.md",
     "research/P3/P3R_G_DICTAMEN.md",
-    "research/P3/P3R_H_DICTAMEN.md"
+    "research/P3/P3R_H_DICTAMEN.md",
+    "research/P3/P3R_I_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "cf522a838ebfbf64b0c64d6332b093c64ca438b0",
+  "last_confirmed_non_state_write": "173a6e12191b6b4e47d754dadf8e7fc68998955c",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
