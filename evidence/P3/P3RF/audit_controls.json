@@ -1,0 +1,99 @@
+{
+  "status": "passed",
+  "results": {
+    "no_gw": {
+      "status": "passed",
+      "rows": 60,
+      "max": {
+        "factor": 0,
+        "accept": 0,
+        "q_gw": 0,
+        "head": 0,
+        "endpoint": 0,
+        "release": 4.440892098500626e-16,
+        "infiltration": 4.440892098500626e-16,
+        "recharge": 5.5478963979262164e-17,
+        "return": 0,
+        "overflow": 0,
+        "U": 2.220446049250313e-16,
+        "S": 0,
+        "H": 9.71445146547012e-17,
+        "E": 5.960464477539063e-8,
+        "Mu": 0,
+        "Ms": 0,
+        "water": 3.552713678800501e-14,
+        "energy": 0.0000324249267578125,
+        "out": 1.3010426069826053e-17,
+        "out_E": 1.862645149230957e-9,
+        "class": 7.105427357601002e-15
+      },
+      "tot": {
+        "solid_gross_m3": 0.02235438142445636,
+        "release_m3": 0.007948853855350546,
+        "I_m3": 0.0589914314789709,
+        "D_m3": 0.015706808100216962,
+        "gw_gross_m3": 0,
+        "R_m3": 0,
+        "O_m3": 0
+      },
+      "numeric": true,
+      "valid": true,
+      "ablation": true
+    },
+    "no_sediment": {
+      "status": "passed",
+      "rows": 60,
+      "max": {
+        "factor": 0,
+        "accept": 0,
+        "q_gw": 2.710505431213761e-20,
+        "head": 1.1102230246251565e-16,
+        "endpoint": 4.9873299934333204e-18,
+        "release": 2.7755575615628914e-17,
+        "infiltration": 1.2244708285508166e-17,
+        "recharge": 5.546202332031708e-17,
+        "return": 2.710505431213761e-20,
+        "overflow": 0,
+        "U": 8.326672684688674e-17,
+        "S": 2.220446049250313e-16,
+        "H": 5.551115123125783e-17,
+        "E": 5.960464477539063e-8,
+        "Mu": 0,
+        "Ms": 0,
+        "water": 3.552713678800501e-14,
+        "energy": 0.0000286102294921875,
+        "out": 1.3877787807814457e-17,
+        "out_E": 1.6298145055770874e-9,
+        "class": 0
+      },
+      "tot": {
+        "solid_gross_m3": 0,
+        "release_m3": 0,
+        "I_m3": 0.05760000000000931,
+        "D_m3": 0.015391403929948866,
+        "gw_gross_m3": 0.005777407824758937,
+        "R_m3": 0.005025627864157367,
+        "O_m3": 0.004158286414392531
+      },
+      "numeric": true,
+      "valid": true,
+      "ablation": true
+    }
+  },
+  "source_commit": "ff05558d562e293257b444da3daeba42a9bc1bce",
+  "blobs": {
+    "producer/no_gw/rows-001.json": "f3e67ee488a5936b241913f0375f439bfdb93e04",
+    "producer/no_gw/rows-011.json": "eaf57c52e954aabc16fd8aeb94b787cc2d8a7e35",
+    "producer/no_gw/rows-021.json": "edfe56b87000d88e3e86f407dad2a13e435479ee",
+    "producer/no_gw/rows-031.json": "4e2616aa18fc439ad548b2a95be22aa1af15e5fe",
+    "producer/no_gw/rows-041.json": "4878c1a3319a4a42c23c4c307ccf45a7a491bf33",
+    "producer/no_gw/rows-051.json": "526896e2e60520bae5ab52b4de884379237fcb79",
+    "producer/no_sediment/rows-001.json": "5b24268a12a88a965611763c6a348b26a9dbbdd2",
+    "producer/no_sediment/rows-011.json": "4713d1e0a1bd62ec3f49893a3742a400bd1cf264",
+    "producer/no_sediment/rows-021.json": "aaa55767263ba984c31e0f2be6237ca5720ac773",
+    "producer/no_sediment/rows-031.json": "c8f440f9e162032e0ff8fc019cace8940f5db5cc",
+    "producer/no_sediment/rows-041.json": "58bf764f86805d12d73e9bda2b06f7a70130ff17",
+    "producer/no_sediment/rows-051.json": "f010c421d21d0cf0fd9d64f27ca83503fea1b5f3"
+  },
+  "scope": "Independent control recalculation; no new physical advances."
+}
