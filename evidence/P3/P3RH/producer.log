@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/p3rh_memory.py", line 98, in produce
+    a,ar=evolve(initial(),END,out/"active",checkpoints={PULSE:fc,MID:cp});o,orr=evolve(initial(),END,out/"observed",True);n,nr=evolve(initial("no_rain"),END,out/"no_rain");g,gr=evolve(initial("no_gw"),END,out/"no_gw")
+         ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/p3rh_memory.py", line 83, in evolve
+    s,row=advance(s,observed,disable);rows.append(row);chunk.append(row)
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/p3rh_memory.py", line 48, in advance
+    req(all(np.all(x>=0) for x in (I,Hi,D,Ur,lHi,lUr)),"vertical bounds")
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/p3rh_memory.py", line 15, in req
+    if not bool(ok):raise ValueError(msg)
+                    ^^^^^^^^^^^^^^^^^^^^^
+ValueError: vertical bounds
+WORLD_P3RH_PRODUCER {"error": "ValueError('vertical bounds')", "experiment": "P3RH", "peak_rss_kib": 205904, "status": "guard_or_instrument_failure", "wall_s": 0.014477581999997824}
