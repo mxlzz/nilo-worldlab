@@ -1,0 +1,25 @@
+export function trace(P,rows,policy,single=false){
+ const N=P.z0.length,cores=new Set(P.core),A=P.A_m2,phi=P.phi,dt=P.dt_s,dx=P.dx_m,sum=x=>x.reduce((s,v)=>s+v,0),zeros=()=>[0,0,0,0],matrix=()=>Array.from({length:N},zeros),tag=(v,k)=>zeros().map((_,j)=>j===k?v:0),add=(a,b)=>a.map((v,i)=>v+b[i]),sub=(a,b)=>a.map((v,i)=>v-b[i]),tot=m=>m.reduce(add,zeros()),mass=(m)=>sum(m),labels=["initial_H","initial_U","initial_S","rain"],st={H:matrix(),U:matrix(),S:matrix()},Vu0=P.z0.map((z,i)=>cores.has(i)?(1-phi)*A*(z-(i===24?.2:1)):0),Ms0=P.lower_b_m.map((v,i)=>cores.has(i)?(1-phi)*A*v:0),class0=Vu0.map((v,i)=>{let f=(i%7)*dx<=6?.25:.75;return [v*(1-f),v*f]});
+ for(let i=0;i<N;i++){let U=phi/(1-phi)*Vu0[i]*(i===24?1:.5),S=cores.has(i)?phi*A*(i===24?.199:.6):0,H=cores.has(i)?.04*A:0;st.H[i]=tag(H,0);st.U[i]=tag(U,single?0:1);st.S[i]=tag(S,single?0:2);}
+ const initial=add(add(tot(st.H),tot(st.U)),tot(st.S)),flowNames=["release","I","D","R","O","export","surface_lateral","groundwater_lateral"],cumulative=Object.fromEntries(flowNames.map(n=>[n,zeros()])),ledgerRain=zeros(),output=[];let worst={stock:0,global:0,flow:0,negative:0},owner=null,chain=true,margin={volume:1,class:1,factor:1},zero=true;
+ function portion(v,q){if(q===0)return zeros();const m=mass(v);if(!(m>0)||q>m+1e-10||q<0)throw Error("invalid donor "+q+" / "+m);return v.map(x=>x*q/m);}
+ function move(src,dst,i,q){const t=portion(src[i],q);src[i]=sub(src[i],t);dst[i]=add(dst[i],t);return t;}
+ function lateral(m,flux){const old=m.map(x=>x.slice()),delta=matrix();let exports=zeros(),gross=zeros();for(let l=0;l<flux.length;l++){let f=flux[l];if(f===0)continue;let i=f>0?P.tail[l]:P.head[l],j=f>0?P.head[l]:P.tail[l];if(!cores.has(i))throw Error("halo donor");let t=portion(old[i],Math.abs(f));delta[i]=sub(delta[i],t);if(cores.has(j)){delta[j]=add(delta[j],t);gross=add(gross,t);}else exports=add(exports,t);}for(let i=0;i<N;i++)m[i]=add(old[i],delta[i]);return {exports,gross};}
+ function checkFlow(key,t,expected){worst.flow=Math.max(worst.flow,Math.abs(mass(t)-expected));cumulative[key]=add(cumulative[key],t);}
+ for(let k=0;k<rows.length;k++){const row=rows[k],n=row.state;chain&&=row.step===k+1&&(owner===null||row.before===owner);owner=row.owner;
+ const flow=Object.fromEntries(flowNames.map(n=>[n,zeros()]));
+ let sw=lateral(st.H,n.q.map(x=>x*dx*dt));flow.export=sw.exports;flow.surface_lateral=sw.gross;
+ const rain=72/3.6e6*dt*A;for(const i of cores){const t=tag(rain,single?0:3);st.H[i]=add(st.H[i],t);for(let j=0;j<4;j++)ledgerRain[j]+=t[j];}
+ for(const i of cores)flow.release=add(flow.release,move(st.U,st.H,i,row.release_m3[i]));
+ for(const i of cores)flow.I=add(flow.I,move(st.H,st.U,i,row.I_m3[i]));
+ for(const i of cores)flow.D=add(flow.D,move(st.U,st.S,i,row.D_m3[i]));
+ let gw=lateral(st.S,row.gw_q_m2s.map(x=>x*dx*dt));if(mass(gw.exports)>1e-13)throw Error("gw export");flow.groundwater_lateral=gw.gross;
+ for(const i of cores){let R=row.R_m3[i],O=row.O_m3[i],resident=st.U[i].slice(),rt=portion(st.S[i],R);st.S[i]=sub(st.S[i],rt);flow.R=add(flow.R,rt);let ot;if(policy==="mixed"){st.U[i]=add(resident,rt);ot=move(st.U,st.H,i,O);}else{let out1=portion(resident,Math.min(O,mass(resident))),out2=portion(rt,Math.max(0,O-mass(resident)));ot=add(out1,out2);st.U[i]=add(sub(resident,out1),sub(rt,out2));st.H[i]=add(st.H[i],ot);}flow.O=add(flow.O,ot);}
+ for(const n of ["release","I","D","R","O"])checkFlow(n,flow[n],sum(row[n+"_m3"]));checkFlow("export",flow.export,row.metrics.out_m3);checkFlow("groundwater_lateral",flow.groundwater_lateral,row.metrics.gw_gross_m3);checkFlow("surface_lateral",flow.surface_lateral,sum(row.state.q.map((x,l)=>cores.has(P.tail[l])&&cores.has(P.head[l])?Math.abs(x*dx*dt):0)));
+ for(let i=0;i<N;i++){for(const name of ["H","U","S"]){worst.stock=Math.max(worst.stock,Math.abs(mass(st[name][i])-n[name][i]));worst.negative=Math.min(worst.negative,...st[name][i]);}if(cores.has(i)){margin.volume=Math.min(margin.volume,sum(n.Mu[i])/sum(class0[i]));margin.class=Math.min(margin.class,...n.Mu[i].map((v,j)=>v/class0[i][j]));margin.factor=Math.min(margin.factor,row.factor[i]);}}
+ const inventories=Object.fromEntries(Object.keys(st).map(n=>[n,tot(st[n])])),all=add(add(inventories.H,inventories.U),inventories.S);worst.global=Math.max(worst.global,...all.map((v,j)=>Math.abs(v+cumulative.export[j]-initial[j]-ledgerRain[j])));
+ output.push({step:row.step,owner:row.owner,inventory:JSON.parse(JSON.stringify(st)),flow,totals:inventories,ledger_rain:ledgerRain.slice(),cumulative:JSON.parse(JSON.stringify(cumulative))});
+ }
+ const test=matrix();test[0]=[1,0,0,0];const before=JSON.stringify(test);const temp=matrix();move(test,temp,0,0);zero=JSON.stringify(test)===before&&mass(tot(temp))===0;
+ const last=output.at(-1),rainFraction=cumulative.O[3]/sum(cumulative.O);return {policy,single,labels,initial,final:last.totals,cumulative,ledgerRain,worst,margin,chain,zero,rainFraction,rows:output,gates:{chain:chain&&rows.length===60,stock:worst.stock<=1e-10,global:worst.global<=1e-9,flow:worst.flow<=1e-10,nonnegative:worst.negative>=-1e-13,zero}};
+}
