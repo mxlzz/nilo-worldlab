@@ -1,0 +1,85 @@
+{
+  "source": {
+    "p3ri_blob": "c6ac75fa1f0f4b51924f70f0f704cebc7845ae11",
+    "p3_exner_blob": "97a32e95a06734de35b662f68efd34af3bc7adaf",
+    "p6_blob": "9cdd824bf9b0537a1f9ac50c6188e235260d077f",
+    "landlab_depression_blob": "3205fa8d9ace6de64f02d10f9537a00b98d48697",
+    "lake_barnes_blob": "2922095091a3620dd18b0c4e230504e820492291"
+  },
+  "H_m3": 0.000114001174005951,
+  "h_m": 0.00002850029350148775,
+  "dx_m": 2,
+  "h_over_dx": 0.000014250146750743875,
+  "grain_comparison": [
+    {
+      "mm": 1,
+      "h_over_diameter": 0.02850029350148775,
+      "diameter_over_h": 35.087357958183794
+    },
+    {
+      "mm": 2,
+      "h_over_diameter": 0.014250146750743875,
+      "diameter_over_h": 70.17471591636759
+    },
+    {
+      "mm": 4,
+      "h_over_diameter": 0.0071250733753719375,
+      "diameter_over_h": 140.34943183273518
+    }
+  ],
+  "nominal_macro_drop_m": [
+    {
+      "slope": 0.003,
+      "drop": 0.006,
+      "h_over_drop": 0.004750048916914625
+    },
+    {
+      "slope": 0.025,
+      "drop": 0.05,
+      "h_over_drop": 0.000570005870029755
+    },
+    {
+      "slope": 0.1,
+      "drop": 0.2,
+      "h_over_drop": 0.00014250146750743875
+    }
+  ],
+  "capacities": [
+    {
+      "sill_equivalent_um": 1,
+      "capacity_m3": 0.000004,
+      "retained_m3": 0.000004,
+      "excess_above_sill_m3": 0.000110001174005951,
+      "capacity_over_initial": 0.03508735795818379
+    },
+    {
+      "sill_equivalent_um": 10,
+      "capacity_m3": 0.000039999999999999996,
+      "retained_m3": 0.000039999999999999996,
+      "excess_above_sill_m3": 0.000074001174005951,
+      "capacity_over_initial": 0.3508735795818379
+    },
+    {
+      "sill_equivalent_um": 100,
+      "capacity_m3": 0.00039999999999999996,
+      "retained_m3": 0.000114001174005951,
+      "excess_above_sill_m3": 0,
+      "capacity_over_initial": 3.508735795818379
+    },
+    {
+      "sill_equivalent_um": 1000,
+      "capacity_m3": 0.004,
+      "retained_m3": 0.000114001174005951,
+      "excess_above_sill_m3": 0,
+      "capacity_over_initial": 35.087357958183794
+    }
+  ],
+  "checks": {
+    "depth_inverse": true,
+    "capacity_balance": true,
+    "monotonic_capacity": true,
+    "contrast": true,
+    "controls_zero": true
+  },
+  "scope": "Flat-bottom hypothetical basin, sill capacity A*d, instantaneous geometric excess not measured export nor dynamic flow; grain classes from P6 not same fixture as P3RH; no inferred roughness. 0 new physical steps/jobs."
+}
