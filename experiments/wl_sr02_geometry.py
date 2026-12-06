@@ -84,6 +84,15 @@ def main(root,out):
         if name!="closed":x["oracle_depth"],x["oracle_escape"]=oracle(o)
         r["fixtures"][name]={"input":o,"query":x}
     write(out/"partial.json",r)
+    expected={"slope":[],"single":[([20],19,.03125)],"raised":[([20],19,.046875)],"separate":[([20,21],19,.046875),([23,24],25,.109375)],"connected":[([20,21,22,23,24],19,.140625)]}
+    for name,case in r["fixtures"].items():
+        o=case["input"];x=case["query"]
+        req(x["owner_before"]==x["owner_after"]==q.digest(o) and x["grid_z"]==o["z"] and x["grid_H_m3"]==o["H_m3"] and x["grid_status"]==o["status"] and not x["flow_fields"],"fixture immutable "+name)
+        if name=="closed":
+            req("requires that there is at least one open boundary node" in x.get("error",""),"closed fixture")
+        else:
+            req("error" not in x and np.max(np.abs(np.array(x["depth"])-x["oracle_depth"]))<=EPS,"fixture oracle "+name)
+            req([(v["nodes"],v["sill"],v["capacity_m3"]) for v in x["groups"]]==expected[name],"fixture analytical "+name)
     for label in ARCH:
         f,meta=load_archive(root,label);r["archives"][label]=meta
         if label=="P72K":
