@@ -1,0 +1,29 @@
+{
+  "status": "verified_confirmed_limited",
+  "archive_commit": "2b16a195dcfba8e976eefb48d9c61566cb010ff5",
+  "run_id": 47697668862,
+  "blobs": {
+    "result": "d120d52bb9fc7f76dd23e8320043b6d52298e754",
+    "audit": "e4a1356f038094ce474b47e24535870657dd4d6a",
+    "manifest": "20db9a21dd3be0e0e81e6dbf1a739717a8bd1a04"
+  },
+  "checks": {
+    "manifest": true,
+    "audit": true,
+    "sources": true,
+    "eight_calls": true,
+    "continuity_recomputed": true,
+    "constitutive_recomputed": true,
+    "micro_reproduced": true,
+    "tight_pass": true,
+    "dry_closed": true,
+    "sub_historical": true
+  },
+  "micro": {
+    "default_residual_m3": 3.1904051069845535e-11,
+    "tight_residual_m3": 1.3552527156068805e-20,
+    "ratio": 2354103460,
+    "reference_depth_error_m": 3.3881317890172014e-21
+  },
+  "scope": "Coordinator recalculation of recorded rows and archive inventory; same investigator, no independent full SHA256 rehash, no additional native steps."
+}
