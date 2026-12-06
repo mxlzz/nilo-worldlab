@@ -5,7 +5,7 @@
   "status": "running",
   "stage": "E8",
   "current_task": "P3RJ_dry_start_surface_drainage_preflight",
-  "next_action": "Prerregistrar y ejecutar preflight aislado Landlab2.11 OverlandFlow seco/húmedo con frontera y salida, fuente puntual conocida, cero agua, cerrado, CFL, película no material, cache, balance, limitador representable E81RA y restart. Evaluar reloj .1s/1s y subpasos; no acople vivo GDP hasta pasar instrumento. P3RI archivada, no repetir H, no merge/pago.",
+  "next_action": "P3RJ preparado en rama aislada; lanzar workflow una vez y verificar evidencia, gates y auditoría; no acople GDP antes del cierre.",
   "scientific_next": "P3RJ_dry_start_surface_drainage_preflight",
   "scientific_state": {
     "E0_E6": "provisional_limited",
@@ -454,7 +454,8 @@
     "https://github.com/mxlzz/nilo-worldlab/tree/e22770e9644376f4a09ba59a076aca30be2a77f9/evidence/P3/P3RH",
     "research/P3/P3R_I_PROTOCOLO_COMPATIBILIDAD_DRENAJE.md",
     "evidence/P3/P3RI/result.json",
-    "evidence/P3/P3RI/coordinator_audit.json"
+    "evidence/P3/P3RI/coordinator_audit.json",
+    "research/P3/P3R_J_PROTOCOLO_DRENAJE_SECO.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -474,7 +475,7 @@
     "research/P3/P3R_H_DICTAMEN.md",
     "research/P3/P3R_I_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "173a6e12191b6b4e47d754dadf8e7fc68998955c",
+  "last_confirmed_non_state_write": "eee8bf42d1109fd0c1a2bd7c66abdd3d4b61a91b",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -498,5 +499,19 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-06",
-  "active_units": []
+  "active_units": [
+    {
+      "id": "P3RJ",
+      "branch": "research/p3r-dry-drainage",
+      "base": "4de273896a9df2f608a8a6f0ca3d63a56228772d",
+      "protocol": "research/P3/P3R_J_PROTOCOLO_DRENAJE_SECO.md",
+      "dependencies": [
+        "P3RI",
+        "E81RA"
+      ],
+      "phase": "prepared_pending_workflow",
+      "budget": "1860 owner advances, 1 public runner 5min, zero paid",
+      "next_action": "Launch branch workflow once and inspect CI, retained evidence and audit; no repeat without diagnosis."
+    }
+  ]
 }
