@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "checks": {
+    "rows": true,
+    "epochs": true,
+    "chain": true,
+    "topology": true,
+    "valid": true,
+    "numeric": true,
+    "obs": true,
+    "controls": true,
+    "return": true,
+    "endpoint": true,
+    "restart": true,
+    "comparison": true
+  },
+  "rows": 90,
+  "ret_m3": 0.01750262698165114,
+  "endpoint_difference_m3": 0.00003275228813310173,
+  "maxQ": 2.710505431213761e-20,
+  "maxRet": 1.0842021724855044e-19,
+  "maxH": 2.7755575615628914e-17,
+  "maxLocal": 1.2419535885821453e-16,
+  "maxGlobal": 1.7763568394002505e-15,
+  "maxEndpoint": 5.231275482242559e-18,
+  "maxContinuity": 0,
+  "maxGross": 4.336808689942018e-19,
+  "source_commit": "e8fa5b58579842eb16635e6534d88763695ace3d",
+  "blob_shas": {
+    "producer/active/rows.json": "e056c801c861bc3231d76e736aa47bc1e52ca811",
+    "producer/observed/rows.json": "e056c801c861bc3231d76e736aa47bc1e52ca811",
+    "producer/uniform/rows.json": "dc1f66252608e72a288686c2d97bd3f58d3f638c",
+    "producer/K0/rows.json": "5ca9adf0eae7524c9956ad53eaeaecaaeccf30cc",
+    "consumer/suffix/rows.json": "f6899cdf552f38f136104662cce49680105abd90",
+    "checkpoint.json": "645c36785a88ed8ba892cbeb1a0d854285ce1a99",
+    "comparison.json": "94ec4f4b0bf6c5cb14cedeb74f2cf3b4d79be9fd",
+    "producer/result.json": "1f73a9c4b0d95bbcdff2532529403c8cc67a1240",
+    "consumer/result.json": "d08a62e8fb84c8e6f26b19e3e4502bdbd29a19d1",
+    "head.txt": "29aa5bd29d1b91e74b79abea55956ce9d848c63d"
+  },
+  "scope": "Recompute all retained rows with independent JS incidence, regularized analytic integral, geometry, local and global stock, controls, restart; hash chain strings compared not independently rehashed. Same researcher, no new physical execution."
+}
