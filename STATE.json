@@ -5,7 +5,7 @@
   "status": "running",
   "stage": "E8",
   "current_task": "P3RT_native_unmixed_causal_test",
-  "next_action": "P3RT preparado; lanzar workflow una vez y verificar G-I/G-F/G-T/G-C/G-R/G-S y evidencia.",
+  "next_action": "Verificar P3RT run47708662433, rama research/p3r-native-unmixed; cotejar gates R y causal/relativo/estabilidad, reinicio y archivo. Si falla pausar P3 superficial y revisión estratégica; no repetir ni acoplar.",
   "scientific_next": "P3RT_native_unmixed_causal_test",
   "scientific_state": {
     "E0_E6": "provisional_limited",
@@ -512,7 +512,7 @@
     "research/P3/P3R_R_DICTAMEN.md",
     "research/P3/P3R_S_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "86006176832e3e31a987b1a0af04f1d56a5bbaac",
+  "last_confirmed_non_state_write": "99a4e0869e1c89fe476bbfef425012a5c872cfa3",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -546,9 +546,11 @@
         "P3RS",
         "P3RR"
       ],
-      "phase": "prepared_pending_workflow",
+      "phase": "running",
       "budget": "15620 owner advances, 1 public runner 5min, zero paid",
-      "next_action": "Launch once; verify original and causal/relative/stability gates, restart, observation and archive."
+      "next_action": "Inspect run and immutable archive; verify G-I/G-F/G-T/G-C/G-R/G-S and exact restart. Do not repeat.",
+      "launch_commit": "46aaa8c9ff8d4d6a75dc847863023dea6b54d3ce",
+      "run_id": 47708662433
     }
   ]
 }
