@@ -5,7 +5,7 @@
   "status": "running",
   "stage": "E8",
   "current_task": "P3RN_native_root_tolerance_diagnostic",
-  "next_action": "P3RN preparado en rama aislada; lanzar workflow una vez y verificar diagnóstico de tolerancia, controles y evidencia.",
+  "next_action": "Verificar P3RN run47697668862, rama research/p3r-root-tolerance; cotejar evidencia, G1–G4, causa y alcance; no repetir M ni acoplar GDP antes de dictamen.",
   "scientific_next": "P3RN_native_root_tolerance_diagnostic",
   "scientific_state": {
     "E0_E6": "provisional_limited",
@@ -490,7 +490,7 @@
     "research/P3/P3R_L_DICTAMEN.md",
     "research/P3/P3R_M_DICTAMEN_FALLO.md"
   ],
-  "last_confirmed_non_state_write": "0c628b0ed48bfb39790e9296e67f4cf1bcb643e7",
+  "last_confirmed_non_state_write": "a46cf65c193c54fe1f8b386b0e2e8e2e656701f5",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -523,9 +523,11 @@
       "dependencies": [
         "P3RM_failure"
       ],
-      "phase": "prepared_pending_workflow",
+      "phase": "queued",
       "budget": "8 independent native calls, 1 public runner 5min, zero paid",
-      "next_action": "Launch once; inspect native rejected and corrected step, reference and audit."
+      "next_action": "Inspect run 47697668862 and immutable archive; verify reproduced failure, tight intervention, bracketed reference and audit. Do not repeat.",
+      "launch_commit": "329a87ab8f311363ff525b1e3c2372def5becfe0",
+      "run_id": 47697668862
     }
   ]
 }
