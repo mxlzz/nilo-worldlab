@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "result_commit": "0c6e27a06525697cb5e97c77c9c0f372f22998a4",
+  "result_blob": "5a6ff244a6dcf703228081247f02141987e9f812",
+  "checks": {
+    "inverse_depth": true,
+    "capacity_identity": true,
+    "volume_balance": true,
+    "grain_inverse": true,
+    "contrast": true,
+    "all_original": true
+  },
+  "scope": "Autoverificación inversa; sin dinámica, sin inferencia de topografía no medida."
+}
