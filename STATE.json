@@ -5,7 +5,7 @@
   "status": "running",
   "stage": "E8",
   "current_task": "P3RK_surface_drainage_temporal_resolution",
-  "next_action": "Prerregistrar P3RK diagnóstico/refinamiento temporal prospectivo de OverlandFlow con geometría y pulso P3RJ, contrastar .1/.05/.025s u otra resolución justificada antes de cálculo, métricas y gate de convergencia; no elegir por mayor exportación. CFL no garantiza precisión. No acoplar GDP antes de decidir reloj, ni G/merge/pago.",
+  "next_action": "P3RK preparado en rama aislada; lanzar workflow una vez y verificar evidencia, integridad y concordancia antes de elegir reloj.",
   "scientific_next": "P3RK_surface_drainage_temporal_resolution",
   "scientific_state": {
     "E0_E6": "provisional_limited",
@@ -457,7 +457,8 @@
     "evidence/P3/P3RI/coordinator_audit.json",
     "research/P3/P3R_J_PROTOCOLO_DRENAJE_SECO.md",
     "https://github.com/mxlzz/nilo-worldlab/tree/d7ddee8b78421fa78893a029f0688ebb697d61f3/evidence/P3/P3RJ",
-    "evidence/P3/P3RJ_coordinator_readback.json"
+    "evidence/P3/P3RJ_coordinator_readback.json",
+    "research/P3/P3R_K_PROTOCOLO_RESOLUCION_TEMPORAL.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -478,7 +479,7 @@
     "research/P3/P3R_I_DICTAMEN.md",
     "research/P3/P3R_J_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "43a06b01cf1b62d605cc1a2d0ac985897db80a63",
+  "last_confirmed_non_state_write": "94d624b340a6116a314cb86da6677f36e44a4d31",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -502,5 +503,18 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-06",
-  "active_units": []
+  "active_units": [
+    {
+      "id": "P3RK",
+      "branch": "research/p3r-temporal-resolution",
+      "base": "8f571f344037f4560d2b1aea1952c57ed26af3c0",
+      "protocol": "research/P3/P3R_K_PROTOCOLO_RESOLUCION_TEMPORAL.md",
+      "dependencies": [
+        "P3RJ"
+      ],
+      "phase": "prepared_pending_workflow",
+      "budget": "15760 owner advances, 1 public runner 5min, zero paid",
+      "next_action": "Launch branch workflow once and inspect CI, retained evidence and audit; no repeat without diagnosis."
+    }
+  ]
 }
