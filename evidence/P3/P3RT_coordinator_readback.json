@@ -1,0 +1,104 @@
+{
+  "status": "verified_passed_limited",
+  "archive_commit": "4de656d66ce4ffc6102b10cf40ed6b9e3c7dfb9c",
+  "run_id": 47708662433,
+  "blobs": {
+    "audit": "4299a0ba063844a50bedd7a49bb987f0fb8f0f64",
+    "producer": "34ef00d65bfecf5a85123fdb1e201a229afd4381",
+    "consumer": "5518ec3243f7fbc90a162f82b74038b269bbdca8",
+    "manifest": "eee8b2ccb0d15a983af8f89926e2bef72d72a6ff",
+    "common_times": "93a046297c40fdeac130959e0b1fd1a822178ccf"
+  },
+  "checks": {
+    "manifest": true,
+    "audit": true,
+    "source": true,
+    "budget": true,
+    "metrics": true,
+    "relative": true,
+    "causal": true,
+    "baseline_R": true,
+    "functional": true,
+    "conservation": true,
+    "stability": true,
+    "closed": true,
+    "dry": true,
+    "restart_blobs": true,
+    "observation": true,
+    "checkpoint": true,
+    "final_owner": true,
+    "corruption": true
+  },
+  "candidate": {
+    "metrics": {
+      "dO": 0.000014233535089160044,
+      "dH": 0.0000966406376678121,
+      "dSill": 0.00004852330135099488
+    },
+    "at": {
+      "dO": 82,
+      "dH": 4,
+      "dSill": 4
+    },
+    "relative": {
+      "O": 0.0002867459267454892,
+      "Sill": 0.00047652100968237685
+    }
+  },
+  "baseline": {
+    "metrics": {
+      "dO": 0.008790137776628642,
+      "dH": 0.03192243397221716,
+      "dSill": 0.020356285874423192
+    },
+    "at": {
+      "dO": 120,
+      "dH": 120,
+      "dSill": 120
+    },
+    "relative": {
+      "O": 0.4723372649487549,
+      "Sill": 0.38600382345806933
+    }
+  },
+  "restart_pairs": [
+    {
+      "n": "rows-001201.jsonl",
+      "producer": "a52a0282909f99b8018e82157ad9d8d0343daff3",
+      "consumer": "a52a0282909f99b8018e82157ad9d8d0343daff3",
+      "equal": true
+    },
+    {
+      "n": "rows-001401.jsonl",
+      "producer": "f78ed653bceeb25935025630bebaf53c45540a9f",
+      "consumer": "f78ed653bceeb25935025630bebaf53c45540a9f",
+      "equal": true
+    },
+    {
+      "n": "rows-001601.jsonl",
+      "producer": "85a941672b3795e7b375521818907df9490bbb5a",
+      "consumer": "85a941672b3795e7b375521818907df9490bbb5a",
+      "equal": true
+    },
+    {
+      "n": "rows-001801.jsonl",
+      "producer": "daa7cd4da2c8f06f55fcf47e2ad42d354772eb78",
+      "consumer": "daa7cd4da2c8f06f55fcf47e2ad42d354772eb78",
+      "equal": true
+    },
+    {
+      "n": "rows-002001.jsonl",
+      "producer": "0f9c2dee7950766a30e09e0fc841ec6efda14aa0",
+      "consumer": "0f9c2dee7950766a30e09e0fc841ec6efda14aa0",
+      "equal": true
+    },
+    {
+      "n": "rows-002201.jsonl",
+      "producer": "985f9aaf540d8ce7e726022b20d19d06de413437",
+      "consumer": "985f9aaf540d8ce7e726022b20d19d06de413437",
+      "equal": true
+    }
+  ],
+  "final_owner": "5095ca11696c36a9660a5780567f223f63fe28e59edfd063b93ed85de71df1fa",
+  "scope": "Autoverificación: métricas a120 tiempos, inventario, seis blobs sufijo, 20 filas observadas, resúmenes de estabilidad; no rehash SHA256 completo ni nuevos avances."
+}
