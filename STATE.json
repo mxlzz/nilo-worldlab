@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-worldlab",
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
-  "status": "ready",
+  "status": "running",
   "stage": "E8",
   "current_task": "P3RT_native_unmixed_causal_test",
-  "next_action": "Prerregistrar P3RT ensayo causal theta1 nativo sobre geometría R, mismo accept y owner, controles theta.8 archivados y nativo acotado si preciso, gates R intactos más robustez relativa al transporte y estabilidad; no calibrar ni repetir K/R por inercia. Si falla o no aporta valor, pausar P3 superficial y revisión estratégica del mundo mínimo. Sin GDP/G/merge/pago.",
+  "next_action": "P3RT preparado; lanzar workflow una vez y verificar G-I/G-F/G-T/G-C/G-R/G-S y evidencia.",
   "scientific_next": "P3RT_native_unmixed_causal_test",
   "scientific_state": {
     "E0_E6": "provisional_limited",
@@ -481,7 +481,8 @@
     "https://github.com/mxlzz/nilo-worldlab/tree/cb67159042638c4da6311a082274dad18385689a/evidence/P3/P3RR",
     "evidence/P3/P3RR_coordinator_readback.json",
     "evidence/P3/P3RS/result.json",
-    "evidence/P3/P3RS/coordinator_audit.json"
+    "evidence/P3/P3RS/coordinator_audit.json",
+    "research/P3/P3R_T_PROTOCOLO_CAUSAL_SIN_MEZCLA.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -511,7 +512,7 @@
     "research/P3/P3R_R_DICTAMEN.md",
     "research/P3/P3R_S_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "91761aaf69b7654454dbc5c342467732f2111b16",
+  "last_confirmed_non_state_write": "86006176832e3e31a987b1a0af04f1d56a5bbaac",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -535,5 +536,19 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-06",
-  "active_units": []
+  "active_units": [
+    {
+      "id": "P3RT",
+      "branch": "research/p3r-native-unmixed",
+      "base": "a7f0a03647b3337540bbccf9379647424c1653f5",
+      "protocol": "research/P3/P3R_T_PROTOCOLO_CAUSAL_SIN_MEZCLA.md",
+      "dependencies": [
+        "P3RS",
+        "P3RR"
+      ],
+      "phase": "prepared_pending_workflow",
+      "budget": "15620 owner advances, 1 public runner 5min, zero paid",
+      "next_action": "Launch once; verify original and causal/relative/stability gates, restart, observation and archive."
+    }
+  ]
 }
