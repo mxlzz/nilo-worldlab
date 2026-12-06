@@ -1,0 +1,57 @@
+name: WorldLab P3RH hydrological memory
+on:
+  push:
+    branches: [research/p3r-hydrological-memory]
+    paths: [.github/workflows/worldlab-p3rh.yml]
+permissions:
+  contents: write
+jobs:
+  bench:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Rain pulse and recovery with retention
+        run: |
+          set -euo pipefail
+          d=evidence/P3/P3RH
+          mkdir -p "$d"
+          python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0 2>&1 | tee "$d/install.log"
+          python -m pip freeze > "$d/pip-freeze.txt"
+          python -VV > "$d/python.txt"
+          node --version > "$d/node.txt"
+          lscpu > "$d/lscpu.txt"
+          git rev-parse HEAD > "$d/head.txt"
+          status=0
+          python experiments/p3rh_memory.py produce "$d/producer" "$d/checkpoint.json" "$d/fork.json" > "$d/producer.log" 2>&1 || status=$?
+          cat "$d/producer.log"
+          if test "$status" = 0; then
+            root=$(pwd)
+            scratch=$(mktemp -d)
+            cp "$d/checkpoint.json" "$scratch/checkpoint.json"
+            (cd "$scratch"; python "$root/experiments/p3rh_memory.py" consume checkpoint.json consumer) > "$d/consumer.log" 2>&1 || status=$?
+            cat "$d/consumer.log"
+            if test -d "$scratch/consumer"; then cp -r "$scratch/consumer" "$d/consumer"; fi
+            if test "$status" = 0; then
+              python experiments/p3rh_memory.py compare "$d/producer" "$d/consumer" "$d/comparison.json" > "$d/compare.log" 2>&1 || status=$?
+              cat "$d/compare.log"
+            fi
+            if test "$status" = 0; then
+              node experiments/p3rh_audit.mjs "$d" > "$d/audit.log" 2>&1 || status=$?
+              cat "$d/audit.log"
+            fi
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$d"
+          git commit -m "evidence: retain P3RH pulse memory experiment"
+          git push origin HEAD:refs/heads/research/p3r-hydrological-memory
+          exit "$status"
