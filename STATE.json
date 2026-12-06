@@ -5,7 +5,7 @@
   "status": "running",
   "stage": "E8",
   "current_task": "P3RO_isolated_kinwave_tolerance_recovery",
-  "next_action": "Prerregistrar P3RO adaptación aislada del proveedor exacto con namespace privado y tol1e-14m, comprobar coexistencia y símbolos canónicos intactos; único banco prospectivo con gates M originales, captura de rechazos, restart y auditoría; pausar si aislamiento inviable. M fallo preservado, sin GDP/G/merge/pago.",
+  "next_action": "P3RO preparado en rama aislada; lanzar workflow una vez y verificar preflight, G-I/G-A/discriminación y evidencia.",
   "scientific_next": "P3RO_isolated_kinwave_tolerance_recovery",
   "scientific_state": {
     "E0_E6": "provisional_limited",
@@ -468,7 +468,8 @@
     "evidence/P3/P3RM_failure_readback.json",
     "research/P3/P3R_N_PROTOCOLO_TOLERANCIA_RAIZ.md",
     "https://github.com/mxlzz/nilo-worldlab/tree/2b16a195dcfba8e976eefb48d9c61566cb010ff5/evidence/P3/P3RN",
-    "evidence/P3/P3RN_coordinator_readback.json"
+    "evidence/P3/P3RN_coordinator_readback.json",
+    "research/P3/P3R_O_PROTOCOLO_RECUPERACION_AISLADA.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -493,7 +494,7 @@
     "research/P3/P3R_M_DICTAMEN_FALLO.md",
     "research/P3/P3R_N_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "2997ebfde8f8255db6e65c3f6569ddc6e63e9673",
+  "last_confirmed_non_state_write": "22f48018ef61909b7b8933e77cd268933aad6609",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -517,5 +518,18 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-06",
-  "active_units": []
+  "active_units": [
+    {
+      "id": "P3RO",
+      "branch": "research/p3r-isolated-kinwave",
+      "base": "ab60ab8098808021fdbaada22df8e5dde8be201f",
+      "protocol": "research/P3/P3R_O_PROTOCOLO_RECUPERACION_AISLADA.md",
+      "dependencies": [
+        "P3RN"
+      ],
+      "phase": "prepared_pending_workflow",
+      "budget": "8770 owner advances + 3 preflight calls, 1 public runner 5min, zero paid",
+      "next_action": "Launch once; verify isolation preflight, full trajectories, analytic reference, restart and audit."
+    }
+  ]
 }
