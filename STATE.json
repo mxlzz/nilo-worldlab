@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "ready",
   "stage": "E8",
-  "current_task": "P3RS_retrospective_sill_momentum_mixing_diagnosis",
-  "next_action": "Prerregistrar P3RS diagnóstico retrospectivo de mezcla theta por paso, gradiente/fricción/cutoff y frente en R a partir de fuente exacta y evidencia archivada; evaluar alternativa existente con remanso y conservación. Cero nuevas trayectorias, no ajustar gates ni repetir R/K. Pausar P3 superficial y revisar mundo mínimo si no hay solución mínima de valor; sin GDP/G/merge/pago.",
-  "scientific_next": "P3RS_retrospective_sill_momentum_mixing_diagnosis",
+  "current_task": "P3RT_native_unmixed_causal_test",
+  "next_action": "Prerregistrar P3RT ensayo causal theta1 nativo sobre geometría R, mismo accept y owner, controles theta.8 archivados y nativo acotado si preciso, gates R intactos más robustez relativa al transporte y estabilidad; no calibrar ni repetir K/R por inercia. Si falla o no aporta valor, pausar P3 superficial y revisión estratégica del mundo mínimo. Sin GDP/G/merge/pago.",
+  "scientific_next": "P3RT_native_unmixed_causal_test",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -19,7 +19,7 @@
     "P1_D": "passed_retrospective_functional_audit",
     "P1": "complete_limited_unilateral_environmental_consequence",
     "P2": "complete_documentary_approved_direction",
-    "P3": "complete_limited_reciprocal_hydromorphodynamics_P3RA_passed_limited_archived_lateral_groundwater_return_P3RB_passed_limited_archived_inventory_enthalpy_replay_P3RC_passed_limited_archived_disjoint_infiltration_recharge_return_energy_P3RD_passed_limited_archived_topdown_remap_P3RE_passed_limited_archived_surface_class_access_contract_P3RF_passed_limited_archived_live_stratified_groundwater_surface_feedback_P3RG_passed_limited_archived_origin_diagnostic_P3RH_completed_limited_archived_H1M_supported_H1P_not_supported_P3RI_documentary_pass_archived_P3RJ_passed_limited_archived_time_step_sensitivity_open_P3RK_negative_convergence_archived_integrity_passed_P3RL_documentary_diagnosis_archived_regime_gap_open_P3RM_instrument_failure_archived_partial_subcutoff_root_tolerance_hypothesis_P3RN_root_tolerance_cause_confirmed_limited_archived_P3RO_isolated_constitutive_reference_passed_limited_archived_P3RP_documentary_applicability_archived_micrometric_extension_paused_P3RQ_resolved_depression_geometry_passed_limited_archived_P3RR_functional_pass_temporal_negative_archived",
+    "P3": "complete_limited_reciprocal_hydromorphodynamics_P3RA_passed_limited_archived_lateral_groundwater_return_P3RB_passed_limited_archived_inventory_enthalpy_replay_P3RC_passed_limited_archived_disjoint_infiltration_recharge_return_energy_P3RD_passed_limited_archived_topdown_remap_P3RE_passed_limited_archived_surface_class_access_contract_P3RF_passed_limited_archived_live_stratified_groundwater_surface_feedback_P3RG_passed_limited_archived_origin_diagnostic_P3RH_completed_limited_archived_H1M_supported_H1P_not_supported_P3RI_documentary_pass_archived_P3RJ_passed_limited_archived_time_step_sensitivity_open_P3RK_negative_convergence_archived_integrity_passed_P3RL_documentary_diagnosis_archived_regime_gap_open_P3RM_instrument_failure_archived_partial_subcutoff_root_tolerance_hypothesis_P3RN_root_tolerance_cause_confirmed_limited_archived_P3RO_isolated_constitutive_reference_passed_limited_archived_P3RP_documentary_applicability_archived_micrometric_extension_paused_P3RQ_resolved_depression_geometry_passed_limited_archived_P3RR_functional_pass_temporal_negative_archived_P3RS_retrospective_momentum_mixing_mechanism_archived",
     "P4": "complete_limited_live_energy_evaporation_external_atmosphere_P4RA_passed_limited_archived_P4RB_passed_limited_archived_P4RC_passed_limited_archived_P4RD_passed_limited_archived_P4RE_passed_limited_archived_P4RF_passed_limited_archived_P4RG_passed_limited_archived_P4RH_passed_limited_archived_P4RI_completed_limited_F_R_not_supported_archived_dry_horizon_paused_P4RJ_completed_limited_H1J_not_supported_archived_thermal_screen_paused",
     "P5": "complete_limited_grain_class_live_feedback_P5RA_passed_limited_archived_finite_rock_regolith_P5RB_completed_limited_H1B_not_supported_archived_weathering_integration_paused",
     "P6": "complete_limited_integrated_territorial_archive_verified",
@@ -479,7 +479,9 @@
     "evidence/P3/P3RQ_coordinator_readback.json",
     "research/P3/P3R_R_PROTOCOLO_RETENCION_DERRAME.md",
     "https://github.com/mxlzz/nilo-worldlab/tree/cb67159042638c4da6311a082274dad18385689a/evidence/P3/P3RR",
-    "evidence/P3/P3RR_coordinator_readback.json"
+    "evidence/P3/P3RR_coordinator_readback.json",
+    "evidence/P3/P3RS/result.json",
+    "evidence/P3/P3RS/coordinator_audit.json"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -506,9 +508,10 @@
     "research/P3/P3R_O_DICTAMEN.md",
     "research/P3/P3R_P_DICTAMEN.md",
     "research/P3/P3R_Q_DICTAMEN.md",
-    "research/P3/P3R_R_DICTAMEN.md"
+    "research/P3/P3R_R_DICTAMEN.md",
+    "research/P3/P3R_S_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "0ba3b300bf4f6571eb930c8bf3657779e9e09b08",
+  "last_confirmed_non_state_write": "91761aaf69b7654454dbc5c342467732f2111b16",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
