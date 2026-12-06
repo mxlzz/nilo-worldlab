@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "P3RH_retry_archive_audit",
-  "next_action": "Consultar retry47672053122; verificar H1-M/H1-P separadas, gates y auditoría, conservar ambos runs. Si falla, no relanzar automáticamente. No merge/pago.",
-  "scientific_next": "P3RH_retry_archive_audit",
+  "current_task": "P3RI_pulse_memory_surface_drainage_compatibility",
+  "next_action": "Evaluar transferencia prospectiva de memoria de pulso P3RH a drenaje superficial con salida y geometría territorial, distinguir descarga de acumulación cerrada y H1-P no confirmada; comparar tiempos/contratos y proveedores existentes, no prolongar H para forzar positivo ni integrar G histórico por inercia. P3RH archivada, sin merge/pago.",
+  "scientific_next": "P3RI_pulse_memory_surface_drainage_compatibility",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -19,7 +19,7 @@
     "P1_D": "passed_retrospective_functional_audit",
     "P1": "complete_limited_unilateral_environmental_consequence",
     "P2": "complete_documentary_approved_direction",
-    "P3": "complete_limited_reciprocal_hydromorphodynamics_P3RA_passed_limited_archived_lateral_groundwater_return_P3RB_passed_limited_archived_inventory_enthalpy_replay_P3RC_passed_limited_archived_disjoint_infiltration_recharge_return_energy_P3RD_passed_limited_archived_topdown_remap_P3RE_passed_limited_archived_surface_class_access_contract_P3RF_passed_limited_archived_live_stratified_groundwater_surface_feedback_P3RG_passed_limited_archived_origin_diagnostic_P3RH_active",
+    "P3": "complete_limited_reciprocal_hydromorphodynamics_P3RA_passed_limited_archived_lateral_groundwater_return_P3RB_passed_limited_archived_inventory_enthalpy_replay_P3RC_passed_limited_archived_disjoint_infiltration_recharge_return_energy_P3RD_passed_limited_archived_topdown_remap_P3RE_passed_limited_archived_surface_class_access_contract_P3RF_passed_limited_archived_live_stratified_groundwater_surface_feedback_P3RG_passed_limited_archived_origin_diagnostic_P3RH_completed_limited_archived_H1M_supported_H1P_not_supported",
     "P4": "complete_limited_live_energy_evaporation_external_atmosphere_P4RA_passed_limited_archived_P4RB_passed_limited_archived_P4RC_passed_limited_archived_P4RD_passed_limited_archived_P4RE_passed_limited_archived_P4RF_passed_limited_archived_P4RG_passed_limited_archived_P4RH_passed_limited_archived_P4RI_completed_limited_F_R_not_supported_archived_dry_horizon_paused_P4RJ_completed_limited_H1J_not_supported_archived_thermal_screen_paused",
     "P5": "complete_limited_grain_class_live_feedback_P5RA_passed_limited_archived_finite_rock_regolith_P5RB_completed_limited_H1B_not_supported_archived_weathering_integration_paused",
     "P6": "complete_limited_integrated_territorial_archive_verified",
@@ -449,7 +449,9 @@
     "evidence/P3/P3RE/coordinator_audit.json",
     "https://github.com/mxlzz/nilo-worldlab/tree/118d15669bc16f66bb3d22ea582103843c5a6b5e/evidence/P3/P3RF",
     "evidence/P3/P3RG/result.json",
-    "evidence/P3/P3RG/coordinator_audit.json"
+    "evidence/P3/P3RG/coordinator_audit.json",
+    "https://github.com/mxlzz/nilo-worldlab/tree/e22770e9644376f4a09ba59a076aca30be2a77f9/evidence/P3/P3RH_retry",
+    "https://github.com/mxlzz/nilo-worldlab/tree/e22770e9644376f4a09ba59a076aca30be2a77f9/evidence/P3/P3RH"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -465,9 +467,10 @@
     "research/P3/P3R_D_DICTAMEN.md",
     "research/P3/P3R_E_DICTAMEN.md",
     "research/P3/P3R_F_DICTAMEN.md",
-    "research/P3/P3R_G_DICTAMEN.md"
+    "research/P3/P3R_G_DICTAMEN.md",
+    "research/P3/P3R_H_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "3bd4312d6dc2f748600bc50a81c2253472b234d5",
+  "last_confirmed_non_state_write": "cf522a838ebfbf64b0c64d6332b093c64ca438b0",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -491,22 +494,5 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-06",
-  "active_units": [
-    {
-      "id": "P3R-H",
-      "lane": "hydrological_memory",
-      "branch": "research/p3r-hydrological-memory",
-      "base": "c5c3470cd89de96f9b63636accab00d080f0a110",
-      "phase": "instrument_retry_running",
-      "dependencies": [
-        "P3RG archived"
-      ],
-      "protocol": "research/P3/P3R_H_PROTOCOLO_MEMORIA_HIDROLOGICA.md",
-      "budget": "2500 retry advances + 2 failed-prefix advances; sole free retry",
-      "run_id": 47672053122,
-      "launch_commit": "731f18d89e5c6f47f7306d98d61f8ef9aa297890",
-      "failed_run_id": 47671833689,
-      "failed_evidence": "f19acd6f5e448420b07b3b7123dff6240e30b3fd"
-    }
-  ]
+  "active_units": []
 }
