@@ -1,0 +1,430 @@
+﻿2026-12-06T10:18:34.0697640Z Current runner version: '2.338.2'
+2026-12-06T10:18:34.0715992Z ##[group]Runner Image Provisioner
+2026-12-06T10:18:34.0716656Z Hosted Compute Agent
+2026-12-06T10:18:34.0717065Z Version: 20261111.635
+2026-12-06T10:18:34.0717538Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-06T10:18:34.0718081Z Build Date: 2026-11-11T01:49:01Z
+2026-12-06T10:18:34.0718839Z Worker ID: {0df8e2e8-9c22-41d9-abbf-613e86a4a57e}
+2026-12-06T10:18:34.0719363Z Region: us-west-2
+2026-12-06T10:18:34.0719752Z Cloud: AWS
+2026-12-06T10:18:34.0720144Z ##[endgroup]
+2026-12-06T10:18:34.0721104Z ##[group]Operating System
+2026-12-06T10:18:34.0721574Z Ubuntu
+2026-12-06T10:18:34.0721963Z 24.04.5
+2026-12-06T10:18:34.0722322Z LTS
+2026-12-06T10:18:34.0722682Z ##[endgroup]
+2026-12-06T10:18:34.0723092Z ##[group]Runner Image
+2026-12-06T10:18:34.0723536Z Image: ubuntu-24.04
+2026-12-06T10:18:34.0723948Z Version: 20261129.29.1
+2026-12-06T10:18:34.0724828Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-06T10:18:34.0726352Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-06T10:18:34.0727036Z ##[endgroup]
+2026-12-06T10:18:34.0727873Z ##[group]GITHUB_TOKEN Permissions
+2026-12-06T10:18:34.0729696Z Contents: read
+2026-12-06T10:18:34.0730173Z Metadata: read
+2026-12-06T10:18:34.0730573Z ##[endgroup]
+2026-12-06T10:18:34.0732142Z Secret source: Actions
+2026-12-06T10:18:34.0732826Z Cache mode: write
+2026-12-06T10:18:34.0733326Z Prepare workflow directory
+2026-12-06T10:18:34.1001609Z Prepare all required actions
+2026-12-06T10:18:34.1039003Z Getting action download info
+2026-12-06T10:18:34.4628825Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-06T10:18:35.6894182Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-12-06T10:18:35.8705720Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-06T10:18:36.2430456Z Complete job name: horizon
+2026-12-06T10:18:36.3187913Z ##[group]Run actions/checkout@v4
+2026-12-06T10:18:36.3189445Z with:
+2026-12-06T10:18:36.3190281Z   persist-credentials: false
+2026-12-06T10:18:36.3191215Z   sparse-checkout-cone-mode: false
+2026-12-06T10:18:36.3193237Z   sparse-checkout: /experiments/
+/evidence/P4/P4RH/
+/evidence/P3/RBD_SOURCE/
+/research/P3/RBD_SOURCE_MANIFEST.json
+/research/P4/P4R_I_PROTOCOLO_HORIZONTE_LOCAL.md
+
+2026-12-06T10:18:36.3195539Z   repository: mxlzz/nilo-worldlab
+2026-12-06T10:18:36.3202513Z   token: ***
+2026-12-06T10:18:36.3203336Z   ssh-strict: true
+2026-12-06T10:18:36.3204114Z   ssh-user: git
+2026-12-06T10:18:36.3204851Z   clean: true
+2026-12-06T10:18:36.3205603Z   fetch-depth: 1
+2026-12-06T10:18:36.3206445Z   fetch-tags: false
+2026-12-06T10:18:36.3207291Z   show-progress: true
+2026-12-06T10:18:36.3208097Z   lfs: false
+2026-12-06T10:18:36.3209022Z   submodules: false
+2026-12-06T10:18:36.3209897Z   set-safe-directory: true
+2026-12-06T10:18:36.3210857Z   allow-unsafe-pr-checkout: false
+2026-12-06T10:18:36.3212225Z env:
+2026-12-06T10:18:36.3213184Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-06T10:18:36.3214379Z   OPENBLAS_NUM_THREADS: 1
+2026-12-06T10:18:36.3215231Z   OMP_NUM_THREADS: 1
+2026-12-06T10:18:36.3216024Z   MKL_NUM_THREADS: 1
+2026-12-06T10:18:36.3216824Z ##[endgroup]
+2026-12-06T10:18:38.5045477Z Syncing repository: mxlzz/nilo-worldlab
+2026-12-06T10:18:38.5046924Z ##[group]Getting Git version info
+2026-12-06T10:18:38.5047422Z Working directory is '/home/runner/work/nilo-worldlab/nilo-worldlab'
+2026-12-06T10:18:38.5048121Z [command]/usr/bin/git version
+2026-12-06T10:18:38.6086394Z git version 2.56.1
+2026-12-06T10:18:38.6100532Z ##[endgroup]
+2026-12-06T10:18:38.6111683Z Temporarily overriding HOME='/home/runner/work/_temp/8ae4b220-fd28-4a6b-bc6c-c95d783dfde8' before making global git config changes
+2026-12-06T10:18:38.6112717Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T10:18:38.6115660Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nilo-worldlab/nilo-worldlab
+2026-12-06T10:18:38.6522714Z Deleting the contents of '/home/runner/work/nilo-worldlab/nilo-worldlab'
+2026-12-06T10:18:38.6525817Z ##[group]Initializing the repository
+2026-12-06T10:18:38.6529568Z [command]/usr/bin/git init /home/runner/work/nilo-worldlab/nilo-worldlab
+2026-12-06T10:18:38.7354485Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-06T10:18:38.7355373Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-06T10:18:38.7356309Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-06T10:18:38.7356836Z hint: call:
+2026-12-06T10:18:38.7358313Z hint:
+2026-12-06T10:18:38.7359107Z hint: 	git config --global init.defaultBranch <name>
+2026-12-06T10:18:38.7359473Z hint:
+2026-12-06T10:18:38.7359877Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-06T10:18:38.7360591Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-06T10:18:38.7361102Z hint:
+2026-12-06T10:18:38.7361430Z hint: 	git branch -m <name>
+2026-12-06T10:18:38.7361759Z hint:
+2026-12-06T10:18:38.7362219Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-06T10:18:38.7363150Z Initialized empty Git repository in /home/runner/work/nilo-worldlab/nilo-worldlab/.git/
+2026-12-06T10:18:38.7376365Z [command]/usr/bin/git remote add origin https://github.com/mxlzz/nilo-worldlab
+2026-12-06T10:18:38.7439303Z ##[endgroup]
+2026-12-06T10:18:38.7439865Z ##[group]Disabling automatic garbage collection
+2026-12-06T10:18:38.7443097Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-06T10:18:38.7468604Z ##[endgroup]
+2026-12-06T10:18:38.7469286Z ##[group]Setting up auth
+2026-12-06T10:18:38.7473638Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T10:18:38.7501643Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-06T10:18:38.9002811Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T10:18:38.9027936Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-06T10:18:38.9187413Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T10:18:38.9216354Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-06T10:18:38.9376663Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-06T10:18:38.9406467Z ##[endgroup]
+2026-12-06T10:18:38.9407123Z ##[group]Fetching the repository
+2026-12-06T10:18:38.9419837Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --filter=blob:none --depth=1 origin +b808e9388daa6d6a5aa17bfa61c7aed594478cc8:refs/remotes/origin/research/p4r-air-transport
+2026-12-06T10:18:39.4007691Z From https://github.com/mxlzz/nilo-worldlab
+2026-12-06T10:18:39.4008325Z  * [new ref]         b808e9388daa6d6a5aa17bfa61c7aed594478cc8 -> origin/research/p4r-air-transport
+2026-12-06T10:18:39.4017290Z ##[endgroup]
+2026-12-06T10:18:39.4017850Z ##[group]Determining the checkout info
+2026-12-06T10:18:39.4018294Z ##[endgroup]
+2026-12-06T10:18:39.4018973Z ##[group]Setting up sparse checkout
+2026-12-06T10:18:39.4026458Z [command]/usr/bin/git config core.sparseCheckout true
+2026-12-06T10:18:39.4047935Z [command]/usr/bin/git rev-parse --git-path info/sparse-checkout
+2026-12-06T10:18:39.4070008Z .git/info/sparse-checkout
+2026-12-06T10:18:39.4074641Z ##[endgroup]
+2026-12-06T10:18:39.4075214Z ##[group]Checking out the ref
+2026-12-06T10:18:39.4077957Z [command]/usr/bin/git checkout --progress --force -B research/p4r-air-transport refs/remotes/origin/research/p4r-air-transport
+2026-12-06T10:18:39.9471415Z Switched to a new branch 'research/p4r-air-transport'
+2026-12-06T10:18:39.9482177Z branch 'research/p4r-air-transport' set up to track 'origin/research/p4r-air-transport'.
+2026-12-06T10:18:39.9488228Z ##[endgroup]
+2026-12-06T10:18:39.9529415Z [command]/usr/bin/git log -1 --format=%H
+2026-12-06T10:18:39.9550716Z b808e9388daa6d6a5aa17bfa61c7aed594478cc8
+2026-12-06T10:18:39.9558639Z ##[group]Removing auth
+2026-12-06T10:18:39.9561506Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T10:18:39.9583785Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-06T10:18:39.9749555Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T10:18:39.9769522Z http.https://github.com/.extraheader
+2026-12-06T10:18:39.9775879Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-06T10:18:39.9799742Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-06T10:18:39.9951468Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T10:18:39.9975833Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-06T10:18:40.0126281Z ##[endgroup]
+2026-12-06T10:18:40.0330486Z ##[group]Run actions/setup-python@v5
+2026-12-06T10:18:40.0330828Z with:
+2026-12-06T10:18:40.0331078Z   python-version: 3.13.18
+2026-12-06T10:18:40.0331349Z   check-latest: false
+2026-12-06T10:18:40.0333301Z   token: ***
+2026-12-06T10:18:40.0333533Z   update-environment: true
+2026-12-06T10:18:40.0333826Z   allow-prereleases: false
+2026-12-06T10:18:40.0334072Z   freethreaded: false
+2026-12-06T10:18:40.0334298Z env:
+2026-12-06T10:18:40.0334575Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-06T10:18:40.0334898Z   OPENBLAS_NUM_THREADS: 1
+2026-12-06T10:18:40.0335159Z   OMP_NUM_THREADS: 1
+2026-12-06T10:18:40.0335381Z   MKL_NUM_THREADS: 1
+2026-12-06T10:18:40.0335624Z ##[endgroup]
+2026-12-06T10:18:40.1401362Z ##[group]Installed versions
+2026-12-06T10:18:40.2187393Z (node:2224) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-06T10:18:40.2188863Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-06T10:18:40.2189497Z Successfully set up CPython (3.13.18)
+2026-12-06T10:18:40.2190342Z ##[endgroup]
+2026-12-06T10:18:40.2386712Z ##[group]Run test -f evidence/P3/RBD_SOURCE/source.zip
+2026-12-06T10:18:40.2387332Z [36;1mtest -f evidence/P3/RBD_SOURCE/source.zip[0m
+2026-12-06T10:18:40.2387939Z [36;1mtest -f evidence/P3/RBD_SOURCE/archive_manifest.json[0m
+2026-12-06T10:18:40.2388663Z [36;1mtest -f evidence/P4/P4RH/p4rh-coupled.zip[0m
+2026-12-06T10:18:40.2389318Z [36;1mpython -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0[0m
+2026-12-06T10:18:40.2389897Z [36;1mmkdir p4ri-env[0m
+2026-12-06T10:18:40.2390255Z [36;1mpython -m pip freeze > p4ri-env/pip-freeze.txt[0m
+2026-12-06T10:18:40.2390733Z [36;1mlscpu > p4ri-env/lscpu.txt[0m
+2026-12-06T10:18:40.2391094Z [36;1mpython -VV > p4ri-env/python.txt[0m
+2026-12-06T10:18:40.2391490Z [36;1mgit rev-parse HEAD > p4ri-env/head.txt[0m
+2026-12-06T10:18:40.2392128Z [36;1mdiff -u experiments/p4rh_coupled.py experiments/p4ri_coupled.py > p4ri-env/h-i.diff || test "$?" = 1[0m
+2026-12-06T10:18:40.2393012Z [36;1mpython -m py_compile experiments/p4ri_coupled.py experiments/p4ri_horizon.py[0m
+2026-12-06T10:18:40.7016153Z shell: /usr/bin/bash -e {0}
+2026-12-06T10:18:40.7016975Z env:
+2026-12-06T10:18:40.7017402Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-06T10:18:40.7017893Z   OPENBLAS_NUM_THREADS: 1
+2026-12-06T10:18:40.7018289Z   OMP_NUM_THREADS: 1
+2026-12-06T10:18:40.7018892Z   MKL_NUM_THREADS: 1
+2026-12-06T10:18:40.7019267Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-06T10:18:40.7019908Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-12-06T10:18:40.7020470Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-06T10:18:40.7021033Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-06T10:18:40.7021503Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-06T10:18:40.7021967Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-12-06T10:18:40.7022432Z ##[endgroup]
+2026-12-06T10:18:44.3652753Z Collecting numpy==2.5.5
+2026-12-06T10:18:44.4189852Z   Downloading numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+2026-12-06T10:18:44.5083453Z Collecting scipy==1.18.1
+2026-12-06T10:18:44.5171375Z   Downloading scipy-1.18.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+2026-12-06T10:18:44.5564137Z Collecting xarray==2026.9.0
+2026-12-06T10:18:44.5652700Z   Downloading xarray-2026.9.0-py3-none-any.whl.metadata (12 kB)
+2026-12-06T10:18:44.6708275Z Collecting landlab==2.11.0
+2026-12-06T10:18:44.6805462Z   Downloading landlab-2.11.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (11 kB)
+2026-12-06T10:18:44.6985019Z Collecting packaging>=24.2 (from xarray==2026.9.0)
+2026-12-06T10:18:44.7072072Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+2026-12-06T10:18:44.7947810Z Collecting pandas>=2.2 (from xarray==2026.9.0)
+2026-12-06T10:18:44.8034792Z   Downloading pandas-3.1.2-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (16 kB)
+2026-12-06T10:18:44.8219871Z Collecting bmipy (from landlab==2.11.0)
+2026-12-06T10:18:44.8992297Z   Downloading bmipy-2.0.1-py3-none-any.whl.metadata (2.7 kB)
+2026-12-06T10:18:44.9874503Z Collecting matplotlib (from landlab==2.11.0)
+2026-12-06T10:18:44.9962335Z   Downloading matplotlib-3.11.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (80 kB)
+2026-12-06T10:18:45.0552395Z Collecting netcdf4 (from landlab==2.11.0)
+2026-12-06T10:18:45.0637307Z   Downloading netcdf4-1.7.5.1.post1-cp311-abi3-manylinux_2_28_x86_64.whl.metadata (1.7 kB)
+2026-12-06T10:18:45.1527307Z Collecting py-richdem (from landlab==2.11.0)
+2026-12-06T10:18:45.1623545Z   Downloading py_richdem-2.2.0rc3-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (3.0 kB)
+2026-12-06T10:18:45.1919069Z Collecting pyyaml (from landlab==2.11.0)
+2026-12-06T10:18:45.2007573Z   Downloading pyyaml-6.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+2026-12-06T10:18:45.2171281Z Collecting pyshp!=2.3.0 (from landlab==2.11.0)
+2026-12-06T10:18:45.2280849Z   Downloading pyshp-3.1.11-py3-none-any.whl.metadata (81 kB)
+2026-12-06T10:18:45.3207586Z Collecting requireit (from landlab==2.11.0)
+2026-12-06T10:18:45.3299942Z   Downloading requireit-0.12.0-py3-none-any.whl.metadata (15 kB)
+2026-12-06T10:18:45.3479238Z Collecting rich-click (from landlab==2.11.0)
+2026-12-06T10:18:45.3561791Z   Downloading rich_click-1.9.9-py3-none-any.whl.metadata (7.4 kB)
+2026-12-06T10:18:45.3921169Z Collecting statsmodels (from landlab==2.11.0)
+2026-12-06T10:18:45.4020320Z   Downloading statsmodels-0.15.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.6 kB)
+2026-12-06T10:18:45.4202820Z Collecting python-dateutil>=2.9.0 (from pandas>=2.2->xarray==2026.9.0)
+2026-12-06T10:18:45.4286159Z   Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+2026-12-06T10:18:45.4444544Z Collecting tzdata (from python-dateutil>=2.9.0->pandas>=2.2->xarray==2026.9.0)
+2026-12-06T10:18:45.4532695Z   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+2026-12-06T10:18:45.4924544Z Collecting black (from bmipy->landlab==2.11.0)
+2026-12-06T10:18:45.5013723Z   Downloading black-26.12.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (124 kB)
+2026-12-06T10:18:45.5342962Z Collecting click (from bmipy->landlab==2.11.0)
+2026-12-06T10:18:45.5430317Z   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+2026-12-06T10:18:45.5580828Z Collecting jinja2 (from bmipy->landlab==2.11.0)
+2026-12-06T10:18:45.5666172Z   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+2026-12-06T10:18:45.5811943Z Collecting mypy-extensions>=0.4.3 (from black->bmipy->landlab==2.11.0)
+2026-12-06T10:18:45.5899599Z   Downloading mypy_extensions-1.2.0-py3-none-any.whl.metadata (1.1 kB)
+2026-12-06T10:18:45.6050639Z Collecting pathspec>=1.0.0 (from black->bmipy->landlab==2.11.0)
+2026-12-06T10:18:45.6137149Z   Downloading pathspec-1.1.1-py3-none-any.whl.metadata (14 kB)
+2026-12-06T10:18:45.6337867Z Collecting platformdirs>=2 (from black->bmipy->landlab==2.11.0)
+2026-12-06T10:18:45.6421210Z   Downloading platformdirs-4.14.9-py3-none-any.whl.metadata (5.7 kB)
+2026-12-06T10:18:45.6636148Z Collecting pytokens~=0.4.0 (from black->bmipy->landlab==2.11.0)
+2026-12-06T10:18:45.6723125Z   Downloading pytokens-0.4.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+2026-12-06T10:18:45.7134762Z Collecting MarkupSafe>=2.0 (from jinja2->bmipy->landlab==2.11.0)
+2026-12-06T10:18:45.7220784Z   Downloading markupsafe-3.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+2026-12-06T10:18:45.7670514Z Collecting contourpy>=1.0.1 (from matplotlib->landlab==2.11.0)
+2026-12-06T10:18:45.7755552Z   Downloading contourpy-1.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+2026-12-06T10:18:45.7897406Z Collecting cycler>=0.10 (from matplotlib->landlab==2.11.0)
+2026-12-06T10:18:45.7976927Z   Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+2026-12-06T10:18:45.8923831Z Collecting fonttools>=4.28.2 (from matplotlib->landlab==2.11.0)
+2026-12-06T10:18:45.9013055Z   Downloading fonttools-4.69.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+2026-12-06T10:18:45.9647536Z Collecting kiwisolver>=1.3.1 (from matplotlib->landlab==2.11.0)
+2026-12-06T10:18:45.9735758Z   Downloading kiwisolver-1.5.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+2026-12-06T10:18:46.0856477Z Collecting pillow>=9 (from matplotlib->landlab==2.11.0)
+2026-12-06T10:18:46.0946212Z   Downloading pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+2026-12-06T10:18:46.1152483Z Collecting pyparsing>=3 (from matplotlib->landlab==2.11.0)
+2026-12-06T10:18:46.1239329Z   Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+2026-12-06T10:18:46.1612114Z Collecting cftime (from netcdf4->landlab==2.11.0)
+2026-12-06T10:18:46.1702786Z   Downloading cftime-1.6.6.1-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (8.8 kB)
+2026-12-06T10:18:46.1873546Z Collecting certifi (from netcdf4->landlab==2.11.0)
+2026-12-06T10:18:46.1954028Z   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+2026-12-06T10:18:46.2211928Z Collecting rich>=12 (from rich-click->landlab==2.11.0)
+2026-12-06T10:18:46.2297994Z   Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+2026-12-06T10:18:46.2464606Z Collecting markdown-it-py>=2.2.0 (from rich>=12->rich-click->landlab==2.11.0)
+2026-12-06T10:18:46.2545338Z   Downloading markdown_it_py-4.3.0-py3-none-any.whl.metadata (7.9 kB)
+2026-12-06T10:18:46.2967321Z Collecting pygments<3.0.0,>=2.13.0 (from rich>=12->rich-click->landlab==2.11.0)
+2026-12-06T10:18:46.3053256Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+2026-12-06T10:18:46.3188810Z Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=12->rich-click->landlab==2.11.0)
+2026-12-06T10:18:46.3272980Z   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+2026-12-06T10:18:46.3438807Z Collecting patsy>=0.5.6 (from statsmodels->landlab==2.11.0)
+2026-12-06T10:18:46.3522871Z   Downloading patsy-1.0.3-py2.py3-none-any.whl.metadata (3.7 kB)
+2026-12-06T10:18:46.3683626Z Collecting formulaic>=1.1.0 (from statsmodels->landlab==2.11.0)
+2026-12-06T10:18:46.3765118Z   Downloading formulaic-1.2.2-py3-none-any.whl.metadata (7.0 kB)
+2026-12-06T10:18:46.3919389Z Collecting interface-meta>=1.2.0 (from formulaic>=1.1.0->statsmodels->landlab==2.11.0)
+2026-12-06T10:18:46.3999823Z   Downloading interface_meta-2.0.1-py3-none-any.whl.metadata (6.4 kB)
+2026-12-06T10:18:46.4267146Z Collecting narwhals>=1.17 (from formulaic>=1.1.0->statsmodels->landlab==2.11.0)
+2026-12-06T10:18:46.4351168Z   Downloading narwhals-2.30.0-py3-none-any.whl.metadata (15 kB)
+2026-12-06T10:18:46.4539868Z Collecting typing-extensions>=4.2.0 (from formulaic>=1.1.0->statsmodels->landlab==2.11.0)
+2026-12-06T10:18:46.4620047Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+2026-12-06T10:18:46.6886744Z Collecting wrapt>=1.17.0rc1 (from formulaic>=1.1.0->statsmodels->landlab==2.11.0)
+2026-12-06T10:18:46.6973709Z   Downloading wrapt-2.6.0.dev1-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (7.6 kB)
+2026-12-06T10:18:46.7110341Z Downloading numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+2026-12-06T10:18:47.0663307Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 51.1 MB/s  0:00:00
+2026-12-06T10:18:47.0751419Z Downloading scipy-1.18.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+2026-12-06T10:18:47.2542393Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 198.1 MB/s  0:00:00
+2026-12-06T10:18:47.2627484Z Downloading xarray-2026.9.0-py3-none-any.whl (1.4 MB)
+2026-12-06T10:18:47.2693726Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 241.8 MB/s  0:00:00
+2026-12-06T10:18:47.2790428Z Downloading landlab-2.11.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (52.7 MB)
+2026-12-06T10:18:51.9567637Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 52.7/52.7 MB 11.2 MB/s  0:00:04
+2026-12-06T10:18:51.9653692Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+2026-12-06T10:18:51.9760678Z Downloading pandas-3.1.2-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.0 MB)
+2026-12-06T10:18:52.0171942Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.0/12.0 MB 299.9 MB/s  0:00:00
+2026-12-06T10:18:52.0276400Z Downloading pyshp-3.1.11-py3-none-any.whl (77 kB)
+2026-12-06T10:18:52.0375083Z Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+2026-12-06T10:18:52.1140427Z Downloading bmipy-2.0.1-py3-none-any.whl (8.4 kB)
+2026-12-06T10:18:52.1267910Z Downloading black-26.12.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (2.0 MB)
+2026-12-06T10:18:52.1359994Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 239.3 MB/s  0:00:00
+2026-12-06T10:18:52.1442416Z Downloading pytokens-0.4.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (268 kB)
+2026-12-06T10:18:52.1541995Z Downloading click-8.5.1-py3-none-any.whl (126 kB)
+2026-12-06T10:18:52.1638899Z Downloading mypy_extensions-1.2.0-py3-none-any.whl (5.1 kB)
+2026-12-06T10:18:52.1733755Z Downloading pathspec-1.1.1-py3-none-any.whl (57 kB)
+2026-12-06T10:18:52.1828802Z Downloading platformdirs-4.14.9-py3-none-any.whl (94 kB)
+2026-12-06T10:18:52.1924969Z Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+2026-12-06T10:18:52.2018692Z Downloading markupsafe-3.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (23 kB)
+2026-12-06T10:18:52.2113450Z Downloading matplotlib-3.11.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.9 MB)
+2026-12-06T10:18:52.2438831Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.9/9.9 MB 310.7 MB/s  0:00:00
+2026-12-06T10:18:52.2522776Z Downloading contourpy-1.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (384 kB)
+2026-12-06T10:18:52.2628955Z Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+2026-12-06T10:18:52.2727273Z Downloading fonttools-4.69.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.7 MB)
+2026-12-06T10:18:52.2963174Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.7/6.7 MB 293.2 MB/s  0:00:00
+2026-12-06T10:18:52.3053286Z Downloading kiwisolver-1.5.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.5 MB)
+2026-12-06T10:18:52.3135628Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 185.9 MB/s  0:00:00
+2026-12-06T10:18:52.3240992Z Downloading pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+2026-12-06T10:18:52.3614174Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 195.8 MB/s  0:00:00
+2026-12-06T10:18:52.3699963Z Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+2026-12-06T10:18:52.3795016Z Downloading netcdf4-1.7.5.1.post1-cp311-abi3-manylinux_2_28_x86_64.whl (10.6 MB)
+2026-12-06T10:18:52.4285428Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.6/10.6 MB 218.1 MB/s  0:00:00
+2026-12-06T10:18:52.4376749Z Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+2026-12-06T10:18:52.4549837Z Downloading cftime-1.6.6.1-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (1.7 MB)
+2026-12-06T10:18:52.4615782Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 326.3 MB/s  0:00:00
+2026-12-06T10:18:52.4710182Z Downloading py_richdem-2.2.0rc3-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (768 kB)
+2026-12-06T10:18:52.4783567Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 768.1/768.1 kB 125.2 MB/s  0:00:00
+2026-12-06T10:18:52.4865629Z Downloading pyyaml-6.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (838 kB)
+2026-12-06T10:18:52.4903835Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 838.5/838.5 kB 237.1 MB/s  0:00:00
+2026-12-06T10:18:52.4993192Z Downloading requireit-0.12.0-py3-none-any.whl (11 kB)
+2026-12-06T10:18:52.5088662Z Downloading rich_click-1.9.9-py3-none-any.whl (71 kB)
+2026-12-06T10:18:52.5186799Z Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+2026-12-06T10:18:52.5287301Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+2026-12-06T10:18:52.5334405Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 313.1 MB/s  0:00:00
+2026-12-06T10:18:52.5418871Z Downloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+2026-12-06T10:18:52.5530564Z Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+2026-12-06T10:18:52.5653965Z Downloading statsmodels-0.15.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (12.1 MB)
+2026-12-06T10:18:52.6346808Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.1/12.1 MB 175.0 MB/s  0:00:00
+2026-12-06T10:18:52.6430922Z Downloading formulaic-1.2.2-py3-none-any.whl (118 kB)
+2026-12-06T10:18:52.6531639Z Downloading interface_meta-2.0.1-py3-none-any.whl (15 kB)
+2026-12-06T10:18:52.6626171Z Downloading narwhals-2.30.0-py3-none-any.whl (510 kB)
+2026-12-06T10:18:52.6737462Z Downloading patsy-1.0.3-py2.py3-none-any.whl (233 kB)
+2026-12-06T10:18:52.6834718Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+2026-12-06T10:18:52.6949603Z Downloading wrapt-2.6.0.dev1-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (248 kB)
+2026-12-06T10:18:52.7050860Z Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+2026-12-06T10:18:53.2614414Z Installing collected packages: wrapt, tzdata, typing-extensions, requireit, pyyaml, pytokens, pyshp, pyparsing, pygments, platformdirs, pillow, pathspec, packaging, numpy, narwhals, mypy-extensions, mdurl, MarkupSafe, kiwisolver, interface-meta, fonttools, cycler, click, certifi, scipy, python-dateutil, py-richdem, patsy, markdown-it-py, jinja2, contourpy, cftime, black, rich, pandas, netcdf4, matplotlib, bmipy, xarray, rich-click, formulaic, statsmodels, landlab
+2026-12-06T10:19:09.3506385Z 
+2026-12-06T10:19:09.3539872Z Successfully installed MarkupSafe-3.0.4 black-26.12.0 bmipy-2.0.1 certifi-2026.11.20 cftime-1.6.6.1 click-8.5.1 contourpy-1.4.0 cycler-0.12.1 fonttools-4.69.1 formulaic-1.2.2 interface-meta-2.0.1 jinja2-3.1.6 kiwisolver-1.5.1 landlab-2.11.0 markdown-it-py-4.3.0 matplotlib-3.11.2 mdurl-0.1.2 mypy-extensions-1.2.0 narwhals-2.30.0 netcdf4-1.7.5.1.post1 numpy-2.5.5 packaging-26.4 pandas-3.1.2 pathspec-1.1.1 patsy-1.0.3 pillow-13.0.0 platformdirs-4.14.9 py-richdem-2.2.0rc3 pygments-2.21.0 pyparsing-3.3.3 pyshp-3.1.11 python-dateutil-4.0.0 pytokens-0.4.1 pyyaml-6.0.4 requireit-0.12.0 rich-15.0.0 rich-click-1.9.9 scipy-1.18.1 statsmodels-0.15.0 typing-extensions-4.16.0 tzdata-2026.6 wrapt-2.6.0.dev1 xarray-2026.9.0
+2026-12-06T10:19:09.6994100Z ##[group]Run python experiments/p4ri_horizon.py produce p4ri-producer p4ri-checkpoint
+2026-12-06T10:19:09.6994607Z [36;1mpython experiments/p4ri_horizon.py produce p4ri-producer p4ri-checkpoint[0m
+2026-12-06T10:19:09.7023804Z shell: /usr/bin/bash -e {0}
+2026-12-06T10:19:09.7024119Z env:
+2026-12-06T10:19:09.7024393Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-06T10:19:09.7024701Z   OPENBLAS_NUM_THREADS: 1
+2026-12-06T10:19:09.7024977Z   OMP_NUM_THREADS: 1
+2026-12-06T10:19:09.7025237Z   MKL_NUM_THREADS: 1
+2026-12-06T10:19:09.7025506Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-06T10:19:09.7025864Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-12-06T10:19:09.7026228Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-06T10:19:09.7026578Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-06T10:19:09.7026906Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-06T10:19:09.7027352Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-12-06T10:19:09.7027641Z ##[endgroup]
+2026-12-06T10:19:41.8022017Z WORLD_P4RI_PRODUCER {"effects": {"max_E_J": 4038.171928226948, "max_H_m3": 5.153766531679205e-05, "max_relief_m": 1.3162160054536187e-05}, "experiment": "P4RI", "gates": {"complete": true, "observation": true, "parents": true}, "hypotheses": {"F": "not_supported", "R": "not_supported", "no_mix_return_kg": 0.0, "relative_evap_difference": 0.001172335298387226}, "status": "completed_limited", "wall_s": 28.351961841000005}
+2026-12-06T10:19:42.0171957Z ##[group]Run rm -rf rbd-upstream
+2026-12-06T10:19:42.0172300Z [36;1mrm -rf rbd-upstream[0m
+2026-12-06T10:19:42.0172661Z [36;1mpython experiments/p4ri_horizon.py consume p4ri-checkpoint p4ri-consumer[0m
+2026-12-06T10:19:42.0201516Z shell: /usr/bin/bash -e {0}
+2026-12-06T10:19:42.0201804Z env:
+2026-12-06T10:19:42.0202121Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-06T10:19:42.0202457Z   OPENBLAS_NUM_THREADS: 1
+2026-12-06T10:19:42.0202677Z   OMP_NUM_THREADS: 1
+2026-12-06T10:19:42.0202920Z   MKL_NUM_THREADS: 1
+2026-12-06T10:19:42.0203206Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-06T10:19:42.0203583Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-12-06T10:19:42.0203961Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-06T10:19:42.0204281Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-06T10:19:42.0204832Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-06T10:19:42.0205162Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-12-06T10:19:42.0205485Z ##[endgroup]
+2026-12-06T10:19:50.2065432Z ##[group]Run python experiments/p4ri_horizon.py compare p4ri-producer p4ri-consumer p4ri-comparison.json
+2026-12-06T10:19:50.2066030Z [36;1mpython experiments/p4ri_horizon.py compare p4ri-producer p4ri-consumer p4ri-comparison.json[0m
+2026-12-06T10:19:50.2094231Z shell: /usr/bin/bash -e {0}
+2026-12-06T10:19:50.2094603Z env:
+2026-12-06T10:19:50.2094891Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-06T10:19:50.2095227Z   OPENBLAS_NUM_THREADS: 1
+2026-12-06T10:19:50.2095509Z   OMP_NUM_THREADS: 1
+2026-12-06T10:19:50.2095760Z   MKL_NUM_THREADS: 1
+2026-12-06T10:19:50.2096034Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-06T10:19:50.2096413Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-12-06T10:19:50.2096808Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-06T10:19:50.2097172Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-06T10:19:50.2097584Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-06T10:19:50.2097933Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-12-06T10:19:50.2098212Z ##[endgroup]
+2026-12-06T10:19:51.4977234Z WORLD_P4RI_JSON {"cases": {"dry": {"attempted_step": 480, "cond_kg": 0.0, "cpu_s": 14.082612804, "evap_kg": 1.0348131712450384, "first_cond_epoch": null, "last_epoch": 480, "last_owner": "94b8e89be6f5982e03b4d3f7b8893c88443926cc0d3272987d8858ce21a8e8ca", "max_feedback_streak": 220, "max_residuals": {"enthalpy_res_J": 0.00015985965728759766, "max_energy_op": 4.346597052062862e-06, "signed_step_enthalpy_J": 9.34116542339325e-07, "signed_step_water_kg": 1.929204625911174e-12, "solid_res_m3": 2.842170943040401e-14, "water_res_kg": 1.3642420526593924e-11}, "observation_fork_exact": true, "peak_rss_kib": 219592, "status": "passed", "steps": 220, "wall_s": 14.084243060000006}, "no_mix": {"attempted_step": 480, "cond_kg": 0.0, "cpu_s": 13.794550654, "evap_kg": 1.0336014437880217, "first_cond_epoch": null, "last_epoch": 480, "last_owner": "8dc231c911eaa7fd5567872bed6f669467bd955e761c80e9e7d6169f707d2131", "max_feedback_streak": 220, "max_residuals": {"enthalpy_res_J": 0.00015783309936523438, "max_energy_op": 4.276966137695126e-06, "signed_step_enthalpy_J": 9.275972843170166e-07, "signed_step_water_kg": 1.5186540049390664e-12, "solid_res_m3": 1.4210854715202004e-14, "water_res_kg": 2.091837814077735e-11}, "peak_rss_kib": 242376, "status": "passed", "steps": 220, "wall_s": 13.795487394000006}}, "corruptions_rejected": ["territory", "sidecar", "graph", "epoch", "version"], "effects": {"max_E_J": 4038.171928226948, "max_H_m3": 5.153766531679205e-05, "max_relief_m": 1.3162160054536187e-05}, "hypotheses": {"F": "not_supported", "R": "not_supported", "no_mix_return_kg": 0.0, "relative_evap_difference": 0.001172335298387226}, "restart_exact": true, "status": "completed_limited"}
+2026-12-06T10:19:51.7015839Z ##[group]Run actions/upload-artifact@v4
+2026-12-06T10:19:51.7016105Z with:
+2026-12-06T10:19:51.7016337Z   name: p4ri-horizon
+2026-12-06T10:19:51.7016675Z   path: p4ri-env/
+p4ri-producer/
+p4ri-checkpoint/
+p4ri-consumer/
+p4ri-comparison.json
+
+2026-12-06T10:19:51.7017047Z   retention-days: 30
+2026-12-06T10:19:51.7017299Z   if-no-files-found: warn
+2026-12-06T10:19:51.7017531Z   compression-level: 6
+2026-12-06T10:19:51.7017788Z   overwrite: false
+2026-12-06T10:19:51.7018011Z   include-hidden-files: false
+2026-12-06T10:19:51.7018240Z env:
+2026-12-06T10:19:51.7018805Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-06T10:19:51.7019174Z   OPENBLAS_NUM_THREADS: 1
+2026-12-06T10:19:51.7019492Z   OMP_NUM_THREADS: 1
+2026-12-06T10:19:51.7019707Z   MKL_NUM_THREADS: 1
+2026-12-06T10:19:51.7019955Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-06T10:19:51.7020368Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-12-06T10:19:51.7020899Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-06T10:19:51.7021279Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-06T10:19:51.7021609Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-06T10:19:51.7021965Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-12-06T10:19:51.7022253Z ##[endgroup]
+2026-12-06T10:19:51.8222940Z (node:2300) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-06T10:19:51.8223912Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-06T10:19:51.8417962Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-06T10:19:51.8420639Z The least common ancestor is /home/runner/work/nilo-worldlab/nilo-worldlab. This will be the root directory of the artifact
+2026-12-06T10:19:51.8421484Z With the provided path, there will be 102 files uploaded
+2026-12-06T10:19:51.8422326Z Artifact name is valid!
+2026-12-06T10:19:51.8422735Z Root directory input is valid!
+2026-12-06T10:19:52.3821943Z Beginning upload of artifact content to blob storage
+2026-12-06T10:19:52.8264052Z (node:2300) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-06T10:19:53.8859153Z Uploaded bytes 5799256
+2026-12-06T10:19:53.9793940Z Finished uploading artifact content to blob storage!
+2026-12-06T10:19:53.9794853Z SHA256 digest of uploaded artifact zip is 7a70e054704d993fa0da2c895948e4a20b57e49bb1f7551ee7ce132031fa4867
+2026-12-06T10:19:53.9795542Z Finalizing artifact upload
+2026-12-06T10:19:54.3734261Z Artifact p4ri-horizon.zip successfully finalized. Artifact ID 15982920986
+2026-12-06T10:19:54.3735118Z Artifact p4ri-horizon has been successfully uploaded! Final size is 5799256 bytes. Artifact ID is 15982920986
+2026-12-06T10:19:54.3739225Z Artifact download URL: https://github.com/mxlzz/nilo-worldlab/actions/runs/47637737381/artifacts/15982920986
+2026-12-06T10:19:54.3895866Z Post job cleanup.
+2026-12-06T10:19:54.4807556Z (node:2312) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-06T10:19:54.4808243Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-06T10:19:54.4911596Z Post job cleanup.
+2026-12-06T10:19:54.5624765Z [command]/usr/bin/git version
+2026-12-06T10:19:54.5660907Z git version 2.56.1
+2026-12-06T10:19:54.5694652Z Temporarily overriding HOME='/home/runner/work/_temp/6f2a8579-0edc-4065-a270-c364bf97f0d5' before making global git config changes
+2026-12-06T10:19:54.5695558Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T10:19:54.5700782Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nilo-worldlab/nilo-worldlab
+2026-12-06T10:19:54.5732004Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T10:19:54.5757846Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-06T10:19:54.5927401Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T10:19:54.5962537Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-06T10:19:54.6122748Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T10:19:54.6151335Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-06T10:19:54.6463085Z Cleaning up orphan processes
+2026-12-06T10:19:54.6749734Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

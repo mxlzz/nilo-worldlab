@@ -1,0 +1,65 @@
+{
+  "diagnostics": {
+    "dry": {
+      "cond_kg": 0.0,
+      "evap_kg": 1.0348131712450384,
+      "gross_transport_kg": 0.0200471145570516,
+      "max_feedback_streak": 220,
+      "q_max": 0.008556423111981543,
+      "samples": [
+        260,
+        261,
+        315,
+        370,
+        425,
+        480
+      ],
+      "steps": 220,
+      "suppression_range": [
+        0.04070458855499115,
+        0.38646934012247913
+      ]
+    },
+    "no_mix": {
+      "cond_kg": 0.0,
+      "evap_kg": 1.0336014437880217,
+      "gross_transport_kg": 0.0,
+      "max_feedback_streak": 220,
+      "q_max": 0.00855675330143799,
+      "samples": [
+        260,
+        261,
+        315,
+        370,
+        425,
+        480
+      ],
+      "steps": 220,
+      "suppression_range": [
+        0.040753204243082375,
+        0.38836204367131044
+      ]
+    },
+    "restart": {
+      "cond_kg": 0.0,
+      "evap_kg": 0.45948655757245577,
+      "gross_transport_kg": 0.013271667478968902,
+      "max_feedback_streak": 110,
+      "q_max": 0.008556423111981543,
+      "samples": [
+        370,
+        425,
+        480
+      ],
+      "steps": 110,
+      "suppression_range": [
+        0.2348961651723791,
+        0.38646934012247913
+      ]
+    }
+  },
+  "relative_evap_difference": 0.001172335298387226,
+  "scope": "all retained rows, sampled trace hashes, checkpoint bytes, observation fork, restart suffix, outcomes; no physical rerun; not all step arrays retained",
+  "status": "passed",
+  "steps_audited": 550
+}
