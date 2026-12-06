@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "result_blob": "c6ac75fa1f0f4b51924f70f0f704cebc7845ae11",
+  "result_commit": "0bf47da2f0962865939658141b1084cf996f6a54",
+  "checks": {
+    "source_control": true,
+    "depth": true,
+    "film": true,
+    "source_label": true,
+    "rate": true,
+    "manning": true,
+    "claims": true,
+    "zero_steps": true
+  },
+  "scope": "Autoverificación separada por ecuaciones inversas y controles de resumen, no ejecución nativa, no rehash independiente."
+}
