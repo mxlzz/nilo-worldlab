@@ -5,7 +5,7 @@
   "status": "running",
   "stage": "E8",
   "current_task": "P3RR_resolved_material_retention_spill",
-  "next_action": "P3RR preparado; lanzar workflow una vez y verificar G-I/G-F/G-T y evidencia.",
+  "next_action": "Verificar P3RR run47706681611, rama research/p3r-resolved-spill; cotejar G-I/G-F/G-T, flujo sill/frontera, balances, restart y manifiesto antes de decidir. No repetir ni acoplar automáticamente.",
   "scientific_next": "P3RR_resolved_material_retention_spill",
   "scientific_state": {
     "E0_E6": "provisional_limited",
@@ -505,7 +505,7 @@
     "research/P3/P3R_P_DICTAMEN.md",
     "research/P3/P3R_Q_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "1e512e6282fe4adf241f203110c49e2e09968971",
+  "last_confirmed_non_state_write": "e9a3e3ff4e36ce6df33ba6da33f3c8e32abf3f8b",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -539,9 +539,11 @@
         "P3RQ",
         "P3RJ"
       ],
-      "phase": "prepared_pending_workflow",
+      "phase": "running",
       "budget": "12020 owner advances, 1 public runner 5min, zero paid",
-      "next_action": "Launch once; verify signed sill and boundary fluxes, retention contrast, temporal robustness, restart and archive."
+      "next_action": "Inspect run and immutable archive; verify integrity, functional contrast, temporal robustness, restart, observation and cost. Do not repeat.",
+      "launch_commit": "567b072a1a90e63f3826f7df6f7c933bc11d306b",
+      "run_id": 47706681611
     }
   ]
 }
