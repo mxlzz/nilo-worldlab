@@ -1,0 +1,24 @@
+{
+  "status": "verified_instrument_failure",
+  "archive_commit": "6ad6397186b42eeb2c056e0621a99136f4e1c467",
+  "run_id": 47689007462,
+  "checks": {
+    "archive_inventory": true,
+    "prefix_count": true,
+    "sub_positive": true,
+    "sub_residual_match": true,
+    "sub_depth_match": true,
+    "sub_q_match": true,
+    "negative_status": true
+  },
+  "source_blobs": {
+    "summary": "cc21bf45a0b022d0939137fc1916e5a996fab83b",
+    "manifest": "edfe90a4c97d84712f63cdf1cb2aa4862c6a6746",
+    "first_row": "e1d323c674bb9798cd74366cd4a0d3205d8d4135",
+    "scipy": "e05c6cd033fda83db120f5db1bbc24c777f3949f",
+    "landlab": "e81230cd19e800aac8e3983c711343c37d673859"
+  },
+  "predicted_micro_native_residual_m3": 3.190405107365718e-11,
+  "tighter_secant_diagnostic_residual_m3": 5.717472393966527e-21,
+  "scope": "Readback and scalar algebra only; rejected native step not archived, cause plausible not confirmed; no new physical steps, no independent rehash."
+}
