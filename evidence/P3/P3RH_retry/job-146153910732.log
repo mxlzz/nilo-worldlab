@@ -1,0 +1,143 @@
+﻿2026-12-06T16:19:05.7461307Z Current runner version: '2.338.2'
+2026-12-06T16:19:05.7487439Z ##[group]Runner Image Provisioner
+2026-12-06T16:19:05.7488345Z Hosted Compute Agent
+2026-12-06T16:19:05.7489064Z Version: 20261111.635
+2026-12-06T16:19:05.7489745Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-06T16:19:05.7490487Z Build Date: 2026-11-11T01:49:01Z
+2026-12-06T16:19:05.7491439Z Worker ID: {6220038a-f9dc-40b5-9eb5-c0d5ca250570}
+2026-12-06T16:19:05.7492186Z Region: eastus
+2026-12-06T16:19:05.7492875Z Cloud: Azure
+2026-12-06T16:19:05.7493444Z ##[endgroup]
+2026-12-06T16:19:05.7495088Z ##[group]Operating System
+2026-12-06T16:19:05.7495879Z Ubuntu
+2026-12-06T16:19:05.7496430Z 24.04.5
+2026-12-06T16:19:05.7497037Z LTS
+2026-12-06T16:19:05.7497577Z ##[endgroup]
+2026-12-06T16:19:05.7498140Z ##[group]Runner Image
+2026-12-06T16:19:05.7498801Z Image: ubuntu-24.04
+2026-12-06T16:19:05.7499374Z Version: 20261129.29.1
+2026-12-06T16:19:05.7500763Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-06T16:19:05.7502582Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-06T16:19:05.7503640Z ##[endgroup]
+2026-12-06T16:19:05.7504804Z ##[group]GITHUB_TOKEN Permissions
+2026-12-06T16:19:05.7506917Z Contents: write
+2026-12-06T16:19:05.7507600Z Metadata: read
+2026-12-06T16:19:05.7508724Z ##[endgroup]
+2026-12-06T16:19:05.7511314Z Secret source: Actions
+2026-12-06T16:19:05.7512973Z Cache mode: write
+2026-12-06T16:19:05.7514246Z Prepare workflow directory
+2026-12-06T16:19:05.7877048Z Prepare all required actions
+2026-12-06T16:19:05.7928217Z Getting action download info
+2026-12-06T16:19:06.0205877Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-06T16:19:06.3334355Z Complete job name: audit
+2026-12-06T16:19:06.4385897Z ##[group]Run actions/checkout@v4
+2026-12-06T16:19:06.4386912Z with:
+2026-12-06T16:19:06.4387646Z   repository: mxlzz/nilo-worldlab
+2026-12-06T16:19:06.4392297Z   token: ***
+2026-12-06T16:19:06.4392954Z   ssh-strict: true
+2026-12-06T16:19:06.4393536Z   ssh-user: git
+2026-12-06T16:19:06.4394176Z   persist-credentials: true
+2026-12-06T16:19:06.4394868Z   clean: true
+2026-12-06T16:19:06.4395440Z   sparse-checkout-cone-mode: true
+2026-12-06T16:19:06.4396126Z   fetch-depth: 1
+2026-12-06T16:19:06.4396757Z   fetch-tags: false
+2026-12-06T16:19:06.4397398Z   show-progress: true
+2026-12-06T16:19:06.4398014Z   lfs: false
+2026-12-06T16:19:06.4398774Z   submodules: false
+2026-12-06T16:19:06.4399584Z   set-safe-directory: true
+2026-12-06T16:19:06.4400776Z   allow-unsafe-pr-checkout: false
+2026-12-06T16:19:06.4402567Z ##[endgroup]
+2026-12-06T16:19:06.7235647Z Syncing repository: mxlzz/nilo-worldlab
+2026-12-06T16:19:06.7239860Z ##[group]Getting Git version info
+2026-12-06T16:19:06.7242230Z Working directory is '/home/runner/work/nilo-worldlab/nilo-worldlab'
+2026-12-06T16:19:06.7245566Z [command]/usr/bin/git version
+2026-12-06T16:19:06.7322729Z git version 2.56.1
+2026-12-06T16:19:06.7346258Z ##[endgroup]
+2026-12-06T16:19:06.7375512Z Temporarily overriding HOME='/home/runner/work/_temp/1c99b26e-8e62-41f1-8043-d376670700e1' before making global git config changes
+2026-12-06T16:19:06.7381478Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T16:19:06.7385014Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nilo-worldlab/nilo-worldlab
+2026-12-06T16:19:06.7450021Z Deleting the contents of '/home/runner/work/nilo-worldlab/nilo-worldlab'
+2026-12-06T16:19:06.7458939Z ##[group]Initializing the repository
+2026-12-06T16:19:06.7471586Z [command]/usr/bin/git init /home/runner/work/nilo-worldlab/nilo-worldlab
+2026-12-06T16:19:06.7593505Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-06T16:19:06.7596940Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-06T16:19:06.7600465Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-06T16:19:06.7605089Z hint: call:
+2026-12-06T16:19:06.7606773Z hint:
+2026-12-06T16:19:06.7627766Z hint: 	git config --global init.defaultBranch <name>
+2026-12-06T16:19:06.7630552Z hint:
+2026-12-06T16:19:06.7633410Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-06T16:19:06.7637610Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-06T16:19:06.7640693Z hint:
+2026-12-06T16:19:06.7642584Z hint: 	git branch -m <name>
+2026-12-06T16:19:06.7644561Z hint:
+2026-12-06T16:19:06.7647100Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-06T16:19:06.7651559Z Initialized empty Git repository in /home/runner/work/nilo-worldlab/nilo-worldlab/.git/
+2026-12-06T16:19:06.7658216Z [command]/usr/bin/git remote add origin https://github.com/mxlzz/nilo-worldlab
+2026-12-06T16:19:06.7764852Z ##[endgroup]
+2026-12-06T16:19:06.7767913Z ##[group]Disabling automatic garbage collection
+2026-12-06T16:19:06.7770878Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-06T16:19:06.7848298Z ##[endgroup]
+2026-12-06T16:19:06.7851481Z ##[group]Setting up auth
+2026-12-06T16:19:06.7863725Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T16:19:06.7905552Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-06T16:19:06.8406638Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T16:19:06.8473071Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-06T16:19:06.8753916Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T16:19:06.8803595Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-06T16:19:06.9052680Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-06T16:19:06.9119734Z ##[endgroup]
+2026-12-06T16:19:06.9122423Z ##[group]Fetching the repository
+2026-12-06T16:19:06.9136810Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +63eeda4f30995e17bdddb4bb3bd61c818b525d51:refs/remotes/origin/research/p3r-hydrological-memory
+2026-12-06T16:19:08.9490596Z From https://github.com/mxlzz/nilo-worldlab
+2026-12-06T16:19:08.9492983Z  * [new ref]         63eeda4f30995e17bdddb4bb3bd61c818b525d51 -> origin/research/p3r-hydrological-memory
+2026-12-06T16:19:08.9496295Z ##[endgroup]
+2026-12-06T16:19:08.9497104Z ##[group]Determining the checkout info
+2026-12-06T16:19:08.9499473Z ##[endgroup]
+2026-12-06T16:19:08.9505746Z [command]/usr/bin/git sparse-checkout disable
+2026-12-06T16:19:08.9577656Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-06T16:19:08.9619317Z ##[group]Checking out the ref
+2026-12-06T16:19:08.9624633Z [command]/usr/bin/git checkout --progress --force -B research/p3r-hydrological-memory refs/remotes/origin/research/p3r-hydrological-memory
+2026-12-06T16:19:09.3728050Z Switched to a new branch 'research/p3r-hydrological-memory'
+2026-12-06T16:19:09.3733064Z branch 'research/p3r-hydrological-memory' set up to track 'origin/research/p3r-hydrological-memory'.
+2026-12-06T16:19:09.3788849Z ##[endgroup]
+2026-12-06T16:19:09.3847625Z [command]/usr/bin/git log -1 --format=%H
+2026-12-06T16:19:09.3889758Z 63eeda4f30995e17bdddb4bb3bd61c818b525d51
+2026-12-06T16:19:09.4135095Z ##[group]Run set -euo pipefail
+2026-12-06T16:19:09.4135539Z [36;1mset -euo pipefail[0m
+2026-12-06T16:19:09.4135821Z [36;1md=evidence/P3/P3RH_retry[0m
+2026-12-06T16:19:09.4136103Z [36;1mstatus=0[0m
+2026-12-06T16:19:09.4136503Z [36;1mnode experiments/p3rh_audit.mjs "$d" > "$d/audit_corrected.log" 2>&1 || status=$?[0m
+2026-12-06T16:19:09.4137209Z [36;1mcat "$d/audit_corrected.log"[0m
+2026-12-06T16:19:09.4137532Z [36;1mgit config user.name "github-actions[bot]"[0m
+2026-12-06T16:19:09.4137991Z [36;1mgit config user.email "41898282+github-actions[bot]@users.noreply.github.com"[0m
+2026-12-06T16:19:09.4138461Z [36;1mgit add "$d/audit_corrected.log"[0m
+2026-12-06T16:19:09.4138920Z [36;1mif test -f "$d/coordinator_audit.json"; then git add "$d/coordinator_audit.json"; fi[0m
+2026-12-06T16:19:09.4139488Z [36;1mgit commit -m "evidence: retain P3RH corrected archive-only audit"[0m
+2026-12-06T16:19:09.4140047Z [36;1mgit push origin HEAD:refs/heads/research/p3r-hydrological-memory[0m
+2026-12-06T16:19:09.4140467Z [36;1mexit "$status"[0m
+2026-12-06T16:19:09.4187556Z shell: /usr/bin/bash -e {0}
+2026-12-06T16:19:09.4187863Z ##[endgroup]
+2026-12-06T16:19:10.1504819Z WORLD_P3RH_AUDIT {"status":"passed","checks":{"rows":true,"counts":true,"independent":true,"observed":true,"fork":true,"restart":true,"H1M":true,"H1P":true},"H1M":true,"H1P":false,"results":{"active":{"status":"passed","count":600,"max":{"q":5.293955920339377e-23,"lq":4.1359030627651384e-25,"I":0,"D":8.470329472543003e-22,"R":3.2626522339992623e-55,"O":0,"lI":0,"lD":1.6940658945086007e-21,"lR":1.0097419586828951e-28,"lO":1.232595164407831e-32,"h":1.6653345369377348e-16,"endpoint":1.0587911840678754e-21,"U":2.039157646249539e-56,"S":2.7755575615628914e-16,"H":0,"lU":3.2311742677852644e-27,"lS":1.3552527156068805e-20,"lH":7.888609052210118e-31,"water":2.9753977059954195e-14,"label":2.42861286636753e-17,"rain":0},"tot":{"rain":0.00960000000000002,"D7":0.002751158716009079,"D":0.002751158716009079,"R":0.00011400117400589514,"O":0.000114001174005951,"q":0.00034170157214671263,"postR12":0.0001117669029761623,"postO12":0.000111766902976429,"postLO12":6.219557648471709e-15,"finalLH12":6.219562725944492e-15},"chain":true,"valid":true,"numeric":true},"no_rain":{"status":"passed","count":600,"max":{"q":0,"lq":0,"I":0,"D":0,"R":0,"O":0,"lI":0,"lD":0,"lR":0,"lO":0,"h":0,"endpoint":0,"U":0,"S":0,"H":0,"lU":0,"lS":0,"lH":0,"water":0,"label":0,"rain":0},"tot":{"rain":0,"D7":0,"D":0,"R":0,"O":0,"q":0,"postR12":0,"postO12":0,"postLO12":0,"finalLH12":0},"chain":true,"valid":true,"numeric":true},"no_gw":{"status":"passed","count":600,"max":{"q":0,"lq":0,"I":0,"D":8.470329472543003e-22,"R":0,"O":0,"lI":0,"lD":1.6940658945086007e-21,"lR":0,"lO":0,"h":0,"endpoint":0,"U":0,"S":0,"H":0,"lU":0,"lS":1.3552527156068805e-20,"lH":0,"water":3.9968028886505635e-15,"label":2.2551405187698492e-17,"rain":0},"tot":{"rain":0.00960000000000002,"D7":0.002751158716009079,"D":0.002751158716009079,"R":0,"O":0,"q":0,"postR12":0,"postO12":0,"postLO12":0,"finalLH12":0},"chain":true,"valid":true,"numeric":true},"fork_K0":{"status":"passed","count":20,"max":{"q":0,"lq":0,"I":0,"D":8.470329472543003e-22,"R":0,"O":0,"lI":0,"lD":1.6940658945086007e-21,"lR":0,"lO":0,"h":0,"endpoint":0,"U":0,"S":0,"H":0,"lU":0,"lS":0,"lH":0,"water":1.1546319456101628e-14,"label":3.469446951953614e-18,"rain":0},"tot":{"rain":0.00960000000000002,"D7":0.00011488930018632624,"D":0.00011488930018632624,"R":0,"O":0,"q":0,"postR12":0,"postO12":0,"postLO12":0,"finalLH12":5.077472782522437e-21},"chain":true,"valid":true,"numeric":true}},"unique_rows_recalculated":1820,"duplicate_rows_compared":680,"scope":"Independent JS recomputation of water and label transfers, all unique rows; native proposals not rerun, digest chain strings compared, same researcher; no independent owner SHA rehash."}
+2026-12-06T16:19:10.7079628Z [research/p3r-hydrological-memory e4605a1] evidence: retain P3RH corrected archive-only audit
+2026-12-06T16:19:10.7080580Z  2 files changed, 189 insertions(+)
+2026-12-06T16:19:10.7081876Z  create mode 100644 evidence/P3/P3RH_retry/audit_corrected.log
+2026-12-06T16:19:10.7082451Z  create mode 100644 evidence/P3/P3RH_retry/coordinator_audit.json
+2026-12-06T16:19:12.0127033Z To https://github.com/mxlzz/nilo-worldlab
+2026-12-06T16:19:12.0127925Z    63eeda4..e4605a1  HEAD -> research/p3r-hydrological-memory
+2026-12-06T16:19:12.0289770Z Post job cleanup.
+2026-12-06T16:19:12.1185440Z [command]/usr/bin/git version
+2026-12-06T16:19:12.1231586Z git version 2.56.1
+2026-12-06T16:19:12.1285383Z Temporarily overriding HOME='/home/runner/work/_temp/583bc114-cc88-45f0-8367-22d36e563e10' before making global git config changes
+2026-12-06T16:19:12.1286843Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T16:19:12.1290272Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nilo-worldlab/nilo-worldlab
+2026-12-06T16:19:12.1353710Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T16:19:12.1405735Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-06T16:19:12.1725721Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T16:19:12.1755837Z http.https://github.com/.extraheader
+2026-12-06T16:19:12.1771391Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-06T16:19:12.1836697Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-06T16:19:12.2109506Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T16:19:12.2164520Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-06T16:19:12.2585838Z Cleaning up orphan processes
+2026-12-06T16:19:12.3056989Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
