@@ -5,7 +5,7 @@
   "status": "running",
   "stage": "E8",
   "current_task": "P3RM_ideal_drainage_constitutive_reference",
-  "next_action": "Prerregistrar P3RM banco independiente una celda inclinada con referencia analítica q=C h^p para Manning y laminar liso, evaluar KinwaveImplicitOverlandFlow nativo weight1 y exponentes por separado, ledger, cutoff, seco/cerrado, precisión, restart y costo. No repetir K ni relajar gate, no calibración, no GDP/G/merge/pago; pausar si no discrimina.",
+  "next_action": "P3RM preparado en rama aislada; lanzar workflow una vez y verificar evidencia, integridad, precisión analítica y discriminación.",
   "scientific_next": "P3RM_ideal_drainage_constitutive_reference",
   "scientific_state": {
     "E0_E6": "provisional_limited",
@@ -462,7 +462,8 @@
     "https://github.com/mxlzz/nilo-worldlab/tree/d5e9c53ababa6554936f434f35c427d89b081271/evidence/P3/P3RK",
     "evidence/P3/P3RK_coordinator_readback.json",
     "evidence/P3/P3RL/result.json",
-    "evidence/P3/P3RL/coordinator_audit.json"
+    "evidence/P3/P3RL/coordinator_audit.json",
+    "research/P3/P3R_M_PROTOCOLO_REFERENCIA_CONSTITUTIVA.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -485,7 +486,7 @@
     "research/P3/P3R_K_DICTAMEN.md",
     "research/P3/P3R_L_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "423ecd6cfa59a5f942eae97bad9aceb821a8321f",
+  "last_confirmed_non_state_write": "c5dbc29026a510a4cd1f7b96b719cdcdd05308c0",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -509,5 +510,18 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-06",
-  "active_units": []
+  "active_units": [
+    {
+      "id": "P3RM",
+      "branch": "research/p3r-constitutive-reference",
+      "base": "421e7bed2bb5db9bf65d09f46ffda2d75973f7b7",
+      "protocol": "research/P3/P3R_M_PROTOCOLO_REFERENCIA_CONSTITUTIVA.md",
+      "dependencies": [
+        "P3RL"
+      ],
+      "phase": "prepared_pending_workflow",
+      "budget": "8770 owner advances, 1 public runner 5min, zero paid",
+      "next_action": "Launch branch workflow once; inspect native topology, ledger, analytic accuracy and discrimination, restart and archive."
+    }
+  ]
 }
