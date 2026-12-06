@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "P3RH_prospective_hydrological_memory_pulse",
-  "next_action": "Prerregistrar y ejecutar contraste prospectivo de memoria hidrológica bajo pulso localizado y reposo desde equilibrio hidráulico definido, controles sin lluvia y K0, distinguir retorno de agua inicial por desplazamiento de lluvia recargada. No reconstruir G histórico ni ampliar F por inercia; transición profunda en pausa reversible. Sin merge/pago.",
-  "scientific_next": "P3RH_prospective_hydrological_memory_pulse",
+  "current_task": "P3RH_run_archive_audit",
+  "next_action": "Consultar run47671833689, verificar H1-M/H1-P separadas, gates y auditoría; archivar job completo, comprobar datos retenidos y cerrar o diagnosticar fallo. No G histórico, sin merge/pago.",
+  "scientific_next": "P3RH_run_archive_audit",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -19,7 +19,7 @@
     "P1_D": "passed_retrospective_functional_audit",
     "P1": "complete_limited_unilateral_environmental_consequence",
     "P2": "complete_documentary_approved_direction",
-    "P3": "complete_limited_reciprocal_hydromorphodynamics_P3RA_passed_limited_archived_lateral_groundwater_return_P3RB_passed_limited_archived_inventory_enthalpy_replay_P3RC_passed_limited_archived_disjoint_infiltration_recharge_return_energy_P3RD_passed_limited_archived_topdown_remap_P3RE_passed_limited_archived_surface_class_access_contract_P3RF_passed_limited_archived_live_stratified_groundwater_surface_feedback_P3RG_passed_limited_archived_origin_diagnostic",
+    "P3": "complete_limited_reciprocal_hydromorphodynamics_P3RA_passed_limited_archived_lateral_groundwater_return_P3RB_passed_limited_archived_inventory_enthalpy_replay_P3RC_passed_limited_archived_disjoint_infiltration_recharge_return_energy_P3RD_passed_limited_archived_topdown_remap_P3RE_passed_limited_archived_surface_class_access_contract_P3RF_passed_limited_archived_live_stratified_groundwater_surface_feedback_P3RG_passed_limited_archived_origin_diagnostic_P3RH_active",
     "P4": "complete_limited_live_energy_evaporation_external_atmosphere_P4RA_passed_limited_archived_P4RB_passed_limited_archived_P4RC_passed_limited_archived_P4RD_passed_limited_archived_P4RE_passed_limited_archived_P4RF_passed_limited_archived_P4RG_passed_limited_archived_P4RH_passed_limited_archived_P4RI_completed_limited_F_R_not_supported_archived_dry_horizon_paused_P4RJ_completed_limited_H1J_not_supported_archived_thermal_screen_paused",
     "P5": "complete_limited_grain_class_live_feedback_P5RA_passed_limited_archived_finite_rock_regolith_P5RB_completed_limited_H1B_not_supported_archived_weathering_integration_paused",
     "P6": "complete_limited_integrated_territorial_archive_verified",
@@ -467,7 +467,7 @@
     "research/P3/P3R_F_DICTAMEN.md",
     "research/P3/P3R_G_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "2b2f7c31d22229e42aeccf8e685714d3eb3d10b5",
+  "last_confirmed_non_state_write": "2d0c51f148614f042700b1cd9198f93af650d219",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -491,5 +491,20 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-06",
-  "active_units": []
+  "active_units": [
+    {
+      "id": "P3R-H",
+      "lane": "hydrological_memory",
+      "branch": "research/p3r-hydrological-memory",
+      "base": "c5c3470cd89de96f9b63636accab00d080f0a110",
+      "phase": "bench_running",
+      "dependencies": [
+        "P3RG archived"
+      ],
+      "protocol": "research/P3/P3R_H_PROTOCOLO_MEMORIA_HIDROLOGICA.md",
+      "budget": "2500 advances max, public runner 5min, zero paid",
+      "run_id": 47671833689,
+      "launch_commit": "3673a0fee9fe6e0b4f0783e6c17750186e95b011"
+    }
+  ]
 }
