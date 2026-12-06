@@ -1,0 +1,81 @@
+name: WorldLab WL-SR-03A prospective formation
+on:
+  push:
+    branches: [research/wl-sr-03a]
+    paths: [.github/workflows/worldlab-wl-sr-03a.yml]
+permissions:
+  contents: write
+jobs:
+  formation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Formation and audit
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/P2/WL_SR_03A
+          mkdir -p "$d"
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          lscpu > "$d/lscpu.txt"
+          status=0
+          bash -euo pipefail -c '
+            git fetch --depth=1 origin 903feb127aefdec363597e6c9871394d55cb0da1
+            git fetch --depth=1 origin 5908c71d6e2cd34916f4bd809bce33d42406baa6
+            git show 903feb127aefdec363597e6c9871394d55cb0da1:experiments/wl_sr02_geometry.py > experiments/wl_sr02_geometry.py
+            git show 5908c71d6e2cd34916f4bd809bce33d42406baa6:experiments/p3rq_geometry.py > experiments/p3rq_geometry.py
+            test "$(git hash-object experiments/wl_sr02_geometry.py)" = "$(git rev-parse 903feb127aefdec363597e6c9871394d55cb0da1:experiments/wl_sr02_geometry.py)"
+            test "$(git hash-object experiments/p3rq_geometry.py)" = "$(git rev-parse 5908c71d6e2cd34916f4bd809bce33d42406baa6:experiments/p3rq_geometry.py)"
+            test "$(git hash-object experiments/p72k_integration.py)" = e724c7fb1d4f6c2ecd1ea7070f5c60526377eb71
+            test "$(git hash-object experiments/p6_horizon_r.py)" = 9cdd824bf9b0537a1f9ac50c6188e235260d077f
+            test "$(git hash-object experiments/p62_territory.py)" = ab7041eb0dd0e1131cde55bd99871a2d5afabf6c
+            git hash-object experiments/*.py
+          ' > "$d/source.log" 2>&1 || status=$?
+          if test "$status" = 0; then
+            python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0 > "$d/install.log" 2>&1 || status=$?
+          fi
+          python -m pip freeze > "$d/pip-freeze.txt"
+          if test "$status" = 0; then
+            python -m py_compile experiments/wl_sr03a_formation.py experiments/wl_sr03a_audit.py > "$d/compile.log" 2>&1 || status=$?
+          fi
+          if test "$status" = 0; then
+            python experiments/wl_sr03a_formation.py produce "$d/reference" "$d/checkpoint" > "$d/producer.log" 2>&1 || status=$?
+            cat "$d/producer.log"
+          fi
+          if test "$status" = 0; then
+            mv rbd-upstream rbd-producer
+            mkdir -p "$d/consumer"
+            python experiments/wl_sr03a_formation.py consume "$d/checkpoint" "$d/consumer/seed26061202_live" > "$d/consumer.log" 2>&1 || status=$?
+            cat "$d/consumer.log"
+          fi
+          if test "$status" = 0; then
+            python experiments/wl_sr03a_formation.py compare "$d/reference" "$d/consumer" "$d/compare.json" > "$d/compare.log" 2>&1 || status=$?
+            cat "$d/compare.log"
+          fi
+          if test "$status" = 0; then
+            python experiments/wl_sr03a_formation.py geometry "$d/reference" "$d/geometry" > "$d/geometry.log" 2>&1 || status=$?
+            cat "$d/geometry.log"
+          fi
+          if test "$status" = 0; then
+            python experiments/wl_sr03a_audit.py "$d" > "$d/audit.log" 2>&1 || status=$?
+            cat "$d/audit.log"
+          fi
+          printf '%s\n' "$status" > "$d/exit.txt"
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          git config user.name "worldlab-ci"
+          git config user.email "worldlab-ci@users.noreply.github.com"
+          git add "$d"
+          git commit -m "Archive WL-SR-03A evidence (status $status)"
+          git push origin HEAD:research/wl-sr-03a
+          exit "$status"
