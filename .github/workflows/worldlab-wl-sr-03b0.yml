@@ -1,0 +1,72 @@
+name: WorldLab WL-SR-03B0 geometric controls
+on:
+  push:
+    branches: [research/wl-sr-03b0]
+    paths: [.github/workflows/worldlab-wl-sr-03b0.yml]
+permissions:
+  contents: write
+jobs:
+  controls:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Prepare and audit controls
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/P2/WL_SR_03B0
+          src=evidence/P2/WL_SR_03A
+          mkdir -p "$d"
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          lscpu > "$d/lscpu.txt"
+          status=0
+          bash -euo pipefail -c '
+            git fetch --depth=1 origin c6572f4cd801c3cbf4d8cc331dc343dab7ce32a3
+            git fetch --depth=1 origin 903feb127aefdec363597e6c9871394d55cb0da1
+            git fetch --depth=1 origin 5908c71d6e2cd34916f4bd809bce33d42406baa6
+            git archive c6572f4cd801c3cbf4d8cc331dc343dab7ce32a3 evidence/P2/WL_SR_03A | tar -x
+            test "$(git hash-object evidence/P2/WL_SR_03A/manifest.sha256)" = 300b7c9630a47cc7a3a79cf1e5fb2177d068867e
+            sha256sum -c evidence/P2/WL_SR_03A/manifest.sha256
+            git show 903feb127aefdec363597e6c9871394d55cb0da1:experiments/wl_sr02_geometry.py > experiments/wl_sr02_geometry.py
+            git show 5908c71d6e2cd34916f4bd809bce33d42406baa6:experiments/p3rq_geometry.py > experiments/p3rq_geometry.py
+            test "$(git hash-object experiments/wl_sr02_geometry.py)" = 88c36c3d05cfec2d7e13301ac07e34bf3bd40245
+            test "$(git hash-object experiments/p3rq_geometry.py)" = "$(git rev-parse 5908c71d6e2cd34916f4bd809bce33d42406baa6:experiments/p3rq_geometry.py)"
+            git hash-object experiments/wl_sr03b0*.py
+          ' > "$d/source.log" 2>&1 || status=$?
+          if test "$status" = 0; then
+            python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0 > "$d/install.log" 2>&1 || status=$?
+          fi
+          python -m pip freeze > "$d/pip-freeze.txt"
+          if test "$status" = 0; then
+            python -m py_compile experiments/wl_sr03b0_controls.py experiments/wl_sr03b0_audit.py > "$d/compile.log" 2>&1 || status=$?
+          fi
+          if test "$status" = 0; then
+            python experiments/wl_sr03b0_controls.py "$src" "$d" > "$d/producer.log" 2>&1 || status=$?
+            cat "$d/producer.log"
+          fi
+          if test "$status" = 0; then
+            python experiments/wl_sr03b0_audit.py "$d" "$src" > "$d/audit.log" 2>&1 || status=$?
+            cat "$d/audit.log"
+          fi
+          if test -f "$src/manifest.sha256"; then
+            sha256sum -c "$src/manifest.sha256" > "$d/source_after.log" 2>&1 || status=$?
+          fi
+          printf '%s\n' "$status" > "$d/exit.txt"
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          git config user.name "worldlab-ci"
+          git config user.email "worldlab-ci@users.noreply.github.com"
+          git add "$d"
+          git commit -m "Archive WL-SR-03B0 evidence (status $status)"
+          git push origin HEAD:research/wl-sr-03b0
+          exit "$status"
