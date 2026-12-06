@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-worldlab",
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
-  "status": "ready",
+  "status": "running",
   "stage": "E8",
   "current_task": "P3RR_resolved_material_retention_spill",
-  "next_action": "Prerregistrar P3RR banco material retención/derrame resuelto con OverlandFlow P3RJ y geometría Q, contraste same-stock single/raised y subumbral/seco/cerrado, justificar reloj, CFL/fricción, medir flujo sill y frontera por separado, conservación, restart y costo; no imponer excedente como descarga, no repetir Q/P7.2 ni acoplar GDP/G; sin merge/pago.",
+  "next_action": "P3RR preparado; lanzar workflow una vez y verificar G-I/G-F/G-T y evidencia.",
   "scientific_next": "P3RR_resolved_material_retention_spill",
   "scientific_state": {
     "E0_E6": "provisional_limited",
@@ -476,7 +476,8 @@
     "evidence/P3/P3RP/coordinator_audit.json",
     "research/P3/P3R_Q_PROTOCOLO_GEOMETRIA_DEPRESIONES.md",
     "https://github.com/mxlzz/nilo-worldlab/tree/5908c71d6e2cd34916f4bd809bce33d42406baa6/evidence/P3/P3RQ",
-    "evidence/P3/P3RQ_coordinator_readback.json"
+    "evidence/P3/P3RQ_coordinator_readback.json",
+    "research/P3/P3R_R_PROTOCOLO_RETENCION_DERRAME.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -504,7 +505,7 @@
     "research/P3/P3R_P_DICTAMEN.md",
     "research/P3/P3R_Q_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "fc3dc1a89fe8fc5769fa84ccdfbea1127705223d",
+  "last_confirmed_non_state_write": "1e512e6282fe4adf241f203110c49e2e09968971",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -528,5 +529,19 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-06",
-  "active_units": []
+  "active_units": [
+    {
+      "id": "P3RR",
+      "branch": "research/p3r-resolved-spill",
+      "base": "c0075d386a86732a17b961bda12c869c9df708aa",
+      "protocol": "research/P3/P3R_R_PROTOCOLO_RETENCION_DERRAME.md",
+      "dependencies": [
+        "P3RQ",
+        "P3RJ"
+      ],
+      "phase": "prepared_pending_workflow",
+      "budget": "12020 owner advances, 1 public runner 5min, zero paid",
+      "next_action": "Launch once; verify signed sill and boundary fluxes, retention contrast, temporal robustness, restart and archive."
+    }
+  ]
 }
