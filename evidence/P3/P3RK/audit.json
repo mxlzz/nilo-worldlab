@@ -1,0 +1,117 @@
+{
+  "candidate_dt_s": null,
+  "cases": {
+    "closed0025": {
+      "H_m3": 0.00011400000000000047,
+      "corrections": 0,
+      "dry_skips": 0,
+      "first_export": null,
+      "limited_steps": 0,
+      "max_global_m3": 4.743384504624082e-19,
+      "max_local_m3": 6.774337798170803e-21,
+      "min_cfl_s": 83.7280741451589,
+      "out_m3": 0.0,
+      "q_out_final_m2_s": -0.0,
+      "rejected_inflow_m3": 0.0,
+      "steps": 4800
+    },
+    "dry1": {
+      "H_m3": 0.0,
+      "corrections": 0,
+      "dry_skips": 120,
+      "first_export": null,
+      "limited_steps": 0,
+      "max_global_m3": 0.0,
+      "max_local_m3": 0.0,
+      "min_cfl_s": null,
+      "out_m3": 0.0,
+      "q_out_final_m2_s": -0.0,
+      "rejected_inflow_m3": 0.0,
+      "steps": 120
+    },
+    "pulse0025": {
+      "H_m3": 7.031584799967026e-05,
+      "corrections": 0,
+      "dry_skips": 0,
+      "first_export": {
+        "out_m3": 3.495310510779639e-08,
+        "step": 1,
+        "t_s": 0.025
+      },
+      "limited_steps": 0,
+      "max_global_m3": 2.710505431213761e-19,
+      "max_local_m3": 6.77543639742185e-21,
+      "min_cfl_s": 83.7280741451589,
+      "out_m3": 4.368415200032979e-05,
+      "q_out_final_m2_s": 1.2149346799147318e-07,
+      "rejected_inflow_m3": 0.0,
+      "steps": 4800
+    },
+    "pulse005": {
+      "H_m3": 6.980007250245753e-05,
+      "corrections": 0,
+      "dry_skips": 0,
+      "first_export": {
+        "out_m3": 1.3981242043118556e-07,
+        "step": 1,
+        "t_s": 0.05
+      },
+      "limited_steps": 0,
+      "max_global_m3": 1.7618285302889447e-19,
+      "max_local_m3": 6.7713004943590845e-21,
+      "min_cfl_s": 83.7280741451589,
+      "out_m3": 4.419992749754252e-05,
+      "q_out_final_m2_s": 1.2157913475948073e-07,
+      "rejected_inflow_m3": 0.0,
+      "steps": 2400
+    },
+    "pulse01": {
+      "H_m3": 6.935438067231301e-05,
+      "corrections": 0,
+      "dry_skips": 0,
+      "first_export": {
+        "out_m3": 5.592496817247422e-07,
+        "step": 1,
+        "t_s": 0.1
+      },
+      "limited_steps": 0,
+      "max_global_m3": 1.6263032587282567e-19,
+      "max_local_m3": 6.7696461331339785e-21,
+      "min_cfl_s": 83.7280741451589,
+      "out_m3": 4.464561932768712e-05,
+      "q_out_final_m2_s": 1.2081861612672394e-07,
+      "rejected_inflow_m3": 0.0,
+      "steps": 1200
+    }
+  },
+  "convergence": {
+    "dF": true,
+    "dH": true,
+    "dO": true,
+    "nonincreasing": false
+  },
+  "integrity": {
+    "budget": true,
+    "checkpoint": true,
+    "closed": true,
+    "corruption": true,
+    "dry": true,
+    "observation": true,
+    "open": true,
+    "producer": true,
+    "restart": true
+  },
+  "metrics": {
+    "coarse": {
+      "dF": 0.003909577457408753,
+      "dH": 0.00612048916875697,
+      "dO": 0.004889833457318654
+    },
+    "fine": {
+      "dF": 0.004524346466778381,
+      "dH": 0.00575735805321665,
+      "dO": 0.004524346466778381
+    }
+  },
+  "status": "negative_convergence"
+}

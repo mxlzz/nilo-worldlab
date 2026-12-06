@@ -1,0 +1,1 @@
+{"rejected":["hash","epoch","schema","stock"],"stats":{"H":7.031584799967026e-05,"advances":2400,"corrections":0,"dry_skips":0,"end":4800,"first_export_m3":8.770511305435021e-09,"limited_steps":0,"max_local_m3":6.776263578034403e-21,"min_cfl_s":95.40059668104688,"out":4.368415200032979e-05,"rejected_inflow_m3":0.0,"source":0.000114,"start":2400,"wall_s":2.788806773000033}}
