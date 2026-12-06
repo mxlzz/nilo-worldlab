@@ -5,7 +5,7 @@
   "status": "running",
   "stage": "E8",
   "current_task": "P3RJ_dry_start_surface_drainage_preflight",
-  "next_action": "P3RJ preparado en rama aislada; lanzar workflow una vez y verificar evidencia, gates y auditoría; no acople GDP antes del cierre.",
+  "next_action": "Verificar P3RJ run47687269949, rama research/p3r-dry-drainage, cotejar logs, manifiesto, gates, restart y auditoría; no repetir ni acoplar GDP antes del cierre.",
   "scientific_next": "P3RJ_dry_start_surface_drainage_preflight",
   "scientific_state": {
     "E0_E6": "provisional_limited",
@@ -475,7 +475,7 @@
     "research/P3/P3R_H_DICTAMEN.md",
     "research/P3/P3R_I_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "eee8bf42d1109fd0c1a2bd7c66abdd3d4b61a91b",
+  "last_confirmed_non_state_write": "d6d376af50fdda0d91b619cc2d498530284176a3",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -509,9 +509,11 @@
         "P3RI",
         "E81RA"
       ],
-      "phase": "prepared_pending_workflow",
+      "phase": "running",
       "budget": "1860 owner advances, 1 public runner 5min, zero paid",
-      "next_action": "Launch branch workflow once and inspect CI, retained evidence and audit; no repeat without diagnosis."
+      "next_action": "Inspect run 47687269949 and branch archive; audit and close or diagnose; do not repeat.",
+      "launch_commit": "6ce4c7b3aea22686a68d8f2dfd010c72246ca305",
+      "run_id": 47687269949
     }
   ]
 }
