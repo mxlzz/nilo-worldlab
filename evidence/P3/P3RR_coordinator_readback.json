@@ -1,0 +1,79 @@
+{
+  "status": "verified_negative_temporal",
+  "archive_commit": "cb67159042638c4da6311a082274dad18385689a",
+  "run_id": 47706681611,
+  "blobs": {
+    "audit": "6c9501675192f2065a9b87dbd8c04255a697cffb",
+    "producer": "7f934babafe9da8a430e4c06bb6d32b5f030f742",
+    "consumer": "5518ec3243f7fbc90a162f82b74038b269bbdca8",
+    "manifest": "50f01e9b93bce270636aa87125ed5514aa1ac62f",
+    "common_times": "2ad853029c4ebd464b767cee59aa680310b3057b"
+  },
+  "checks": {
+    "manifest": true,
+    "audit": true,
+    "source": true,
+    "budget": true,
+    "metrics": true,
+    "negative_gate": true,
+    "functional": true,
+    "conservation": true,
+    "closed": true,
+    "dry": true,
+    "restart_blobs": true,
+    "observation": true,
+    "checkpoint": true,
+    "final_owner": true,
+    "corruption": true
+  },
+  "metrics": {
+    "dO": 0.008790137776628642,
+    "dH": 0.03192243397221716,
+    "dSill": 0.020356285874423192
+  },
+  "max_at_s": {
+    "dO": 120,
+    "dH": 120,
+    "dSill": 120
+  },
+  "restart_pairs": [
+    {
+      "n": "rows-001201.jsonl",
+      "producer": "2f9119b7cd919e6e639655ea94404368987d2168",
+      "consumer": "2f9119b7cd919e6e639655ea94404368987d2168",
+      "equal": true
+    },
+    {
+      "n": "rows-001401.jsonl",
+      "producer": "514814b5e2fbe387548d2dac903dd67d3a168e94",
+      "consumer": "514814b5e2fbe387548d2dac903dd67d3a168e94",
+      "equal": true
+    },
+    {
+      "n": "rows-001601.jsonl",
+      "producer": "871241dd5de54732921a2fed9f186d2c94fdf75e",
+      "consumer": "871241dd5de54732921a2fed9f186d2c94fdf75e",
+      "equal": true
+    },
+    {
+      "n": "rows-001801.jsonl",
+      "producer": "97fe59aab073be6dcdfec0f2f12b7688c2d601c8",
+      "consumer": "97fe59aab073be6dcdfec0f2f12b7688c2d601c8",
+      "equal": true
+    },
+    {
+      "n": "rows-002001.jsonl",
+      "producer": "b8f750614d9e7d9993665bf577e5491da7714f1b",
+      "consumer": "b8f750614d9e7d9993665bf577e5491da7714f1b",
+      "equal": true
+    },
+    {
+      "n": "rows-002201.jsonl",
+      "producer": "d3ba5aa83ee5ee3ff665ea79375c13224c185677",
+      "consumer": "d3ba5aa83ee5ee3ff665ea79375c13224c185677",
+      "equal": true
+    }
+  ],
+  "final_owner": "00c2e87b191c519480e1dd950058cad84bceea34989d1bf35ed611089495a1de",
+  "scope": "Autoverificación: métricas recalculadas en 120 tiempos comunes, inventario manifiesto, seis blobs de sufijo, 20 filas observadas; no rehash SHA256 completo ni nuevos avances."
+}
