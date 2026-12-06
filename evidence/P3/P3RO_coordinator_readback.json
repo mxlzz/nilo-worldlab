@@ -1,0 +1,122 @@
+{
+  "status": "verified_passed_limited",
+  "archive_commit": "3db9690f1c0895fdac00866865894b2f9f7c86ae",
+  "run_id": 47704597855,
+  "blobs": {
+    "audit": "ef0ad629ff09b7aac1f1daea22942832c60f4631",
+    "producer": "b535ec37a04acabbd8a22ab3912a27ca69b2a39a",
+    "consumer": "aaa77aa714405e59da0265c9f57e11d98a9f4010",
+    "manifest": "db3db03b81a5c34143bb732ab4b90cc9f441a0a3",
+    "preflight": "48e0149edd68e10602f513075a922836d31f635c"
+  },
+  "checks": {
+    "manifest": true,
+    "gates": true,
+    "analytic_final": true,
+    "analytic_thresholds": true,
+    "budget": true,
+    "preflight": true,
+    "isolated": true,
+    "restart_blobs": true,
+    "observed_rows": true,
+    "checkpoint_chain": true,
+    "final_owner": true,
+    "corruptions": true,
+    "conservation": true,
+    "discrimination": true
+  },
+  "metrics": {
+    "closed": {
+      "export_m3": 0,
+      "reference_m3": 0,
+      "relative_error": null
+    },
+    "dry": {
+      "export_m3": 0,
+      "reference_m3": 0,
+      "relative_error": null
+    },
+    "l_high_01": {
+      "export_m3": 0.00006100706928753251,
+      "reference_m3": 0.00006101694915254237,
+      "relative_error": 0.0001619200098837631
+    },
+    "l_high_1": {
+      "export_m3": 0.000060918370706155485,
+      "reference_m3": 0.00006101694915254237,
+      "relative_error": 0.001615591204673935
+    },
+    "l_micro_01": {
+      "export_m3": 0.0000017744031806771973,
+      "reference_m3": 0.0000017744371674041253,
+      "relative_error": 0.00001915352515844298
+    },
+    "l_micro_1": {
+      "export_m3": 0.0000017740973910890476,
+      "reference_m3": 0.0000017744371674041253,
+      "relative_error": 0.00019148399352725038
+    },
+    "l_sub_01": {
+      "export_m3": 9.80992776336864e-12,
+      "reference_m3": 9.80992782351504e-12,
+      "relative_error": 6.1311767087870616e-9
+    },
+    "l_sub_1": {
+      "export_m3": 9.809927222054572e-12,
+      "reference_m3": 9.80992782351504e-12,
+      "relative_error": 6.131140608959813e-8
+    },
+    "m_high_01": {
+      "export_m3": 0.0002482012845366467,
+      "reference_m3": 0.0002482741814363604,
+      "relative_error": 0.000336271796260959
+    },
+    "m_high_1": {
+      "export_m3": 0.0002475479556709762,
+      "reference_m3": 0.0002482741814363604,
+      "relative_error": 0.0033422850678809916
+    },
+    "m_micro_01": {
+      "export_m3": 0.00004468068378237873,
+      "reference_m3": 0.000044690823646887985,
+      "relative_error": 0.00022688918399390925
+    },
+    "m_micro_1": {
+      "export_m3": 0.00004458972935584,
+      "reference_m3": 0.000044690823646887985,
+      "relative_error": 0.0022620816265717376
+    },
+    "m_sub_01": {
+      "export_m3": 7.71163022395093e-8,
+      "reference_m3": 7.711834007911716e-8,
+      "relative_error": 0.000026424837538903414
+    },
+    "m_sub_1": {
+      "export_m3": 7.709796879828072e-8,
+      "reference_m3": 7.711834007911716e-8,
+      "relative_error": 0.0002641561114456027
+    }
+  },
+  "restart_pairs": [
+    {
+      "n": "rows-000601.jsonl",
+      "producer": "6a683b2c91a16c813d7c461eb65e8824d0fccbef",
+      "consumer": "6a683b2c91a16c813d7c461eb65e8824d0fccbef",
+      "equal": true
+    },
+    {
+      "n": "rows-000801.jsonl",
+      "producer": "16ff066de280951a2ce36e09ab67d0ce7c9b90b4",
+      "consumer": "16ff066de280951a2ce36e09ab67d0ce7c9b90b4",
+      "equal": true
+    },
+    {
+      "n": "rows-001001.jsonl",
+      "producer": "f1d814e0ef84821ccd20ca094c0e6bc12f6c7f5d",
+      "consumer": "f1d814e0ef84821ccd20ca094c0e6bc12f6c7f5d",
+      "equal": true
+    }
+  ],
+  "final_owner": "4ed0f65b57ac232c1c6dbec0bfa9b8d807c391a3fd9e36f9f498d17dac228588",
+  "scope": "Autoverificación: recomputación referencia final y gates resumidos, 3 blobs de sufijo completo, 10 filas observadas exactas, inventario manifiesto; sin rehash SHA256 independiente de todos los archivos ni nuevas trayectorias."
+}
