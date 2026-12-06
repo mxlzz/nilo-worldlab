@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "rows": 60,
+  "max_E_J": 0,
+  "max_T_K": 0,
+  "max_flux_J": 2.9103830456733704e-11,
+  "scope": "Recalculate enthalpy directly as CW*volume*E/C, compare all rows; same investigator, no independent SHA rehash, no hydraulic advance."
+}
