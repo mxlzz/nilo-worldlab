@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "WL_SR_07P_ogs_provider_preflight",
-  "next_action": "Reconciliar WL-SR-07P en rama research/wl-sr-07p, launch 7bdfc30703f74bbc7308dd7ee9f5172cf32003dd. Consultar CI por head y rama; no repetir. Verificar preflight.json, exit, manifiesto, licencia exacta, CLI/ldd y fuentes; dictamen GO/NO-GO de proveedor sin solves ni inferir signos/restart. Si no run, comprobar workflow y disparo antes de reintento. No campaña física hasta preflight.",
-  "scientific_next": "WL_SR_07P_ogs_provider_preflight",
+  "current_task": "WL_SR_07PR_loader_recovery",
+  "next_action": "Reconciliar SR07PR recuperación instrumental única del gate ldd (original SR07P 12/13, CLI y wheel positivos). Consultar CI y rama research/wl-sr-07p, verificar recovery.json, manifiesto y rehash padre; si positivo cerrar preflight limitado y revisar contrato de salidas antes de diseñar arnés físico; si falla, no-go proveedor bajo protocolo y evaluar alternativas. No repetir ni iniciar solves todavía.",
+  "scientific_next": "WL_SR_07PR_loader_recovery",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -529,7 +529,10 @@
     "research/P2/WL_SR_07_DISENO_POROMECANICA.md",
     "evidence/P2/WL_SR_07_design_audit.json",
     "https://github.com/mxlzz/nilo-worldlab/tree/research/wl-sr-07p",
-    "https://github.com/mxlzz/nilo-worldlab/commit/7bdfc30703f74bbc7308dd7ee9f5172cf32003dd"
+    "https://github.com/mxlzz/nilo-worldlab/commit/7bdfc30703f74bbc7308dd7ee9f5172cf32003dd",
+    "https://github.com/mxlzz/nilo-worldlab/tree/ded055a73cd9d47d504f0de08f6514cdcbf61503/evidence/P2/WL_SR_07P",
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/47887174118",
+    "https://github.com/mxlzz/nilo-worldlab/commit/24871205a1aa242e61d184b3b43e232abcbcb2a2"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -579,7 +582,7 @@
     "evidence/P2/WL_SR_06_review_audit.json",
     "evidence/P2/WL_SR_07_design_audit.json"
   ],
-  "last_confirmed_non_state_write": "d41c3e8bf446eacb0bf80fbae04af07d7cf0f3c2",
+  "last_confirmed_non_state_write": "4bcad2c7229e0db7971ff9fda9030604a3ec928a",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -605,10 +608,10 @@
   "updated_at": "2026-12-07",
   "active_units": [
     {
-      "unit": "WL_SR_07P",
+      "unit": "WL_SR_07PR",
       "branch": "research/wl-sr-07p",
-      "launch_commit": "7bdfc30703f74bbc7308dd7ee9f5172cf32003dd",
-      "run_id": 47887174118,
+      "launch_commit": "24871205a1aa242e61d184b3b43e232abcbcb2a2",
+      "run_id": 47887718992,
       "status": "in_progress"
     }
   ]
