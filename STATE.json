@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "ready",
   "stage": "E8",
-  "current_task": "WL_SR_07_poroelastic_coupling_benchmark_design",
-  "next_action": "Diseñar documentalmente SR07 conforme research/P2/WL_SR_06_REVISION_ACOPLES.md: verificar OGS pin/licencia/runner/salidas flujo y restart, banco Terzaghi/Biot saturado prospectivo, reciprocidad p↔eps/zeta, stock base y ledger masa linealizada, trabajo/disipación isoterma, controles alpha0/sellado/cero, convergencia y referencia analítica, gates/costo previos. Reusar proveedor existente, no solver nuevo por inercia, no inferir G ni integrar/fractura/arquitectura/merge/pago. Si no viable, no-go documentado.",
-  "scientific_next": "WL_SR_07_poroelastic_coupling_benchmark_design",
+  "current_task": "WL_SR_07P_ogs_provider_preflight",
+  "next_action": "Ejecutar SR07P preflight sin solves conforme research/P2/WL_SR_07_DISENO_POROMECANICA.md: OGS6.5.6 wheel CP313 manylinux pin SHA256 cotejar PyPI, licencia exacta/METADATA/deps, ogs --version/help, ldd/runner, fuente HM y configuración documentada, salidas MassFlowRate/NodalForces y restart, manifest/costos. 1 runner público5min cero pago; no física hasta preflight, si no viable revisar alternativas sin desarrollar motor. Gates prospectivos intactos; E7/E8 abiertas.",
+  "scientific_next": "WL_SR_07P_ogs_provider_preflight",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -525,7 +525,9 @@
     "research/P2/WL_SR_05AV_DICTAMEN.md",
     "https://github.com/mxlzz/nilo-worldlab/tree/dddf5ae4b4e67b8eec146f6bd92ddb384eccf5b9/evidence/P2/WL_SR_05AV",
     "research/P2/WL_SR_06_REVISION_ACOPLES.md",
-    "evidence/P2/WL_SR_06_review_audit.json"
+    "evidence/P2/WL_SR_06_review_audit.json",
+    "research/P2/WL_SR_07_DISENO_POROMECANICA.md",
+    "evidence/P2/WL_SR_07_design_audit.json"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -572,9 +574,10 @@
     "research/P2/WL_SR_05AD_R_DICTAMEN.md",
     "research/P2/WL_SR_05AR_DICTAMEN_PARCIAL.md",
     "research/P2/WL_SR_05AV_DICTAMEN.md",
-    "evidence/P2/WL_SR_06_review_audit.json"
+    "evidence/P2/WL_SR_06_review_audit.json",
+    "evidence/P2/WL_SR_07_design_audit.json"
   ],
-  "last_confirmed_non_state_write": "4ebfa2aabd430965b2b498e93eb0a4d0d46a344a",
+  "last_confirmed_non_state_write": "520da9c45b01bfff00ac9061904f4be2a477a982",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
