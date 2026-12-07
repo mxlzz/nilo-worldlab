@@ -1,0 +1,6 @@
+Collecting ogs==6.5.6
+  Downloading ogs-6.5.6-cp313-cp313-manylinux_2_28_x86_64.whl.metadata (4.0 kB)
+Downloading ogs-6.5.6-cp313-cp313-manylinux_2_28_x86_64.whl (66.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 66.0/66.0 MB 36.1 MB/s  0:00:01
+Saved /tmp/tmpd75eg9uh/ogs-6.5.6-cp313-cp313-manylinux_2_28_x86_64.whl
+Successfully downloaded ogs

@@ -1,0 +1,15 @@
+evidence/P2/WL_SR_07P/METADATA.txt: OK
+evidence/P2/WL_SR_07P/download.log: OK
+evidence/P2/WL_SR_07P/exit.txt: OK
+evidence/P2/WL_SR_07P/glibc.log: OK
+evidence/P2/WL_SR_07P/head.txt: OK
+evidence/P2/WL_SR_07P/install.log: OK
+evidence/P2/WL_SR_07P/license-0.txt: OK
+evidence/P2/WL_SR_07P/lscpu.txt: OK
+evidence/P2/WL_SR_07P/ogs-help.log: OK
+evidence/P2/WL_SR_07P/ogs-version.log: OK
+evidence/P2/WL_SR_07P/pip-freeze.log: OK
+evidence/P2/WL_SR_07P/preflight.json: OK
+evidence/P2/WL_SR_07P/preflight.log: OK
+evidence/P2/WL_SR_07P/python.txt: OK
+evidence/P2/WL_SR_07P/source_hash.txt: OK

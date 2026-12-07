@@ -1,0 +1,73 @@
+{
+  "solves": 0,
+  "physical_steps": 0,
+  "paid_cost": 0,
+  "checks": {
+    "before_WL_SR_07P": true,
+    "before_WL_SR_07PR": true,
+    "same_wheel": true,
+    "same_license": true,
+    "install": true,
+    "version": true,
+    "native_members": true,
+    "ldd_simulator": true,
+    "ldd_hydromechanics": true,
+    "import": false,
+    "launcher_version": true,
+    "launcher_help": true,
+    "native_help": false,
+    "after_WL_SR_07P": true,
+    "after_WL_SR_07PR": true
+  },
+  "doc": "https://www.opengeosys.org/6.5.6/docs/devguide/advanced/python-wheel/",
+  "before-WL_SR_07P_rc": 0,
+  "before-WL_SR_07PR_rc": 0,
+  "download_rc": 0,
+  "install_rc": 0,
+  "requires_dist": [
+    "pandas"
+  ],
+  "source_paths": [
+    "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/ogs/_internal/provide_ogs_cli_tools_via_wheel.py",
+    "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/ogs/__init__.py"
+  ],
+  "native_hashes": {
+    "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/ogs/OGSSimulator.cpython-313-x86_64-linux-gnu.so": "2b22c8bbd52ade8b541efd441c706de82a7ee3275b83f171f74676b2c0d8d24f",
+    "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/lib64/libHydroMechanics.so": "867088848cfc1e60c412ae53e90cc6f6966681ae4725c323c920cceb8e818ceb"
+  },
+  "ldd-simulator_rc": 0,
+  "ldd-hydromechanics_rc": 0,
+  "import-probe_rc": 1,
+  "launcher-version_rc": 0,
+  "launcher-help_rc": 0,
+  "native-help_rc": 1,
+  "pip-freeze_rc": 0,
+  "after-WL_SR_07P_rc": 0,
+  "after-WL_SR_07PR_rc": 0,
+  "wall_s": 5.647132626999998,
+  "limits": "No project supplied, no solves; source chain requires coordinator inspection. No physical output, restart, or full dependency stack validated."
+}
+Command exited with non-zero status 1
+	Command being timed: "python experiments/wl_sr07i_interface.py evidence/P2/WL_SR_07I"
+	User time (seconds): 1.64
+	System time (seconds): 0.47
+	Percent of CPU this job got: 33%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.36
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 109576
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 444
+	Minor (reclaiming a frame) page faults: 94789
+	Voluntary context switches: 3338
+	Involuntary context switches: 30
+	Swaps: 0
+	File system inputs: 125280
+	File system outputs: 985400
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1

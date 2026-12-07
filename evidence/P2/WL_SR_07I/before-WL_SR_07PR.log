@@ -1,0 +1,14 @@
+evidence/P2/WL_SR_07PR/candidate-0-version.log: OK
+evidence/P2/WL_SR_07PR/candidate-1-version.log: OK
+evidence/P2/WL_SR_07PR/candidate-2-version.log: OK
+evidence/P2/WL_SR_07PR/download.log: OK
+evidence/P2/WL_SR_07PR/exit.txt: OK
+evidence/P2/WL_SR_07PR/head.txt: OK
+evidence/P2/WL_SR_07PR/install.log: OK
+evidence/P2/WL_SR_07PR/launcher.txt: OK
+evidence/P2/WL_SR_07PR/lscpu.txt: OK
+evidence/P2/WL_SR_07PR/parent-rehash.log: OK
+evidence/P2/WL_SR_07PR/python.txt: OK
+evidence/P2/WL_SR_07PR/recovery.json: OK
+evidence/P2/WL_SR_07PR/recovery.log: OK
+evidence/P2/WL_SR_07PR/source_hash.txt: OK
