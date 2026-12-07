@@ -56,6 +56,12 @@ def main(mode,out):
             for name,v in ref.items():
                 req(np.max(np.abs(np.asarray(actual[name])-v))<=(1e-14 if name=="phases" else 1e-12 if isinstance(v,list) else 1e-9),"static "+name)
             checks["static_reference"]=True
+            js=[x for x in json.loads((out.parent/"js-screen.json").read_text()) if not x["old"] and x["seed"]==seed]
+            req(len(js)==1,"JS reference identity")
+            for name,v in actual.items():
+                jname="solid" if name=="V" else name
+                req(np.max(np.abs(np.asarray(v)-js[0][jname]))<=(1e-14 if name=="phases" else 1e-12 if isinstance(v,list) else 1e-9),"JS comparison "+name)
+            checks["js_reference"]=True
             v=s.projection(st);req(np.array_equal(v["V_class"].values,Mu+Ms) and np.array_equal(v["W"].values,U+S),"projection")
             req(np.max(np.abs(s.old.zphys(v)-s.z(Mu,Ms)))<=1e-12,"projection geometry")
             s.observe(st);checks["projection"]=True
@@ -63,6 +69,10 @@ def main(mode,out):
             req(m.of._theta==.8 and np.array_equal(m.q,q) and np.array_equal(m.of._h_links,hl),"hydraulic initial")
             req(np.array_equal(m.h,np.where(c,H/s.A,s.FILM)),"surface initial")
             req(np.array_equal(m.t,s.TAIL) and np.array_equal(m.hd,s.HEAD),"surface topology")
+            # Compare actual constructor state without calling flow.
+            req(m.of._alpha==.7 and m.of._mannings_n==.03 and m.of._h_init==s.FILM,"native configuration")
+            req(np.max(np.abs(m.g.at_node["topographic__elevation"]-s.z(Mu,Ms)))<=1e-12,"initial geometry")
+            r["native_parameters"]={"theta":float(m.of._theta),"alpha":float(m.of._alpha),"mannings_n":float(m.of._mannings_n),"h_init":float(m.of._h_init)}
             checks["constructor"]=True
             req(s.rain_total("active",30)==s.rain_total("active",60) and abs(s.rain_total("active",60)-.054)<=1e-12 and s.rain_total("no_rain",60)==0,"forcing")
             checks["forcing"]=True
