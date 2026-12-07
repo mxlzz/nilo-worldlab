@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-worldlab",
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
-  "status": "ready",
+  "status": "running",
   "stage": "E8",
   "current_task": "WL_SR_05AV_partial_archive_audit",
-  "next_action": "Ejecutar auditoría retrospectiva SR05AV según research/P2/WL_SR_05AR_DICTAMEN_PARCIAL.md: rehash archivo SR05AR, check_case original 19 NPZ, rankings padres y métricas/gates sin solves. Patch y consumidor no completados, comparabilidad falla; no repetir campaña ni promover aprobación. Cero pago. Luego decidir brecha funcional de mayor valor.",
+  "next_action": "Releer run47723094059 y rama research/wl-sr-05av/evidence/P2/WL_SR_05AV; verificar rehash38, 19 NPZ, checks individuales y métricas originales. No aprobar campaña inconclusa ni simular patch/replay. Registrar límites y decidir siguiente capacidad física; sin repetición ni cambio gates.",
   "scientific_next": "WL_SR_05AV_partial_archive_audit",
   "scientific_state": {
     "E0_E6": "provisional_limited",
@@ -520,7 +520,8 @@
     "https://github.com/mxlzz/nilo-worldlab/tree/48030e97a1ee8325d9a83fd1574a1c2c43dd6969/evidence/P2/WL_SR_05AD_R",
     "https://github.com/mxlzz/nilo-worldlab/actions/runs/47722486458",
     "research/P2/WL_SR_05AR_DICTAMEN_PARCIAL.md",
-    "https://github.com/mxlzz/nilo-worldlab/tree/fb61ae6a2820073c9de8b715599dfb3c4a24e812/evidence/P2/WL_SR_05AR"
+    "https://github.com/mxlzz/nilo-worldlab/tree/fb61ae6a2820073c9de8b715599dfb3c4a24e812/evidence/P2/WL_SR_05AR",
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/47723094059"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -567,7 +568,7 @@
     "research/P2/WL_SR_05AD_R_DICTAMEN.md",
     "research/P2/WL_SR_05AR_DICTAMEN_PARCIAL.md"
   ],
-  "last_confirmed_non_state_write": "9be443e06226afd39e90321a102db2024128991d",
+  "last_confirmed_non_state_write": "ab349001a3cdd81103bae0353aaf039a40bc9724",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -591,5 +592,24 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-06",
-  "active_units": []
+  "active_units": [
+    {
+      "id": "WL-SR-05AV",
+      "branch": "research/wl-sr-05av",
+      "base": "c7ac0b71c1eabc170de44426faabffba727a0c7d",
+      "protocol": "research/P2/WL_SR_05AR_DICTAMEN_PARCIAL.md",
+      "dependencies": [
+        "WL-SR-05AR"
+      ],
+      "phase": "in_progress",
+      "run_id": 47723094059,
+      "head_sha": "01277e81c8613282babaaba57a0d1c788e04e0f0",
+      "budget": {
+        "max_solves": 0,
+        "runner_minutes": 5,
+        "paid_cost": 0
+      },
+      "next_action": "Releer run47723094059 y rama research/wl-sr-05av/evidence/P2/WL_SR_05AV; verificar rehash38, 19 NPZ, checks individuales y métricas originales. No aprobar campaña inconclusa ni simular patch/replay. Registrar límites y decidir siguiente capacidad física; sin repetición ni cambio gates."
+    }
+  ]
 }
