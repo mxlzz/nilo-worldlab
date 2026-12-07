@@ -1,0 +1,103 @@
+Collecting numpy==2.5.5
+  Downloading numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Downloading numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 312.5 MB/s  0:00:00
+Installing collected packages: numpy
+Successfully installed numpy-2.5.5
+26061203 metadata.zip 529451 208600 208600
+26061203 no_rain-00.zip 2412563 1747624 1222496
+26061203 no_rain-01.zip 2696175 1989968 1473376
+26061203 no_rain-02.zip 2756764 2040684 1509560
+26061203 no_rain-03.zip 2784071 2068880 1504908
+26061203 no_rain-04.zip 2757256 2019896 1467188
+26061203 no_rain-05.zip 2738573 1989304 1438708
+26061203 no_rain_K0-03.zip 2479706 1737896 1301996
+26061203 no_rain_K0-04.zip 2469075 1718132 1286380
+26061203 no_rain_K0-05.zip 2452908 1697464 1273684
+26061203 observed-03.zip 278764 233928 179124
+26061203 pulse-00.zip 2413390 1747704 1222784
+26061203 pulse-01.zip 2696806 1989920 1475416
+26061203 pulse-02.zip 2757995 2041100 1510424
+26061203 pulse-03.zip 2783860 2067496 1506616
+26061203 pulse-04.zip 2758184 2021124 1466788
+26061203 pulse-05.zip 2738464 1989004 1440408
+26061203 pulse_K0-03.zip 2480393 1739524 1301420
+26061203 pulse_K0-04.zip 2468372 1720380 1286764
+26061203 pulse_K0-05.zip 2453224 1695800 1274184
+26061203 replay-04.zip 1375839 1020420 746488
+26061203 replay-05.zip 2738524 1989004 1440408
+26061204 metadata.zip 528074 207840 207840
+26061204 no_rain-00.zip 2423380 1759680 1233516
+26061204 no_rain-01.zip 2705216 1996988 1485264
+26061204 no_rain-02.zip 2766883 2050404 1522184
+26061204 no_rain-03.zip 2786277 2068700 1507792
+26061204 no_rain-04.zip 2753945 2021184 1457792
+26061204 no_rain-05.zip 2744505 1999308 1439484
+26061204 no_rain_K0-03.zip 2477672 1735276 1300868
+26061204 no_rain_K0-04.zip 2466438 1723300 1283220
+26061204 no_rain_K0-05.zip 2456877 1706924 1274868
+26061204 observed-03.zip 278950 234400 180008
+26061204 pulse-00.zip 2424981 1761596 1234972
+26061204 pulse-01.zip 2705978 1997696 1486388
+26061204 pulse-02.zip 2767389 2050324 1524580
+26061204 pulse-03.zip 2786455 2069068 1507928
+26061204 pulse-04.zip 2753695 2020156 1458252
+26061204 pulse-05.zip 2744850 2001752 1440172
+26061204 pulse_K0-03.zip 2477462 1733800 1301716
+26061204 pulse_K0-04.zip 2466368 1719740 1282676
+26061204 pulse_K0-05.zip 2457120 1706564 1274388
+26061204 replay-04.zip 1374190 1020024 740344
+26061204 replay-05.zip 2744910 2001752 1440176
+{
+  "status": "complete",
+  "physical_advances": 0,
+  "archives": 44,
+  "members": 1266,
+  "original_bytes": 104111972,
+  "alternatives": {
+    "solid_raw": {
+      "bytes": 75060328,
+      "encode_s": 12.958188360000122,
+      "decode_s": 4.02618495400003,
+      "max_bytes": 2069068,
+      "ratio": 0.7209577011950172,
+      "projected_1022_bytes": 195692998.0
+    },
+    "dedup_npy": {
+      "bytes": 55122148,
+      "encode_s": 16.689608253999836,
+      "decode_s": 7.966124839999964,
+      "max_bytes": 1524580,
+      "ratio": 0.5294506188010731,
+      "projected_1022_bytes": 143711314.42857143
+    }
+  },
+  "exact_members_both": 1266,
+  "dedup_npy_arrays": 46256,
+  "fallback_npz": 0,
+  "wall_s": 43.016348686000015,
+  "peak_rss_kib": 83332
+}
+	Command being timed: "python experiments/wl_sr09c_retention.py evidence/P2/WL_SR_09C_retention"
+	User time (seconds): 42.79
+	System time (seconds): 0.29
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:43.09
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 83332
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 171043
+	Voluntary context switches: 3
+	Involuntary context switches: 358
+	Swaps: 0
+	File system inputs: 112
+	File system outputs: 1208
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

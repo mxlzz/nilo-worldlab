@@ -1,0 +1,30 @@
+{
+  "status": "complete",
+  "physical_advances": 0,
+  "archives": 44,
+  "members": 1266,
+  "original_bytes": 104111972,
+  "alternatives": {
+    "solid_raw": {
+      "bytes": 75060328,
+      "encode_s": 12.958188360000122,
+      "decode_s": 4.02618495400003,
+      "max_bytes": 2069068,
+      "ratio": 0.7209577011950172,
+      "projected_1022_bytes": 195692998.0
+    },
+    "dedup_npy": {
+      "bytes": 55122148,
+      "encode_s": 16.689608253999836,
+      "decode_s": 7.966124839999964,
+      "max_bytes": 1524580,
+      "ratio": 0.5294506188010731,
+      "projected_1022_bytes": 143711314.42857143
+    }
+  },
+  "exact_members_both": 1266,
+  "dedup_npy_arrays": 46256,
+  "fallback_npz": 0,
+  "wall_s": 43.016348686000015,
+  "peak_rss_kib": 83332
+}
