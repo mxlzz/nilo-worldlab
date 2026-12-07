@@ -1,0 +1,116 @@
+{
+  "archives": {
+    "E83M1": {
+      "members": 11,
+      "sha256": "72bdd5e390f9026e95f613004c0f98052798faa053dd15cf1da1a8122d7362c1"
+    },
+    "E83M2": {
+      "members": 9,
+      "sha256": "8e3c9d717c959bb9df02cdc05fd6a8caf9d233adbb405e7bf022aa2c6fe72d05"
+    }
+  },
+  "cases": {
+    "P": {
+      "U0": {
+        "area_m2": 14.0,
+        "case": "P_U0",
+        "compliance_J": 0.4363516178196787,
+        "cpu_s": 0.07387088599999997,
+        "dofs": 606,
+        "elastic_twice_J": 0.43635161781967974,
+        "elements": 112,
+        "equilibrium": true,
+        "eta_sum": 77887484867.00746,
+        "file_bytes": 62535,
+        "file_sha": "303ec0f3ad42f09b72a036ff025a70a62d68ab35e9b4c2446a721b7bf08013d4",
+        "fit_error": 1.275008604746252e-13,
+        "free_residual": 6.027934904803337e-14,
+        "g": 9.81,
+        "marked": [],
+        "mass_kg": 35000,
+        "mid_m": 1.630041911637996e-06,
+        "owner_sha": "1c8f290f37768c4cd8ec87083ecaea9de67343d87d56b5713ac152de5d14db9a",
+        "parent": null,
+        "patch": false,
+        "reaction": [
+          2.3796928871888667e-09,
+          343349.99999999686,
+          1373399.9999999818
+        ],
+        "reaction_work_J": 0.0,
+        "rms_sigma_xx_Pa": 43650.28727369478,
+        "wall_s": 0.07387007900001663,
+        "work_error": 2.4171146165653808e-15
+      },
+      "U1": {
+        "area_m2": 14.0,
+        "case": "P_U1",
+        "compliance_J": 0.4502325238719789,
+        "cpu_s": 0.04103095000000001,
+        "dofs": 2110,
+        "elastic_twice_J": 0.45023252387197454,
+        "elements": 448,
+        "equilibrium": true,
+        "eta_sum": 32161293914.18488,
+        "file_bytes": 228014,
+        "file_sha": "c93383693cb980d5e7b38c9ad88935e073cb1ef492009bae3f33a7ac89f2eec1",
+        "fit_error": 2.021244344466769e-12,
+        "free_residual": 3.0544899242817583e-13,
+        "g": 9.81,
+        "marked": [],
+        "mass_kg": 35000,
+        "mid_m": 1.6421678217265e-06,
+        "owner_sha": "1c8f290f37768c4cd8ec87083ecaea9de67343d87d56b5713ac152de5d14db9a",
+        "parent": "U0",
+        "patch": false,
+        "reaction": [
+          3.181412466801703e-09,
+          343349.9999999828,
+          1373399.9999999234
+        ],
+        "reaction_work_J": 0.0,
+        "rms_sigma_xx_Pa": 48163.74807221167,
+        "wall_s": 0.041038393000008,
+        "work_error": 9.616963605386458e-15
+      },
+      "U2": {
+        "area_m2": 14.0,
+        "case": "P_U2",
+        "compliance_J": 0.45521039003843106,
+        "cpu_s": 0.16009339799999994,
+        "dofs": 7806,
+        "elastic_twice_J": 0.45521039003843566,
+        "elements": 1792,
+        "equilibrium": true,
+        "eta_sum": 14044585704.421291,
+        "file_bytes": 883517,
+        "file_sha": "4c485a3f1ef0e12b0282dbca72c9a341e2b4e459b1f1e0362b2d1a8a80ce36ce",
+        "fit_error": 2.0088102354912532e-11,
+        "free_residual": 1.4045906242126886e-12,
+        "g": 9.81,
+        "marked": [],
+        "mass_kg": 35000,
+        "mid_m": 1.6482966764862382e-06,
+        "owner_sha": "1c8f290f37768c4cd8ec87083ecaea9de67343d87d56b5713ac152de5d14db9a",
+        "parent": "U1",
+        "patch": false,
+        "reaction": [
+          1.174976205220446e-08,
+          343349.99999995495,
+          1373399.9999998102
+        ],
+        "reaction_work_J": 0.0,
+        "rms_sigma_xx_Pa": 50695.38038056768,
+        "wall_s": 0.21217387800004417,
+        "work_error": 1.012152985305404e-14
+      }
+    }
+  },
+  "controls": {
+    "duplicate": true,
+    "occupancy": true,
+    "unlogged_removal": true
+  },
+  "physical_advances": 0,
+  "status": "running"
+}
