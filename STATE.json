@@ -5,7 +5,7 @@
   "status": "ready",
   "stage": "E8",
   "current_task": "WL_SR_09A_P_preflight",
-  "next_action": "Reconciliar ambos pushes SR09A-P original485e389c758704b961b23c9042c63dfb38d6722f y recuperación 9c37029f53868dfb3695d9eb946fc8713ff92028; recuperación todavía sin run visible. No otro disparo automático. Si ejecución aparece, cotejar guard anti-duplicación, manifests, F filas exactas, S iniciales JS y parámetros nativos, 2 intentos F/0 S; si persiste ausencia en ambos tras nueva consulta, diagnosticar bloqueo de Actions y pedir intervención si no hay vía verificable. No abrir E antes de P válido.",
+  "next_action": "Reconciliar los dos SHA SR09A-P antes de cualquier ejecución. Diagnóstico Actions en LOG/AUDIT: ningún run/check para ambos pushes; BodyLab registró cola después del primer fallo; configuración privada no accesible por conector. Revisar UI Settings > Actions > General y Policies/Policy insights (sin alterar permisos); si normal, diseñar canario de disparo sin física o ejecución manual controlada, no nuevo push experimental a ciegas. Si run aparece verificar P, no abrir E antes de P válido.",
   "scientific_next": "WL_SR_09A_P_preflight",
   "scientific_state": {
     "E0_E6": "provisional_limited",
@@ -608,7 +608,7 @@
     "research/P2/WL_SR_08A_DICTAMEN.md",
     "research/P2/WL_SR_09_DISENO_ESTRATIFICADO.md"
   ],
-  "last_confirmed_non_state_write": "ed2c007c98c8d3cda72dbd13f91a2d886392d00b",
+  "last_confirmed_non_state_write": "22d654e480cb01ce2cd324d279cd80590b976353",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
