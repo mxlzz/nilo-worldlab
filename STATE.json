@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "ready",
   "stage": "E8",
-  "current_task": "WL_SR_04_vertical_mechanics_gap_review",
-  "next_action": "Revisión documental WL-SR-04: leer IDEA-WL-001, ADR-0004/0005, evidencia E8.3 M1–M8/H4–H8, alternativas existentes y decisiones previas. Evaluar necesidad y valor marginal de soporte lateral, cavidad, fractura, resolución vertical y propiedad exclusiva; elegir prueba mínima sólo si brecha real, no repetir mecánica ni programar por inercia. B0 inconcluso 1/2, C NO-GO, A positivo preservado. E7/E8 abiertas, sin merge/licencia/arquitectura definitiva/pago.",
-  "scientific_next": "WL_SR_04_vertical_mechanics_gap_review",
+  "current_task": "WL_SR_05_adaptive_mechanical_support_design",
+  "next_action": "Diseñar documentalmente WL-SR-05 según WL_SR_04_REVISION_MECANICA_VERTICAL.md: región explícita con cavidad y apoyo material, remoción prescrita con ledger, respuesta cuasiestática y refinamiento por indicador mecánico; contrastar fijo grueso/fino y presupuesto comparable, equilibrio, trabajo, geometría/inventario, reproducibilidad de solves. Reusar scikit-fem M1/M2 si viable, fijar referencia y gates/costo antes de ejecutar. No repetir M1/M2/M7, no conversión G, dinámica/fractura, implementación IDEA-WL-001 ni arquitectura definitiva. Si no discrimina, no-go y revisar acople entre leyes. Cero pago.",
+  "scientific_next": "WL_SR_05_adaptive_mechanical_support_design",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -503,7 +503,9 @@
     "https://github.com/mxlzz/nilo-worldlab/actions/runs/47718967522",
     "research/P2/WL_SR_03B0_DICTAMEN.md",
     "evidence/P2/WL_SR_03B0_coordinator_readback.json",
-    "https://github.com/mxlzz/nilo-worldlab/tree/ca6728b3eadf7362fbdd164e0f79e5b336c0436f/evidence/P2/WL_SR_03B0"
+    "https://github.com/mxlzz/nilo-worldlab/tree/ca6728b3eadf7362fbdd164e0f79e5b336c0436f/evidence/P2/WL_SR_03B0",
+    "research/P2/WL_SR_04_REVISION_MECANICA_VERTICAL.md",
+    "evidence/P2/WL_SR_04_review_audit.json"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -540,9 +542,11 @@
     "research/P2/WL_SR_03A_DICTAMEN.md",
     "evidence/P2/WL_SR_03A_coordinator_readback.json",
     "research/P2/WL_SR_03B0_DICTAMEN.md",
-    "evidence/P2/WL_SR_03B0_coordinator_readback.json"
+    "evidence/P2/WL_SR_03B0_coordinator_readback.json",
+    "research/P2/WL_SR_04_REVISION_MECANICA_VERTICAL.md",
+    "evidence/P2/WL_SR_04_review_audit.json"
   ],
-  "last_confirmed_non_state_write": "d7087dfd361536f939ee7d3dd2d549fa191c4d72",
+  "last_confirmed_non_state_write": "cd4ba1677e0c5e61ad81f0844443495ace2790cf",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
