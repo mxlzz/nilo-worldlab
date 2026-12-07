@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-worldlab",
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
-  "status": "running",
+  "status": "ready",
   "stage": "E8",
-  "current_task": "WL_SR_05AR_corrected_adaptive_mechanics",
-  "next_action": "Releer run47722486458 y rama research/wl-sr-05ar/evidence/P2/WL_SR_05AR; cotejar regresión P_U0/U1/U2, archivo y manifiesto, 23 solves si guard pasó, auditor, controles, referencia y comparación A/S. No confundir CI con resultado positivo, conservar negativos, no alterar gates ni repetir por conveniencia. Si falla, distinguir instrumental de científico y valorar costo marginal.",
-  "scientific_next": "WL_SR_05AR_corrected_adaptive_mechanics",
+  "current_task": "WL_SR_05AV_partial_archive_audit",
+  "next_action": "Ejecutar auditoría retrospectiva SR05AV según research/P2/WL_SR_05AR_DICTAMEN_PARCIAL.md: rehash archivo SR05AR, check_case original 19 NPZ, rankings padres y métricas/gates sin solves. Patch y consumidor no completados, comparabilidad falla; no repetir campaña ni promover aprobación. Cero pago. Luego decidir brecha funcional de mayor valor.",
+  "scientific_next": "WL_SR_05AV_partial_archive_audit",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -518,7 +518,9 @@
     "https://github.com/mxlzz/nilo-worldlab/actions/runs/47721884662",
     "research/P2/WL_SR_05AD_R_DICTAMEN.md",
     "https://github.com/mxlzz/nilo-worldlab/tree/48030e97a1ee8325d9a83fd1574a1c2c43dd6969/evidence/P2/WL_SR_05AD_R",
-    "https://github.com/mxlzz/nilo-worldlab/actions/runs/47722486458"
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/47722486458",
+    "research/P2/WL_SR_05AR_DICTAMEN_PARCIAL.md",
+    "https://github.com/mxlzz/nilo-worldlab/tree/fb61ae6a2820073c9de8b715599dfb3c4a24e812/evidence/P2/WL_SR_05AR"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -562,9 +564,10 @@
     "evidence/P2/WL_SR_05_design_audit.json",
     "research/P2/WL_SR_05AD_DIAGNOSTICO_TENSIONES.md",
     "research/P2/WL_SR_05AD_R_RECUPERACION_MALLA.md",
-    "research/P2/WL_SR_05AD_R_DICTAMEN.md"
+    "research/P2/WL_SR_05AD_R_DICTAMEN.md",
+    "research/P2/WL_SR_05AR_DICTAMEN_PARCIAL.md"
   ],
-  "last_confirmed_non_state_write": "9fa3f9f97fdbfd704ee95bb3c8415a43a96d94e5",
+  "last_confirmed_non_state_write": "9be443e06226afd39e90321a102db2024128991d",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -588,26 +591,5 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-06",
-  "active_units": [
-    {
-      "id": "WL-SR-05AR",
-      "branch": "research/wl-sr-05ar",
-      "base": "0c49f92aea0d2e8d51ec6341c3b5df823c353171",
-      "protocol": "research/P2/WL_SR_05AD_R_DICTAMEN.md",
-      "dependencies": [
-        "WL-SR-05A",
-        "WL-SR-05AD-R"
-      ],
-      "phase": "in_progress",
-      "run_id": 47722486458,
-      "head_sha": "27097f53856f90daba8f1f15a2a58028b1206d14",
-      "budget": {
-        "max_solves": 23,
-        "max_dofs": 130000,
-        "runner_minutes": 5,
-        "paid_cost": 0
-      },
-      "next_action": "Releer run47722486458 y rama research/wl-sr-05ar/evidence/P2/WL_SR_05AR; cotejar regresión P_U0/U1/U2, archivo y manifiesto, 23 solves si guard pasó, auditor, controles, referencia y comparación A/S. No confundir CI con resultado positivo, conservar negativos, no alterar gates ni repetir por conveniencia. Si falla, distinguir instrumental de científico y valorar costo marginal."
-    }
-  ]
+  "active_units": []
 }
