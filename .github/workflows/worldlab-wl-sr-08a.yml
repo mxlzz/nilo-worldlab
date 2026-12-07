@@ -1,0 +1,91 @@
+name: WorldLab WL-SR-08A composition forks
+on:
+  push:
+    branches: [research/wl-sr-08a]
+    paths: [.github/workflows/worldlab-wl-sr-08a.yml]
+permissions:
+  contents: write
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  composition:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 10
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /evidence/E8/E81/
+            /evidence/E8/E81RB/
+            /evidence/E8/E81RC/
+            /evidence/P3/RBD_SOURCE/
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /research/P2/WL_SR_08A_PROTOCOLO_THETA_G.md
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Run fixed protocol and persist evidence even on failure
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/P2/WL_SR_08A
+          mkdir -p "$d" sr08a
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          lscpu > "$d/lscpu.txt"
+          git ls-tree -r HEAD experiments > "$d/source-tree.txt"
+          sha256sum research/P2/WL_SR_08A_PROTOCOLO_THETA_G.md experiments/wl_sr08a*.py > "$d/source-sha256.txt"
+          status=0
+          timeout 220s bash -c '
+            set -e
+            python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0
+            python -m pip freeze > sr08a/pip-freeze.txt
+            python -m py_compile experiments/wl_sr08a.py experiments/wl_sr08a_audit.py
+            p=0; c=0; a=0
+            /usr/bin/time -v python experiments/wl_sr08a.py produce sr08a > sr08a/producer.log 2>&1 || p=$?
+            if test -f sr08a/producer.json; then
+              /usr/bin/time -v python experiments/wl_sr08a.py consume sr08a > sr08a/consumer.log 2>&1 || c=$?
+            else c=1; fi
+            /usr/bin/time -v python experiments/wl_sr08a_audit.py sr08a > sr08a/audit.log 2>&1 || a=$?
+            printf "%s %s %s\n" "$p" "$c" "$a" > sr08a/stages.txt
+            test "$p$c$a" = 000
+          ' > "$d/run.log" 2>&1 || status=$?
+          printf '%s\n' "$status" > "$d/exit.txt"
+          for f in sr08a/*.json sr08a/*.txt sr08a/*.log; do test ! -f "$f" || cp "$f" "$d/"; done
+          python - "$d" <<'PY'
+          import pathlib,sys,hashlib,json,zipfile
+          src=pathlib.Path("sr08a");d=pathlib.Path(sys.argv[1])
+          groups={}
+          for f in sorted(src.rglob("*")):
+              if not f.is_file():continue
+              r=f.relative_to(src)
+              group="-".join(r.parts[:2]) if len(r.parts)>2 and r.parts[0] in ("baseline","candidate","observed","consumer") else "metadata"
+              groups.setdefault(group,[]).append(f)
+          manifest={}
+          for group,files in groups.items():
+              z=d/(group+".zip")
+              with zipfile.ZipFile(z,"w",compression=zipfile.ZIP_DEFLATED,compresslevel=3) as a:
+                  for f in files:a.write(f,str(f.relative_to(src)))
+              assert z.stat().st_size<95_000_000
+              with zipfile.ZipFile(z) as a:
+                  assert a.testzip() is None
+                  members={n:{"bytes":len(raw),"sha256":hashlib.sha256(raw).hexdigest()} for n in a.namelist() for raw in [a.read(n)]}
+                  assert all(members[str(f.relative_to(src))]["sha256"]==hashlib.sha256(f.read_bytes()).hexdigest() for f in files)
+              manifest[z.name]={"bytes":z.stat().st_size,"sha256":hashlib.sha256(z.read_bytes()).hexdigest(),"members":members}
+          (d/"archive_manifest.json").write_text(json.dumps(manifest,indent=2)+"\n")
+          PY
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add "$d"
+          git commit -m "Archive SR08A composition results (status $status)"
+          git push origin HEAD:research/wl-sr-08a
+          for f in "$d"/producer.json "$d"/consumer.json "$d"/audit.log; do test ! -f "$f" || tail -n 40 "$f"; done
+          exit "$status"
