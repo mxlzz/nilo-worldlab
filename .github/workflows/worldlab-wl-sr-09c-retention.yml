@@ -1,0 +1,62 @@
+name: WorldLab SR09C retention feasibility
+on:
+  push:
+    branches: [research/wl-sr-09a]
+    paths: [.github/workflows/worldlab-wl-sr-09c-retention.yml]
+permissions:
+  contents: write
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+jobs:
+  readback:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/wl_sr09c_retention.py
+            /evidence/P2/WL_SR_09A_E_26061203/
+            /evidence/P2/WL_SR_09A_E_26061204/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Test reconstruction, not simulation
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/P2/WL_SR_09C_retention
+          test ! -e "$d"
+          mkdir -p "$d"
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          sha256sum experiments/wl_sr09c_retention.py > "$d/source.sha256"
+          status=0
+          timeout 180s bash -c '
+            set -e
+            d=evidence/P2/WL_SR_09C_retention
+            for seed in 26061203 26061204; do
+              sha256sum -c "evidence/P2/WL_SR_09A_E_$seed/manifest.sha256" > "$d/rehash-$seed-before.log"
+            done
+            python -m pip install --only-binary=:all: numpy==2.5.5
+            python -m pip freeze > "$d/pip-freeze.txt"
+            python -m py_compile experiments/wl_sr09c_retention.py
+            /usr/bin/time -v python experiments/wl_sr09c_retention.py "$d"
+          ' > "$d/run.log" 2>&1 || status=$?
+          printf '%s\n' "$status" > "$d/exit.txt"
+          for seed in 26061203 26061204; do
+            sha256sum -c "evidence/P2/WL_SR_09A_E_$seed/manifest.sha256" > "$d/rehash-$seed-after.log"
+          done
+          test ! -f "$d/result.json" || cat "$d/result.json"
+          tail -n 30 "$d/run.log"
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add --sparse "$d"
+          git diff --cached --name-only | grep -q "^$d/manifest.sha256"
+          git commit -m "Archive SR09C retention benchmark (status $status, zero solves)"
+          git push origin HEAD:research/wl-sr-09a
+          exit "$status"
