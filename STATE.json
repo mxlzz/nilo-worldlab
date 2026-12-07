@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-worldlab",
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
-  "status": "running",
+  "status": "ready",
   "stage": "E8",
-  "current_task": "WL_SR_09C_A_retention_preflight_readback",
-  "next_action": "Reconciliar run47912086888, benchmark retención sin solves de SR09A (44 ZIP/1266 miembros, byte exacto, rehash), comparar tamaño/tiempo de solid_raw y dedup_npy, preferir simple si beneficio marginal; si timeout conservar chunks y evaluar sin repetir física. Luego protocolo técnico SR09C-A conforme diseño86a0d5c, verificar semillas no duplicadas (búsqueda limitada), generador/preflight, ablación no_sediment, DFR/minimax, presupuesto1022 y retención viable. Sin cambio leyes/gates ni adopción de codec/arquitectura, G intacto, E7/E8 abiertas.",
-  "scientific_next": "WL_SR_09C_A_retention_preflight_readback",
+  "current_task": "WL_SR_09C_A_technical_protocol",
+  "next_action": "Preparar protocolo técnico SR09C-A conforme diseño86a0d5c y research/P2/WL_SR_09C_RETENCION_DICTAMEN.md. Retención PASS exacta1266/1266, dedup_npy experimental47% ahorro, usar roundtrip por chunk, raw/ZIP fallback y perfil fijo, verificar interrupción/prefijo sin solves. Verificar semillas26061205/06 no duplicadas, adaptar generador/forzante/ablación coherente, DFR/minimax y auditor, preflight estático antes de dinámica; presupuesto1022 intentos/2 runners intacto. No migrar G/archivos previos, no adoptar formato canónico, leyes/gates/población sin cambio, E7/E8 abiertas.",
+  "scientific_next": "WL_SR_09C_A_technical_protocol",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -570,7 +570,9 @@
     "https://github.com/mxlzz/nilo-worldlab/tree/b9e4ad1a2714a8206c26888239b3b659a78aa008/evidence/P2/WL_SR_09B",
     "research/P2/WL_SR_09B_DICTAMEN.md",
     "research/P2/WL_SR_09C_DISENO_FORMACION_FUNCIONAL.md",
-    "https://github.com/mxlzz/nilo-worldlab/actions/runs/47912086888"
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/47912086888",
+    "https://github.com/mxlzz/nilo-worldlab/tree/8a8205d1da01039ca5003e52369a17b7c4f062a4/evidence/P2/WL_SR_09C_retention",
+    "research/P2/WL_SR_09C_RETENCION_DICTAMEN.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -630,9 +632,10 @@
     "research/P2/WL_SR_09A_E_26061203_READBACK.md",
     "research/P2/WL_SR_09A_DICTAMEN.md",
     "research/P2/WL_SR_09B_DICTAMEN.md",
-    "research/P2/WL_SR_09C_DISENO_FORMACION_FUNCIONAL.md"
+    "research/P2/WL_SR_09C_DISENO_FORMACION_FUNCIONAL.md",
+    "research/P2/WL_SR_09C_RETENCION_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "5deead4717d20f149e9402b7de37086f107f511f",
+  "last_confirmed_non_state_write": "e99704ac27cd1848671a1fcf7fab2b305846c2d5",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -656,13 +659,5 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-07",
-  "active_units": [
-    {
-      "unit": "WL_SR_09C_retention",
-      "branch": "research/wl-sr-09a",
-      "launch_commit": "e3884d3faf3954bf18c60e577f99d831c411be06",
-      "run_id": 47912086888,
-      "status": "in_progress"
-    }
-  ]
+  "active_units": []
 }
