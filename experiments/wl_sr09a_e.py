@@ -49,10 +49,12 @@ def step(st,RBD,folder,countfile,label,disabled=False,observed=False):
         try:
             sys.settrace(trace);n,row=m.advance(st,RBD,observed=observed,disable_gw=disabled)
         finally:sys.settrace(old)
+        # Preserve committed physical result before testing instrumentation.
+        write(folder/f"row{k:03d}.json",row);write(folder/"last_valid.json",n)
         req(all(x in arrays for x in ("flow_proposed","flow_q","flow_hh","flow_hl","flow_prev","flow_u","flow_scale","flow_G","advance_Hf","advance_Urem","advance_Ui","advance_Sr","advance_Ur","advance_R","advance_O","rbd_h","rbd_hl","rbd_u","rbd_prev")),"capture completeness")
         req(n["epoch"]==k and row["before"]==m.digest(st) and row["owner"]==m.digest(n),"step identity")
         np.savez_compressed(folder/f"capture{k:03d}.npz",**arrays)
-        write(folder/f"scalars{k:03d}.json",scalars);write(folder/f"row{k:03d}.json",row);write(folder/"last_valid.json",n)
+        write(folder/f"scalars{k:03d}.json",scalars)
         return n
     except Exception:
         np.savez_compressed(folder/f"failure{k:03d}.npz",**arrays);(folder/f"error{k:03d}.log").write_text(traceback.format_exc());raise
@@ -63,7 +65,8 @@ def evolve(out,label,st,ref,RBD,last,disabled=False,observed=False):
             st=step(st,RBD,folder,out/"attempts.json",label,disabled,observed)
             if label in ("pulse","no_rain") and k in (30,45):checkpoint(folder/f"checkpoint{k}.json",st,law0)
         result={"status":"passed","last":st["epoch"],"owner":m.digest(st)}
-    except Exception as e:result={"status":"failed","last":st["epoch"],"owner":m.digest(st),"error":repr(e)}
+    except Exception as e:
+        st=read(folder/"last_valid.json");result={"status":"failed","last":st["epoch"],"owner":m.digest(st),"error":repr(e)}
     write(folder/"result.json",result);return result
 def produce(seed,out):
     out.mkdir();start=time.monotonic();write(out/"attempts.json",{"attempts":0,"by_case":{}})
