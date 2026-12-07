@@ -2,6 +2,7 @@
 import hashlib,json,math,pathlib,sys,time,traceback
 import numpy as np
 def read(p):return json.loads(p.read_text())
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def digest(x):return hashlib.sha256(json.dumps(x,sort_keys=True,separators=(",",":"),allow_nan=False).encode()).hexdigest()
 def req(x,m):
     if not bool(x):raise ValueError(m)
@@ -118,12 +119,16 @@ def audit(out):
                 parent=read(out/("no_rain" if mode=="no_rain" else "pulse")/f"row{start:03d}.json")["state"]
             req(prev==parent,"same parent")
             l=read(folder/"law.json")
-            req(l["seed"]==P["seed"] and l["params_sha256"]==ref["params_sha256"] and l["mode"]==mode and l["K"]==(0. if disabled else P["K"]) and l["dt_s"]==dt and l["parent_epoch"]==start and l["parent_owner"]==digest(prev),"law")
+            req(l["seed"]==P["seed"] and l["params_sha256"]==ref["params_sha256"] and l["mode"]==mode and l["K"]==(0. if disabled else P["K"]) and l["dt_s"]==dt and l["parent_epoch"]==start and l["parent_owner"]==digest(prev) and l["model_sha256"]==sha(pathlib.Path("experiments/wl_sr09a_stratified.py")) and l["protocol_sha256"]==sha(pathlib.Path("research/P2/WL_SR_09A_PROTOCOLO.md")),"law")
             for k in range(start+1,end+1):
                 row=read(folder/f"row{k:03d}.json")
                 with np.load(folder/f"capture{k:03d}.npz",allow_pickle=False) as x:records[label][k]=auditrow(prev,row,x,disabled,mode,maxima)
                 prev=row["state"];cases[label]["audited"]+=1
             req(read(folder/"last_valid.json")==prev,"last valid")
+            if label in ("pulse","no_rain"):
+                for epoch in (30,45):
+                    cp=read(folder/f"checkpoint{epoch}.json");expected=read(folder/f"row{epoch:03d}.json")["state"]
+                    req(cp=={"state":expected,"owner":digest(expected),"epoch":epoch,"law":l,"law_sha256":digest(l)},"checkpoint identity")
         except Exception as e:errors.append({"case":label,"error":repr(e),"traceback":traceback.format_exc()})
     r={"cases":cases,"errors":errors,"arithmetic_pass":not errors and sum(x["audited"] for x in cases.values())==196}
     if errors:return r
@@ -140,7 +145,18 @@ def audit(out):
     r["controls"]=controls;r["control_pass"]=all(all(x.values()) for x in controls.values())
     r["observed_exact"]=row("pulse",31)==row("observed",31) and cap_equal("pulse","observed",31)
     r["replay_exact"]=all(row("pulse",k)==row("replay",k) and cap_equal("pulse","replay",k) for k in range(46,61))
-    cons=read(out/"consumer.json");r["corruptions_rejected"]=cons["rejected"];r["persistence_pass"]=r["observed_exact"] and r["replay_exact"] and cons["rejected"]==["hash","epoch","schema","seed","duplicate","stock"] and cons["attempts"]==196
+    cons=read(out/"consumer.json");r["corruptions_rejected"]=cons["rejected"]
+    cp=read(out/"pulse/checkpoint45.json");reject=[]
+    for kind in ("hash","epoch","schema","seed","duplicate","stock"):
+        x=read(out/"consumer-env/corruptions"/(kind+".json"))
+        try:
+            req(set(x)==set(cp) and x["law"]==cp["law"] and x["law_sha256"]==digest(x["law"]) and x["epoch"]==45 and x["owner"]==digest(x["state"]),"corrupt envelope")
+            checkstate(x["state"],45,"active")
+        except ValueError:reject.append(kind)
+        else:raise ValueError("independent reader accepted "+kind)
+    counts=read(out/"attempts.json")
+    r["independent_rejections"]=reject;r["attempts"]=counts
+    r["persistence_pass"]=r["observed_exact"] and r["replay_exact"] and cons["rejected"]==reject==["hash","epoch","schema","seed","duplicate","stock"] and cons["attempts"]==196 and counts=={"attempts":196,"by_case":{"pulse":60,"no_rain":60,"pulse_K0":30,"no_rain_K0":30,"observed":1,"replay":15}}
     effects={};witness=[];ambiguous=[]
     for label in ("pulse","no_rain"):
         X,Y=records[label],records[label+"_K0"];rr=np.zeros(N);prior=np.zeros(N);seen=np.zeros(N,bool);maxH=maxQ=0.;gross=0.;ret=0.
