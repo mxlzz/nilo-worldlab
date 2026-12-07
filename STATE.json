@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-worldlab",
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
-  "status": "running",
+  "status": "ready",
   "stage": "E8",
-  "current_task": "WL_SR_05AD_R_mesh_reconstruction_diagnostic",
-  "next_action": "Releer run47721884662 y rama research/wl-sr-05ad (evidence/P2/WL_SR_05AD_R); verificar exactitud U0/U1/U2, comparación sort_t, 0/1 solve y gates de diagnóstico. Si identidad pasa, evaluar fit original/local/longdouble y decidir regresión/corrección; si falla, conservar y reconsiderar valor marginal. No afirmar recuperación de checkpoint R ni repetir campaña sin diagnóstico. Gates SR05 intactos.",
-  "scientific_next": "WL_SR_05AD_R_mesh_reconstruction_diagnostic",
+  "current_task": "WL_SR_05AR_corrected_adaptive_mechanics",
+  "next_action": "Implementar corrección instrumental y ejecutar SR05AR conforme research/P2/WL_SR_05AD_R_DICTAMEN.md: rehash A/ADR, regresión algebraica P_U0/U1/U2 sin solve, grad_local helper pin diagnóstico, sort_t persistido; si guard pasa campaña fija 23 solves y auditor, mismo diseño/gates, cero pago. No repetir diagnóstico ni alterar tolerancias, conservar negativos.",
+  "scientific_next": "WL_SR_05AR_corrected_adaptive_mechanics",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -515,7 +515,9 @@
     "https://github.com/mxlzz/nilo-worldlab/actions/runs/47721050530",
     "research/P2/WL_SR_05AD_R_RECUPERACION_MALLA.md",
     "https://github.com/mxlzz/nilo-worldlab/tree/52207113e5c06f6b798774044a4307e339613c6e/evidence/P2/WL_SR_05AD",
-    "https://github.com/mxlzz/nilo-worldlab/actions/runs/47721884662"
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/47721884662",
+    "research/P2/WL_SR_05AD_R_DICTAMEN.md",
+    "https://github.com/mxlzz/nilo-worldlab/tree/48030e97a1ee8325d9a83fd1574a1c2c43dd6969/evidence/P2/WL_SR_05AD_R"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -558,9 +560,10 @@
     "research/P2/WL_SR_05_DISENO_REFINAMIENTO_MECANICO.md",
     "evidence/P2/WL_SR_05_design_audit.json",
     "research/P2/WL_SR_05AD_DIAGNOSTICO_TENSIONES.md",
-    "research/P2/WL_SR_05AD_R_RECUPERACION_MALLA.md"
+    "research/P2/WL_SR_05AD_R_RECUPERACION_MALLA.md",
+    "research/P2/WL_SR_05AD_R_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "bd05ab55d4b65c6a5d7806b32ffc6c8186d31e6e",
+  "last_confirmed_non_state_write": "7b919e11ce59b6f706a7dfdc416c5e7788e1f982",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -584,25 +587,5 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-06",
-  "active_units": [
-    {
-      "id": "WL-SR-05AD-R",
-      "branch": "research/wl-sr-05ad",
-      "base": "62e5077b8b3936d6df7a0501043749ae097d7c32",
-      "protocol": "research/P2/WL_SR_05AD_R_RECUPERACION_MALLA.md",
-      "dependencies": [
-        "WL-SR-05AD"
-      ],
-      "phase": "queued",
-      "run_id": 47721884662,
-      "head_sha": "686255d8398af99b7753ecb232cb84726cd8246e",
-      "budget": {
-        "max_solves": 1,
-        "max_dofs": 130000,
-        "runner_minutes": 5,
-        "paid_cost": 0
-      },
-      "next_action": "Releer run47721884662 y rama research/wl-sr-05ad (evidence/P2/WL_SR_05AD_R); verificar exactitud U0/U1/U2, comparación sort_t, 0/1 solve y gates de diagnóstico. Si identidad pasa, evaluar fit original/local/longdouble y decidir regresión/corrección; si falla, conservar y reconsiderar valor marginal. No afirmar recuperación de checkpoint R ni repetir campaña sin diagnóstico. Gates SR05 intactos."
-    }
-  ]
+  "active_units": []
 }
