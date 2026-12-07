@@ -1,0 +1,81 @@
+name: WorldLab SR09A-P static recovery
+on:
+  push:
+    branches: [research/wl-sr-09a]
+    paths: [.github/workflows/worldlab-wl-sr-09a-static-recovery.yml]
+permissions:
+  contents: write
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  static:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P2/WL_SR_09_DISENO_ESTRATIFICADO.md
+            /research/P2/WL_SR_09A_PROTOCOLO.md
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/
+            /evidence/P3/P3RF/producer/active/rows-001.json
+            /evidence/P2/WL_SR_09A_P/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Complete static preflight only
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/P2/WL_SR_09A_P_static_recovery
+          mkdir -p "$d"
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          sha256sum -c evidence/P2/WL_SR_09A_P/manifest.sha256 > "$d/rehash-before.log"
+          sha256sum -c evidence/P2/WL_SR_09A_P/parents.sha256 > "$d/parents-before.log"
+          python - <<'PY'
+          import json,pathlib
+          p=pathlib.Path("evidence/P2/WL_SR_09A_P")
+          a=json.loads((p/"F/result.json").read_text())
+          assert a["status"]=="passed" and a["attempts"]==2 and a["candidate_advances"]==0 and all(a["checks"].values())
+          assert json.loads((p/"26061203/result.json").read_text())["attempts"]==0
+          ref=json.loads(pathlib.Path("evidence/P3/P3RF/producer/active/rows-001.json").read_text())
+          for k in (1,2):assert json.loads((p/f"F/row{k}.json").read_text())==ref[k-1]
+          PY
+          cp evidence/P2/WL_SR_09A_P/js-screen.json "$d/"
+          status=0
+          timeout 180s bash -c '
+            set -e
+            d=evidence/P2/WL_SR_09A_P_static_recovery
+            python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0
+            python -m pip freeze > "$d/pip-freeze.txt"
+            python -m py_compile experiments/wl_sr09a_preflight_static_recovery.py
+            rc=0
+            for seed in 26061203 26061204; do
+              rm -rf rbd-upstream
+              mkdir -p "$d/$seed"
+              /usr/bin/time -v python experiments/wl_sr09a_preflight_static_recovery.py "$seed" "$d/$seed" > "$d/$seed/job.log" 2>&1 || rc=1
+              cat "$d/$seed/job.log"
+            done
+            exit "$rc"
+          ' > "$d/run.log" 2>&1 || status=$?
+          printf '%s\n' "$status" > "$d/exit.txt"
+          sha256sum -c evidence/P2/WL_SR_09A_P/manifest.sha256 > "$d/rehash-after.log"
+          sha256sum -c evidence/P2/WL_SR_09A_P/parents.sha256 > "$d/parents-after.log"
+          sha256sum experiments/wl_sr09a_preflight_static_recovery.py experiments/wl_sr09a_stratified.py > "$d/source.sha256"
+          for f in "$d"/*/result.json; do test ! -f "$f" || cat "$f"; done
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add --sparse "$d"
+          git diff --cached --name-only | grep -q "^$d/manifest.sha256"
+          git commit -m "Archive SR09A-P static recovery (status $status, zero physical advances)"
+          git push origin HEAD:research/wl-sr-09a
+          exit "$status"
