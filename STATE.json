@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "ready",
   "stage": "E8",
-  "current_task": "WL_SR_09A_stratified_composition_protocol_and_preflight",
-  "next_action": "Preparar protocolo exacto y preflight SR09A conforme research/P2/WL_SR_09_DISENO_ESTRATIFICADO.md. Parametrizar P3RF sin editar originales; 2 pasos control F exacto, oráculo estático generador 17x17 seeds26061203/04, manifest, topología, stocks, reloj y proveedor. Prerregistrar hipótesis K0 postpulso O o I→H→q, no-rain y límites/retención antes de física; presupuesto propuesto394 intentos, cero pago, no migración G ni adopción. No correr candidato hasta controles de preflight.",
-  "scientific_next": "WL_SR_09A_stratified_composition_protocol_and_preflight",
+  "current_task": "WL_SR_09A_P_preflight",
+  "next_action": "Reconciliar SR09A-P workflow commit 485e389c758704b961b23c9042c63dfb38d6722f rama research/wl-sr-09a; push confirmado, ejecución todavía no visible en API. No duplicar lanzamiento: verificar Actions y branch head; si completo leer evidence/P2/WL_SR_09A_P, manifests/legacy rows exactas y dos S estáticos, 2 intentos F máximo/0 avances S. Revisar cumplimiento completo del protocolo (oráculo JS, constructor, corrupción) antes de fase E. Si falla preservar y diagnosticar; captura y auditor E pendientes, no abrir candidato hasta P válido.",
+  "scientific_next": "WL_SR_09A_P_preflight",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -549,7 +549,9 @@
     "https://github.com/mxlzz/nilo-worldlab/tree/421bae68958639069ca8f836f0455ffa2a028b82/evidence/P2/WL_SR_08A_readback",
     "research/P2/WL_SR_08A_DICTAMEN.md",
     "research/P2/WL_SR_09_DISENO_ESTRATIFICADO.md",
-    "experiments/wl_sr09_generator_screen.mjs"
+    "experiments/wl_sr09_generator_screen.mjs",
+    "research/P2/WL_SR_09A_PROTOCOLO.md",
+    "https://github.com/mxlzz/nilo-worldlab/commit/485e389c758704b961b23c9042c63dfb38d6722f"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -605,7 +607,7 @@
     "research/P2/WL_SR_08A_DICTAMEN.md",
     "research/P2/WL_SR_09_DISENO_ESTRATIFICADO.md"
   ],
-  "last_confirmed_non_state_write": "0c1a2da7dfd1a2e02215dd4d9c07c9c957d42551",
+  "last_confirmed_non_state_write": "3fd28cace000462f68b850b5c4796e8423792e07",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -629,5 +631,12 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-07",
-  "active_units": []
+  "active_units": [
+    {
+      "unit": "WL_SR_09A_P",
+      "branch": "research/wl-sr-09a",
+      "launch_commit": "485e389c758704b961b23c9042c63dfb38d6722f",
+      "status": "awaiting_run_confirmation"
+    }
+  ]
 }
