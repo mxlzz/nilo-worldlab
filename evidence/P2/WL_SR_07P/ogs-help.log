@@ -1,0 +1,82 @@
+info: Parsing the OGS commandline ...
+
+USAGE: 
+
+   ogs  [-h] [--config-warnings-nonfatal] [--enable-fpe] [--log-parallel]
+        [--unbuffered-std-out] [--version] [--write-prj] [-l <none|error|
+        warn|info|debug|all>] [-m <MESH_DIR_PATH>] [-o <OUTPUT_PATH>] [-p
+        <XML_PATCH_FILE> ...] [-r <REF_PATH>] [-s <SCRIPT_DIR_PATH>]
+        project-file
+
+
+Where: 
+
+   -r <REF_PATH>,  --reference <REF_PATH>
+     REF_PATH (string): Input. Run output result comparison after
+     successful simulation comparing to all files in the given path. This
+     requires test definitions to be present in the project file.
+
+   -p <XML_PATCH_FILE>,  --xml-patch <XML_PATCH_FILE>  (accepted multiple
+      times)
+     XML_PATCH_FILE: Input (.xml). The xml patch file(s) which is (are)
+     applied (in the given order) to the PROJECT_FILE
+
+   -o <OUTPUT_PATH>,  --output-directory <OUTPUT_PATH>
+     OUTPUT_PATH (string): Output. The output directory to write to
+
+   -m <MESH_DIR_PATH>,  --mesh-input-directory <MESH_DIR_PATH>
+     MESH_DIR_PATH (string): Input. The directory where the meshes are read
+     from
+
+   -s <SCRIPT_DIR_PATH>,  --script-input-directory <SCRIPT_DIR_PATH>
+     SCRIPT_DIR_PATH (string): Input. The directory where script files
+     (e.g. Python BCs) are read from
+
+   --write-prj
+     Writes processed project file to output path /
+     [prj_base_name]_processed.prj.
+
+   --log-parallel
+     enables all MPI ranks to log
+
+   -l <none|error|warn|info|debug|all>,  --log-level <none|error|warn|info|
+      debug|all>
+     none|error|warn|info|debug|all (string, default: info): the verbosity
+     of logging messages
+
+   --config-warnings-nonfatal
+     warnings from parsing the configuration file will not trigger program
+     abortion
+
+   --unbuffered-std-out
+     use unbuffered standard output
+
+   --enable-fpe
+     enables floating point exceptions
+
+   --,  --ignore_rest
+     Ignores the rest of the labeled arguments following this flag.
+
+   --version
+     Displays version information and exits.
+
+   -h,  --help
+     Displays usage information and exits.
+
+   project-file <PROJECT_FILE>
+     (required) Input (.prj|.xml). Path to the ogs6 project file
+
+   OpenGeoSys-6 software.
+   Copyright (c) 2012-2025, OpenGeoSys Community
+   (https://www.opengeosys.org) 
+   Distributed under a Modified BSD License. See accompanying file
+   LICENSE.txt or https://www.opengeosys.org/project/license
+   version: 6.5.6
+   CMake arguments:  -DBUILD_SHARED_LIBS="ON"
+   -DCMAKE_BUILD_TYPE:STRING="Release"
+   -DCMAKE_CONFIGURATION_TYPES="Release"
+   -DCMAKE_MAKE_PROGRAM="/tmp/build-env-alhdqhtw/bin/ninja"
+   -DHDF5_USE_STATIC_LIBRARIES="ON" -DOGS_BUILD_HDF5="ON"
+   -DOGS_BUILD_TESTING="OFF" -DOGS_CPU_ARCHITECTURE="sandybridge"
+   -DOGS_INSTALL_DEPENDENCIES="OFF" -DOGS_USE_MFRONT="ON"
+   -DOGS_USE_PIP="OFF"

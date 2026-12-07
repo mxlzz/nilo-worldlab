@@ -1,0 +1,94 @@
+{
+  "solves": 0,
+  "physical_steps": 0,
+  "paid_cost": 0,
+  "pin": "0e3686133a3b63e70166e9935cd64d92b5ef058ca6169dcf590132f14f62c343",
+  "python": "3.13.18 (main, Oct 26 2026, 14:20:56) [GCC 13.3.0]",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "checks": {
+    "pypi_pin": true,
+    "download": true,
+    "wheel_hash": true,
+    "license_exact": true,
+    "version_metadata": true,
+    "install_no_deps": true,
+    "cli_version": true,
+    "cli_help": true,
+    "ldd": false,
+    "source_hm_fem": true,
+    "source_hm_process": true,
+    "source_hm_project": true,
+    "source_restart": true
+  },
+  "pypi_wheel": {
+    "filename": "ogs-6.5.6-cp313-cp313-manylinux_2_28_x86_64.whl",
+    "digests": {
+      "blake2b_256": "ac39a2de4a494939680d3ed0eaee6739530a19b7d25f6661a5bbcd185d7fa33d",
+      "md5": "8bf5c4a8d8ca62c1c71dc8d8823e32ac",
+      "sha256": "0e3686133a3b63e70166e9935cd64d92b5ef058ca6169dcf590132f14f62c343"
+    },
+    "size": 66010058,
+    "url": "https://files.pythonhosted.org/packages/ac/39/a2de4a494939680d3ed0eaee6739530a19b7d25f6661a5bbcd185d7fa33d/ogs-6.5.6-cp313-cp313-manylinux_2_28_x86_64.whl",
+    "upload_time_iso_8601": "2025-09-19T23:04:50.426215Z"
+  },
+  "download_rc": 0,
+  "wheel_bytes": 66010058,
+  "requires_dist": [
+    "pandas"
+  ],
+  "metadata_license": "Copyright (c) 2012-2025, OpenGeoSys Community (http://www.opengeosys.org)\n         All rights reserved.\n         \n         Redistribution and use in source and binary forms, with or without\n         modification, are permitted provided that the following conditions are met:\n         1. Redistributions of source code must retain the above copyright\n            notice, this list of conditions and the following disclaimer.\n         2. Redistributions in binary form must reproduce the above copyright\n            notice, this list of conditions and the following disclaimer in the\n            documentation and/or other materials provided with the distribution.\n         3. Neither the name of the OpenGeoSys Community nor the\n            names of its contributors may be used to endorse or promote products\n            derived from this software without specific prior written permission.\n         \n         THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\n         AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\n         IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\n         DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE\n         FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL\n         DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR\n         SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER\n         CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,\n         OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\n         OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n         ",
+  "license_files": [
+    "ogs-6.5.6.dist-info/licenses/LICENSE.txt"
+  ],
+  "wheel_members": 163,
+  "binary_candidates": [],
+  "install_rc": 0,
+  "cli": "/opt/hostedtoolcache/Python/3.13.18/x64/bin/ogs",
+  "ogs-version_rc": 0,
+  "ogs-help_rc": 0,
+  "elf_candidates": [],
+  "pip-freeze_rc": 0,
+  "glibc_rc": 0,
+  "sources": {
+    "hm_fem": {
+      "url": "https://doxygen.opengeosys.org/6.5.6/de/dd2/HydroMechanicsFEM-impl_8h_source.html",
+      "sha256": "69972d1b3eba1abe4ffc6c664ef94f275c8d8453098369ac0d0d02f62160124e",
+      "bytes": 316970,
+      "terms": {
+        "storage": true,
+        "pressure": true
+      }
+    },
+    "hm_process": {
+      "url": "https://doxygen.opengeosys.org/6.5.6/d5/d3b/classProcessLib_1_1HydroMechanics_1_1HydroMechanicsProcess.html",
+      "sha256": "bc802ae387e7da6f247023fd24deb53f0bdb321c26c784f536182d4b74b7c6f8",
+      "bytes": 244406,
+      "terms": {
+        "MassFlowRate": true,
+        "NodalForces": true
+      }
+    },
+    "hm_project": {
+      "url": "https://doxygen.opengeosys.org/6.5.6/d7/df1/ogs_ctest_prj__HydroMechanics__StaggeredScheme__ConsolidationBenchmark__consolidation_benchmark__prj.html",
+      "sha256": "9bd5a3899b9b38a3d43e0f9c4049302305d3f4ac896ea7d69d6739fd9a8dd1da",
+      "bytes": 72199,
+      "terms": {
+        "HYDRO_MECHANICS": true,
+        "pressure": true,
+        "displacement": true,
+        "output": true
+      }
+    },
+    "restart": {
+      "url": "https://discourse.opengeosys.org/t/pausing-the-simulation-and-change-the-project-file-while-running/1683",
+      "sha256": "ce0b6108fdf3b3a74e108f67e66c9cd3572cf2e47b32c42a2679c93dc85c970b",
+      "bytes": 25133,
+      "terms": {
+        "MeshNode": true
+      }
+    }
+  },
+  "limitations": "No project invocation, no solver, no proof of native residual signs/units, output export or HM restart. Source keyword checks are accessibility checks only. ASCII VTU stdlib XML planned; no reader dependency installed. Inspect actual evidence before declaring provider viable.",
+  "wall_s": 12.843764381999996,
+  "rss_kib": 26448
+}
