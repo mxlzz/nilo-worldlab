@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "ready",
   "stage": "E8",
-  "current_task": "WL_SR_08A_G_theta_composition_protocol",
-  "next_action": "Diseñar protocolo prospectivo SR08A conforme research/P2/WL_SR_08_COMPATIBILIDAD_COMPOSICION.md: verificar estados E81RB/RC, fork theta .8/1 mismo owner, control .8 exacto, aceptación G intacta, gates y ventanas fijadas antes de resultados, observación/restart y auditor de balances. Evaluar valor marginal y no-go antes de ejecutar. No trasplantar arnés P3RT ni inferir estratos, sin solves todavía.",
-  "scientific_next": "WL_SR_08A_G_theta_composition_protocol",
+  "current_task": "WL_SR_08A_G_theta_composition_execution",
+  "next_action": "Implementar y ejecutar SR08A conforme research/P2/WL_SR_08A_PROTOCOLO_THETA_G.md (blob 2740471abb228e51f1c4314049b5b5bbeff34ad8). Rama aislada desde RC925ab40, verificar archivos y pin, conservar fuentes originales; 4 forks theta .8/1, 48 intentos máximos incluyendo observación/replay, gates y auditor prospectivos, 1 runner público5min cero pago. Primero baseline exacto; no candidato si falla. Evidencia durable, sin merge ni adopción.",
+  "scientific_next": "WL_SR_08A_G_theta_composition_execution",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -538,7 +538,8 @@
     "https://github.com/mxlzz/nilo-worldlab/actions/runs/47888912008",
     "https://github.com/mxlzz/nilo-worldlab/tree/89c581a051817ed5ab1d0a495d890619c017d54b/evidence/P2/WL_SR_07I",
     "research/P2/WL_SR_07I_DICTAMEN.md",
-    "research/P2/WL_SR_08_COMPATIBILIDAD_COMPOSICION.md"
+    "research/P2/WL_SR_08_COMPATIBILIDAD_COMPOSICION.md",
+    "research/P2/WL_SR_08A_PROTOCOLO_THETA_G.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -591,7 +592,7 @@
     "research/P2/WL_SR_07I_DICTAMEN.md",
     "research/P2/WL_SR_08_COMPATIBILIDAD_COMPOSICION.md"
   ],
-  "last_confirmed_non_state_write": "e02770869ee6ae5ba2468903b0c440d6bf640c07",
+  "last_confirmed_non_state_write": "242baa4d0ce29b031ed7723de4f3fe44e4906710",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
