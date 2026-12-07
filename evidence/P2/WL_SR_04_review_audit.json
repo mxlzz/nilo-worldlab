@@ -1,0 +1,22 @@
+{
+  "status": "passed_documentary_review",
+  "base": "96610739c5f1aa5e19629beb4743c333cee050b3",
+  "checks": {
+    "state_and_ci": true,
+    "objective_and_idea_limits": true,
+    "H4_H8_review": true,
+    "M1_M7_review": true,
+    "M8A_M8B_review": true,
+    "external_alternatives_review": true,
+    "prior_negatives_preserved": true,
+    "nonidentifiability_respected": true,
+    "new_question_distinct": true,
+    "no_implementation_or_adoption": true,
+    "budget_zero": true
+  },
+  "scope": "autoverificación documental, lectura de dictámenes, no rehash de archivos binarios ni nuevos experimentos",
+  "decision": "GO WL-SR-05 documentary design only; no implementation of IDEA-WL-001",
+  "physical_advances": 0,
+  "jobs": 0,
+  "paid_cost": 0
+}
