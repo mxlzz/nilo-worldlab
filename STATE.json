@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-worldlab",
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
-  "status": "ready",
+  "status": "running",
   "stage": "E8",
-  "current_task": "WL_SR_09B_morphodynamic_functional_readback",
-  "next_action": "SR09A PASS limitado 392/392, H1 2/2. Ejecutar SR09B según research/P2/WL_SR_09A_DICTAMEN.md: readback morfodinámico retrospectivo sin avances de los ZIP de ambas seeds archivados 536de34c5a2ebd8a62917c0094785b28e76a5767, rehash al extraer, cuantificar diferencias K/K0 en Mu, z, transporte, q→RBD→relieve, escala funcional y export, no repetir balances de rutina. No gates confirmatorios retrospectivos, no adoptar S ni migrar G, E7/E8 abiertas. Costo cero; decidir siguiente prueba prospectiva según hallazgo.",
-  "scientific_next": "WL_SR_09B_morphodynamic_functional_readback",
+  "current_task": "WL_SR_09B_morphodynamic_readback_results",
+  "next_action": "Reconciliar SR09B run47910250007, launch7692a80cf43caec29f0548350780bf1d100976f1. Verificar manifests, 44 ZIP/1266 miembros, 120 pares postfork, series y mapa nodal, q→sedimento→Mu/z y magnitud relativa. Cero solves; no gates retrospectivos ni nueva física. Si falla recuperar sólo lectura. Dictaminar siguiente prueba prospectiva según efecto funcional, no extender por inercia. SR09A PASS limitado; G intacto, E7/E8 abiertas, no adopción/merge.",
+  "scientific_next": "WL_SR_09B_morphodynamic_readback_results",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -565,7 +565,8 @@
     "research/P2/WL_SR_09A_E_26061203_READBACK.md",
     "https://github.com/mxlzz/nilo-worldlab/actions/runs/47908187139",
     "https://github.com/mxlzz/nilo-worldlab/tree/536de34c5a2ebd8a62917c0094785b28e76a5767/evidence/P2/WL_SR_09A_E_26061204",
-    "research/P2/WL_SR_09A_DICTAMEN.md"
+    "research/P2/WL_SR_09A_DICTAMEN.md",
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/47910250007"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -625,7 +626,7 @@
     "research/P2/WL_SR_09A_E_26061203_READBACK.md",
     "research/P2/WL_SR_09A_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "e0e9cef4bb105e4e34279e7e952d0b92c0a085b1",
+  "last_confirmed_non_state_write": "c43cd7f9ef2b5957b0da937ca8afe10df7761465",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -649,5 +650,13 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-07",
-  "active_units": []
+  "active_units": [
+    {
+      "unit": "WL_SR_09B",
+      "branch": "research/wl-sr-09a",
+      "launch_commit": "7692a80cf43caec29f0548350780bf1d100976f1",
+      "run_id": 47910250007,
+      "status": "completed"
+    }
+  ]
 }
