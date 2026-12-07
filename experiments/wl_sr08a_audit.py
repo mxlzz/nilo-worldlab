@@ -62,6 +62,16 @@ def audit(folder,k):
     e_out=sum(delta(v) for v in ("water_out_J","solid_out_J","longwave_out_J","sensible_out_J","vapor_latent_J","vapor_sensible_J"))
     req(abs(float((En-E).sum())-e_in+e_out)<=.01,"step energy")
     req(maxabs(x["E_before_evap"]-Ef-np.where(c,es,0.)-a["advance_sw"]-a["advance_li"]+a["advance_lo"]-a["advance_si"]+a["advance_so"])<=.001,"energy local")
+    V0=np.where(c,.2*(1-PHI)*A,0.)
+    fine=np.where(p.x.values<=DX*46/2,.25,.75)
+    M0=V0[:,None]*np.column_stack((1.-fine,fine))
+    at=n.attrs
+    req(maxabs(N.sum(axis=0)-M0.sum(axis=0))<=1e-9,"cumulative class")
+    req(abs(float(Vn.sum())+at["solid_out"]-float(V0.sum()))<=1e-9,"cumulative solid")
+    req(abs(float((Wn+Hn).sum())+at["out"]+at["vapor_kg"]/1000.-at["inc"]-at["rain"]-.08*A*int(c.sum()))<=1e-8,"cumulative water")
+    Ein=sum(at[v] for v in ("rain_J","shortwave_J","longwave_in_J","sensible_in_J"))
+    Eout=sum(at[v] for v in ("water_out_J","solid_out_J","longwave_out_J","sensible_out_J","vapor_latent_J","vapor_sensible_J"))
+    req(abs(float(En.sum())+Eout-Ein-at["thermal_initial_J"])<=.01,"cumulative sensible energy")
     req(n.attrs["time_s"]==k*DT and n.attrs["step"]==k,"clock")
     req(all(abs(r[key])<=lim for key,lim in (("class_res",1e-9),("solid_res",1e-9),("water_res",1e-8),("energy_res",.01),("max_energy_op",.001),("flow_local",1e-10),("exner_local",1e-10),("pore_local",1e-10),("ga_local",1e-10))),"retained guards")
     wet=active&(hl>FILM);fr=np.abs(q[wet]/hl[wet])/np.sqrt(9.81*hl[wet])
@@ -86,7 +96,7 @@ def main(out):
         r["differences"][str(p)]=rows
     r["audited_steps"]=sum(map(len,r["windows"].values()))
     r["pass"]=not r["errors"] and r["audited_steps"]==44 and read(out/"producer.json")["status"]=="producer_passed" and (out/"consumer.json").exists() and read(out/"consumer.json")["status"]=="passed" and read(out/"attempts.json")["attempts"]==48
-    r["limits"]="Arithmetic local incidence and step budgets; original producer validates accumulated ledger against initial reference. No independent constitutive calibration or convergence claim."
+    r["limits"]="Arithmetic local incidence and step/cumulative budgets; initial stocks derived from fixed seed profile and initial energy ledger. No independent constitutive calibration or convergence claim."
     r["wall_s"]=time.monotonic()-start;(out/"audit.json").write_text(json.dumps(r,indent=2,allow_nan=False)+"\n");print(json.dumps({k:r[k] for k in ("pass","audited_steps","errors","wall_s")},indent=2))
     return int(not r["pass"])
 if __name__=="__main__":raise SystemExit(main(pathlib.Path(sys.argv[1])))
