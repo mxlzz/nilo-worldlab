@@ -1,0 +1,124 @@
+name: WorldLab SR09A-E seed 26061204
+on:
+  push:
+    branches: [research/wl-sr-09a]
+    paths: [.github/workflows/worldlab-wl-sr-09a-e-26061204.yml]
+permissions:
+  contents: write
+concurrency:
+  group: worldlab-sr09a-e-26061204
+  cancel-in-progress: false
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  experiment:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P2/WL_SR_09A_PROTOCOLO.md
+            /research/P2/WL_SR_09_DISENO_ESTRATIFICADO.md
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/
+            /evidence/P3/P3RF/producer/active/rows-001.json
+            /evidence/P2/WL_SR_09A_P/
+            /evidence/P2/WL_SR_09A_P_static_recovery/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Execute fixed population only after instrument checks
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/P2/WL_SR_09A_E_26061204
+          test ! -e "$d"
+          mkdir -p "$d"
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          lscpu > "$d/lscpu.txt"
+          git ls-tree -r HEAD experiments > "$d/source-tree.txt"
+          sha256sum experiments/wl_sr09a*.py research/P2/WL_SR_09A_PROTOCOLO.md > "$d/source.sha256"
+          sha256sum -c evidence/P2/WL_SR_09A_P/manifest.sha256 > "$d/preflight-legacy-rehash.log"
+          sha256sum -c evidence/P2/WL_SR_09A_P_static_recovery/manifest.sha256 > "$d/preflight-static-rehash.log"
+          sha256sum -c evidence/P2/WL_SR_09A_P/parents.sha256 > "$d/parents-rehash.log"
+          status=0
+          timeout 220s bash -c '
+            set -e
+            d=evidence/P2/WL_SR_09A_E_26061204
+            python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0
+            python -m pip freeze > "$d/pip-freeze.txt"
+            python -m py_compile experiments/wl_sr09a*.py
+            python experiments/wl_sr09a_e_fixture.py "$d"
+            p=0; c=0; a=0
+            rm -rf rbd-upstream
+            /usr/bin/time -v python experiments/wl_sr09a_e.py produce 26061204 sr09a-e > "$d/producer.log" 2>&1 || p=$?
+            if test -f sr09a-e/pulse/checkpoint45.json; then
+              rm -rf rbd-upstream
+              /usr/bin/time -v python experiments/wl_sr09a_e.py consume 26061204 sr09a-e > "$d/consumer.log" 2>&1 || c=$?
+            else c=1; fi
+            if test -f sr09a-e/preflight.json; then
+              /usr/bin/time -v python experiments/wl_sr09a_e_audit.py sr09a-e > "$d/audit.log" 2>&1 || a=$?
+            else a=1; fi
+            printf "%s %s %s\n" "$p" "$c" "$a" > "$d/stages.txt"
+            test "$p$c$a" = 000
+          ' > "$d/run.log" 2>&1 || status=$?
+          printf '%s\n' "$status" > "$d/exit.txt"
+          for f in sr09a-e/*.json sr09a-e/*.log; do test ! -f "$f" || cp "$f" "$d/"; done
+          sha256sum -c evidence/P2/WL_SR_09A_P/manifest.sha256 > "$d/preflight-legacy-rehash-after.log"
+          sha256sum -c evidence/P2/WL_SR_09A_P_static_recovery/manifest.sha256 > "$d/preflight-static-rehash-after.log"
+          python - "$d" <<'PY'
+          import pathlib,sys,hashlib,json,zipfile,re
+          src=pathlib.Path("sr09a-e");d=pathlib.Path(sys.argv[1]);groups={}
+          for f in sorted(src.rglob("*")):
+              if not f.is_file():continue
+              r=f.relative_to(src)
+              label=r.parts[0]
+              match=re.fullmatch(r"(row|capture|scalars|failure|error)(\d{3})\.(json|npz|log)",f.name)
+              group=label+f"-{(int(match.group(2))-1)//10:02d}" if len(r.parts)==2 and match else "metadata"
+              groups.setdefault(group,[]).append(f)
+          manifest={}
+          for group,files in groups.items():
+              z=d/(group+".zip")
+              with zipfile.ZipFile(z,"w",compression=zipfile.ZIP_DEFLATED,compresslevel=3) as a:
+                  for f in files:a.write(f,str(f.relative_to(src)))
+              assert z.stat().st_size<95_000_000
+              with zipfile.ZipFile(z) as a:
+                  assert a.testzip() is None and len(a.namelist())==len(set(a.namelist()))
+                  members={n:{"bytes":len(raw),"sha256":hashlib.sha256(raw).hexdigest()} for n in a.namelist() for raw in [a.read(n)]}
+                  assert all(members[str(f.relative_to(src))]["sha256"]==hashlib.sha256(f.read_bytes()).hexdigest() for f in files)
+              manifest[z.name]={"bytes":z.stat().st_size,"sha256":hashlib.sha256(z.read_bytes()).hexdigest(),"members":members}
+          (d/"archive_manifest.json").write_text(json.dumps(manifest,indent=2)+"\n")
+          PY
+          for f in "$d"/fixture.json "$d"/producer.json "$d"/consumer.json "$d"/attempts.json "$d"/audit.log; do test ! -f "$f" || tail -n 40 "$f"; done
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add --sparse "$d"
+          git diff --cached --name-only | grep -q "^$d/manifest.sha256"
+          git commit -m "Archive SR09A-E seed26061204 (status $status)"
+          git push origin HEAD:research/wl-sr-09a
+          touch /tmp/sr09a-retained
+          exit "$status"
+      - name: Check whether fallback retention is needed
+        if: failure()
+        id: retained
+        shell: bash
+        run: |
+          if test -f /tmp/sr09a-retained; then echo "needed=false" >> "$GITHUB_OUTPUT"; else echo "needed=true" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/upload-artifact@v4
+        if: failure() && steps.retained.outputs.needed == 'true'
+        with:
+          name: sr09a-e-26061204-recovery
+          path: |
+            evidence/P2/WL_SR_09A_E_26061204/
+            sr09a-e/
+          retention-days: 1
+          if-no-files-found: warn
