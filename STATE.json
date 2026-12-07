@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-worldlab",
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
-  "status": "ready",
+  "status": "running",
   "stage": "E8",
   "current_task": "WL_SR_08A_G_theta_composition_execution",
-  "next_action": "Implementar y ejecutar SR08A conforme research/P2/WL_SR_08A_PROTOCOLO_THETA_G.md (blob 2740471abb228e51f1c4314049b5b5bbeff34ad8). Rama aislada desde RC925ab40, verificar archivos y pin, conservar fuentes originales; 4 forks theta .8/1, 48 intentos máximos incluyendo observación/replay, gates y auditor prospectivos, 1 runner público5min cero pago. Primero baseline exacto; no candidato si falla. Evidencia durable, sin merge ni adopción.",
+  "next_action": "Reconciliar SR08A run47896727076, rama research/wl-sr-08a; verificar producer.json, consumer.json, audit.json, exit, manifest y archivos por ventana. Cotejar G0–G4, 48 intentos máximos, baseline exacto antes de candidato; si falla baseline instrumental, no abrir/repetir candidato. Preservar resultados parciales; no adoptar theta1 ni merge. Dictamen y siguiente prioridad tras lectura.",
   "scientific_next": "WL_SR_08A_G_theta_composition_execution",
   "scientific_state": {
     "E0_E6": "provisional_limited",
@@ -539,7 +539,8 @@
     "https://github.com/mxlzz/nilo-worldlab/tree/89c581a051817ed5ab1d0a495d890619c017d54b/evidence/P2/WL_SR_07I",
     "research/P2/WL_SR_07I_DICTAMEN.md",
     "research/P2/WL_SR_08_COMPATIBILIDAD_COMPOSICION.md",
-    "research/P2/WL_SR_08A_PROTOCOLO_THETA_G.md"
+    "research/P2/WL_SR_08A_PROTOCOLO_THETA_G.md",
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/47896727076"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -592,7 +593,7 @@
     "research/P2/WL_SR_07I_DICTAMEN.md",
     "research/P2/WL_SR_08_COMPATIBILIDAD_COMPOSICION.md"
   ],
-  "last_confirmed_non_state_write": "242baa4d0ce29b031ed7723de4f3fe44e4906710",
+  "last_confirmed_non_state_write": "827e92dd22b43996eb449a3188c41a4b8dc26e0f",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -616,5 +617,13 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-07",
-  "active_units": []
+  "active_units": [
+    {
+      "unit": "WL_SR_08A",
+      "branch": "research/wl-sr-08a",
+      "launch_commit": "a0e144c1d751aa165f403014a5e7a448b8648e68",
+      "run_id": 47896727076,
+      "status": "in_progress"
+    }
+  ]
 }
