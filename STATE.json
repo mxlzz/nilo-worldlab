@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "ready",
   "stage": "E8",
-  "current_task": "WL_SR_09A_P_preflight",
-  "next_action": "Reconciliar los dos SHA SR09A-P antes de cualquier ejecución. Diagnóstico Actions en LOG/AUDIT: ningún run/check para ambos pushes; BodyLab registró cola después del primer fallo; configuración privada no accesible por conector. Revisar UI Settings > Actions > General y Policies/Policy insights (sin alterar permisos); si normal, diseñar canario de disparo sin física o ejecución manual controlada, no nuevo push experimental a ciegas. Si run aparece verificar P, no abrir E antes de P válido.",
-  "scientific_next": "WL_SR_09A_P_preflight",
+  "current_task": "WL_SR_09A_P_static_recovery",
+  "next_action": "Reconciliar recuperación estática SR09A-P 9349b45a845f871d19eeb661889f686b25449702; push confirmado, run aún no visible. F2/2 exacto y 2 intentos retenidos en 7c00fd92901a3de656bd03e462500339a86e6ac8; no repetir F. Recuperación sólo S epoch0 (0 avances), check n array, JS, geometría, forcing, corrupciones. Verificar manifests, reportes ambas seeds y rehash antes de GO E; no otro disparo por latencia. Actions ejecutó tras casi12min, causa no probada, sin cambios de configuración.",
+  "scientific_next": "WL_SR_09A_P_static_recovery",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -552,7 +552,10 @@
     "experiments/wl_sr09_generator_screen.mjs",
     "research/P2/WL_SR_09A_PROTOCOLO.md",
     "https://github.com/mxlzz/nilo-worldlab/commit/485e389c758704b961b23c9042c63dfb38d6722f",
-    "https://github.com/mxlzz/nilo-worldlab/commit/9c37029f53868dfb3695d9eb946fc8713ff92028"
+    "https://github.com/mxlzz/nilo-worldlab/commit/9c37029f53868dfb3695d9eb946fc8713ff92028",
+    "https://github.com/mxlzz/nilo-worldlab/tree/7c00fd92901a3de656bd03e462500339a86e6ac8/evidence/P2/WL_SR_09A_P",
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/47903081161",
+    "https://github.com/mxlzz/nilo-worldlab/commit/9349b45a845f871d19eeb661889f686b25449702"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -608,7 +611,7 @@
     "research/P2/WL_SR_08A_DICTAMEN.md",
     "research/P2/WL_SR_09_DISENO_ESTRATIFICADO.md"
   ],
-  "last_confirmed_non_state_write": "22d654e480cb01ce2cd324d279cd80590b976353",
+  "last_confirmed_non_state_write": "164ef7b9e44b0abeae33906e1492f4a92e72d971",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -634,10 +637,9 @@
   "updated_at": "2026-12-07",
   "active_units": [
     {
-      "unit": "WL_SR_09A_P",
+      "unit": "WL_SR_09A_P_STATIC_RECOVERY",
       "branch": "research/wl-sr-09a",
-      "original_launch_commit": "485e389c758704b961b23c9042c63dfb38d6722f",
-      "launch_commit": "9c37029f53868dfb3695d9eb946fc8713ff92028",
+      "launch_commit": "9349b45a845f871d19eeb661889f686b25449702",
       "status": "awaiting_run_confirmation"
     }
   ]
