@@ -1,0 +1,57 @@
+name: WorldLab WL-SR-05A adaptive mechanics
+on:
+  push:
+    branches: [research/wl-sr-05a]
+    paths: [.github/workflows/worldlab-wl-sr-05a.yml]
+permissions:
+  contents: write
+jobs:
+  mechanics:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Solve, audit and retain
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/P2/WL_SR_05A
+          mkdir -p "$d"
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          lscpu > "$d/lscpu.txt"
+          git hash-object experiments/wl_sr05a*.py > "$d/source_hashes.txt"
+          status=0
+          python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 scikit-fem==12.0.2 > "$d/install.log" 2>&1 || status=$?
+          python -m pip freeze > "$d/pip-freeze.txt"
+          if test "$status" = 0; then
+            python -m py_compile experiments/wl_sr05a_mechanics.py experiments/wl_sr05a_audit.py > "$d/compile.log" 2>&1 || status=$?
+          fi
+          if test "$status" = 0; then
+            timeout 220s bash -euo pipefail -c '
+              d=evidence/P2/WL_SR_05A
+              python experiments/wl_sr05a_mechanics.py produce "$d/reference" "$d/checkpoint" > "$d/producer.log" 2>&1
+              python experiments/wl_sr05a_mechanics.py consume "$d/checkpoint" "$d/consumer" > "$d/consumer.log" 2>&1
+              python experiments/wl_sr05a_audit.py "$d/reference" "$d/consumer" "$d/audit.json" > "$d/audit.log" 2>&1
+            ' || status=$?
+          fi
+          for l in producer consumer audit; do
+            if test -f "$d/$l.log"; then tail -n 8 "$d/$l.log"; fi
+          done
+          printf '%s\n' "$status" > "$d/exit.txt"
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          git config user.name "worldlab-ci"
+          git config user.email "worldlab-ci@users.noreply.github.com"
+          git add "$d"
+          git commit -m "Archive WL-SR-05A evidence (status $status)"
+          git push origin HEAD:research/wl-sr-05a
+          exit "$status"
