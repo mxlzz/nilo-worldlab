@@ -1,0 +1,38 @@
+{
+  "status": "design_documented_preflight_pending",
+  "base": "40735c26d6525d77a3d142c99f7559477b67cf98",
+  "checks": {
+    "state_verified": true,
+    "prior_evidence_reviewed": true,
+    "existing_provider_pin_documented": true,
+    "abi_documented_not_tested": true,
+    "constitutive_storage_derived": true,
+    "invalid_alpha0_control_replaced_before_results": true,
+    "analytic_oracle_defined": true,
+    "independent_native_flux_required": true,
+    "work_and_numerical_dissipation_distinguished": true,
+    "parameters_and_population_fixed": true,
+    "persistence_not_claimed": true,
+    "paid_cost_zero": true
+  },
+  "constants": {
+    "H": 1,
+    "A": 0.1,
+    "V": 0.1,
+    "E": 3000000,
+    "nu": 0.2,
+    "alpha": 0.8,
+    "phi": 0.3,
+    "Kd": 1666666.6666666667,
+    "C": 3333333.3333333335,
+    "S": 6e-8,
+    "Seff": 2.52e-7,
+    "Tc": 252,
+    "p0": 952.3809523809524,
+    "solid_kg": 185.5,
+    "water_kg": 30,
+    "max_steps": 1620
+  },
+  "decision": "GO SR07P preflight only, no solves",
+  "limits": "Autoverificación documental. No wheel descargado, licencia del pin, salidas/restart ni compatibilidad ejecutada. Referencia desacoplada analítica no simulación OGS."
+}
