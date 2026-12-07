@@ -1,0 +1,8 @@
+{
+  "error": "ValueError('mesh identity')",
+  "peak_rss_kib": 70804,
+  "physical_advances": 0,
+  "solves": 0,
+  "status": "instrument_failure",
+  "wall_s": 0.014573822000045311
+}

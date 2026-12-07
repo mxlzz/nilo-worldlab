@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_sr05ad_diagnostic.py", line 59, in main
+    old.req(np.array_equal(m.p,original.p) and np.array_equal(m.t,original.t),"mesh identity")
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_sr05a_mechanics.py", line 10, in req
+    if not bool(v):raise ValueError(m)
+                   ^^^^^^^^^^^^^^^^^^^
+ValueError: mesh identity
+{"error": "ValueError('mesh identity')", "peak_rss_kib": 70804, "physical_advances": 0, "solves": 0, "status": "instrument_failure", "wall_s": 0.014573822000045311}
