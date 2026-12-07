@@ -5,7 +5,7 @@
   "status": "ready",
   "stage": "E8",
   "current_task": "WL_SR_09A_P_preflight",
-  "next_action": "Reconciliar SR09A-P workflow commit 485e389c758704b961b23c9042c63dfb38d6722f rama research/wl-sr-09a; push confirmado, ejecución todavía no visible en API. No duplicar lanzamiento: verificar Actions y branch head; si completo leer evidence/P2/WL_SR_09A_P, manifests/legacy rows exactas y dos S estáticos, 2 intentos F máximo/0 avances S. Revisar cumplimiento completo del protocolo (oráculo JS, constructor, corrupción) antes de fase E. Si falla preservar y diagnosticar; captura y auditor E pendientes, no abrir candidato hasta P válido.",
+  "next_action": "Reconciliar SR09A-P push485e389c758704b961b23c9042c63dfb38d6722f, segunda consulta sin runs/checks; verificar si aparece ejecución antes de cualquier relanzamiento. Si persiste, diagnosticar disparo sin duplicar y distinguir permiso/bloqueo de latencia. Si completo, leer manifests/filas F exactas, dos S estáticos, cotejar JS vs Python y constructor completo n/alpha/film/geometría (auditoría estática LOG). Máximo2 intentos F/0 avances S; no abrir E hasta P válido.",
   "scientific_next": "WL_SR_09A_P_preflight",
   "scientific_state": {
     "E0_E6": "provisional_limited",
@@ -607,7 +607,7 @@
     "research/P2/WL_SR_08A_DICTAMEN.md",
     "research/P2/WL_SR_09_DISENO_ESTRATIFICADO.md"
   ],
-  "last_confirmed_non_state_write": "3fd28cace000462f68b850b5c4796e8423792e07",
+  "last_confirmed_non_state_write": "98d9a67ff58679d73f6ad3234b7ac87a57d468f8",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
