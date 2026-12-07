@@ -1,0 +1,41 @@
+{
+  "attempts": 42,
+  "baseline": true,
+  "peak_rss_kib": 243832,
+  "status": "producer_passed",
+  "wall_s": 26.311836741999997,
+  "windows": {
+    "baseline120": {
+      "completed": 1,
+      "status": "passed"
+    },
+    "baseline234": {
+      "completed": 6,
+      "status": "passed"
+    },
+    "baseline240": {
+      "completed": 6,
+      "status": "passed"
+    },
+    "baseline360": {
+      "completed": 6,
+      "status": "passed"
+    },
+    "candidate120": {
+      "completed": 1,
+      "status": "passed"
+    },
+    "candidate234": {
+      "completed": 6,
+      "status": "passed"
+    },
+    "candidate240": {
+      "completed": 6,
+      "status": "passed"
+    },
+    "candidate360": {
+      "completed": 6,
+      "status": "passed"
+    }
+  }
+}

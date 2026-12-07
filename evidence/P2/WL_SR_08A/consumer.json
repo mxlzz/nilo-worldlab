@@ -1,0 +1,20 @@
+{
+  "attempts": 48,
+  "peak_rss_kib": 235120,
+  "status": "passed",
+  "wall_s": 4.330411755,
+  "windows": {
+    "234": [
+      "bytes",
+      "epoch",
+      "theta",
+      "parent_owner"
+    ],
+    "360": [
+      "bytes",
+      "epoch",
+      "theta",
+      "parent_owner"
+    ]
+  }
+}
