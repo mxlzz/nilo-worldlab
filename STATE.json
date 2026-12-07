@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "ready",
   "stage": "E8",
-  "current_task": "WL_SR_08_composition_compatibility_review",
-  "next_action": "Ejecutar auditoría específica WL-SR-08 conforme research/P2/WL_SR_07I_DICTAMEN.md: cotejar código/contratos G/P72K/E81RC y P3RF/P3RT, M8A/P4RI/J/P5RB; autoridad, inventarios, reloj, estado previo y orden de operadores. Identificar capacidad incremental y protocolo reversible o no-go. Sin solves/avances/jobs/pago, sin integración ni inventar estratos. Pausa SR07 preservada.",
-  "scientific_next": "WL_SR_08_composition_compatibility_review",
+  "current_task": "WL_SR_08A_G_theta_composition_protocol",
+  "next_action": "Diseñar protocolo prospectivo SR08A conforme research/P2/WL_SR_08_COMPATIBILIDAD_COMPOSICION.md: verificar estados E81RB/RC, fork theta .8/1 mismo owner, control .8 exacto, aceptación G intacta, gates y ventanas fijadas antes de resultados, observación/restart y auditor de balances. Evaluar valor marginal y no-go antes de ejecutar. No trasplantar arnés P3RT ni inferir estratos, sin solves todavía.",
+  "scientific_next": "WL_SR_08A_G_theta_composition_protocol",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -537,7 +537,8 @@
     "research/P2/WL_SR_07PR_DICTAMEN_Y_ALTERNATIVA.md",
     "https://github.com/mxlzz/nilo-worldlab/actions/runs/47888912008",
     "https://github.com/mxlzz/nilo-worldlab/tree/89c581a051817ed5ab1d0a495d890619c017d54b/evidence/P2/WL_SR_07I",
-    "research/P2/WL_SR_07I_DICTAMEN.md"
+    "research/P2/WL_SR_07I_DICTAMEN.md",
+    "research/P2/WL_SR_08_COMPATIBILIDAD_COMPOSICION.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -587,9 +588,10 @@
     "evidence/P2/WL_SR_06_review_audit.json",
     "evidence/P2/WL_SR_07_design_audit.json",
     "research/P2/WL_SR_07PR_DICTAMEN_Y_ALTERNATIVA.md",
-    "research/P2/WL_SR_07I_DICTAMEN.md"
+    "research/P2/WL_SR_07I_DICTAMEN.md",
+    "research/P2/WL_SR_08_COMPATIBILIDAD_COMPOSICION.md"
   ],
-  "last_confirmed_non_state_write": "1218bf97dbbc3c105cca108d19bae91523f44715",
+  "last_confirmed_non_state_write": "e02770869ee6ae5ba2468903b0c440d6bf640c07",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
