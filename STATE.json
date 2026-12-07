@@ -5,7 +5,7 @@
   "status": "ready",
   "stage": "E8",
   "current_task": "WL_SR_09A_P_preflight",
-  "next_action": "Reconciliar SR09A-P push485e389c758704b961b23c9042c63dfb38d6722f, segunda consulta sin runs/checks; verificar si aparece ejecución antes de cualquier relanzamiento. Si persiste, diagnosticar disparo sin duplicar y distinguir permiso/bloqueo de latencia. Si completo, leer manifests/filas F exactas, dos S estáticos, cotejar JS vs Python y constructor completo n/alpha/film/geometría (auditoría estática LOG). Máximo2 intentos F/0 avances S; no abrir E hasta P válido.",
+  "next_action": "Reconciliar ambos pushes SR09A-P original485e389c758704b961b23c9042c63dfb38d6722f y recuperación 9c37029f53868dfb3695d9eb946fc8713ff92028; recuperación todavía sin run visible. No otro disparo automático. Si ejecución aparece, cotejar guard anti-duplicación, manifests, F filas exactas, S iniciales JS y parámetros nativos, 2 intentos F/0 S; si persiste ausencia en ambos tras nueva consulta, diagnosticar bloqueo de Actions y pedir intervención si no hay vía verificable. No abrir E antes de P válido.",
   "scientific_next": "WL_SR_09A_P_preflight",
   "scientific_state": {
     "E0_E6": "provisional_limited",
@@ -551,7 +551,8 @@
     "research/P2/WL_SR_09_DISENO_ESTRATIFICADO.md",
     "experiments/wl_sr09_generator_screen.mjs",
     "research/P2/WL_SR_09A_PROTOCOLO.md",
-    "https://github.com/mxlzz/nilo-worldlab/commit/485e389c758704b961b23c9042c63dfb38d6722f"
+    "https://github.com/mxlzz/nilo-worldlab/commit/485e389c758704b961b23c9042c63dfb38d6722f",
+    "https://github.com/mxlzz/nilo-worldlab/commit/9c37029f53868dfb3695d9eb946fc8713ff92028"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -607,7 +608,7 @@
     "research/P2/WL_SR_08A_DICTAMEN.md",
     "research/P2/WL_SR_09_DISENO_ESTRATIFICADO.md"
   ],
-  "last_confirmed_non_state_write": "98d9a67ff58679d73f6ad3234b7ac87a57d468f8",
+  "last_confirmed_non_state_write": "ed2c007c98c8d3cda72dbd13f91a2d886392d00b",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -635,7 +636,8 @@
     {
       "unit": "WL_SR_09A_P",
       "branch": "research/wl-sr-09a",
-      "launch_commit": "485e389c758704b961b23c9042c63dfb38d6722f",
+      "original_launch_commit": "485e389c758704b961b23c9042c63dfb38d6722f",
+      "launch_commit": "9c37029f53868dfb3695d9eb946fc8713ff92028",
       "status": "awaiting_run_confirmation"
     }
   ]
