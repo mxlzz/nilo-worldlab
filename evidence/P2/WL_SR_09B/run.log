@@ -1,0 +1,271 @@
+Collecting numpy==2.5.5
+  Downloading numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Downloading numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 103.9 MB/s  0:00:00
+Installing collected packages: numpy
+Successfully installed numpy-2.5.5
+{
+  "status": "complete",
+  "physical_advances": 0,
+  "archives": 44,
+  "members": 1266,
+  "paired_steps": 120,
+  "results": {
+    "26061203": {
+      "pulse": {
+        "first_nonzero_descriptive": {
+          "q_m2s": {
+            "epoch": 32,
+            "max": 1.7484013959886968e-07
+          },
+          "raw_sed_m3": {
+            "epoch": 32,
+            "max": 9.92032407612367e-08
+          },
+          "accepted_signed_m3": {
+            "epoch": 32,
+            "max": 7.643989056522793e-08
+          },
+          "Mu_class_m3": {
+            "epoch": 32,
+            "max": 7.698834547653632e-08
+          },
+          "z_m": {
+            "epoch": 32,
+            "max": 4.156330901672334e-08
+          }
+        },
+        "active_gross_solid_post_m3": 0.21787964318731975,
+        "K0_gross_solid_post_m3": 0.21779139730174993,
+        "difference_gross_solid_m3": 8.824588556982649e-05,
+        "sum_abs_paired_link_class_transfer_m3": 0.000182155297680157,
+        "max_cumulative_link_class_difference_m3": 3.483923358696632e-06,
+        "max_link": 446,
+        "max_pair_z_over_window_m": 2.243204743290761e-06,
+        "final_max_pair_z_m": 2.243204743290761e-06,
+        "final_rms_pair_z_m": 5.416131306932764e-07,
+        "final_mean_abs_pair_z_m": 3.8171505727922925e-07,
+        "max_node": 222,
+        "final_pair_Mu_L1_by_class_m3": [
+          0.00010466071844217328,
+          0.00010146541249789198
+        ],
+        "final_pair_Mu_max_by_class_m3": [
+          3.965392557869762e-06,
+          2.845962477460162e-06
+        ],
+        "active_max_dz_since_fork_m": 0.0011588501961454778,
+        "K0_max_dz_since_fork_m": 0.0011583999939712708,
+        "active_max_dz_since_epoch0_m": 0.001185735623614237,
+        "pair_to_active_post_max_ratio": 0.0019357158938679226,
+        "pair_to_grid_spacing_ratio": 1.1216023716453805e-06,
+        "initial_core_relief_range_m": 0.7629590861664912,
+        "changed_core_nodes_exact": 225,
+        "core_core_gradient_delta_max": 2.1052752564587607e-06,
+        "core_core_gradient_sign_disagreements": 0,
+        "steepest_downhill_core_neighbor_disagreements": 0,
+        "paired_incidence_max_residual_m3": 3.7125555291975736e-15,
+        "water_export_difference_m3": 6.942506708407237e-06,
+        "solid_export_m3": 0.0,
+        "note": "retrospective descriptive, not confirmation of functional threshold; no routing solver"
+      },
+      "no_rain": {
+        "first_nonzero_descriptive": {
+          "q_m2s": {
+            "epoch": 32,
+            "max": 1.7495512856166573e-07
+          },
+          "raw_sed_m3": {
+            "epoch": 32,
+            "max": 9.920635157686469e-08
+          },
+          "accepted_signed_m3": {
+            "epoch": 32,
+            "max": 7.64420376302041e-08
+          },
+          "Mu_class_m3": {
+            "epoch": 32,
+            "max": 7.699405135674908e-08
+          },
+          "z_m": {
+            "epoch": 32,
+            "max": 4.1566410313720326e-08
+          }
+        },
+        "active_gross_solid_post_m3": 0.217499997285329,
+        "K0_gross_solid_post_m3": 0.21741177088948002,
+        "difference_gross_solid_m3": 8.822639584898928e-05,
+        "sum_abs_paired_link_class_transfer_m3": 0.0001822306179677807,
+        "max_cumulative_link_class_difference_m3": 3.477928506065119e-06,
+        "max_link": 446,
+        "max_pair_z_over_window_m": 2.2420474723450212e-06,
+        "final_max_pair_z_m": 2.2420474723450212e-06,
+        "final_rms_pair_z_m": 5.415399370587135e-07,
+        "final_mean_abs_pair_z_m": 3.817783893220492e-07,
+        "max_node": 222,
+        "final_pair_Mu_L1_by_class_m3": [
+          0.00010470786257371634,
+          0.00010145246765730365
+        ],
+        "final_pair_Mu_max_by_class_m3": [
+          3.962964703507765e-06,
+          2.85401972965893e-06
+        ],
+        "active_max_dz_since_fork_m": 0.001153394611457026,
+        "K0_max_dz_since_fork_m": 0.0011529471021138882,
+        "active_max_dz_since_epoch0_m": 0.0011801756005356268,
+        "pair_to_active_post_max_ratio": 0.001943868516528575,
+        "pair_to_grid_spacing_ratio": 1.1210237361725106e-06,
+        "initial_core_relief_range_m": 0.7629590861664912,
+        "changed_core_nodes_exact": 225,
+        "core_core_gradient_delta_max": 2.103127253128001e-06,
+        "core_core_gradient_sign_disagreements": 0,
+        "steepest_downhill_core_neighbor_disagreements": 0,
+        "paired_incidence_max_residual_m3": 4.317407612043395e-15,
+        "water_export_difference_m3": 6.961162756558004e-06,
+        "solid_export_m3": 0.0,
+        "note": "retrospective descriptive, not confirmation of functional threshold; no routing solver"
+      }
+    },
+    "26061204": {
+      "pulse": {
+        "first_nonzero_descriptive": {
+          "q_m2s": {
+            "epoch": 32,
+            "max": 1.8917127552267599e-07
+          },
+          "raw_sed_m3": {
+            "epoch": 32,
+            "max": 1.146465466364866e-07
+          },
+          "accepted_signed_m3": {
+            "epoch": 32,
+            "max": 8.821633573188382e-08
+          },
+          "Mu_class_m3": {
+            "epoch": 32,
+            "max": 8.710015131363491e-08
+          },
+          "z_m": {
+            "epoch": 32,
+            "max": 4.7164884664496753e-08
+          }
+        },
+        "active_gross_solid_post_m3": 0.220168657917689,
+        "K0_gross_solid_post_m3": 0.22009173519674705,
+        "difference_gross_solid_m3": 7.692272094195207e-05,
+        "sum_abs_paired_link_class_transfer_m3": 0.0001515655750333303,
+        "max_cumulative_link_class_difference_m3": 2.7732479024978143e-06,
+        "max_link": 294,
+        "max_pair_z_over_window_m": 1.7052734835321104e-06,
+        "final_max_pair_z_m": 1.7052734835321104e-06,
+        "final_rms_pair_z_m": 4.4638320836309644e-07,
+        "final_mean_abs_pair_z_m": 2.8736875908109817e-07,
+        "max_node": 150,
+        "final_pair_Mu_L1_by_class_m3": [
+          7.65005005767816e-05,
+          7.874050745060313e-05
+        ],
+        "final_pair_Mu_max_by_class_m3": [
+          2.1350185717139425e-06,
+          3.146125609143624e-06
+        ],
+        "active_max_dz_since_fork_m": 0.0015194982003601254,
+        "K0_max_dz_since_fork_m": 0.001519110676958979,
+        "active_max_dz_since_epoch0_m": 0.0015718420566845914,
+        "pair_to_active_post_max_ratio": 0.0011222609432034573,
+        "pair_to_grid_spacing_ratio": 8.526367417660552e-07,
+        "initial_core_relief_range_m": 0.7821715175262487,
+        "changed_core_nodes_exact": 225,
+        "core_core_gradient_delta_max": 1.0784797481733222e-06,
+        "core_core_gradient_sign_disagreements": 0,
+        "steepest_downhill_core_neighbor_disagreements": 0,
+        "paired_incidence_max_residual_m3": 2.867996596437358e-15,
+        "water_export_difference_m3": -1.3857957618101935e-06,
+        "solid_export_m3": 0.0,
+        "note": "retrospective descriptive, not confirmation of functional threshold; no routing solver"
+      },
+      "no_rain": {
+        "first_nonzero_descriptive": {
+          "q_m2s": {
+            "epoch": 32,
+            "max": 1.8930228598557086e-07
+          },
+          "raw_sed_m3": {
+            "epoch": 32,
+            "max": 1.1465018435379091e-07
+          },
+          "accepted_signed_m3": {
+            "epoch": 32,
+            "max": 8.821885634426475e-08
+          },
+          "Mu_class_m3": {
+            "epoch": 32,
+            "max": 8.710293508684686e-08
+          },
+          "z_m": {
+            "epoch": 32,
+            "max": 4.7166540673160284e-08
+          }
+        },
+        "active_gross_solid_post_m3": 0.21978108908128233,
+        "K0_gross_solid_post_m3": 0.21970418456059662,
+        "difference_gross_solid_m3": 7.690452068570552e-05,
+        "sum_abs_paired_link_class_transfer_m3": 0.0001514363782648166,
+        "max_cumulative_link_class_difference_m3": 2.7702724637612447e-06,
+        "max_link": 294,
+        "max_pair_z_over_window_m": 1.7032328913924033e-06,
+        "final_max_pair_z_m": 1.7032328913924033e-06,
+        "final_rms_pair_z_m": 4.460348996944779e-07,
+        "final_mean_abs_pair_z_m": 2.873547358136127e-07,
+        "max_node": 150,
+        "final_pair_Mu_L1_by_class_m3": [
+          7.648165539708707e-05,
+          7.875252104466712e-05
+        ],
+        "final_pair_Mu_max_by_class_m3": [
+          2.132255962683516e-06,
+          3.14240121368492e-06
+        ],
+        "active_max_dz_since_fork_m": 0.0015126198515846845,
+        "K0_max_dz_since_fork_m": 0.001512234288595371,
+        "active_max_dz_since_epoch0_m": 0.0015648155695546784,
+        "pair_to_active_post_max_ratio": 0.0011260151647540686,
+        "pair_to_grid_spacing_ratio": 8.516164456962017e-07,
+        "initial_core_relief_range_m": 0.7821715175262487,
+        "changed_core_nodes_exact": 225,
+        "core_core_gradient_delta_max": 1.0770519077718532e-06,
+        "core_core_gradient_sign_disagreements": 0,
+        "steepest_downhill_core_neighbor_disagreements": 0,
+        "paired_incidence_max_residual_m3": 3.642408115167627e-15,
+        "water_export_difference_m3": -1.3770081219721675e-06,
+        "solid_export_m3": 0.0,
+        "note": "retrospective descriptive, not confirmation of functional threshold; no routing solver"
+      }
+    }
+  },
+  "wall_s": 2.4969952459999973
+}
+	Command being timed: "python experiments/wl_sr09b_morphodynamic_readback.py evidence/P2/WL_SR_09B"
+	User time (seconds): 2.47
+	System time (seconds): 0.11
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.59
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 225712
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 67653
+	Voluntary context switches: 1
+	Involuntary context switches: 13
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 688
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
