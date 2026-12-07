@@ -1,0 +1,25 @@
+{
+  "status": "documentary_review_passed",
+  "base": "4215a5f670fd111f04c1d72a7496db6496b116e5",
+  "checks": {
+    "head_verified": true,
+    "no_active_runs": true,
+    "prior_coupling_evidence_reviewed": true,
+    "negative_results_preserved": true,
+    "new_gap_distinct": true,
+    "existing_providers_compared": true,
+    "owner_identifiability_explicit": true,
+    "linearized_mass_limit_explicit": true,
+    "clock_separation": true,
+    "prospective_controls_required": true,
+    "no_architecture_adoption": true
+  },
+  "decision": "GO WL-SR-07 documentary provider and poroelastic benchmark design, no solve",
+  "cost": {
+    "solves": 0,
+    "physical_advances": 0,
+    "jobs": 0,
+    "paid": 0
+  },
+  "limits": "Autoverificación documental; upstream capability documentation only, no installation, license adoption or proof of compatibility/flux/restart."
+}
