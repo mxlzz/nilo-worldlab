@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-worldlab",
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
-  "status": "running",
+  "status": "ready",
   "stage": "E8",
-  "current_task": "WL_SR_07I_native_python_interface",
-  "next_action": "Reconciliar SR07I run47888912008 y rama research/wl-sr-07p. Verificar interface.json, fuente wrapper y cadena real a OGSSimulator, ldd de extensión y libHydroMechanics, rehash padres y manifiesto, ayuda sin proyecto. Si positivo viabilidad técnica limitada y revisión de contrato de salidas; si falla pausar OGS y evaluar alternativas, sin nuevos retries por inercia. 0 solves hasta dictamen.",
-  "scientific_next": "WL_SR_07I_native_python_interface",
+  "current_task": "WL_SR_08_composition_compatibility_review",
+  "next_action": "Ejecutar auditoría específica WL-SR-08 conforme research/P2/WL_SR_07I_DICTAMEN.md: cotejar código/contratos G/P72K/E81RC y P3RF/P3RT, M8A/P4RI/J/P5RB; autoridad, inventarios, reloj, estado previo y orden de operadores. Identificar capacidad incremental y protocolo reversible o no-go. Sin solves/avances/jobs/pago, sin integración ni inventar estratos. Pausa SR07 preservada.",
+  "scientific_next": "WL_SR_08_composition_compatibility_review",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -535,7 +535,9 @@
     "https://github.com/mxlzz/nilo-worldlab/commit/24871205a1aa242e61d184b3b43e232abcbcb2a2",
     "https://github.com/mxlzz/nilo-worldlab/tree/ea8621f48616607cfcd9e7291aa4355ced9635a5/evidence/P2/WL_SR_07PR",
     "research/P2/WL_SR_07PR_DICTAMEN_Y_ALTERNATIVA.md",
-    "https://github.com/mxlzz/nilo-worldlab/actions/runs/47888912008"
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/47888912008",
+    "https://github.com/mxlzz/nilo-worldlab/tree/89c581a051817ed5ab1d0a495d890619c017d54b/evidence/P2/WL_SR_07I",
+    "research/P2/WL_SR_07I_DICTAMEN.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -584,9 +586,10 @@
     "research/P2/WL_SR_05AV_DICTAMEN.md",
     "evidence/P2/WL_SR_06_review_audit.json",
     "evidence/P2/WL_SR_07_design_audit.json",
-    "research/P2/WL_SR_07PR_DICTAMEN_Y_ALTERNATIVA.md"
+    "research/P2/WL_SR_07PR_DICTAMEN_Y_ALTERNATIVA.md",
+    "research/P2/WL_SR_07I_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "4797b30aabcdfcd3e522a39755d6310b7301dffb",
+  "last_confirmed_non_state_write": "1218bf97dbbc3c105cca108d19bae91523f44715",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -610,13 +613,5 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-07",
-  "active_units": [
-    {
-      "unit": "WL_SR_07I",
-      "branch": "research/wl-sr-07p",
-      "launch_commit": "e249e9fa2b25a6c3914969dcbd055ef650a8cb2c",
-      "run_id": 47888912008,
-      "status": "in_progress"
-    }
-  ]
+  "active_units": []
 }
