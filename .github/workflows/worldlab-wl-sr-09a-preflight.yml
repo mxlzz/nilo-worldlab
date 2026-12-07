@@ -1,0 +1,71 @@
+name: WorldLab SR09A-P stratified preflight
+on:
+  push:
+    branches: [research/wl-sr-09a]
+    paths: [.github/workflows/worldlab-wl-sr-09a-preflight.yml]
+permissions:
+  contents: write
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  preflight:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P2/WL_SR_09_DISENO_ESTRATIFICADO.md
+            /research/P2/WL_SR_09A_PROTOCOLO.md
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/
+            /evidence/P3/P3RF/producer/active/rows-001.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Fixed preflight and durable retention
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/P2/WL_SR_09A_P
+          mkdir -p "$d"
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          lscpu > "$d/lscpu.txt"
+          git ls-tree -r HEAD experiments > "$d/source-tree.txt"
+          sha256sum experiments/wl_sr09a*.py research/P2/WL_SR_09*.md > "$d/source-sha256.txt"
+          diff -u experiments/p3rf_live_stratified.py experiments/wl_sr09a_stratified.py > "$d/adaptation.diff" || test "$?" = 1
+          sha256sum evidence/P3/P3RF/producer/active/rows-001.json evidence/P3/RBD_SOURCE/source.zip > "$d/parents.sha256"
+          status=0
+          timeout 220s bash -c '
+            set -e
+            d=evidence/P2/WL_SR_09A_P
+            python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0
+            python -m pip freeze > "$d/pip-freeze.txt"
+            python -m py_compile experiments/wl_sr09a*.py
+            node experiments/wl_sr09_generator_screen.mjs > "$d/js-screen.json"
+            for mode in F 26061203 26061204; do
+              rm -rf rbd-upstream
+              mkdir -p "$d/$mode"
+              /usr/bin/time -v python experiments/wl_sr09a_preflight.py "$mode" "$d/$mode" > "$d/$mode/job.log" 2>&1 || { cat "$d/$mode/job.log"; exit 1; }
+              cat "$d/$mode/result.json"
+            done
+          ' > "$d/run.log" 2>&1 || status=$?
+          printf '%s\n' "$status" > "$d/exit.txt"
+          sha256sum -c "$d/parents.sha256" > "$d/parents-rehash.log"
+          for f in "$d"/*/result.json; do test ! -f "$f" || cat "$f"; done
+          tail -n 50 "$d/run.log"
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add --sparse "$d"
+          git diff --cached --name-only | grep -q "^$d/manifest.sha256"
+          git commit -m "Archive SR09A-P preflight (status $status)"
+          git push origin HEAD:research/wl-sr-09a
+          exit "$status"
