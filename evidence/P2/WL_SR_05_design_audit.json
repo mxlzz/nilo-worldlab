@@ -1,0 +1,39 @@
+{
+  "status": "passed_design_review",
+  "base": "0a2b51445af04b80252bdbd2044bed95cc35e512",
+  "checks": {
+    "state_verified": true,
+    "prior_M1_M2_archives_identified": true,
+    "existing_provider_pinned": true,
+    "geometric_mass_arithmetic": true,
+    "distinct_hypothesis": true,
+    "reference_convergence_gate": true,
+    "comparability_and_negative_controls": true,
+    "owner_and_observation_contract": true,
+    "quasistatic_not_dynamic": true,
+    "budget_and_retention_defined": true,
+    "no_adoption": true
+  },
+  "arithmetic": {
+    "P": {
+      "cells": 56,
+      "volume_m3": 14,
+      "mass_kg": 35000,
+      "void_m3": 10,
+      "force_N": 343350
+    },
+    "R": {
+      "cells": 48,
+      "volume_m3": 12,
+      "mass_kg": 30000,
+      "void_m3": 12,
+      "force_N": 294300
+    },
+    "removed_kg": 5000,
+    "solves_max": 23,
+    "physical_advances": 0,
+    "paid_cost": 0
+  },
+  "scope": "Autoverificación documental, no ensayos ni rehash binarios; API consultada, implementación y factibilidad no probadas",
+  "decision": "GO WL-SR-05A technical harness per fixed design"
+}
