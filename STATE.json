@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "WL_SR_08A_G_theta_composition_execution",
-  "next_action": "Reconciliar recuperación SR08A run47897231540 rama research/wl-sr-08a. Original run47896727076 retención fallida (log guardado f31805a), resultado físico desconocido. Misma población y código, workflow corregido --sparse; leer reportes, manifest y ZIP, cotejar G0–G4, 48 intentos recuperación máximo, acumulado <=96 incluyendo original desconocido. No repetir por inercia si retención falla otra vez; no adopción/merge.",
-  "scientific_next": "WL_SR_08A_G_theta_composition_execution",
+  "current_task": "WL_SR_08A_arithmetic_readback",
+  "next_action": "Reconciliar auditoría sólo aritmética SR08A run47899207990, rama research/wl-sr-08a. Leer evidence/P2/WL_SR_08A_readback/audit.json, extraction.json, rehash, manifest y logs; 0 avances físicos. Padre9d876aa: 48 intentos, baseline/candidato/observación/replay positivos, G2 original 0/44 por acceso xarray. Si auditor corregido positivo cerrar PASS limitado; si negativo distinguir falla instrumental de discrepancia, preservar y no repetir física. No adopción/merge.",
+  "scientific_next": "WL_SR_08A_arithmetic_readback",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -542,7 +542,10 @@
     "research/P2/WL_SR_08A_PROTOCOLO_THETA_G.md",
     "https://github.com/mxlzz/nilo-worldlab/actions/runs/47896727076",
     "https://github.com/mxlzz/nilo-worldlab/blob/f31805a1f4ff63f3bd6e1d8894871e0f3973080b/evidence/P2/WL_SR_08A_failed_retention/job-146901193168.log",
-    "https://github.com/mxlzz/nilo-worldlab/actions/runs/47897231540"
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/47897231540",
+    "https://github.com/mxlzz/nilo-worldlab/tree/9d876aa17e1487365367527266365d0cc6538b76/evidence/P2/WL_SR_08A",
+    "research/P2/WL_SR_08A_READBACK_PARCIAL.md",
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/47899207990"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -593,9 +596,10 @@
     "evidence/P2/WL_SR_07_design_audit.json",
     "research/P2/WL_SR_07PR_DICTAMEN_Y_ALTERNATIVA.md",
     "research/P2/WL_SR_07I_DICTAMEN.md",
-    "research/P2/WL_SR_08_COMPATIBILIDAD_COMPOSICION.md"
+    "research/P2/WL_SR_08_COMPATIBILIDAD_COMPOSICION.md",
+    "research/P2/WL_SR_08A_READBACK_PARCIAL.md"
   ],
-  "last_confirmed_non_state_write": "2ed332141fa03ef710f819945ca839b4fff629a3",
+  "last_confirmed_non_state_write": "5f071ddb3cb5cb56e4f7a8759a1fb782ea6865d1",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -621,10 +625,10 @@
   "updated_at": "2026-12-07",
   "active_units": [
     {
-      "unit": "WL_SR_08A_RETENTION_RECOVERY",
+      "unit": "WL_SR_08A_ARITHMETIC_READBACK",
       "branch": "research/wl-sr-08a",
-      "launch_commit": "471e3b7dc7e48164c844fbcfee753ca50302a885",
-      "run_id": 47897231540,
+      "launch_commit": "6447a4fc9bcaec4ca92a2a770da2fb8005cf114b",
+      "run_id": 47899207990,
       "status": "in_progress"
     }
   ]
