@@ -1,0 +1,56 @@
+name: WorldLab WL-SR-05AV archived data audit
+on:
+  push:
+    branches: [research/wl-sr-05av]
+    paths: [.github/workflows/worldlab-wl-sr-05av.yml]
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Read-only audit and archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/P2/WL_SR_05AV
+          mkdir -p "$d"
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          lscpu > "$d/lscpu.txt"
+          git hash-object experiments/wl_sr05a_audit.py experiments/wl_sr05av_readback.py > "$d/source_hashes.txt"
+          status=0
+          bash -euo pipefail -c '
+            git fetch --depth=1 origin fb61ae6a2820073c9de8b715599dfb3c4a24e812
+            git archive fb61ae6a2820073c9de8b715599dfb3c4a24e812 evidence/P2/WL_SR_05AR | tar -x
+            test "$(git hash-object evidence/P2/WL_SR_05AR/manifest.sha256)" = f40912f770738be65f93f43f3eff329b121d4b81
+            sha256sum -c evidence/P2/WL_SR_05AR/manifest.sha256
+          ' > "$d/source.log" 2>&1 || status=$?
+          if test "$status" = 0; then
+            python -m pip install --only-binary=:all: numpy==2.5.5 > "$d/install.log" 2>&1 || status=$?
+          fi
+          python -m pip freeze > "$d/pip-freeze.txt"
+          if test "$status" = 0; then
+            timeout 220s python experiments/wl_sr05av_readback.py evidence/P2/WL_SR_05AR "$d/result.json" experiments/wl_sr05a_audit.py > "$d/audit.log" 2>&1 || status=$?
+            cat "$d/audit.log"
+            sha256sum -c evidence/P2/WL_SR_05AR/manifest.sha256 > "$d/source_after.log"
+          fi
+          printf '%s\n' "$status" > "$d/exit.txt"
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add "$d"
+          git commit -m "Archive SR05AV read-only audit (status $status)"
+          git push origin HEAD:research/wl-sr-05av
+          exit "$status"
