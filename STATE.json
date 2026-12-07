@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-worldlab",
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
-  "status": "running",
+  "status": "ready",
   "stage": "E8",
-  "current_task": "WL_SR_05AV_partial_archive_audit",
-  "next_action": "Releer run47723094059 y rama research/wl-sr-05av/evidence/P2/WL_SR_05AV; verificar rehash38, 19 NPZ, checks individuales y métricas originales. No aprobar campaña inconclusa ni simular patch/replay. Registrar límites y decidir siguiente capacidad física; sin repetición ni cambio gates.",
-  "scientific_next": "WL_SR_05AV_partial_archive_audit",
+  "current_task": "WL_SR_06_conservative_coupling_gap_review",
+  "next_action": "Revisión documental WL-SR-06 según research/P2/WL_SR_05AV_DICTAMEN.md: brechas de acople conservativo entre G/P3/P4/P5/E8.3, variables identificables, owner, flujos recíprocos, escalas y relojes; comparar opciones existentes y no desarrollar. Elegir contraste mínimo distinto sólo si aporta valor funcional. SR05AR inconcluso, SR05AV 265/265 señal descriptiva, no repetir B0/C, mecánica ni térmica por inercia. No integrar G ni reconstruir microestado, E7/E8 abiertas, sin merge/licencia/arquitectura/pago.",
+  "scientific_next": "WL_SR_06_conservative_coupling_gap_review",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -521,7 +521,9 @@
     "https://github.com/mxlzz/nilo-worldlab/actions/runs/47722486458",
     "research/P2/WL_SR_05AR_DICTAMEN_PARCIAL.md",
     "https://github.com/mxlzz/nilo-worldlab/tree/fb61ae6a2820073c9de8b715599dfb3c4a24e812/evidence/P2/WL_SR_05AR",
-    "https://github.com/mxlzz/nilo-worldlab/actions/runs/47723094059"
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/47723094059",
+    "research/P2/WL_SR_05AV_DICTAMEN.md",
+    "https://github.com/mxlzz/nilo-worldlab/tree/dddf5ae4b4e67b8eec146f6bd92ddb384eccf5b9/evidence/P2/WL_SR_05AV"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -566,9 +568,10 @@
     "research/P2/WL_SR_05AD_DIAGNOSTICO_TENSIONES.md",
     "research/P2/WL_SR_05AD_R_RECUPERACION_MALLA.md",
     "research/P2/WL_SR_05AD_R_DICTAMEN.md",
-    "research/P2/WL_SR_05AR_DICTAMEN_PARCIAL.md"
+    "research/P2/WL_SR_05AR_DICTAMEN_PARCIAL.md",
+    "research/P2/WL_SR_05AV_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "ab349001a3cdd81103bae0353aaf039a40bc9724",
+  "last_confirmed_non_state_write": "6c5ca8dc825b263251e6477b50ce5aea950b7fe9",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -592,24 +595,5 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-06",
-  "active_units": [
-    {
-      "id": "WL-SR-05AV",
-      "branch": "research/wl-sr-05av",
-      "base": "c7ac0b71c1eabc170de44426faabffba727a0c7d",
-      "protocol": "research/P2/WL_SR_05AR_DICTAMEN_PARCIAL.md",
-      "dependencies": [
-        "WL-SR-05AR"
-      ],
-      "phase": "in_progress",
-      "run_id": 47723094059,
-      "head_sha": "01277e81c8613282babaaba57a0d1c788e04e0f0",
-      "budget": {
-        "max_solves": 0,
-        "runner_minutes": 5,
-        "paid_cost": 0
-      },
-      "next_action": "Releer run47723094059 y rama research/wl-sr-05av/evidence/P2/WL_SR_05AV; verificar rehash38, 19 NPZ, checks individuales y métricas originales. No aprobar campaña inconclusa ni simular patch/replay. Registrar límites y decidir siguiente capacidad física; sin repetición ni cambio gates."
-    }
-  ]
+  "active_units": []
 }
