@@ -1,0 +1,110 @@
+{
+  "archive_members": 15,
+  "checks": {
+    "equilibrium": true,
+    "local_fit": true,
+    "local_reference": true,
+    "original_reproduced": true,
+    "patch": true,
+    "rigid": true
+  },
+  "dofs": 29950,
+  "elements": 7168,
+  "equilibrium": {
+    "pass": true,
+    "reaction": [
+      2.6568670818960527e-08,
+      343349.99999981315,
+      1373399.999999211
+    ],
+    "residual": 6.522338731880427e-12,
+    "work_error": 6.029086009650645e-13
+  },
+  "fit_condition_max": 7.499073755648897,
+  "local": {
+    "abs_error_Pa": 1.2173373420409916e-11,
+    "component": 0,
+    "fail_count": 0,
+    "fit": 3.037066922373882e-12,
+    "max_absolute_Pa": 1.4915713109076023e-10,
+    "quadrature": 4,
+    "scale_Pa": 4.008266439810541,
+    "worst_element": 47
+  },
+  "local_vs_extended": 4.4276138798616395e-12,
+  "longdouble": {
+    "abs_error_Pa": 3.1086244689504383e-15,
+    "component": 0,
+    "fail_count": 0,
+    "fit": 1.1821592792604188e-15,
+    "max_absolute_Pa": 5.820766091346741e-11,
+    "quadrature": 0,
+    "scale_Pa": 2.629615588599239,
+    "worst_element": 2241
+  },
+  "longdouble_eps": 1.0842021724855044e-19,
+  "mesh_history": [
+    {
+      "level": 0,
+      "p_exact": true,
+      "sort_t": true,
+      "t_exact": true
+    },
+    {
+      "level": 1,
+      "p_exact": true,
+      "sort_t": true,
+      "t_exact": true
+    },
+    {
+      "level": 2,
+      "p_exact": true,
+      "sort_t": true,
+      "t_exact": true
+    }
+  ],
+  "mesh_restore": {
+    "False": {
+      "sort_t": false,
+      "u2_facets_exact": true,
+      "u2_p_exact": true,
+      "u2_t_exact": true,
+      "u3_facets_exact": true,
+      "u3_geometric_equivalent": true,
+      "u3_p_exact": true,
+      "u3_sort_t": false,
+      "u3_t_exact": false
+    },
+    "True": {
+      "sort_t": true,
+      "u2_facets_exact": true,
+      "u2_p_exact": true,
+      "u2_t_exact": true,
+      "u3_facets_exact": true,
+      "u3_geometric_equivalent": true,
+      "u3_p_exact": true,
+      "u3_sort_t": true,
+      "u3_t_exact": true
+    }
+  },
+  "old": {
+    "abs_error_Pa": 2.520852415699437e-10,
+    "component": 0,
+    "fail_count": 1,
+    "fit": 1.566659445093578e-10,
+    "max_absolute_Pa": 6.437744559661951e-09,
+    "quadrature": 4,
+    "scale_Pa": 1.6090621504208684,
+    "worst_element": 1185
+  },
+  "old_vs_extended": 3.0141149362408445e-10,
+  "old_vs_local_abs_Pa": 8.976712706498802e-09,
+  "owner_sha": "1c8f290f37768c4cd8ec87083ecaea9de67343d87d56b5713ac152de5d14db9a",
+  "patch_error_Pa": 5.8673322200775146e-08,
+  "peak_rss_kib": 188500,
+  "physical_advances": 0,
+  "rigid_exact": true,
+  "solves": 1,
+  "status": "supports_instrument_correction",
+  "wall_s": 1.592797963999999
+}
