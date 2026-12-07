@@ -5,7 +5,7 @@
   "status": "running",
   "stage": "E8",
   "current_task": "WL_SR_08A_G_theta_composition_execution",
-  "next_action": "Reconciliar SR08A run47896727076, rama research/wl-sr-08a; verificar producer.json, consumer.json, audit.json, exit, manifest y archivos por ventana. Cotejar G0–G4, 48 intentos máximos, baseline exacto antes de candidato; si falla baseline instrumental, no abrir/repetir candidato. Preservar resultados parciales; no adoptar theta1 ni merge. Dictamen y siguiente prioridad tras lectura.",
+  "next_action": "Reconciliar recuperación SR08A run47897231540 rama research/wl-sr-08a. Original run47896727076 retención fallida (log guardado f31805a), resultado físico desconocido. Misma población y código, workflow corregido --sparse; leer reportes, manifest y ZIP, cotejar G0–G4, 48 intentos recuperación máximo, acumulado <=96 incluyendo original desconocido. No repetir por inercia si retención falla otra vez; no adopción/merge.",
   "scientific_next": "WL_SR_08A_G_theta_composition_execution",
   "scientific_state": {
     "E0_E6": "provisional_limited",
@@ -540,7 +540,9 @@
     "research/P2/WL_SR_07I_DICTAMEN.md",
     "research/P2/WL_SR_08_COMPATIBILIDAD_COMPOSICION.md",
     "research/P2/WL_SR_08A_PROTOCOLO_THETA_G.md",
-    "https://github.com/mxlzz/nilo-worldlab/actions/runs/47896727076"
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/47896727076",
+    "https://github.com/mxlzz/nilo-worldlab/blob/f31805a1f4ff63f3bd6e1d8894871e0f3973080b/evidence/P2/WL_SR_08A_failed_retention/job-146901193168.log",
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/47897231540"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -593,7 +595,7 @@
     "research/P2/WL_SR_07I_DICTAMEN.md",
     "research/P2/WL_SR_08_COMPATIBILIDAD_COMPOSICION.md"
   ],
-  "last_confirmed_non_state_write": "827e92dd22b43996eb449a3188c41a4b8dc26e0f",
+  "last_confirmed_non_state_write": "2ed332141fa03ef710f819945ca839b4fff629a3",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -619,10 +621,10 @@
   "updated_at": "2026-12-07",
   "active_units": [
     {
-      "unit": "WL_SR_08A",
+      "unit": "WL_SR_08A_RETENTION_RECOVERY",
       "branch": "research/wl-sr-08a",
-      "launch_commit": "a0e144c1d751aa165f403014a5e7a448b8648e68",
-      "run_id": 47896727076,
+      "launch_commit": "471e3b7dc7e48164c844fbcfee753ca50302a885",
+      "run_id": 47897231540,
       "status": "in_progress"
     }
   ]
