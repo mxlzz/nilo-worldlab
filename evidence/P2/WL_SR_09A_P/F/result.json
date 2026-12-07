@@ -1,0 +1,15 @@
+{
+  "attempts": 2,
+  "candidate_advances": 0,
+  "checks": {
+    "legacy_row1": true,
+    "legacy_row2": true,
+    "reference_rehash": true,
+    "source": true
+  },
+  "mode": "F",
+  "peak_rss_kib": 210508,
+  "reference_sha256": "042e78fa443146bdd98f7b4294141ade778a95e6d0b682edb441e51b1b19e5dd",
+  "status": "passed",
+  "wall_s": 0.07794827100008206
+}

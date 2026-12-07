@@ -1,0 +1,162 @@
+--- experiments/p3rf_live_stratified.py	2026-12-07 19:45:59.426778178 +0000
++++ experiments/wl_sr09a_stratified.py	2026-12-07 19:45:59.427778187 +0000
+@@ -9,6 +9,7 @@
+ from p3_exner import grid,DX,DT,PHI,FILM
+ from p4_energy import transfer,capacity,temp,CS,CW,TR
+ assert landlab.__version__=="2.11.0" and DX==2. and DT==.1 and PHI==.4
++PROFILE="F";SHAPE=(7,7);SEED=None
+ VERSION="P3RF-v1";A=DX*DX;KI=.0001;KR=.00005;K=.001;REG=.01;STEPS=60;MID=30
+ G,C,ACT,TAIL,HEAD,BSIGN=grid();N=len(C);NL=len(TAIL);Z0=G.at_node["topographic__elevation"].copy()
+ B=np.ones(N);B[24]=.2
+@@ -22,7 +23,7 @@
+ SC=np.where(C,PHI*A*B,0.)
+ # Finite-stock representation: largest float not above physical capacity under inverse head map.
+ SC=np.where(SC/(PHI*A)>B,np.nextafter(SC,0.),SC)
+-GG=RasterModelGrid((7,7),xy_spacing=DX);GG.set_closed_boundaries_at_grid_edges(True,True,True,True)
++GG=RasterModelGrid(SHAPE,xy_spacing=DX);GG.set_closed_boundaries_at_grid_edges(True,True,True,True)
+ GT=np.asarray(GG.node_at_link_tail);GH=np.asarray(GG.node_at_link_head);GA=np.zeros(GG.number_of_links,bool);GA[GG.active_links]=True
+ assert np.array_equal(GT,TAIL) and np.array_equal(GH,HEAD) and np.array_equal(GG.core_nodes,np.flatnonzero(C)) and np.count_nonzero(GA)==40
+ MODES=("active","no_gw","no_sediment")
+@@ -36,8 +37,11 @@
+ def uc(Mu):return PHI/(1-PHI)*Mu.sum(axis=1)
+ def z(Mu,Ms):return np.where(C,(Mu+Ms).sum(axis=1)/((1-PHI)*A),Z0)
+ def initial(mode="active"):
+-    U=uc(MU0)*.5;U[24]=uc(MU0)[24];S=np.where(C,PHI*A*.6,0.);S[24]=PHI*A*.199
+-    H=np.where(C,.04*A,0.);T=np.where(C,300.,TR);T[24]=290.
++    if PROFILE=="F":
++        U=uc(MU0)*.5;U[24]=uc(MU0)[24];S=np.where(C,PHI*A*.6,0.);S[24]=PHI*A*.199
++        H=np.where(C,.04*A,0.);T=np.where(C,300.,TR);T[24]=290.
++    else:
++        U=uc(MU0);S=.999*SC;H=np.where(C,.04*A,0.);T=T0.copy()
+     E=capacity((MU0+MS0).sum(axis=1),U+S,H)*(T-TR)
+     return {"schema":VERSION,"mode":mode,"epoch":0,"Mu":MU0.tolist(),"Ms":MS0.tolist(),"U":U.tolist(),"S":S.tolist(),"H":H.tolist(),"E":E.tolist(),"q":[0.]*NL,"hl":[FILM]*NL,"ledger":{"rain":0.,"out":0.,"rain_J":0.,"out_J":0.}}
+ def validate(s,epoch=None):
+@@ -49,7 +53,7 @@
+     req(np.all(q[~ACT]==0) and np.all(hl[ACT]>0) and np.all(hl[~ACT]==FILM),"hydraulic cache")
+     T=temp(E,capacity((Mu+Ms).sum(axis=1),U+S,H),C);req(np.all(T[C]>=290-1e-10) and np.all(T[C]<=300+1e-10),"T bounds")
+     l=s["ledger"];req(set(l)=={"rain","out","rain_J","out_J"} and all(math.isfinite(v) and v>=0 for v in l.values()),"ledger")
+-    init=initial(s["mode"]);req(abs(l["rain"]-k*72/3.6e6*DT*A*int(C.sum()))<=1e-10 and abs(l["rain_J"]-l["rain"]*CW*(300-TR))<=.001,"forcing")
++    init=initial(s["mode"]);req(abs(l["rain"]-rain_total(s["mode"],k))<=1e-10 and abs(l["rain_J"]-l["rain"]*CW*(300-TR))<=.001,"forcing")
+     cl=float(np.max(np.abs((Mu+Ms).sum(axis=0)-(MU0+MS0).sum(axis=0))))
+     wr=abs(math.fsum(U.tolist()+S.tolist()+H.tolist())+l["out"]-l["rain"]-math.fsum(init["U"]+init["S"]+init["H"]))
+     er=abs(math.fsum(E)+l["out_J"]-l["rain_J"]-math.fsum(init["E"]))
+@@ -60,6 +64,7 @@
+     ds["bedrock"].values[:]=0.;ds["z0"].values[:]=Z0
+     for name,val in (("V_class",Mu+Ms),("W",U+S),("H",H),("E_sensible_J",E),("q",q),("hl",hl)):np.copyto(ds[name].values,val)
+     ds.attrs["step"]=s["epoch"];ds.attrs["time_s"]=s["epoch"]*DT
++    if PROFILE=="S":ds.attrs["thermal_mode"]=s["mode"]
+     return ds
+ def observe(s):
+     d=digest(s);v=projection(s);v["W"].values[:]=-1;req(digest(s)==d,"observation")
+@@ -95,7 +100,7 @@
+     prop=np.divide(Ui,Ucap,out=np.zeros_like(Ui),where=C)*KR*A*DT;Sr=np.minimum(SC,S+np.minimum(Ui,prop));D=Sr-S;Ur=Ui-D
+     req(all(np.all(x>=0) for x in (I,Hi,D,Ur)),"vertical bounds")
+     Tg=temp(Ep,capacity(Vn,Ur+Sr,Hi),C);hh0=Sr/(PHI*A);req(np.all(hh0<=B),"GDP preflight")
+-    gg=RasterModelGrid((7,7),xy_spacing=DX);gg.set_closed_boundaries_at_grid_edges(True,True,True,True)
++    gg=RasterModelGrid(SHAPE,xy_spacing=DX);gg.set_closed_boundaries_at_grid_edges(True,True,True,True)
+     gg.add_field("topographic__elevation",B.copy(),at="node");gg.add_field("aquifer_base__elevation",np.zeros(N),at="node");gg.add_field("water_table__elevation",hh0.copy(),at="node")
+     kg=0. if disable_gw or s["mode"]=="no_gw" else K
+     gdp=GroundwaterDupuitPercolator(gg,hydraulic_conductivity=kg,porosity=PHI,recharge_rate=0.,regularization_f=REG)
+@@ -122,60 +127,45 @@
+     metrics={"solid_gross_m3":float(gv.sum()),"max_dz_m":float(np.max(np.abs(z(Mun,Ms)-Z0))),"release_m3":float(release.sum()),"I_m3":float(I.sum()),"D_m3":float(D.sum()),"gw_gross_m3":float(np.abs(qg*DX*DT).sum()),"R_m3":float(R.sum()),"O_m3":float(O.sum()),"limited_nodes":int(np.count_nonzero(C&(fac<1))),"out_m3":out,"rain_m3":float(rain.sum()),"surface_local_m3":ferr,"native_surface_local_m":flowlocal,"raw_exner_m3":rawerr,"accepted_exner_m3":zerr,"gw_local_m3":gerr,"water_local_m3":werr,"energy_local_J":eloc,**bal,**errs}
+     row={"step":k,"before":oldhash,"owner":digest(n),"state":n,"metrics":metrics,"gw_disabled":bool(disable_gw or s["mode"]=="no_gw"),"raw_fs_m3":fs.tolist(),"raw_p":p.tolist(),"factor":fac.tolist(),"accepted_class_m3":accepted.tolist(),"native_z":nativez.tolist(),"release_m3":release.tolist(),"I_m3":I.tolist(),"D_m3":D.tolist(),"R_m3":R.tolist(),"O_m3":O.tolist(),"gw_q_m2s":qg.tolist(),"gw_h_before_m":hh0.tolist(),"gw_h_after_m":hn.tolist(),"gw_endpoint_m_s":ep.tolist(),"T_surface_K":T.tolist(),"T_solid_K":Tf.tolist(),"T_gw_K":Tg.tolist()}
+     return n,row
+-def evolve(s,last,RBD,out,observed=False,cp=None,disable_gw=False):
+-    out.mkdir(parents=True,exist_ok=True);rows=[];chunk=[];start=s["epoch"]+1
+-    while s["epoch"]<last:
+-        s,row=advance(s,RBD,observed,disable_gw);rows.append(row);chunk.append(row)
+-        # Persist each completed step even if a later guard fails.
+-        write(out/("rows-%03d.json"%start),chunk)
+-        if len(chunk)==10:start=s["epoch"]+1;chunk=[]
+-        if cp is not None and s["epoch"]==MID:write(cp,{"state":s,"sha256":digest(s),"params":PARAMS})
+-    write(out/"result.json",{"state":s,"owner":digest(s),"steps":len(rows)})
+-    return s,rows
+-def load(cp):
+-    o=read(cp);req(set(o)=={"state","sha256","params"} and o["params"]==PARAMS and o["sha256"]==digest(o["state"]),"checkpoint integrity");validate(o["state"],MID);req(o["state"]["mode"]=="active","mode");return o["state"]
+-def totals(rows):
+-    return {**{n:math.fsum(x["metrics"][n] for x in rows) for n in ("solid_gross_m3","release_m3","I_m3","D_m3","gw_gross_m3","R_m3","O_m3","out_m3","rain_m3","limited_nodes")},"max_dz_m":max(x["metrics"]["max_dz_m"] for x in rows),"max_residuals":{n:max(x["metrics"][n] for x in rows) for n in ("class_m3","water_m3","energy_J","surface_local_m3","raw_exner_m3","accepted_exner_m3","gw_local_m3","water_local_m3","energy_local_J","head_m","q_m2s","endpoint_m_s")}}
+-def produce(out,cp):
+-    out.mkdir(parents=True,exist_ok=True);t=time.monotonic();r={"experiment":"P3RF","params":PARAMS,"gates":{},"status":"running"};g=r["gates"]
+-    try:
+-        RBD=load_provider(out)
+-        a,ar=evolve(initial(),STEPS,RBD,out/"active",cp=cp)
+-        o,orr=evolve(initial(),STEPS,RBD,out/"observed",True)
+-        b,br=evolve(initial("no_gw"),STEPS,RBD,out/"no_gw")
+-        d,dr=evolve(initial("no_sediment"),STEPS,RBD,out/"no_sediment")
+-        fork=load(cp);fa,fr=evolve(fork,MID+2,RBD,out/"fork_active")
+-        fb,gr=evolve(fork,MID+2,RBD,out/"fork_K0",disable_gw=True)
+-        hd=float(np.max(np.abs(np.array(fr[0]["state"]["H"])-np.array(gr[0]["state"]["H"]))))
+-        qd=float(np.max(np.abs(np.array(fr[1]["state"]["q"])-np.array(gr[1]["state"]["q"]))))
+-        aa,bb,dd=map(totals,(ar,br,dr))
+-        g["G1_sediment"]=aa["solid_gross_m3"]>1e-5 and aa["max_dz_m"]>1e-6 and aa["release_m3"]>1e-6 and dd["solid_gross_m3"]==dd["release_m3"]==0 and all(x["state"]["Mu"]==initial()["Mu"] for x in dr)
+-        g["G2_groundwater"]=all(aa[n]>v for n,v in (("I_m3",1e-4),("D_m3",1e-4),("gw_gross_m3",1e-4),("R_m3",1e-4),("O_m3",1e-5))) and all(bb[n]==0 for n in ("gw_gross_m3","R_m3","O_m3"))
+-        g["G3_fork"]=hd>1e-8 and qd>1e-10 and fr==ar[MID:MID+2]
+-        g["G4_balances_observation"]=ar==orr and a==o
+-        r.update(cases={"active":aa,"no_gw":bb,"no_sediment":dd},fork_H_difference_m3=hd,fork_q_difference_m2s=qd,fork_active_exact=fr==ar[MID:MID+2],producer_advances=244,status="passed_limited" if all(g.values()) else "negative_under_gates")
+-    except Exception as e:traceback.print_exc();r.update(status="guard_or_instrument_failure",error=repr(e))
+-    r.update(wall_s=time.monotonic()-t,peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss);write(out/"result.json",r);print("WORLD_P3RF_PRODUCER "+json.dumps({k:v for k,v in r.items() if k!="params"},sort_keys=True),flush=True)
+-    return 0 if r["status"] in ("passed_limited","negative_under_gates") else 1
+-def consume(cp,out):
+-    out.mkdir(parents=True,exist_ok=True);s=load(cp);o=read(cp);rejected=[]
+-    for kind in ("hash","epoch","schema","negative","duplicate"):
+-        x=copy.deepcopy(o)
+-        if kind=="hash":x["sha256"]="0"*64
+-        elif kind=="epoch":x["state"]["epoch"]=MID-1
+-        elif kind=="schema":x["state"]["schema"]="wrong"
+-        elif kind=="negative":x["state"]["S"][24]=-1.
+-        else:x["state"]["W"]=x["state"]["U"]
+-        if kind!="hash":x["sha256"]=digest(x["state"])
+-        p=out/("bad-"+kind+".json");write(p,x)
+-        try:load(p)
+-        except (ValueError,AssertionError):rejected.append(kind)
+-        else:raise ValueError("corruption accepted "+kind)
+-    RBD=load_provider(out);n,rows=evolve(s,STEPS,RBD,out/"suffix");write(out/"result.json",{"owner":digest(n),"steps":len(rows),"corruptions_rejected":rejected});return 0
+-def allrows(p):return [x for f in sorted(p.glob("rows-*.json")) for x in read(f)]
+-def compare(prod,cons,out):
+-    p=read(prod/"result.json");c=read(cons/"result.json");a=allrows(prod/"active");b=allrows(cons/"suffix");exact=a[MID:]==b and a[-1]["owner"]==c["owner"]
+-    g5=exact and c["steps"]==30 and c["corruptions_rejected"]==["hash","epoch","schema","negative","duplicate"]
+-    r={"producer":p,"consumer":c,"restart_exact":exact,"G5":g5,"status":p["status"] if g5 else "inconclusive"};write(out,r)
+-    print("WORLD_P3RF_JSON "+json.dumps({k:v for k,v in r.items() if k!="producer"}),flush=True);return 0 if r["status"] in ("passed_limited","negative_under_gates") else 1
+-if __name__=="__main__":sys.exit({"produce":produce,"consume":consume,"compare":compare}[sys.argv[1]](*map(pathlib.Path,sys.argv[2:])))
++
++def rain_total(mode,k):
++    return (k if PROFILE=="F" else min(k,30) if mode=="active" else 0)*72/3.6e6*DT*A*int(C.sum())
++def configure_s(seed):
++    global PROFILE,SHAPE,SEED,VERSION,G,C,ACT,TAIL,HEAD,BSIGN,N,NL,Z0,B,MU0,MS0,SC,GG,GT,GH,GA,PARAMS,MODES,T0
++    import p3_reciprocal as hydro
++    from landlab import NodeStatus
++    req(PROFILE=="F" and seed in (26061203,26061204),"one profile per process")
++    PROFILE="S";SHAPE=(17,17);SEED=seed;VERSION="SR09A-S-v1";MODES=("active","no_rain")
++    s=seed
++    for _ in range(3):s=(1664525*s+1013904223)&0xffffffff
++    a=2*math.pi*s/2**32;s=(1664525*s+1013904223)&0xffffffff;b=2*math.pi*s/2**32
++    def territory_grid(flat=False):
++        req(not flat,"flat not configured")
++        g=RasterModelGrid(SHAPE,xy_spacing=DX)
++        g.set_closed_boundaries_at_grid_edges(True,True,True,True)
++        g.status_at_node[8]=NodeStatus.FIXED_VALUE
++        x,y=g.node_x,g.node_y
++        z=1+.025*y+.003*x+.04*np.cos(2*np.pi*x/32+a)*np.cos(2*np.pi*y/32+b)
++        g.at_node["topographic__elevation"]=z.copy()
++        c=np.asarray(g.status_at_node)==NodeStatus.CORE
++        t=np.asarray(g.node_at_link_tail);h=np.asarray(g.node_at_link_head)
++        act=np.zeros(g.number_of_links,bool);act[g.active_links]=True
++        bs=c[t].astype(int)-c[h].astype(int);bs[~act]=0
++        req(c.sum()==225 and act.sum()==421 and np.count_nonzero(bs)==1,"surface topology")
++        return g,c,act,t,h,bs
++    G,C,ACT,TAIL,HEAD,BSIGN=territory_grid();N=len(C);NL=len(TAIL);Z0=G.at_node["topographic__elevation"].copy()
++    x,y=G.node_x,G.node_y
++    B=.48+.18*np.cos(2*np.pi*x/16+a)*np.cos(2*np.pi*y/16+b)
++    vsl=np.where(C,(1-PHI)*A*B,0.);vul=np.where(C,(1-PHI)*A*(Z0-B),0.)
++    req(np.all(vul[C]>0),"upper geometry")
++    fine=np.where(x<=16,.25,.75);MU0=vul[:,None]*np.column_stack((1-fine,fine));MS0=vsl[:,None]*np.column_stack((fine,1-fine))
++    B=np.where(C,MS0.sum(axis=1)/((1-PHI)*A),1.);SC=np.where(C,PHI*A*B,0.);SC=np.where(SC/(PHI*A)>B,np.nextafter(SC,0.),SC)
++    T0=np.where(C,295+5*np.cos(2*np.pi*x/32+b)*np.cos(2*np.pi*y/32+a),TR)
++    GG=RasterModelGrid(SHAPE,xy_spacing=DX);GG.set_closed_boundaries_at_grid_edges(True,True,True,True)
++    GT=np.asarray(GG.node_at_link_tail);GH=np.asarray(GG.node_at_link_head);GA=np.zeros(GG.number_of_links,bool);GA[GG.active_links]=True
++    req(np.array_equal(GT,TAIL) and np.array_equal(GH,HEAD) and np.array_equal(GG.core_nodes,np.flatnonzero(C)) and np.count_nonzero(GA)==420,"groundwater topology")
++    old.grid=territory_grid;hydro.grid=territory_grid
++    old.rate=lambda mode,k:(72. if mode=="active" and 1<=k<=30 else 0.)/3.6e6
++    PARAMS={**PARAMS,"schema":VERSION,"seed":seed,"phases":[a,b],"shape":list(SHAPE),"core":np.flatnonzero(C).tolist(),"tail":TAIL.tolist(),"head":HEAD.tolist(),"active_surface":ACT.tolist(),"active_gw":GA.tolist(),"boundary_sign":BSIGN.tolist(),"z0":Z0.tolist(),"lower_b_m":B.tolist(),"lower_capacity_representable_m3":SC.tolist(),"initial_T_K":T0.tolist(),"theta":.8,"mannings_n":.03,"alpha":.7,"film_m":FILM,"rain_schedule":"active 72mm/h steps1-30; no_rain 0; thereafter 0","units":{"Mu":"m3 solid","Ms":"m3 solid","U":"m3 water","S":"m3 water","H":"m3 water","E":"J sensible","q":"m2/s","hl":"m","epoch":"step"}}
++
++# Experimental driver deliberately separate; no candidate execution in preflight.

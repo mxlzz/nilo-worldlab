@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_sr09a_preflight.py", line 73, in main
+    req(m.of._alpha==.7 and m.of._mannings_n==.03 and m.of._h_init==s.FILM,"native configuration")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
