@@ -1,0 +1,73 @@
+name: WorldLab SR08A retained data audit recovery
+on:
+  push:
+    branches: [research/wl-sr-08a]
+    paths: [.github/workflows/worldlab-wl-sr-08a-readback.yml]
+permissions:
+  contents: write
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/wl_sr08a_audit_readback.py
+            /evidence/P2/WL_SR_08A/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Rehash retained data, run arithmetic only and archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/P2/WL_SR_08A_readback
+          mkdir -p "$d" sr08a
+          sha256sum -c evidence/P2/WL_SR_08A/manifest.sha256 > "$d/rehash-before.log"
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          git hash-object experiments/wl_sr08a_audit_readback.py > "$d/source-blob.txt"
+          python - <<'PY'
+          import pathlib,json,hashlib,zipfile
+          root=pathlib.Path("evidence/P2/WL_SR_08A")
+          m=json.loads((root/"archive_manifest.json").read_text())
+          seen=set()
+          for name,v in m.items():
+              p=root/name
+              assert p.stat().st_size==v["bytes"] and hashlib.sha256(p.read_bytes()).hexdigest()==v["sha256"]
+              with zipfile.ZipFile(p) as z:
+                  assert z.testzip() is None and len(z.namelist())==len(set(z.namelist())) and set(z.namelist())==set(v["members"])
+                  for n,a in v["members"].items():
+                      q=pathlib.PurePosixPath(n)
+                      assert not q.is_absolute() and ".." not in q.parts and n not in seen
+                      seen.add(n);raw=z.read(n)
+                      assert len(raw)==a["bytes"] and hashlib.sha256(raw).hexdigest()==a["sha256"]
+                      dest=pathlib.Path("sr08a")/n;dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(raw)
+          pathlib.Path("evidence/P2/WL_SR_08A_readback/extraction.json").write_text(json.dumps({"archives":len(m),"members":len(seen),"physical_advances":0})+"\n")
+          PY
+          status=0
+          timeout 180s bash -c '
+            set -e
+            python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0
+            python -m pip freeze > evidence/P2/WL_SR_08A_readback/pip-freeze.txt
+            /usr/bin/time -v python experiments/wl_sr08a_audit_readback.py sr08a
+          ' > "$d/audit.log" 2>&1 || status=$?
+          if test -f sr08a/audit.json; then cp sr08a/audit.json "$d/audit.json"; fi
+          printf '%s\n' "$status" > "$d/exit.txt"
+          sha256sum -c evidence/P2/WL_SR_08A/manifest.sha256 > "$d/rehash-after.log"
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          tail -n 60 "$d/audit.log"
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add --sparse "$d"
+          git commit -m "Archive SR08A arithmetic readback (status $status, zero advances)"
+          git push origin HEAD:research/wl-sr-08a
+          exit "$status"
