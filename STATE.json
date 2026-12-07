@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "running",
   "stage": "E8",
-  "current_task": "WL_SR_05A_adaptive_mechanical_support_experiment",
-  "next_action": "Releer run47720540891 y rama research/wl-sr-05a; verificar archivo, controles, 23 solves, referencia, equilibrio, causalidad apoyo y precisión/DOF A vs S. Preservar negativos/fallos; no ajustar gates ni adoptar arquitectura. Si instrumental diagnosticar antes de repetir; si negativo/inconcluso revisar valor marginal. No duplicar activo.",
-  "scientific_next": "WL_SR_05A_adaptive_mechanical_support_experiment",
+  "current_task": "WL_SR_05AD_affine_stress_diagnostic",
+  "next_action": "Releer run47721050530 y rama research/wl-sr-05ad, verificar archivo/1 solve/gates diagnóstico. Si apoyo causal a corrección local, revisar regresión P_U0/U1/U2 archivados antes de retomar SR05A con gates intactos; si inconcluso, preservar y evaluar valor marginal. No repetir campaña ni cambiar tolerancia por conveniencia.",
+  "scientific_next": "WL_SR_05AD_affine_stress_diagnostic",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -509,7 +509,10 @@
     "research/P2/WL_SR_05_DISENO_REFINAMIENTO_MECANICO.md",
     "evidence/P2/WL_SR_05_design_audit.json",
     "research/P2/WL_SR_05A_PROTOCOLO_TECNICO.md",
-    "https://github.com/mxlzz/nilo-worldlab/actions/runs/47720540891"
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/47720540891",
+    "research/P2/WL_SR_05AD_DIAGNOSTICO_TENSIONES.md",
+    "https://github.com/mxlzz/nilo-worldlab/tree/cd6fd7381c103b763adbe183a9ee0b5073aeb14a/evidence/P2/WL_SR_05A",
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/47721050530"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -550,9 +553,10 @@
     "research/P2/WL_SR_04_REVISION_MECANICA_VERTICAL.md",
     "evidence/P2/WL_SR_04_review_audit.json",
     "research/P2/WL_SR_05_DISENO_REFINAMIENTO_MECANICO.md",
-    "evidence/P2/WL_SR_05_design_audit.json"
+    "evidence/P2/WL_SR_05_design_audit.json",
+    "research/P2/WL_SR_05AD_DIAGNOSTICO_TENSIONES.md"
   ],
-  "last_confirmed_non_state_write": "856b53ccb603d9b4d4a271fd4845957b5cad2489",
+  "last_confirmed_non_state_write": "6bcebe0e9db83288b8ee32b130e7f4fe87884930",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -578,25 +582,23 @@
   "updated_at": "2026-12-06",
   "active_units": [
     {
-      "id": "WL-SR-05A",
-      "branch": "research/wl-sr-05a",
-      "base": "d0c4adbd784d806070cbb1c31d66a16d4b12238d",
-      "protocol": "research/P2/WL_SR_05A_PROTOCOLO_TECNICO.md",
+      "id": "WL-SR-05AD",
+      "branch": "research/wl-sr-05ad",
+      "base": "b55aba277f0d099f60e87ddb3fe43942b4a1b628",
+      "protocol": "research/P2/WL_SR_05AD_DIAGNOSTICO_TENSIONES.md",
       "dependencies": [
-        "WL-SR-05",
-        "E83M1",
-        "E83M2"
+        "WL-SR-05A"
       ],
-      "phase": "in_progress",
-      "run_id": 47720540891,
-      "head_sha": "89a1dbe4fcd8484960b8c88274f129d2f45dfcba",
+      "phase": "queued",
+      "run_id": 47721050530,
+      "head_sha": "2b67c1a4bb2e507095c47d6d37d8e171add2596b",
       "budget": {
-        "max_solves": 23,
+        "max_solves": 1,
         "max_dofs": 130000,
         "runner_minutes": 5,
         "paid_cost": 0
       },
-      "next_action": "Releer run47720540891 y rama research/wl-sr-05a; verificar archivo, controles, 23 solves, referencia, equilibrio, causalidad apoyo y precisión/DOF A vs S. Preservar negativos/fallos; no ajustar gates ni adoptar arquitectura. Si instrumental diagnosticar antes de repetir; si negativo/inconcluso revisar valor marginal. No duplicar activo."
+      "next_action": "Releer run47721050530 y rama research/wl-sr-05ad, verificar archivo/1 solve/gates diagnóstico. Si apoyo causal a corrección local, revisar regresión P_U0/U1/U2 archivados antes de retomar SR05A con gates intactos; si inconcluso, preservar y evaluar valor marginal. No repetir campaña ni cambiar tolerancia por conveniencia."
     }
   ]
 }
