@@ -55,6 +55,10 @@ def main(out):
     L=results["live"];C=results["no_sediment"];a=L["0"]["geometry"];b=L["240"]["geometry"];d0=np.array(a["depth"]);d1=np.array(b["depth"])
     req(all(C[k]["input"]["z"]==L["0"]["input"]["z"] and C[k]["geometry"]["capacity_m3"]==a["capacity_m3"] for k in ("0","120","240")),"control geometry")
     new=np.flatnonzero((d0<=1e-12)&(d1>=.001)).tolist();deep=np.flatnonzero((d0>1e-12)&(d1-d0>=.001)).tolist()
+    # Preregistered deepening requires a final group overlapping initial positive-depth nodes.
+    initial_mask=set(a["mask"]);overlap_groups=[g for g in b["groups"] if initial_mask.intersection(g["nodes"])]
+    overlap_nodes={i for g in overlap_groups for i in g["nodes"]}
+    deep=[i for i in deep if i in overlap_nodes]
     delta=b["capacity_m3"]-a["capacity_m3"];threshold=max(.004,.01*b["capacity_m3"])
     form=delta>=threshold and bool(new or deep)
     diff=L["240"]["out_m3"]-C["240"]["out_m3"];function=form and abs(diff)>=.72
