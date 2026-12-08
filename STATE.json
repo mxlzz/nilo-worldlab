@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "ready",
   "stage": "E8",
-  "current_task": "WL_CF_01_reference_consolidation",
-  "next_action": "CF-01 según ADR-WL-0002: comparar G/S, contratos de propiedad, stock, proyecciones, unidades/relojes, forzantes, persistencia, evidencia/costo y elegir referencia reversible con brecha concreta de coexistencia. Reusar SR01/SR08 y evidencia. SR09C-A cerrado INCONCLUSO por guard numérico infiltración; 279/279 prefijo auditado, 281/1022 intentos, seed06 no ejecutada. No relanzar ni corregir S hasta que CF-01 justifique valor. G intacto, E7/E8 abiertas.",
-  "scientific_next": "WL_CF_01_reference_consolidation",
+  "current_task": "WL_CF_02_coupled_evolution",
+  "next_action": "CF-02 según research/P2/WL_CF_01_REFERENCIA_FISICA.md: G corregido referencia de regresión/reserva, S-C base prospectiva condicional. Agrupar prerregistro, adaptación representable vertical con fixtures SR09C y referencia exacta, reutilizar operador térmico G en S sin duplicar stock (radiación/sensible/evap, ledger/T dominio versionados), control sin intercambio externo, nueva semilla/horizonte/presupuesto previos, integridad/observación/restart/retención; no física antes de gates. No repetir SR09C ni migrar G, no nueva arquitectura, E7/E8 abiertas.",
+  "scientific_next": "WL_CF_02_coupled_evolution",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -589,7 +589,8 @@
     "https://github.com/mxlzz/nilo-worldlab/tree/4f5976bee806af0b11187404bb6adc60c707cdaa/evidence/P2/WL_SR_09C_A_E_26061205",
     "https://github.com/mxlzz/nilo-worldlab/actions/runs/48082342670",
     "research/P2/WL_SR_09C_A_DICTAMEN.md",
-    "https://github.com/mxlzz/nilo-worldlab/blob/d6d1ce50de737236db7bef3db234a7f0980d3e9b/evidence/P2/WL_SR_09C_A_E05_vertical_readback/result.json"
+    "https://github.com/mxlzz/nilo-worldlab/blob/d6d1ce50de737236db7bef3db234a7f0980d3e9b/evidence/P2/WL_SR_09C_A_E05_vertical_readback/result.json",
+    "research/P2/WL_CF_01_REFERENCIA_FISICA.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -657,9 +658,10 @@
     "research/P2/WL_SR_09C_A_P0_LANZAMIENTO.md",
     "research/P2/WL_SR_09C_A_P0_DICTAMEN.md",
     "research/P2/ADR-WL-0002_CONSOLIDACION_FISICA.md",
-    "research/P2/WL_SR_09C_A_DICTAMEN.md"
+    "research/P2/WL_SR_09C_A_DICTAMEN.md",
+    "research/P2/WL_CF_01_REFERENCIA_FISICA.md"
   ],
-  "last_confirmed_non_state_write": "9b55fde5a03b4e93f8f1281bb0306d24da58ec8b",
+  "last_confirmed_non_state_write": "3ceadc9823024406028f3df65d0619633227c30a",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
