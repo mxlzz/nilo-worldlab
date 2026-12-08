@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-worldlab",
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
-  "status": "ready",
+  "status": "waiting",
   "stage": "E8",
-  "current_task": "WL_CF_02A_integrated_preflight_and_execution",
-  "next_action": "Completar CF02A en rama research/wl-cf-02 HEAD d51c1e72512230da2bcc62211621221fec2b2dd7 (protocolo8fbdd035 en commit52436893, modelo5af6bd24, vertical c022dffc, auditor485ff157, driver/archive/run adaptados y verificados escritos, NO ejecución). Preparar P0: reference Fraction sobre fallos y prefijo SR09C retenidos, fixtures frontera y P4 evap, dos iniciales frescas seed26061208, checks estáticos, fixture auditor sintético, geometría descriptiva, revisar consumidor/retención, git grep semilla main/rama, workflow único con P0 antes de física. 511 intentos max, 220s internos/5min runner público, pago0. No lanzar hasta barrera completa; G/S históricos intactos, no repetir SR09C, E7/E8 abiertas.",
-  "scientific_next": "WL_CF_02A_integrated_preflight_and_execution",
+  "current_task": "WL_CF_02A_guarded_readback",
+  "next_action": "Reconciliar workflow CF02A commitcce063be1dc274c1cfa85a62a00b5c5d770a6830 rama research/wl-cf-02 run48085412883 in_progress. Verificar P0 (grep/279 filas y 2 fallos verticales/evap/retención/2 iniciales/arimética), después dinámica sólo si P0 PASS; comprobar exit, attempts<=511, stages, manifest, reconstrucción, auditoría, G2 coexistencia, geometría descriptiva y fallback si fallo. No duplicar por latencia, no modificar gates ni G/S históricos. E7/E8 abiertas.",
+  "scientific_next": "WL_CF_02A_guarded_readback",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -592,7 +592,8 @@
     "https://github.com/mxlzz/nilo-worldlab/blob/d6d1ce50de737236db7bef3db234a7f0980d3e9b/evidence/P2/WL_SR_09C_A_E05_vertical_readback/result.json",
     "research/P2/WL_CF_01_REFERENCIA_FISICA.md",
     "https://github.com/mxlzz/nilo-worldlab/blob/52436893ff804014066dcb53be27bf436c3ee894/research/P2/WL_CF_02A_PROTOCOLO.md",
-    "https://github.com/mxlzz/nilo-worldlab/commit/d51c1e72512230da2bcc62211621221fec2b2dd7"
+    "https://github.com/mxlzz/nilo-worldlab/commit/d51c1e72512230da2bcc62211621221fec2b2dd7",
+    "https://github.com/mxlzz/nilo-worldlab/commit/cce063be1dc274c1cfa85a62a00b5c5d770a6830"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -663,7 +664,7 @@
     "research/P2/WL_SR_09C_A_DICTAMEN.md",
     "research/P2/WL_CF_01_REFERENCIA_FISICA.md"
   ],
-  "last_confirmed_non_state_write": "87049ccaf6c35e93ce40ec77280b0de7b1bdab1c",
+  "last_confirmed_non_state_write": "bb78f084ce7dba76154a8e77d03eee51fe7dbf56",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -687,5 +688,17 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-08",
-  "active_units": []
+  "active_units": [
+    {
+      "id": "WL_CF_02A",
+      "branch": "research/wl-cf-02",
+      "head_sha": "cce063be1dc274c1cfa85a62a00b5c5d770a6830",
+      "status": "in_progress",
+      "run_id": 48085412883,
+      "workflow": ".github/workflows/worldlab-wl-cf-02a.yml",
+      "physical_attempts_max": 511,
+      "physical_advances_confirmed": 0,
+      "max_jobs": 1
+    }
+  ]
 }
