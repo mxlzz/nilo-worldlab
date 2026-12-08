@@ -1,0 +1,131 @@
+name: WorldLab CF02B multicyle continuation
+on:
+  push:
+    branches: [research/wl-cf-02b]
+    paths: [.github/workflows/worldlab-wl-cf-02b.yml]
+permissions:
+  contents: write
+concurrency:
+  group: worldlab-cf02b
+  cancel-in-progress: false
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  live:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P2/WL_CF_02A_PROTOCOLO.md
+            /research/P2/WL_CF_02B_PROTOCOLO.md
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/
+            /evidence/P3/P3RF/producer/active/rows-001.json
+            /evidence/P2/WL_CF_02A_R/manifest.sha256
+            /evidence/P2/WL_CF_02A_R/audit.json
+            /evidence/P2/WL_CF_02A_R/retained/preflight.json
+            /evidence/P2/WL_CF_02A_R/retained/live/checkpoint240.json
+            /evidence/P2/WL_CF_02A_R/retained/no_external/checkpoint240.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Continue exact parent, bounded production and publication
+        shell: bash
+        run: |
+          test "$(git hash-object experiments/wl_cf02b_job.sh)" = b02d71c249abfaa56b7a3cdec3b8458d11992392
+          bash experiments/wl_cf02b_job.sh live
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: cf02b-live-recovery
+          path: |
+            evidence/P2/WL_CF_02B/live-run/
+            evidence/P2/WL_CF_02B/replay-run/
+            cfwork/isolated/restart/
+            cfwork/producer/
+          retention-days: 1
+          if-no-files-found: warn
+  control:
+    needs: live
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/wl-cf-02b
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P2/WL_CF_02A_PROTOCOLO.md
+            /research/P2/WL_CF_02B_PROTOCOLO.md
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/
+            /evidence/P3/P3RF/producer/active/rows-001.json
+            /evidence/P2/WL_CF_02A_R/manifest.sha256
+            /evidence/P2/WL_CF_02A_R/audit.json
+            /evidence/P2/WL_CF_02A_R/retained/preflight.json
+            /evidence/P2/WL_CF_02A_R/retained/live/checkpoint240.json
+            /evidence/P2/WL_CF_02A_R/retained/no_external/checkpoint240.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Continue exact parent, bounded production and publication
+        shell: bash
+        run: |
+          test "$(git hash-object experiments/wl_cf02b_job.sh)" = b02d71c249abfaa56b7a3cdec3b8458d11992392
+          bash experiments/wl_cf02b_job.sh control
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: cf02b-control-recovery
+          path: |
+            evidence/P2/WL_CF_02B/control-run/
+            cfwork/producer/
+          retention-days: 1
+          if-no-files-found: warn
+  audit:
+    needs: control
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/wl-cf-02b
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P2/WL_CF_02A_PROTOCOLO.md
+            /research/P2/WL_CF_02B_PROTOCOLO.md
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/
+            /evidence/P3/P3RF/producer/active/rows-001.json
+            /evidence/P2/WL_CF_02A_R/manifest.sha256
+            /evidence/P2/WL_CF_02A_R/audit.json
+            /evidence/P2/WL_CF_02A_R/retained/preflight.json
+            /evidence/P2/WL_CF_02A_R/retained/live/checkpoint240.json
+            /evidence/P2/WL_CF_02A_R/retained/no_external/checkpoint240.json
+            /evidence/P2/WL_CF_02B/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Verify and audit retained bytes, zero solves
+        shell: bash
+        run: |
+          test "$(git hash-object experiments/wl_cf02b_job.sh)" = b02d71c249abfaa56b7a3cdec3b8458d11992392
+          bash experiments/wl_cf02b_job.sh audit
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: cf02b-audit-recovery
+          path: |
+            evidence/P2/WL_CF_02B/audit/
+          retention-days: 1
+          if-no-files-found: warn
