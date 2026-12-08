@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "waiting",
   "stage": "E8",
-  "current_task": "WL_SR_09C_A_E_seed05_readback",
-  "next_action": "Reconciliar run48076696218 (seed26061205, workflow 0198941bfb360aa9011392a064fb2711115c1fb3) y rama research/wl-sr-09c; comprobar exit, etapas, manifest, producer/consumer, población, auditor/geom/mask, retención y fallback si falla; no relanzar por latencia. Luego seed06 serial sólo si prerrequisitos válidos, mismo arnés y presupuesto 511/seed máximo, 1022 total; cerrar SR09C sin ampliar por negativo, CF-01 según ADR-WL-0002. G intacto, E7/E8 abiertas.",
-  "scientific_next": "WL_SR_09C_A_E_seed05_readback",
+  "current_task": "WL_SR_09C_A_E05_vertical_readback",
+  "next_action": "Reconciliar run48082342670 (0 avances, diagnóstico retrospectivo seed05 guard vertical bounds), verificar archivo, prefijo auditado, I/Hi/D/Ur y operandos exactos; seed05 original run48076696218 archivo4f5976bee806af0b11187404bb6adc60c707cdaa inconcluso, 281 intentos, 279 filas válidas por productor, 30 chunks/841 miembros, no repetir física ni ajustar gates. Decidir seed06 sólo tras diagnóstico y prerequisitos, total<=1022; no ampliar por resultado; CF-01 tras cerrar SR09C. G intacto, E7/E8 abiertas.",
+  "scientific_next": "WL_SR_09C_A_E05_vertical_readback",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -585,7 +585,9 @@
     "https://github.com/mxlzz/nilo-worldlab/actions/runs/48071977758",
     "https://github.com/mxlzz/nilo-worldlab/tree/708f020c76e73a52c22727e7d08fae9c08d43eae/evidence/P2/WL_SR_09C_A_P0",
     "research/P2/ADR-WL-0002_CONSOLIDACION_FISICA.md",
-    "https://github.com/mxlzz/nilo-worldlab/actions/runs/48076696218"
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/48076696218",
+    "https://github.com/mxlzz/nilo-worldlab/tree/4f5976bee806af0b11187404bb6adc60c707cdaa/evidence/P2/WL_SR_09C_A_E_26061205",
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/48082342670"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -654,7 +656,7 @@
     "research/P2/WL_SR_09C_A_P0_DICTAMEN.md",
     "research/P2/ADR-WL-0002_CONSOLIDACION_FISICA.md"
   ],
-  "last_confirmed_non_state_write": "20a0f6e858c109143a670bb55e6b4cfd31a94fd8",
+  "last_confirmed_non_state_write": "f605128417d7d8f8faeb6ef25c13e7b94ca7bad0",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -680,14 +682,13 @@
   "updated_at": "2026-12-08",
   "active_units": [
     {
-      "id": "WL_SR_09C_A_E_seed05",
+      "id": "WL_SR_09C_A_E05_vertical_readback",
       "branch": "research/wl-sr-09c",
-      "head_sha": "0198941bfb360aa9011392a064fb2711115c1fb3",
+      "head_sha": "bfade2193ad4f8564e5e62c904b5e08af17d8216",
       "status": "in_progress",
-      "run_id": 48076696218,
-      "physical_attempts_max": 511,
-      "physical_advances_confirmed": 0,
-      "workflow": ".github/workflows/worldlab-wl-sr-09c-e-26061205.yml",
+      "run_id": 48082342670,
+      "physical_attempts_max": 0,
+      "workflow": ".github/workflows/worldlab-wl-sr-09c-e05-vertical-readback.yml",
       "max_jobs": 1
     }
   ]
