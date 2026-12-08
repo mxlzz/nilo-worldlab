@@ -1,0 +1,156 @@
+Collecting numpy==2.5.5
+  Downloading numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting scipy==1.18.1
+  Downloading scipy-1.18.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Collecting xarray==2026.9.0
+  Downloading xarray-2026.9.0-py3-none-any.whl.metadata (12 kB)
+Collecting landlab==2.11.0
+  Downloading landlab-2.11.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (11 kB)
+Collecting packaging>=24.2 (from xarray==2026.9.0)
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pandas>=2.2 (from xarray==2026.9.0)
+  Downloading pandas-3.1.2-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (16 kB)
+Collecting bmipy (from landlab==2.11.0)
+  Downloading bmipy-2.0.1-py3-none-any.whl.metadata (2.7 kB)
+Collecting matplotlib (from landlab==2.11.0)
+  Downloading matplotlib-3.11.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (80 kB)
+Collecting netcdf4 (from landlab==2.11.0)
+  Downloading netcdf4-1.7.5.1.post1-cp311-abi3-manylinux_2_28_x86_64.whl.metadata (1.7 kB)
+Collecting py-richdem (from landlab==2.11.0)
+  Downloading py_richdem-2.2.0rc3-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (3.0 kB)
+Collecting pyyaml (from landlab==2.11.0)
+  Downloading pyyaml-6.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+Collecting pyshp!=2.3.0 (from landlab==2.11.0)
+  Downloading pyshp-3.1.13-py3-none-any.whl.metadata (82 kB)
+Collecting requireit (from landlab==2.11.0)
+  Downloading requireit-0.12.0-py3-none-any.whl.metadata (15 kB)
+Collecting rich-click (from landlab==2.11.0)
+  Downloading rich_click-1.9.9-py3-none-any.whl.metadata (7.4 kB)
+Collecting statsmodels (from landlab==2.11.0)
+  Downloading statsmodels-0.15.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.6 kB)
+Collecting python-dateutil>=2.9.0 (from pandas>=2.2->xarray==2026.9.0)
+  Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting tzdata (from python-dateutil>=2.9.0->pandas>=2.2->xarray==2026.9.0)
+  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting black (from bmipy->landlab==2.11.0)
+  Downloading black-26.12.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (124 kB)
+Collecting click (from bmipy->landlab==2.11.0)
+  Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Collecting jinja2 (from bmipy->landlab==2.11.0)
+  Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting mypy-extensions>=0.4.3 (from black->bmipy->landlab==2.11.0)
+  Downloading mypy_extensions-1.2.0-py3-none-any.whl.metadata (1.1 kB)
+Collecting pathspec>=1.0.0 (from black->bmipy->landlab==2.11.0)
+  Downloading pathspec-1.1.1-py3-none-any.whl.metadata (14 kB)
+Collecting platformdirs>=2 (from black->bmipy->landlab==2.11.0)
+  Downloading platformdirs-4.14.9-py3-none-any.whl.metadata (5.7 kB)
+Collecting pytokens~=0.4.0 (from black->bmipy->landlab==2.11.0)
+  Downloading pytokens-0.4.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+Collecting MarkupSafe>=2.0 (from jinja2->bmipy->landlab==2.11.0)
+  Downloading markupsafe-3.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Collecting contourpy>=1.0.1 (from matplotlib->landlab==2.11.0)
+  Downloading contourpy-1.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+Collecting cycler>=0.10 (from matplotlib->landlab==2.11.0)
+  Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools>=4.28.2 (from matplotlib->landlab==2.11.0)
+  Downloading fonttools-4.69.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+Collecting kiwisolver>=1.3.1 (from matplotlib->landlab==2.11.0)
+  Downloading kiwisolver-1.5.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+Collecting pillow>=9 (from matplotlib->landlab==2.11.0)
+  Downloading pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+Collecting pyparsing>=3 (from matplotlib->landlab==2.11.0)
+  Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+Collecting cftime (from netcdf4->landlab==2.11.0)
+  Downloading cftime-1.6.6.1-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (8.8 kB)
+Collecting certifi (from netcdf4->landlab==2.11.0)
+  Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Collecting rich>=12 (from rich-click->landlab==2.11.0)
+  Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+Collecting markdown-it-py>=2.2.0 (from rich>=12->rich-click->landlab==2.11.0)
+  Downloading markdown_it_py-4.3.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting pygments<3.0.0,>=2.13.0 (from rich>=12->rich-click->landlab==2.11.0)
+  Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=12->rich-click->landlab==2.11.0)
+  Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+Collecting patsy>=0.5.6 (from statsmodels->landlab==2.11.0)
+  Downloading patsy-1.0.3-py2.py3-none-any.whl.metadata (3.7 kB)
+Collecting formulaic>=1.1.0 (from statsmodels->landlab==2.11.0)
+  Downloading formulaic-1.2.2-py3-none-any.whl.metadata (7.0 kB)
+Collecting interface-meta>=1.2.0 (from formulaic>=1.1.0->statsmodels->landlab==2.11.0)
+  Downloading interface_meta-2.0.1-py3-none-any.whl.metadata (6.4 kB)
+Collecting narwhals>=1.17 (from formulaic>=1.1.0->statsmodels->landlab==2.11.0)
+  Downloading narwhals-2.30.0-py3-none-any.whl.metadata (15 kB)
+Collecting typing-extensions>=4.2.0 (from formulaic>=1.1.0->statsmodels->landlab==2.11.0)
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting wrapt>=1.17.0rc1 (from formulaic>=1.1.0->statsmodels->landlab==2.11.0)
+  Downloading wrapt-2.6.0.dev1-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (7.6 kB)
+Downloading numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 308.9 MB/s  0:00:00
+Downloading scipy-1.18.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 345.6 MB/s  0:00:00
+Downloading xarray-2026.9.0-py3-none-any.whl (1.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 264.3 MB/s  0:00:00
+Downloading landlab-2.11.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (52.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 52.7/52.7 MB 50.7 MB/s  0:00:01
+Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Downloading pandas-3.1.2-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.0/12.0 MB 268.2 MB/s  0:00:00
+Downloading pyshp-3.1.13-py3-none-any.whl (78 kB)
+Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Downloading bmipy-2.0.1-py3-none-any.whl (8.4 kB)
+Downloading black-26.12.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (2.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 196.7 MB/s  0:00:00
+Downloading pytokens-0.4.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (268 kB)
+Downloading click-8.5.1-py3-none-any.whl (126 kB)
+Downloading mypy_extensions-1.2.0-py3-none-any.whl (5.1 kB)
+Downloading pathspec-1.1.1-py3-none-any.whl (57 kB)
+Downloading platformdirs-4.14.9-py3-none-any.whl (94 kB)
+Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading markupsafe-3.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (23 kB)
+Downloading matplotlib-3.11.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.9/9.9 MB 300.3 MB/s  0:00:00
+Downloading contourpy-1.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (384 kB)
+Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Downloading fonttools-4.69.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.7/6.7 MB 308.0 MB/s  0:00:00
+Downloading kiwisolver-1.5.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 243.3 MB/s  0:00:00
+Downloading pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 299.8 MB/s  0:00:00
+Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+Downloading netcdf4-1.7.5.1.post1-cp311-abi3-manylinux_2_28_x86_64.whl (10.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.6/10.6 MB 197.2 MB/s  0:00:00
+Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+Downloading cftime-1.6.6.1-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (1.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 190.1 MB/s  0:00:00
+Downloading py_richdem-2.2.0rc3-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (768 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 768.1/768.1 kB 79.8 MB/s  0:00:00
+Downloading pyyaml-6.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (838 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 838.5/838.5 kB 188.7 MB/s  0:00:00
+Downloading requireit-0.12.0-py3-none-any.whl (11 kB)
+Downloading rich_click-1.9.9-py3-none-any.whl (71 kB)
+Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 238.2 MB/s  0:00:00
+Downloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Downloading statsmodels-0.15.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (12.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.1/12.1 MB 201.2 MB/s  0:00:00
+Downloading formulaic-1.2.2-py3-none-any.whl (118 kB)
+Downloading interface_meta-2.0.1-py3-none-any.whl (15 kB)
+Downloading narwhals-2.30.0-py3-none-any.whl (510 kB)
+Downloading patsy-1.0.3-py2.py3-none-any.whl (233 kB)
+Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading wrapt-2.6.0.dev1-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (248 kB)
+Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: wrapt, tzdata, typing-extensions, requireit, pyyaml, pytokens, pyshp, pyparsing, pygments, platformdirs, pillow, pathspec, packaging, numpy, narwhals, mypy-extensions, mdurl, MarkupSafe, kiwisolver, interface-meta, fonttools, cycler, click, certifi, scipy, python-dateutil, py-richdem, patsy, markdown-it-py, jinja2, contourpy, cftime, black, rich, pandas, netcdf4, matplotlib, bmipy, xarray, rich-click, formulaic, statsmodels, landlab
+
+Successfully installed MarkupSafe-3.0.4 black-26.12.0 bmipy-2.0.1 certifi-2026.11.20 cftime-1.6.6.1 click-8.5.1 contourpy-1.4.0 cycler-0.12.1 fonttools-4.69.1 formulaic-1.2.2 interface-meta-2.0.1 jinja2-3.1.6 kiwisolver-1.5.1 landlab-2.11.0 markdown-it-py-4.3.0 matplotlib-3.11.2 mdurl-0.1.2 mypy-extensions-1.2.0 narwhals-2.30.0 netcdf4-1.7.5.1.post1 numpy-2.5.5 packaging-26.4 pandas-3.1.2 pathspec-1.1.1 patsy-1.0.3 pillow-13.0.0 platformdirs-4.14.9 py-richdem-2.2.0rc3 pygments-2.21.0 pyparsing-3.3.3 pyshp-3.1.13 python-dateutil-4.0.0 pytokens-0.4.1 pyyaml-6.0.4 requireit-0.12.0 rich-15.0.0 rich-click-1.9.9 scipy-1.18.1 statsmodels-0.15.0 typing-extensions-4.16.0 tzdata-2026.6 wrapt-2.6.0.dev1 xarray-2026.9.0
+advance AST identical
+{"status": "passed", "physical_advances": 0, "checks": ["prefix_exact", "unindexed_spool_rejected", "recover_before_index", "recover_after_index", "zip_fallback_exact", "restore_exact", "missing_index_rejected", "missing_chunk_rejected", "truncated_chunk_rejected", "corrupt_chunk_rejected", "changed_indexed_spool_rejected", "missing_indexed_spool_rejected", "orphan_excluded_from_inventory"], "orphan_before_index": ["live-01-333f7aff6f87fbdeb3aad672e7681b0d40bc3a1d780e1ed5fb75bcb41874f8db.xz"], "publication_inventory": {"members": 39, "chunks": ["live-00-5de2897f598120cfb4f2cb76d24c215ba41636b03ffe97c296500a11977ff61a.xz", "live-01-22220724b849f9c3d563418956b187c4dd696aadc0e1806993260ab2057967d6.zip", "live-01-333f7aff6f87fbdeb3aad672e7681b0d40bc3a1d780e1ed5fb75bcb41874f8db.xz", "live-01-f4d9bdf30027f8118f6ef585efdc63dba221a9389424828da401ebfb2e724b3d.xz"], "orphans": ["orphan.fixture"], "member_sha256": {"live/capture001.npz": "88e9c6fc57b07467d2509bec4f040898c991e56451cdaaf5e7308fd39d44d0ca", "live/capture002.npz": "51601c19442fb78561d94992200f9e99bc077d3f6d9d28a6f907ecfb3cb34ffe", "live/capture003.npz": "ee8f7e65a13426ae23478a3553602ae76275f0a3599c43e4bbf5d90232331c7a", "live/capture004.npz": "65cc1f104767d866a907047747a2db6b255763eb53bcb4714941d28464fbe138", "live/capture005.npz": "ce5a4258fe93b3e9beac56a534b72fdf97651c5b3d5dceb2d0323b8c412c33a3", "live/capture006.npz": "78e6840219ff23911f0b2b911423fb9d063b8d97a210b72167c493e8fd11bcdd", "live/capture007.npz": "23d8261427ebbc62c8b21ff8e7add7e11bc4e85861cfd586bbeabff31d887d55", "live/capture008.npz": "290a5ec2b5a41d132297bb997b14af6558731b06d1c89ebbf01d40ce39466f41", "live/capture009.npz": "83637408966e6cf761533dca05c3bed2ec8d13284f3f79e1cb5e9191a0d03b6d", "live/capture010.npz": "d5cc2b64e037c6f937d6861349b9bf98807e0ba865df5464da990b46b2fe9eb0", "live/capture011.npz": "99309968c862ffa00d0ac40ec420df06ac6add1a4bc93677765cc14abc8f5fa9", "live/capture012.npz": "5633b5d11887542223319330b8dc6f21149c3ba8f1d0b11e5f267038a66290a1", "live/capture013.npz": "b6baf88fc8b994356e2dc8a122e4da0644a5181f2177d5825d6980f409ec7bfa", "live/row001.json": "689f87029c16b1cf2b1b132909d5ffb93de1cac000546d7149207b1989ac40b8", "live/row002.json": "daeaa81d547dd90370d4d024d6eb1ac30d209fbf0bad1bed9978526ec60c567e", "live/row003.json": "591d6bb60422c8980e13ea360635d0fe859d61ca9eda7721e6c251522e7c2e14", "live/row004.json": "fea09a8160cd94f39968cf1e99f2b782a55aaa87af47d4bf0cd90c6313f80c3b", "live/row005.json": "0dd656d0edd6571eb83ea860679c6a6f6a76efd5aab3ff8679c6d7059f6664e4", "live/row006.json": "f076e953e5e271d075aae8f8f5be299ec46c0f589549e1d5a487b4f9581c9036", "live/row007.json": "ed6fcb145430dd013567a72f40c77e478b600e3df552b12cef0127aec0b2756d", "live/row008.json": "7394e1d0e79d3adde23f413827311334b9eedac4353e20dbc6338693b40acd7b", "live/row009.json": "ad0c500bed3ee41eb501215546c60e4b1d1fbe303dab7774faab25485543446d", "live/row010.json": "521800bd0fed36342bc029cfad111c2c4baac18b1f605ad2520a906a2543197e", "live/row011.json": "35834b89e9fdaaa99d6efab05b99246986ef079a088d4d4bfa7166635d138fc1", "live/row012.json": "2788220b39736f9e238f512b52aa0f1c70f9612dc7d7bb7c03b001e498467f97", "live/row013.json": "637cdc75ae7a3d68a97d6fc3ad6abb21d2e7e81ba626626fb0d54b6d052cb4d5", "live/scalars001.json": "daff7ba85fe3352536a7ebd86b6408e367804b46841c135a0c8a0ae7b0d10468", "live/scalars002.json": "cf6acc75a98805400f3fc996e2b87cdf8d733f9d643c8a66957fd979fcc17cd4", "live/scalars003.json": "a8963de945bb366cfaf48721c8a9b0f296a7819f56e91c7bad059a08dee5be7b", "live/scalars004.json": "c7c072eded507647199cf58cc5ebf81627e97beb346a5a8869a450a4605e2572", "live/scalars005.json": "c3009d9cd559dd7d812ad84d29aac54ac93a1a0774c63ba55488b197e92cd081", "live/scalars006.json": "05c11efc9fd528bcb49b0248bb9935a00688df62a2b537611c5efad263527c23", "live/scalars007.json": "a89415734dddc051e25e713b9892d0fac9837262a2bd66aa5917d306faead3cb", "live/scalars008.json": "846ebb4f86e82bd829decb2ac6fffe36af67b2fbaa6ab16d67d6bd12ffea40ef", "live/scalars009.json": "11acadfec59c95f12ec2778579d0e1310f17850658211aaccfbef54bde242fa6", "live/scalars010.json": "6cb37cff3a5bc69eeed62a16f28004f66ccea3c821abb80c74ec4f95bff0445f", "live/scalars011.json": "b0fa6190ce9fa71b42885071eaf36374195daf47d5f6049604c86f89cb60023e", "live/scalars012.json": "065ae6257620b4a82b8a224524aeebf7b4792f39ae643828fc6dfd99e175d561", "live/scalars013.json": "7940817386f115b41e62217da3f61daa588f1121f95056f9d3390f950a9ba4a3"}}}
+{"seed": 26061205, "physical_advances": 0, "status": "passed", "checks": {"source": true, "owners": true, "generator_topology_stocks": true, "projection_constructor": true, "forcing": true, "checkpoint_corruptions": true, "geometry_fixtures": true}, "rejected": ["hash", "epoch", "schema", "seed", "duplicate", "stock"], "initial_totals": {"upper_m3": 108.0, "U_m3": 36.0, "S_m3": 448.83072000000004, "H_m3": 36.0, "rain240_m3": 0.162}, "wall_s": 0.1249971600000066, "peak_rss_kib": 210388}
+{"seed": 26061205, "physical_advances": 0, "status": "passed", "checks": {"source": true, "owners": true, "generator_topology_stocks": true, "projection_constructor": true, "forcing": true, "checkpoint_corruptions": true, "geometry_fixtures": true}, "rejected": ["hash", "epoch", "schema", "seed", "duplicate", "stock"], "initial_totals": {"upper_m3": 108.0, "U_m3": 36.0, "S_m3": 448.83072000000004, "H_m3": 36.0, "rain240_m3": 0.162}, "wall_s": 0.11704413299999317, "peak_rss_kib": 209668}
+{"status": "passed", "physical_advances": 0, "cases": {"active": {"raw_m3": 0.001, "accepted_m3": 0.001, "release_m3": 0.0, "maxima": {"surface": 0.0, "surface_h": 0.0, "Ts": 0.0, "Tf": 0.0, "rawExner": 1.5634195327240974e-16, "class_factor": 0.0, "accepted_class": 0.0, "Mu": 0.0, "Ms": 0.0, "acceptedExner": 1.1015494072452725e-16, "geometry": 3.7665183472146424e-16, "release": 0.0, "I": 0.0, "D": 0.0, "Urem": 0.0, "Ui": 0.0, "Sr": 0.0, "Ur": 0.0, "Tg": 0.0, "gw_q": 0.0, "gw_h0": 0.0, "gw_h": 0.0, "gw_endpoint": 0.0, "R": 0.0, "O": 0.0, "S": 0.0, "U": 0.0, "H": 0.0, "E": 0.0, "water_local": 8.326672684688674e-17, "groundwater_local": 0.0, "energy_local": 2.2460881154984236e-08, "ledger_rain": 0.0, "ledger_out": 0.0, "ledger_rain_J": 0.0, "ledger_out_J": 0.0, "metric_solid_gross_m3": 0.0, "metric_release_m3": 0.0, "metric_I_m3": 0.0, "metric_D_m3": 0.0, "metric_gw_gross_m3": 0.0, "metric_R_m3": 0.0, "metric_O_m3": 0.0, "metric_out_m3": 0.0, "metric_rain_m3": 0.0}, "rejected": {"accepted": "accepted_class residual 0.00010000000000000005", "ledger": "forcing ledger"}}, "no_sediment": {"raw_m3": 0.001, "accepted_m3": 0.0, "release_m3": 0.0, "maxima": {"surface": 0.0, "surface_h": 0.0, "Ts": 0.0, "Tf": 0.0, "rawExner": 1.5634195327240974e-16, "class_factor": 0.0, "accepted_class": 0.0, "Mu": 0.0, "Ms": 0.0, "acceptedExner": 0.0, "geometry": 0.0, "release": 0.0, "I": 0.0, "D": 0.0, "Urem": 0.0, "Ui": 0.0, "Sr": 0.0, "Ur": 0.0, "Tg": 0.0, "gw_q": 0.0, "gw_h0": 0.0, "gw_h": 0.0, "gw_endpoint": 0.0, "R": 0.0, "O": 0.0, "S": 0.0, "U": 0.0, "H": 0.0, "E": 0.0, "water_local": 8.326672684688674e-17, "groundwater_local": 0.0, "energy_local": 2.2410404199035838e-08, "ledger_rain": 0.0, "ledger_out": 0.0, "ledger_rain_J": 0.0, "ledger_out_J": 0.0, "metric_solid_gross_m3": 0.0, "metric_release_m3": 0.0, "metric_I_m3": 0.0, "metric_D_m3": 0.0, "metric_gw_gross_m3": 0.0, "metric_R_m3": 0.0, "metric_O_m3": 0.0, "metric_out_m3": 0.0, "metric_rain_m3": 0.0}, "rejected": {"accepted": "control accepted nonzero", "ledger": "forcing ledger"}}}}
+{"seed": 26061206, "physical_advances": 0, "status": "passed", "checks": {"source": true, "owners": true, "generator_topology_stocks": true, "projection_constructor": true, "forcing": true, "checkpoint_corruptions": true, "geometry_fixtures": true}, "rejected": ["hash", "epoch", "schema", "seed", "duplicate", "stock"], "initial_totals": {"upper_m3": 108.0, "U_m3": 36.0, "S_m3": 448.83072000000004, "H_m3": 36.0, "rain240_m3": 0.162}, "wall_s": 0.8522520420000035, "peak_rss_kib": 209852}
+{"seed": 26061206, "physical_advances": 0, "status": "passed", "checks": {"source": true, "owners": true, "generator_topology_stocks": true, "projection_constructor": true, "forcing": true, "checkpoint_corruptions": true, "geometry_fixtures": true}, "rejected": ["hash", "epoch", "schema", "seed", "duplicate", "stock"], "initial_totals": {"upper_m3": 108.0, "U_m3": 36.0, "S_m3": 448.83072000000004, "H_m3": 36.0, "rain240_m3": 0.162}, "wall_s": 0.11706955799999719, "peak_rss_kib": 209908}
+{"status": "passed", "physical_advances": 0, "cases": {"active": {"raw_m3": 0.001, "accepted_m3": 0.001, "release_m3": 0.0, "maxima": {"surface": 0.0, "surface_h": 0.0, "Ts": 0.0, "Tf": 0.0, "rawExner": 1.5634195327240974e-16, "class_factor": 0.0, "accepted_class": 0.0, "Mu": 0.0, "Ms": 0.0, "acceptedExner": 1.1015494072452725e-16, "geometry": 3.7665183472146424e-16, "release": 0.0, "I": 0.0, "D": 0.0, "Urem": 0.0, "Ui": 0.0, "Sr": 0.0, "Ur": 0.0, "Tg": 0.0, "gw_q": 0.0, "gw_h0": 0.0, "gw_h": 0.0, "gw_endpoint": 0.0, "R": 0.0, "O": 0.0, "S": 0.0, "U": 0.0, "H": 0.0, "E": 0.0, "water_local": 8.326672684688674e-17, "groundwater_local": 0.0, "energy_local": 2.2460881154984236e-08, "ledger_rain": 0.0, "ledger_out": 0.0, "ledger_rain_J": 0.0, "ledger_out_J": 0.0, "metric_solid_gross_m3": 0.0, "metric_release_m3": 0.0, "metric_I_m3": 0.0, "metric_D_m3": 0.0, "metric_gw_gross_m3": 0.0, "metric_R_m3": 0.0, "metric_O_m3": 0.0, "metric_out_m3": 0.0, "metric_rain_m3": 0.0}, "rejected": {"accepted": "accepted_class residual 0.00010000000000000005", "ledger": "forcing ledger"}}, "no_sediment": {"raw_m3": 0.001, "accepted_m3": 0.0, "release_m3": 0.0, "maxima": {"surface": 0.0, "surface_h": 0.0, "Ts": 0.0, "Tf": 0.0, "rawExner": 1.5634195327240974e-16, "class_factor": 0.0, "accepted_class": 0.0, "Mu": 0.0, "Ms": 0.0, "acceptedExner": 0.0, "geometry": 0.0, "release": 0.0, "I": 0.0, "D": 0.0, "Urem": 0.0, "Ui": 0.0, "Sr": 0.0, "Ur": 0.0, "Tg": 0.0, "gw_q": 0.0, "gw_h0": 0.0, "gw_h": 0.0, "gw_endpoint": 0.0, "R": 0.0, "O": 0.0, "S": 0.0, "U": 0.0, "H": 0.0, "E": 0.0, "water_local": 8.326672684688674e-17, "groundwater_local": 0.0, "energy_local": 2.2410404199035838e-08, "ledger_rain": 0.0, "ledger_out": 0.0, "ledger_rain_J": 0.0, "ledger_out_J": 0.0, "metric_solid_gross_m3": 0.0, "metric_release_m3": 0.0, "metric_I_m3": 0.0, "metric_D_m3": 0.0, "metric_gw_gross_m3": 0.0, "metric_R_m3": 0.0, "metric_O_m3": 0.0, "metric_out_m3": 0.0, "metric_rain_m3": 0.0}, "rejected": {"accepted": "control accepted nonzero", "ledger": "forcing ledger"}}}}
