@@ -1,0 +1,82 @@
+name: WorldLab CF02A recovery and audit (zero advances)
+on:
+  push:
+    branches: [research/wl-cf-02]
+    paths: [.github/workflows/worldlab-wl-cf-02a-recovery.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: worldlab-cf02a
+  cancel-in-progress: false
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  readback:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P2/WL_CF_02A_PROTOCOLO.md
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/
+            /evidence/P2/WL_CF_02A/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - uses: actions/download-artifact@v4
+        with:
+          name: cf02a-recovery
+          run-id: 48085412883
+          github-token: ${{ github.token }}
+          path: recovered
+      - name: Read only retained bytes, no physical advances
+        shell: bash
+        run: |
+          set -euo pipefail
+          p=evidence/P2/WL_CF_02A
+          d=evidence/P2/WL_CF_02A_R
+          test ! -e "$d"
+          mkdir -p "$d"
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          test "$(git hash-object "$p/manifest.sha256")" = e6c134b0f6691516863dc8b5769908ceb79ed6e3
+          sha256sum -c "$p/manifest.sha256" > "$d/parent-before.log"
+          sha256sum experiments/wl_cf02*.py experiments/wl_sr09c_retention.py research/P2/WL_CF_02A_PROTOCOLO.md > "$d/sources.sha256"
+          status=0
+          timeout --kill-after=5s 220s bash -c '
+            set -euo pipefail
+            d=evidence/P2/WL_CF_02A_R
+            python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0
+            python -m pip freeze > "$d/pip-freeze.txt"
+            python -m py_compile experiments/wl_cf02_recovery.py
+            test "$(git hash-object experiments/wl_cf02_audit.py)" = 485ff1579e4e0c9ac91b3146eb2d4a709a112a51
+            /usr/bin/time -v python experiments/wl_cf02_recovery.py recovered evidence/P2/WL_CF_02A "$d"
+          ' > "$d/run.log" 2>&1 || status=$?
+          sha256sum -c "$p/manifest.sha256" > "$d/parent-after.log" || status=1
+          sha256sum -c "$d/sources.sha256" > "$d/sources-after.log" || status=1
+          printf '%s\n' "$status" > "$d/exit.txt"
+          tail -n 30 "$d/run.log"
+          if test -d "$d/retained" && ! test -f "$d/publication_inventory.json"; then mv "$d/retained" recovered/unverified-recovery; fi
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add --sparse "$d"
+          git commit -m "Archive CF02A recovery and readback (status $status, zero solves)"
+          git push origin HEAD:research/wl-cf-02
+          exit "$status"
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: cf02a-readback-recovery
+          path: evidence/P2/WL_CF_02A_R/
+          retention-days: 1
+          if-no-files-found: warn
