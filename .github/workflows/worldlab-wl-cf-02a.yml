@@ -1,0 +1,123 @@
+name: WorldLab CF02A coupled evolution
+on:
+  push:
+    branches: [research/wl-cf-02]
+    paths: [.github/workflows/worldlab-wl-cf-02a.yml]
+permissions:
+  contents: write
+concurrency:
+  group: worldlab-cf02a
+  cancel-in-progress: false
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  experiment:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P2/WL_CF_02A_PROTOCOLO.md
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/
+            /evidence/P3/P3RF/producer/active/rows-001.json
+            /evidence/P2/WL_SR_09C_A_E_26061205/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Preflight then fixed-population dynamics, restart and audit
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/P2/WL_CF_02A
+          parent=evidence/P2/WL_SR_09C_A_E_26061205
+          seed=26061208
+          test ! -e "$d"
+          test ! -e cf-run
+          mkdir -p "$d/p0" "cf-preflight/$seed"
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          lscpu > "$d/lscpu.txt"
+          git fetch --depth=1 origin main
+          git rev-parse FETCH_HEAD > "$d/main-head.txt"
+          for rev in HEAD FETCH_HEAD; do
+            rc=0
+            git grep -n -I '26061208' "$rev" -- experiments research evidence STATE.json PLAN.md LOG.md AUDIT.md inherited > "$d/seed-grep-$rev.txt" || rc=$?
+            test "$rc" -le 1
+          done
+          # Only exact known configuration/protocol and main coordination references permitted.
+          # Any other hit is a stop, not permission to replace the seed.
+          status=0
+          timeout --kill-after=5s 220s bash -c '
+            set -euo pipefail
+            d=evidence/P2/WL_CF_02A
+            parent=evidence/P2/WL_SR_09C_A_E_26061205
+            seed=26061208
+            python - "$d" <<'"'"'PY'"'"'
+          import pathlib,sys
+          d=pathlib.Path(sys.argv[1])
+          allowed={"experiments/wl_cf02_stratified.py","experiments/wl_cf02_driver.py","research/P2/WL_CF_02A_PROTOCOLO.md"}
+          for line in (d/"seed-grep-HEAD.txt").read_text().splitlines():
+              assert line.split(":",3)[1] in allowed,line
+          for line in (d/"seed-grep-FETCH_HEAD.txt").read_text().splitlines():
+              path=line.split(":",3)[1]
+              assert path in {"STATE.json","PLAN.md","LOG.md","AUDIT.md"} and ("CF02A" in line or "CF-02A" in line),line
+          print("seed references are configuration/protocol/coordination only")
+          PY
+            test "$(git hash-object "$parent/manifest.sha256")" = 2fb110173ecba0e2790af8c93115a001c6794742
+            sha256sum -c "$parent/manifest.sha256" > "$d/parent-before.log"
+            sha256sum experiments/wl_cf02*.py experiments/wl_sr09c_archive.py experiments/wl_sr09c_retention.py experiments/wl_sr09c_geometry.py experiments/wl_sr09c_stratified.py experiments/p4_energy.py experiments/p4_evap.py experiments/p6_horizon_r.py experiments/p3_reciprocal.py experiments/wl_sr02_geometry.py experiments/p3rq_geometry.py research/P2/WL_CF_02A_PROTOCOLO.md research/P3/RBD_SOURCE_MANIFEST.json evidence/P3/RBD_SOURCE/* evidence/P3/P3RF/producer/active/rows-001.json > "$d/sources.sha256"
+            python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0
+            python -m pip freeze > "$d/pip-freeze.txt"
+            python -m py_compile experiments/wl_cf02*.py
+            test "$(git hash-object experiments/wl_cf02_stratified.py)" = 5af6bd241a1c2ef328889cd28159f88827c4cbed
+            test "$(git hash-object experiments/wl_cf02_vertical.py)" = c022dffce9d56c75e7894e7a20953a9092b4bcdd
+            test "$(git hash-object experiments/wl_cf02_audit.py)" = 485ff1579e4e0c9ac91b3146eb2d4a709a112a51
+            test "$(git hash-object research/P2/WL_CF_02A_PROTOCOLO.md)" = 8fbdd0352465bb9aca6e7651d03b98c17b8c7068
+            python experiments/wl_cf02_p0_vertical.py "$parent/retained" "$d/p0/vertical"
+            python experiments/wl_cf02_retention_fixture.py "$d/p0/retention.json"
+            for rep in 1 2; do
+              rm -rf rbd-upstream
+              python experiments/wl_cf02_p0_static.py "$seed" "$d/p0/initial-$rep"
+            done
+            cmp "$d/p0/initial-1/initial.json" "$d/p0/initial-2/initial.json"
+            python experiments/wl_cf02_p0_arithmetic.py "$d/p0/initial-1/initial.json" "$d/p0/arithmetic.json"
+            cp "$d/p0/initial-1/initial.json" "$d/p0/initial-1/result.json" "cf-preflight/$seed/"
+            printf "passed\n" > "$d/p0/status.txt"
+            rm -rf rbd-upstream
+            /usr/bin/time -v python experiments/wl_cf02_run.py "$seed" cf-run "$d"
+          ' > "$d/run.log" 2>&1 || status=$?
+          if test -f "$d/sources.sha256"; then sha256sum -c "$d/sources.sha256" > "$d/sources-after.log" || status=1; fi
+          if test -f "$d/parent-before.log"; then sha256sum -c "$parent/manifest.sha256" > "$d/parent-after.log" || status=1; fi
+          printf '%s\n' "$status" > "$d/exit.txt"
+          tail -n 35 "$d/run.log"
+          sealed=0
+          if test -f "$d/stages.json" && python -c "import json,sys; sys.exit(json.load(open(sys.argv[1]))['stages']['seal']!=0)" "$d/stages.json"; then sealed=1; fi
+          if test "$sealed" = 0 && test -d "$d/retained"; then mkdir -p cf-run; mv "$d/retained" cf-run/unsealed-publication; fi
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add --sparse "$d"
+          git commit -m "Archive CF02A (status $status, seal $sealed)"
+          git push origin HEAD:research/wl-cf-02
+          if test "$status" = 0 && test "$sealed" = 1; then touch /tmp/cf02-retained; fi
+          exit "$status"
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: cf02a-recovery
+          path: |
+            evidence/P2/WL_CF_02A/
+            cf-run/producer/
+            cf-run/isolated/restart/
+            cf-run/consumer-inputs.json
+            cf-run/unsealed-publication/
+          retention-days: 1
+          if-no-files-found: warn
