@@ -9,8 +9,8 @@ def req(x,m):
 def vec(x):return np.asarray(x,dtype=float)
 def equal(a,b):return np.array_equal(a,b)
 def maxabs(x):return float(np.max(np.abs(x)))
-def audit(out):
-    ref=read(out/"preflight.json");P=ref["params"];ini=ref["state"]
+def row_checker(ref):
+    P=ref["params"];ini=ref["state"]
     req(digest(ini)==ref["owner"] and digest(P)==ref["params_sha256"],"reference digest")
     N=len(P["z0"]);NL=len(P["tail"]);c=np.zeros(N,bool);c[P["core"]]=True
     t=np.asarray(P["tail"]);h=np.asarray(P["head"]);act=np.asarray(P["active_surface"]);ga=np.asarray(P["active_gw"]);bs=np.asarray(P["boundary_sign"])
@@ -111,6 +111,12 @@ def audit(out):
         for key,tol in limits.items():req(math.isfinite(row["metrics"][key]) and abs(row["metrics"][key])<=tol,"producer guard "+key)
         for key,value in (("solid_gross_m3",go.sum()),("release_m3",rel.sum()),("I_m3",I.sum()),("D_m3",D.sum()),("gw_gross_m3",np.abs(qg*dx*dt).sum()),("R_m3",R.sum()),("O_m3",O.sum()),("out_m3",outw),("rain_m3",rain.sum())):ck("metric_"+key,row["metrics"][key],value)
         return {"H":Hn,"q":q,"R":vec(row["R_m3"]),"O":vec(row["O_m3"]),"I":vec(row["I_m3"]),"release":vec(row["release_m3"]),"surface":sw,"rain":rain,"U":Un,"S":Sn,"gw_gross":float(np.abs(qg*dx*dt).sum())}
+    return checkstate,auditrow
+
+def audit(out):
+    ref=read(out/"preflight.json");P=ref["params"];ini=ref["state"]
+    dt=P["dt_s"]
+    checkstate,auditrow=row_checker(ref)
     cases={};records={};errors=[]
     spec={"live":(0,240,"active",False),"no_sediment":(0,240,"no_sediment",False),"observed":(120,121,"active",False),"replay":(210,240,"active",False)}
     for label,(start,end,mode,disabled) in spec.items():
