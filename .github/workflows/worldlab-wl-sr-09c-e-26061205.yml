@@ -1,0 +1,106 @@
+name: WorldLab SR09C-A-E seed 26061205
+on:
+  push:
+    branches: [research/wl-sr-09c]
+    paths: [.github/workflows/worldlab-wl-sr-09c-e-26061205.yml]
+permissions:
+  contents: write
+concurrency:
+  group: worldlab-sr09c-e
+  cancel-in-progress: false
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  experiment:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P2/WL_SR_09C_A_PROTOCOLO.md
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/
+            /evidence/P3/P3RF/producer/active/rows-001.json
+            /evidence/P2/WL_SR_09C_A_P0/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Fixed population, isolated restart, retained-byte audit
+        shell: bash
+        run: |
+          set -euo pipefail
+          seed=26061205
+          p0=evidence/P2/WL_SR_09C_A_P0
+          d=evidence/P2/WL_SR_09C_A_E_$seed
+          test ! -e "$d"
+          test ! -e sc-run
+          mkdir -p "$d" "sc-preflight/$seed"
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          lscpu > "$d/lscpu.txt"
+          git ls-tree -r HEAD experiments > "$d/source-tree.txt"
+          test "$(git hash-object "$p0/manifest.sha256")" = 3be7a1f1f351c1dd381aaae669590a1525cd8861
+          test "$(cat "$p0/exit.txt")" = 0
+          sha256sum -c "$p0/manifest.sha256" > "$d/preflight-rehash-before.log"
+          sha256sum -c "$p0/parents.sha256" > "$d/parents-rehash-before.log"
+          sha256sum experiments/wl_sr09c_run.py > "$d/orchestrator.sha256"
+          cp "$p0/$seed-1/initial.json" "$p0/$seed-1/result.json" "sc-preflight/$seed/"
+          cmp "$p0/$seed-1/initial.json" "$p0/$seed-2/initial.json"
+          status=0
+          timeout --kill-after=5s 220s bash -c '
+            set -euo pipefail
+            d=evidence/P2/WL_SR_09C_A_E_26061205
+            python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0
+            python -m pip freeze > "$d/pip-freeze.txt"
+            python -m py_compile experiments/wl_sr09c*.py
+            test "$(git hash-object experiments/wl_sr09c_run.py)" = 925c33bfd478d48c50af0412db9157df4984438b
+            rm -rf rbd-upstream
+            /usr/bin/time -v python experiments/wl_sr09c_run.py 26061205 sc-run "$d"
+          ' > "$d/run.log" 2>&1 || status=$?
+          printf '%s\n' "$status" > "$d/exit.txt"
+          sha256sum -c "$p0/manifest.sha256" > "$d/preflight-rehash-after.log" || status=1
+          sha256sum -c "$p0/parents.sha256" > "$d/parents-rehash-after.log" || status=1
+          sha256sum -c "$d/orchestrator.sha256" > "$d/orchestrator-rehash.log" || status=1
+          printf '%s\n' "$status" > "$d/exit.txt"
+          tail -n 25 "$d/run.log"
+          for f in "$d/stages.json" "$d/retained/producer.json" "$d/retained/consumer.json" "$d/audit.json" "$d/mask_balance.json"; do test ! -f "$f" || tail -n 20 "$f"; done
+          # If a stage was interrupted, preserve metadata and any index-verified prefix; do not
+          # treat unindexed/partially copied chunks as evidence. Raw spool goes to fallback.
+          sealed=0
+          if test -f "$d/stages.json" && python -c "import json,sys; sys.exit(json.load(open(sys.argv[1]))['stages']['seal']!=0)" "$d/stages.json"; then sealed=1; fi
+          if test "$sealed" = 0 && test -d "$d/retained"; then mv "$d/retained" sc-run/unsealed-publication; fi
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add --sparse "$d"
+          git diff --cached --name-only | grep -q "^$d/manifest.sha256"
+          git commit -m "Archive SR09C-A-E seed26061205 (status $status, seal $sealed)"
+          git push origin HEAD:research/wl-sr-09c
+          # Fallback required on failed/incomplete run: raw spool may have unmerged evidence.
+          if test "$status" = 0 && test "$sealed" = 1; then touch /tmp/sr09c-e-retained; fi
+          exit "$status"
+      - name: Check fallback retention
+        if: failure()
+        id: retained
+        shell: bash
+        run: |
+          if test -f /tmp/sr09c-e-retained; then echo "needed=false" >> "$GITHUB_OUTPUT"; else echo "needed=true" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/upload-artifact@v4
+        if: failure() && steps.retained.outputs.needed == 'true'
+        with:
+          name: sr09c-e-26061205-recovery
+          path: |
+            evidence/P2/WL_SR_09C_A_E_26061205/
+            sc-run/producer/
+            sc-run/isolated/restart/
+            sc-run/consumer-inputs.json
+            sc-run/unsealed-publication/
+          retention-days: 1
+          if-no-files-found: warn
