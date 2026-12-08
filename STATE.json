@@ -5,7 +5,7 @@
   "status": "waiting",
   "stage": "E8",
   "current_task": "WL_CF_02B_multicycle_readback",
-  "next_action": "Reconciliar CF02B workflow commit60577ffabc4246e07d741c7cf4fce2af32cbd8a6 rama research/wl-cf-02b run48190440049 in_progress. Protocolo bbb27f10: CP240 exactos a720, 991 intentos máximo, 3 jobs seriales (live/replay,control,audit0 solves), P0 antes de dinámica. Verificar manifest de cada job, intentos/CP, G1–G4/geom; si falla preservar prefijo y fallback antes expiración, no repetir por latencia ni modificar gates. CF02A/G intactos, E7/E8 abiertas.",
+  "next_action": "CF02B run48190440049 live/replay SUCCESS archivo 5c8586b2549ae4a2bb781b3359f23ddbb7e894d7, 511 intentos confirmados por productor/consumidor, P0 PASS, 1533 miembros/52 chunks. Control en ejecución última consulta y auditoría pendiente. Reconciliar control y auditoría, G1–G4/geom y manifest, no duplicar ni declarar PASS antes de readback. Total<=991 intentos, G/CF02A intactos.",
   "scientific_next": "WL_CF_02B_multicycle_readback",
   "scientific_state": {
     "E0_E6": "provisional_limited",
@@ -671,7 +671,7 @@
     "research/P2/WL_CF_01_REFERENCIA_FISICA.md",
     "research/P2/WL_CF_02A_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "65f886e661fc439180e1da46c030c88fe1228c2f",
+  "last_confirmed_non_state_write": "803ff31fc16b379782fedfbec3eb7a695cd9492c",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -704,8 +704,11 @@
       "run_id": 48190440049,
       "workflow": ".github/workflows/worldlab-wl-cf-02b.yml",
       "physical_attempts_max": 991,
-      "physical_advances_confirmed": 0,
-      "max_jobs": 3
+      "physical_advances_confirmed": 511,
+      "max_jobs": 3,
+      "confirmed_by": "producer/consumer logs, independent audit pending",
+      "live_archive_sha": "5c8586b2549ae4a2bb781b3359f23ddbb7e894d7",
+      "last_observed_job": "control in_progress"
     }
   ]
 }
