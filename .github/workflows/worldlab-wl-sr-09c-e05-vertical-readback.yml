@@ -1,0 +1,66 @@
+name: WorldLab SR09C seed05 vertical bounds retrospective
+on:
+  push:
+    branches: [research/wl-sr-09c]
+    paths: [.github/workflows/worldlab-wl-sr-09c-e05-vertical-readback.yml]
+permissions:
+  contents: write
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  readback:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /evidence/P2/WL_SR_09C_A_E_26061205/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Diagnose retained arrays only
+        shell: bash
+        run: |
+          set -euo pipefail
+          p=evidence/P2/WL_SR_09C_A_E_26061205
+          d=evidence/P2/WL_SR_09C_A_E05_vertical_readback
+          test ! -e "$d"
+          mkdir -p "$d"
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          test "$(git hash-object "$p/manifest.sha256")" = 2fb110173ecba0e2790af8c93115a001c6794742
+          sha256sum -c "$p/manifest.sha256" > "$d/parent-before.log"
+          sha256sum experiments/wl_sr09c_vertical_readback.py experiments/wl_sr09c_audit.py experiments/wl_sr09c_archive.py experiments/wl_sr09c_retention.py > "$d/source.sha256"
+          status=0
+          timeout 180s bash -c '
+            set -e
+            d=evidence/P2/WL_SR_09C_A_E05_vertical_readback
+            python -m pip install --only-binary=:all: numpy==2.5.5
+            python -m pip freeze > "$d/pip-freeze.txt"
+            python -m py_compile experiments/wl_sr09c_vertical_readback.py
+            /usr/bin/time -v python experiments/wl_sr09c_vertical_readback.py evidence/P2/WL_SR_09C_A_E_26061205/retained "$d/result.json"
+          ' > "$d/run.log" 2>&1 || status=$?
+          sha256sum -c "$p/manifest.sha256" > "$d/parent-after.log" || status=1
+          printf '%s\n' "$status" > "$d/exit.txt"
+          tail -n 25 "$d/run.log"
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add --sparse "$d"
+          git commit -m "Archive seed05 vertical guard retrospective (status $status, zero advances)"
+          git push origin HEAD:research/wl-sr-09c
+          touch /tmp/retained
+          exit "$status"
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: sr09c-e05-readback-recovery
+          path: evidence/P2/WL_SR_09C_A_E05_vertical_readback/
+          retention-days: 1
