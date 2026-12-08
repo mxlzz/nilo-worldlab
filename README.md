@@ -11,3 +11,5 @@ Investigación de un mundo físico autónomo, generativo y persistente, independ
 
 - [Manifiesto de snapshot](MIGRATION_MANIFEST.json), [artefactos](evidence/ARTIFACT_MANIFEST.json), [logs](evidence/LOG_MANIFEST.json) y [verificación de continuidad](evidence/MIGRATION_VERIFICATION.md).
 **Dirección vigente aprobada:** [mundo físico mínimo dinámicamente rico y representación multiescala](research/P2/ADR-WL-0001_DIRECCION_MULTIESCALA.md), P2–P7 en PLAN. E7.1 negativa archivada; E7 abierta, [E8 en preparación experimental](research/E8/E8_DISENO_Y_SECUENCIA.md).
+
+**Ajuste operativo aprobado 2026-12-08:** [consolidación física y reducción de fragmentación](research/P2/ADR-WL-0002_CONSOLIDACION_FISICA.md). Terminar SR09C, priorizar mundo físico de referencia reversible y evolución conjunta antes de nuevas mejoras aisladas.

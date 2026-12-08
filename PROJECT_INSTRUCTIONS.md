@@ -15,3 +15,5 @@ Si usuario pide avanzar hasta intervención, encadená unidades completas con gu
 
 No desarrollar GUI final ni integrar habitantes. No tocar el resto de Nilo. No confundir hipótesis con capacidad probada.
 Dirección vigente aprobada 2026-11-25: P2–P7, mundo mínimo dinámicamente rico, representación híbrida multiescala y propietario único. Leer ADR-WL-0001 y PLAN actualizado. E7.1 negativa; E7 abierta sin bloquear nuevas capacidades P3–P6; E8 pendiente hasta P7. Priorizar capacidad funcional y costo marginal, no perfeccionar fenómenos aislados por inercia.
+
+Ajuste aprobado 2026-12-08: leer ADR-WL-0002_CONSOLIDACION_FISICA.md. Agrupar tareas compatibles por unidad científica, reutilizar instrumentos, reducir diagnósticos de bajo valor, priorizar consolidación G/S reversible tras cerrar SR09C y luego evolución conjunta. No confundir coexistencia con fusión demostrada, ni modificar leyes/gates, inventario, alcance o arquitectura definitiva. Mantener checkpoints, auditoría y STATE al final.

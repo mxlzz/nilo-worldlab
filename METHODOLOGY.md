@@ -28,3 +28,6 @@ A partir de la conversación sobre valor independiente de WorldLab, registrar en
 
 ## Paralelismo de investigación aprobado 2026-12-04
 Aplicar [WL-OP-002](research/WL_OP_002_PARALELISMO.md): hasta tres unidades independientes, ramas aisladas, main coordinador, dependencias verificadas, presupuesto cero, sin merge automático. No cambia la política de optimización de simulación.
+
+## Consolidación y economía operativa aprobadas 2026-12-08
+Aplicar [ADR-WL-0002](research/P2/ADR-WL-0002_CONSOLIDACION_FISICA.md). Unidad por capacidad/pregunta científica; agrupar preparación, implementación, controles, ejecución y readback compatibles, preservando dependencias, preregistro, presupuesto y retención. Separar sólo por bloqueo/latencia/límite real o independencia causal. Reutilizar arneses y fixtures verificados, no repetir controles no afectados ni construir infraestructura genérica por inercia. Priorizar coexistencia de capacidades, declarar valor marginal y decisión que cambiaría cada resultado; aceptar negativos válidos sin prolongar automáticamente. Una síntesis por unidad con referencias a LOG/AUDIT y STATE final verificado. No relajar gates ni sustituir auditoría. Secuencia SR09C → CF-01 referencia reversible → CF-02 evolución conjunta → CF-03 brechas multiescala justificadas. No merge/adopción definitiva.
