@@ -1,0 +1,14 @@
+experiments/wl_cf02_archive.py: OK
+experiments/wl_cf02_audit.py: OK
+experiments/wl_cf02_driver.py: OK
+experiments/wl_cf02_geometry.py: OK
+experiments/wl_cf02_p0_arithmetic.py: OK
+experiments/wl_cf02_p0_static.py: OK
+experiments/wl_cf02_p0_vertical.py: OK
+experiments/wl_cf02_recovery.py: OK
+experiments/wl_cf02_retention_fixture.py: OK
+experiments/wl_cf02_run.py: OK
+experiments/wl_cf02_stratified.py: OK
+experiments/wl_cf02_vertical.py: OK
+experiments/wl_sr09c_retention.py: OK
+research/P2/WL_CF_02A_PROTOCOLO.md: OK

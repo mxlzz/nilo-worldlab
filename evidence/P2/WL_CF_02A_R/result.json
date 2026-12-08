@@ -1,0 +1,23 @@
+{
+  "artifact_id": 16179298253,
+  "attempts": {
+    "attempts": 511,
+    "by_case": {
+      "live": 240,
+      "no_external": 240,
+      "observed": 1,
+      "replay": 30
+    }
+  },
+  "chunks": 52,
+  "members": 1533,
+  "physical_advances": 0,
+  "retained_bytes": 80745364,
+  "stages": {
+    "audit": 0,
+    "geometry": 0,
+    "retention": 0
+  },
+  "status": "complete",
+  "wall_s": 40.016816766000005
+}
