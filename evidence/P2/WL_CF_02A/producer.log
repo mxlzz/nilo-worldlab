@@ -1,0 +1,9 @@
+/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/landlab/grid/raster_mappers.py:767: RuntimeWarning: underflow encountered in divide
+  np.divide(valid_links.sum(axis=1), num_valid_links, out=out)
+/home/runner/work/nilo-worldlab/nilo-worldlab/rbd-upstream/river_bed_dynamics/RiverBedDynamics.py:1060: RuntimeWarning: underflow encountered in divide
+  sf = self._dz_ds - dh_ds - (self._u / self._g) * du_ds - 1 / self._g * du_dt
+/home/runner/work/nilo-worldlab/nilo-worldlab/rbd-upstream/river_bed_dynamics/RiverBedDynamics.py:1060: RuntimeWarning: underflow encountered in multiply
+  sf = self._dz_ds - dh_ds - (self._u / self._g) * du_ds - 1 / self._g * du_dt
+/home/runner/work/nilo-worldlab/nilo-worldlab/rbd-upstream/river_bed_dynamics/RiverBedDynamics.py:1057: RuntimeWarning: underflow encountered in divide
+  du_dt = (self._u - u_at_prev_time) / self._grid._dt
+{"seed": 26061208, "cases": {"live": {"status": "passed", "last": 240, "owner": "598450085bb5be1803a0af66453349de26886afe3e6ae16472ccfda561684d47"}, "no_external": {"status": "passed", "last": 240, "owner": "5f551d9c3f84de8a4f163d7f79889754acbdc4c8ffa23325942788a163ff8325"}, "observed": {"status": "passed", "last": 121, "owner": "0f97614663d519ddd1e7a7b05cefce639a340d4171ce50932a63e8183caca5f0"}}, "status": "passed", "wall_s": 124.696344408, "peak_rss_kib": 241712, "attempts": 481}

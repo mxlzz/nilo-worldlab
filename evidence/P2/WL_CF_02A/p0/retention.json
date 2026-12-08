@@ -1,0 +1,75 @@
+{
+  "checks": [
+    "prefix_exact",
+    "unindexed_spool_rejected",
+    "recover_before_index",
+    "recover_after_index",
+    "zip_fallback_exact",
+    "restore_exact",
+    "missing_index_rejected",
+    "missing_chunk_rejected",
+    "truncated_chunk_rejected",
+    "corrupt_chunk_rejected",
+    "changed_indexed_spool_rejected",
+    "missing_indexed_spool_rejected",
+    "orphan_excluded_from_inventory"
+  ],
+  "orphan_before_index": [
+    "live-01-333f7aff6f87fbdeb3aad672e7681b0d40bc3a1d780e1ed5fb75bcb41874f8db.xz"
+  ],
+  "physical_advances": 0,
+  "publication_inventory": {
+    "chunks": [
+      "live-00-5de2897f598120cfb4f2cb76d24c215ba41636b03ffe97c296500a11977ff61a.xz",
+      "live-01-333f7aff6f87fbdeb3aad672e7681b0d40bc3a1d780e1ed5fb75bcb41874f8db.xz",
+      "live-01-9868e010097f2cbd9e4d6594f501ab3106ad80695dd4a642706672bfdbde1c65.zip",
+      "live-01-f4d9bdf30027f8118f6ef585efdc63dba221a9389424828da401ebfb2e724b3d.xz"
+    ],
+    "member_sha256": {
+      "live/capture001.npz": "88e9c6fc57b07467d2509bec4f040898c991e56451cdaaf5e7308fd39d44d0ca",
+      "live/capture002.npz": "51601c19442fb78561d94992200f9e99bc077d3f6d9d28a6f907ecfb3cb34ffe",
+      "live/capture003.npz": "ee8f7e65a13426ae23478a3553602ae76275f0a3599c43e4bbf5d90232331c7a",
+      "live/capture004.npz": "65cc1f104767d866a907047747a2db6b255763eb53bcb4714941d28464fbe138",
+      "live/capture005.npz": "ce5a4258fe93b3e9beac56a534b72fdf97651c5b3d5dceb2d0323b8c412c33a3",
+      "live/capture006.npz": "78e6840219ff23911f0b2b911423fb9d063b8d97a210b72167c493e8fd11bcdd",
+      "live/capture007.npz": "23d8261427ebbc62c8b21ff8e7add7e11bc4e85861cfd586bbeabff31d887d55",
+      "live/capture008.npz": "290a5ec2b5a41d132297bb997b14af6558731b06d1c89ebbf01d40ce39466f41",
+      "live/capture009.npz": "83637408966e6cf761533dca05c3bed2ec8d13284f3f79e1cb5e9191a0d03b6d",
+      "live/capture010.npz": "d5cc2b64e037c6f937d6861349b9bf98807e0ba865df5464da990b46b2fe9eb0",
+      "live/capture011.npz": "99309968c862ffa00d0ac40ec420df06ac6add1a4bc93677765cc14abc8f5fa9",
+      "live/capture012.npz": "5633b5d11887542223319330b8dc6f21149c3ba8f1d0b11e5f267038a66290a1",
+      "live/capture013.npz": "b6baf88fc8b994356e2dc8a122e4da0644a5181f2177d5825d6980f409ec7bfa",
+      "live/row001.json": "689f87029c16b1cf2b1b132909d5ffb93de1cac000546d7149207b1989ac40b8",
+      "live/row002.json": "daeaa81d547dd90370d4d024d6eb1ac30d209fbf0bad1bed9978526ec60c567e",
+      "live/row003.json": "591d6bb60422c8980e13ea360635d0fe859d61ca9eda7721e6c251522e7c2e14",
+      "live/row004.json": "fea09a8160cd94f39968cf1e99f2b782a55aaa87af47d4bf0cd90c6313f80c3b",
+      "live/row005.json": "0dd656d0edd6571eb83ea860679c6a6f6a76efd5aab3ff8679c6d7059f6664e4",
+      "live/row006.json": "f076e953e5e271d075aae8f8f5be299ec46c0f589549e1d5a487b4f9581c9036",
+      "live/row007.json": "ed6fcb145430dd013567a72f40c77e478b600e3df552b12cef0127aec0b2756d",
+      "live/row008.json": "7394e1d0e79d3adde23f413827311334b9eedac4353e20dbc6338693b40acd7b",
+      "live/row009.json": "ad0c500bed3ee41eb501215546c60e4b1d1fbe303dab7774faab25485543446d",
+      "live/row010.json": "521800bd0fed36342bc029cfad111c2c4baac18b1f605ad2520a906a2543197e",
+      "live/row011.json": "35834b89e9fdaaa99d6efab05b99246986ef079a088d4d4bfa7166635d138fc1",
+      "live/row012.json": "2788220b39736f9e238f512b52aa0f1c70f9612dc7d7bb7c03b001e498467f97",
+      "live/row013.json": "637cdc75ae7a3d68a97d6fc3ad6abb21d2e7e81ba626626fb0d54b6d052cb4d5",
+      "live/scalars001.json": "daff7ba85fe3352536a7ebd86b6408e367804b46841c135a0c8a0ae7b0d10468",
+      "live/scalars002.json": "cf6acc75a98805400f3fc996e2b87cdf8d733f9d643c8a66957fd979fcc17cd4",
+      "live/scalars003.json": "a8963de945bb366cfaf48721c8a9b0f296a7819f56e91c7bad059a08dee5be7b",
+      "live/scalars004.json": "c7c072eded507647199cf58cc5ebf81627e97beb346a5a8869a450a4605e2572",
+      "live/scalars005.json": "c3009d9cd559dd7d812ad84d29aac54ac93a1a0774c63ba55488b197e92cd081",
+      "live/scalars006.json": "05c11efc9fd528bcb49b0248bb9935a00688df62a2b537611c5efad263527c23",
+      "live/scalars007.json": "a89415734dddc051e25e713b9892d0fac9837262a2bd66aa5917d306faead3cb",
+      "live/scalars008.json": "846ebb4f86e82bd829decb2ac6fffe36af67b2fbaa6ab16d67d6bd12ffea40ef",
+      "live/scalars009.json": "11acadfec59c95f12ec2778579d0e1310f17850658211aaccfbef54bde242fa6",
+      "live/scalars010.json": "6cb37cff3a5bc69eeed62a16f28004f66ccea3c821abb80c74ec4f95bff0445f",
+      "live/scalars011.json": "b0fa6190ce9fa71b42885071eaf36374195daf47d5f6049604c86f89cb60023e",
+      "live/scalars012.json": "065ae6257620b4a82b8a224524aeebf7b4792f39ae643828fc6dfd99e175d561",
+      "live/scalars013.json": "7940817386f115b41e62217da3f61daa588f1121f95056f9d3390f950a9ba4a3"
+    },
+    "members": 39,
+    "orphans": [
+      "orphan.fixture"
+    ]
+  },
+  "status": "passed"
+}

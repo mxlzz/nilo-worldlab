@@ -1,0 +1,31 @@
+{
+  "checks": {
+    "checkpoint_corruptions": true,
+    "forcing": true,
+    "generator_topology_stocks": true,
+    "geometry_fixtures": true,
+    "owners": true,
+    "projection_constructor": true,
+    "source": true
+  },
+  "initial_totals": {
+    "H_m3": 36.0,
+    "S_m3": 448.83072000000004,
+    "U_m3": 36.0,
+    "rain240_m3": 0.162,
+    "upper_m3": 108.0
+  },
+  "peak_rss_kib": 209208,
+  "physical_advances": 0,
+  "rejected": [
+    "hash",
+    "epoch",
+    "schema",
+    "seed",
+    "duplicate",
+    "stock"
+  ],
+  "seed": 26061208,
+  "status": "passed",
+  "wall_s": 0.17976605700000903
+}

@@ -1,0 +1,63 @@
+{
+  "corrections": 93486,
+  "evap": {
+    "controls": {
+      "CE0": true,
+      "film": true,
+      "saturated": true,
+      "supersaturated_rejected": true,
+      "water_limited": true
+    },
+    "limited_kg": 1.0000000000000023e-06,
+    "wet_kg": 1.7351829865366746e-05,
+    "wet_temperature_error_K": 0.0
+  },
+  "failures": {
+    "live": {
+      "balance_m3": 5.551115123125783e-17,
+      "corrections": 225,
+      "step": 139
+    },
+    "no_sediment": {
+      "balance_m3": 5.551115123125783e-17,
+      "corrections": 225,
+      "step": 141
+    }
+  },
+  "fixtures": {
+    "almost_full": [
+      0,
+      0.0
+    ],
+    "capacity": [
+      0,
+      0.0
+    ],
+    "dry": [
+      0,
+      0.0
+    ],
+    "rate": [
+      1,
+      0.0
+    ],
+    "subnormal": [
+      0,
+      0.0
+    ],
+    "tiny_donor": [
+      0,
+      0.0
+    ],
+    "zero": [
+      0,
+      0.0
+    ]
+  },
+  "invalid_rejected": 3,
+  "max_balance_m3": 5.551115123125783e-17,
+  "members": 841,
+  "physical_advances": 0,
+  "prefix_rows": 279,
+  "status": "passed"
+}
