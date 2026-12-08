@@ -1,0 +1,100 @@
+name: WorldLab SR09C-A P0 zero-solve validation
+on:
+  push:
+    branches: [research/wl-sr-09c]
+    paths: [.github/workflows/worldlab-wl-sr-09c-p0.yml]
+permissions:
+  contents: write
+concurrency:
+  group: worldlab-sr09c-p0
+  cancel-in-progress: false
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  preflight:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P2/WL_SR_09C_A_PROTOCOLO.md
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/
+            /evidence/P3/P3RF/producer/active/rows-001.json
+            /evidence/P2/WL_SR_09C_retention/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Static preflight only, no trajectory entry point
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/P2/WL_SR_09C_A_P0
+          test ! -e "$d"
+          mkdir -p "$d"
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          lscpu > "$d/lscpu.txt"
+          git fetch --depth=1 origin main
+          git rev-parse FETCH_HEAD > "$d/main-head.txt"
+          for rev in HEAD FETCH_HEAD; do
+            rc=0
+            git grep -n -I -E '26061205|26061206' "$rev" -- experiments research evidence STATE.json PLAN.md LOG.md AUDIT.md > "$d/seed-grep-$rev.txt" || rc=$?
+            test "$rc" -le 1
+          done
+          sha256sum experiments/wl_sr09c*.py experiments/wl_sr09a_stratified.py experiments/wl_sr02_geometry.py experiments/p3rq_geometry.py research/P2/WL_SR_09C_A_PROTOCOLO.md research/P3/RBD_SOURCE_MANIFEST.json evidence/P3/RBD_SOURCE/* evidence/P3/P3RF/producer/active/rows-001.json > "$d/parents.sha256"
+          sha256sum -c "$d/parents.sha256" > "$d/parents-before.log"
+          status=0
+          timeout 180s bash -c '
+            set -euo pipefail
+            d=evidence/P2/WL_SR_09C_A_P0
+            python -m pip install --only-binary=:all: numpy==2.5.5 scipy==1.18.1 xarray==2026.9.0 landlab==2.11.0
+            python -m pip freeze > "$d/pip-freeze.txt"
+            python -m py_compile experiments/wl_sr09c*.py
+            test "$(git hash-object experiments/wl_sr09c_stratified.py)" = dfbbd68d40f8b900c52b75387ba8986b604d5ccf
+            test "$(git hash-object experiments/wl_sr09a_stratified.py)" = 4ac349b26a0a77181b963c02a09a9fbfa6de6e22
+            test "$(git hash-object research/P2/WL_SR_09C_A_PROTOCOLO.md)" = cf95305dfe1d27683c4158d6e03cce53c0564455
+            python -c "import ast,pathlib; a,b=[ast.parse(pathlib.Path(p).read_text()) for p in [\"experiments/wl_sr09a_stratified.py\",\"experiments/wl_sr09c_stratified.py\"]]; f=lambda x:next(y for y in x.body if isinstance(y,ast.FunctionDef) and y.name==\"advance\"); assert ast.dump(f(a))==ast.dump(f(b)); print(\"advance AST identical\")"
+            python experiments/wl_sr09c_p0_retention_fixture.py "$d/retention.json"
+            for seed in 26061205 26061206; do
+              for rep in 1 2; do
+                rm -rf rbd-upstream
+                python experiments/wl_sr09c_p0_static.py "$seed" "$d/$seed-$rep"
+              done
+              cmp "$d/$seed-1/initial.json" "$d/$seed-2/initial.json"
+              python experiments/wl_sr09c_p0_arithmetic.py "$d/$seed-1/initial.json" "$d/arithmetic-$seed.json"
+            done
+          ' > "$d/run.log" 2>&1 || status=$?
+          printf '%s\n' "$status" > "$d/exit.txt"
+          sha256sum -c "$d/parents.sha256" > "$d/parents-after.log" || status=1
+          printf '%s\n' "$status" > "$d/exit.txt"
+          tail -n 40 "$d/run.log"
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add --sparse "$d"
+          git diff --cached --name-only | grep -q "^$d/manifest.sha256"
+          git commit -m "Archive SR09C P0 static checks (status $status, zero solves)"
+          git push origin HEAD:research/wl-sr-09c
+          touch /tmp/sr09c-p0-retained
+          exit "$status"
+      - name: Check retention on failure
+        if: failure()
+        id: retained
+        shell: bash
+        run: |
+          if test -f /tmp/sr09c-p0-retained; then echo "needed=false" >> "$GITHUB_OUTPUT"; else echo "needed=true" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/upload-artifact@v4
+        if: failure() && steps.retained.outputs.needed == 'true'
+        with:
+          name: sr09c-p0-recovery
+          path: evidence/P2/WL_SR_09C_A_P0/
+          retention-days: 1
+          if-no-files-found: warn
