@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-worldlab",
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
-  "status": "ready",
+  "status": "waiting",
   "stage": "E8",
-  "current_task": "WL_SR_09C_A_P0_arithmetic_fixture_and_workflow",
-  "next_action": "Completar P0 SR09C-A conforme research/P2/WL_SR_09C_A_P0_FIXTURES.md. Rama research/wl-sr-09c HEAD 062621bfc8e8cc997a7a1f23b9c57f6ef5ec8f4b; fixtures retención d8ab1340 y estático cfc1d076 escritos, readback exacto, NO ejecutados. Implementar fixture aritmética raw no nulo/accepted cero control y corrupciones accepted/ledger, workflow P0, py_compile, git grep semillas, dos procesos frescos por seed, retención/readback; integrar inventory/restore antes de auditor E, conservar spool y huérfanos diagnosticados. No física hasta P0 completo, 511/seed máximo, sin cambiar leyes/gates/población ni G; E7/E8 abiertas.",
-  "scientific_next": "WL_SR_09C_A_P0_arithmetic_fixture_and_workflow",
+  "current_task": "WL_SR_09C_A_P0_readback",
+  "next_action": "Reconciliar workflow P0 80dbf8d36380628cf3f3a0e7bd81df3ab0b1f5c0 en research/wl-sr-09c según research/P2/WL_SR_09C_A_P0_LANZAMIENTO.md. Consulta inicial Actions 0 runs: no repetir por latencia. Verificar CI, archivo, manifest/logs, todos checks y clasificación grep semillas, sin avance físico; E workflow pendiente inventory/restore y consumidor sin futuro, 511/seed máximo, no cambiar leyes/gates/población ni G. E7/E8 abiertas.",
+  "scientific_next": "WL_SR_09C_A_P0_readback",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -578,7 +578,9 @@
     "research/P2/WL_SR_09C_A_IMPLEMENTACION.md",
     "https://github.com/mxlzz/nilo-worldlab/commit/c2fe0f584dfc41a9b6e8058784d83a7f97387599",
     "research/P2/WL_SR_09C_A_P0_FIXTURES.md",
-    "https://github.com/mxlzz/nilo-worldlab/commit/062621bfc8e8cc997a7a1f23b9c57f6ef5ec8f4b"
+    "https://github.com/mxlzz/nilo-worldlab/commit/062621bfc8e8cc997a7a1f23b9c57f6ef5ec8f4b",
+    "research/P2/WL_SR_09C_A_P0_LANZAMIENTO.md",
+    "https://github.com/mxlzz/nilo-worldlab/commit/80dbf8d36380628cf3f3a0e7bd81df3ab0b1f5c0"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -642,9 +644,10 @@
     "research/P2/WL_SR_09C_RETENCION_DICTAMEN.md",
     "research/P2/WL_SR_09C_A_PROTOCOLO.md",
     "research/P2/WL_SR_09C_A_IMPLEMENTACION.md",
-    "research/P2/WL_SR_09C_A_P0_FIXTURES.md"
+    "research/P2/WL_SR_09C_A_P0_FIXTURES.md",
+    "research/P2/WL_SR_09C_A_P0_LANZAMIENTO.md"
   ],
-  "last_confirmed_non_state_write": "4fc9d24226bd5a1b9240e7e55bf1320e6a4c3578",
+  "last_confirmed_non_state_write": "378408d5fd2326f34ec38147fb39236fa721b4a1",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -668,5 +671,15 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-08",
-  "active_units": []
+  "active_units": [
+    {
+      "id": "WL_SR_09C_A_P0",
+      "branch": "research/wl-sr-09c",
+      "head_sha": "80dbf8d36380628cf3f3a0e7bd81df3ab0b1f5c0",
+      "status": "launch_unconfirmed",
+      "physical_advances_confirmed": 0,
+      "workflow": ".github/workflows/worldlab-wl-sr-09c-p0.yml",
+      "max_jobs": 1
+    }
+  ]
 }
