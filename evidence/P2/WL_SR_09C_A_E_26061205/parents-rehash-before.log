@@ -1,0 +1,17 @@
+experiments/wl_sr09c_archive.py: OK
+experiments/wl_sr09c_audit.py: OK
+experiments/wl_sr09c_driver.py: OK
+experiments/wl_sr09c_geometry.py: OK
+experiments/wl_sr09c_p0_arithmetic.py: OK
+experiments/wl_sr09c_p0_retention_fixture.py: OK
+experiments/wl_sr09c_p0_static.py: OK
+experiments/wl_sr09c_retention.py: OK
+experiments/wl_sr09c_stratified.py: OK
+experiments/wl_sr09a_stratified.py: OK
+experiments/wl_sr02_geometry.py: OK
+experiments/p3rq_geometry.py: OK
+research/P2/WL_SR_09C_A_PROTOCOLO.md: OK
+research/P3/RBD_SOURCE_MANIFEST.json: OK
+evidence/P3/RBD_SOURCE/archive_manifest.json: OK
+evidence/P3/RBD_SOURCE/source.zip: OK
+evidence/P3/P3RF/producer/active/rows-001.json: OK

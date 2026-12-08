@@ -1,0 +1,13 @@
+{
+  "seed": 26061205,
+  "stages": {
+    "audit": null,
+    "consumer": null,
+    "geometry": null,
+    "mask": null,
+    "producer": 1,
+    "seal": 0
+  },
+  "status": "inconclusive",
+  "wall_s": 89.50123322
+}
