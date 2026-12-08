@@ -1,0 +1,30 @@
+Collecting numpy==2.5.5
+  Downloading numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Downloading numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 60.1 MB/s  0:00:00
+Installing collected packages: numpy
+Successfully installed numpy-2.5.5
+{"physical_advances": 0, "original_attempts": {"attempts": 281, "by_case": {"live": 139, "no_sediment": 141, "observed": 1}}, "members": 841, "failures": {"live": {"step": 139, "negative_nodes": {"I": [], "Hi": [185], "D": [], "Ur": []}, "minima": {"I": 0.0, "Hi": -4.0793106739767104e-18, "D": 0.0, "Ur": 0.0}, "details": [{"node": 185, "values": {"I": 3.2805074860142724e-05, "Hi": -4.0793106739767104e-18, "D": 1.0230634277519357e-05, "Ur": 0.16361659802660333, "Hp": 3.2805074860138645e-05, "Urem": 0.1635940235860207, "Ui": 0.16362682866088085, "Ucap": 0.31987621533758726, "S": 2.2372484804364094, "Sr": 2.237258711070687, "prop": 1.0230634277587303e-05, "SC": 2.2381577359309683, "S_minus_SC": -0.0009092554945588915, "I_minus_Hp_exact": "301/73786976294838206464", "Sr_minus_S_exact": "2879667545/281474976710656", "prior_hn": 1.3982803002727557, "prior_hn_times_phi_A": 2.2372484804364094, "prior_Sn_exact": true}, "hex": {"I": "0x1.13305ca120000p-15", "Hi": "-0x1.2d00000000000p-58", "D": "0x1.57487ab200000p-17", "Ur": "0x1.4f16380cdb378p-3", "Hp": "0x1.13305ca11fda6p-15", "Urem": "0x1.4f0a6228fbed8p-3", "Ui": "0x1.4f1b952ec5ff8p-3", "Ucap": "0x1.478da16e92a0ap-2", "S": "0x1.1e5e288040027p+1", "Sr": "0x1.1e5e7e525eaefp+1", "prop": "0x1.57487ab209cacp-17", "SC": "0x1.1e7bf3e38e73fp+1", "S_minus_SC": "-0x1.dcb634e718000p-11", "prior_hn": "0x1.65f5b2a050030p+0", "prior_hn_times_phi_A": "0x1.1e5e288040027p+1"}}], "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_sr09c_driver.py\", line 53, in step\n    sys.settrace(trace);n,row=m.advance(st,RBD,observed=observed,disable_gw=disabled)\n                              ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_sr09c_stratified.py\", line 101, in advance\n    req(all(np.all(x>=0) for x in (I,Hi,D,Ur)),\"vertical bounds\")\n    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_sr09c_stratified.py\", line 32, in req\n    if not bool(b):raise ValueError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^\nValueError: vertical bounds\n"}, "no_sediment": {"step": 141, "negative_nodes": {"I": [], "Hi": [185], "D": [], "Ur": []}, "minima": {"I": 0.0, "Hi": -8.643971226730135e-18, "D": 0.0, "Ur": 0.0}, "details": [{"node": 185, "values": {"I": 4.004627905868086e-06, "Hi": -8.643971226730135e-18, "D": 1.0255137054659968e-05, "Ur": 0.16407193773878606, "Hp": 4.004627905859442e-06, "Urem": 0.16407818824793485, "Ui": 0.16408219287584072, "Ucap": 0.32, "S": 2.2372705734060223, "Sr": 2.237280828543077, "prop": 1.0255137054740045e-05, "SC": 2.2381577359309683, "S_minus_SC": -0.000887162524946028, "I_minus_Hp_exact": "10205/1180591620717411303424", "Sr_minus_S_exact": "23092515709/2251799813685248", "prior_hn": 1.398294108378764, "prior_hn_times_phi_A": 2.2372705734060223, "prior_Sn_exact": true}, "hex": {"I": "0x1.0cbefbca28000p-18", "Hi": "-0x1.3ee8000000000p-57", "D": "0x1.581af4df40000p-17", "Ur": "0x1.5004f2b63c481p-3", "Hp": "0x1.0cbefbca25823p-18", "Urem": "0x1.500839a41830cp-3", "Ui": "0x1.500a53220fc51p-3", "Ucap": "0x1.47ae147ae147bp-2", "S": "0x1.1e5ee1d48a801p+1", "Sr": "0x1.1e5f37db47b7ep+1", "prop": "0x1.581af4df4b8a5p-17", "SC": "0x1.1e7bf3e38e73fp+1", "S_minus_SC": "-0x1.d120f03f3e000p-11", "prior_hn": "0x1.65f69a49ad201p+0", "prior_hn_times_phi_A": "0x1.1e5ee1d48a801p+1"}}], "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_sr09c_driver.py\", line 53, in step\n    sys.settrace(trace);n,row=m.advance(st,RBD,observed=observed,disable_gw=disabled)\n                              ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_sr09c_stratified.py\", line 101, in advance\n    req(all(np.all(x>=0) for x in (I,Hi,D,Ur)),\"vertical bounds\")\n    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_sr09c_stratified.py\", line 32, in req\n    if not bool(b):raise ValueError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^\nValueError: vertical bounds\n"}}, "first_control_exact": true, "observed_exact": true, "status": "diagnostic_complete"}
+	Command being timed: "python experiments/wl_sr09c_vertical_readback.py evidence/P2/WL_SR_09C_A_E_26061205/retained evidence/P2/WL_SR_09C_A_E05_vertical_readback/result.json"
+	User time (seconds): 8.05
+	System time (seconds): 0.07
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.13
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 156308
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 36801
+	Voluntary context switches: 6
+	Involuntary context switches: 50
+	Swaps: 0
+	File system inputs: 112
+	File system outputs: 168
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
