@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-worldlab",
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
-  "status": "ready",
+  "status": "waiting",
   "stage": "E8",
-  "current_task": "WL_CF_02B_multicycle_evolution",
-  "next_action": "CF02A PASS limitado según research/P2/WL_CF_02A_DICTAMEN.md; CF02B diseñar continuidad multiciclo desde checkpoint240 recuperado en 1ff16a4be7476fcabf69f9c07c6ea96f457ff604, reloj absoluto/forzante periódica y ledger acumulativo, control y umbrales prospectivos, retención dinámica/auditoría en fases por costo medido; reutilizar S-CF02A sin replay histórico, no resetear stocks, no modificar gates previos. Una semilla/24s nominales no prueba estabilidad indefinida ni emergencia funcional. G intacto, E7/E8 abiertas.",
-  "scientific_next": "WL_CF_02B_multicycle_evolution",
+  "current_task": "WL_CF_02B_multicycle_readback",
+  "next_action": "Reconciliar CF02B workflow commit60577ffabc4246e07d741c7cf4fce2af32cbd8a6 rama research/wl-cf-02b run48190440049 in_progress. Protocolo bbb27f10: CP240 exactos a720, 991 intentos máximo, 3 jobs seriales (live/replay,control,audit0 solves), P0 antes de dinámica. Verificar manifest de cada job, intentos/CP, G1–G4/geom; si falla preservar prefijo y fallback antes expiración, no repetir por latencia ni modificar gates. CF02A/G intactos, E7/E8 abiertas.",
+  "scientific_next": "WL_CF_02B_multicycle_readback",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -597,7 +597,9 @@
     "https://github.com/mxlzz/nilo-worldlab/tree/e7fcd590eab0e4e4833d5ab5a6f59116afdfb0ad/evidence/P2/WL_CF_02A",
     "https://github.com/mxlzz/nilo-worldlab/commit/f4a00dc7c8fd68e0beeb3a9ddb48c9ab75a47012",
     "research/P2/WL_CF_02A_DICTAMEN.md",
-    "https://github.com/mxlzz/nilo-worldlab/tree/1ff16a4be7476fcabf69f9c07c6ea96f457ff604/evidence/P2/WL_CF_02A_R"
+    "https://github.com/mxlzz/nilo-worldlab/tree/1ff16a4be7476fcabf69f9c07c6ea96f457ff604/evidence/P2/WL_CF_02A_R",
+    "https://github.com/mxlzz/nilo-worldlab/blob/c6f4847e63a99db84f12a5c76754a696eeef0545/research/P2/WL_CF_02B_PROTOCOLO.md",
+    "https://github.com/mxlzz/nilo-worldlab/commit/60577ffabc4246e07d741c7cf4fce2af32cbd8a6"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -669,7 +671,7 @@
     "research/P2/WL_CF_01_REFERENCIA_FISICA.md",
     "research/P2/WL_CF_02A_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "e2f12a31c1c7982f43ea95b792e6e7e3389cdc49",
+  "last_confirmed_non_state_write": "65f886e661fc439180e1da46c030c88fe1228c2f",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -693,5 +695,17 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-08",
-  "active_units": []
+  "active_units": [
+    {
+      "id": "WL_CF_02B",
+      "branch": "research/wl-cf-02b",
+      "head_sha": "60577ffabc4246e07d741c7cf4fce2af32cbd8a6",
+      "status": "in_progress",
+      "run_id": 48190440049,
+      "workflow": ".github/workflows/worldlab-wl-cf-02b.yml",
+      "physical_attempts_max": 991,
+      "physical_advances_confirmed": 0,
+      "max_jobs": 3
+    }
+  ]
 }
