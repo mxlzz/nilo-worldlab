@@ -1,0 +1,84 @@
+{
+  "air_final": {
+    "dry_kg": 1215.0,
+    "enthalpy_J": 62183434.415526204,
+    "vapor_kg": 11.449078082321538
+  },
+  "counts": {
+    "base": 30,
+    "base-profile": 30,
+    "replay": 30,
+    "scale240": 240,
+    "scale270": 30
+  },
+  "cycles": [
+    {
+      "cond": 0.0,
+      "evap": 10.490665132132941,
+      "gw": 5.655610484156283,
+      "solid": 17.71943969971673,
+      "sw": 46656000.0
+    },
+    {
+      "cond": 0.0,
+      "evap": 0.9584129501886012,
+      "gw": 0.7066941237610852,
+      "solid": 2.2076347736917414,
+      "sw": 11664000.0
+    }
+  ],
+  "historical_exact_rows": 30,
+  "max_residuals": {
+    "air_J": 3.6961864680051804e-09,
+    "air_kg": 8.881784197001252e-16,
+    "class": 0.0,
+    "energy": 0.0020898208022117615,
+    "local_J": 1.1919780718017137e-07,
+    "local_kg": 1.1055050511089501e-13,
+    "water": 8.296820926145289e-12
+  },
+  "owner": "5339f811f856c75421b9d7b21a7610564951f75a95054a14baffe25163f3e49a",
+  "profile_nonmutation": true,
+  "restart_exact": true,
+  "status": "passed_limited",
+  "steps": 270,
+  "suppression_streak": 265,
+  "timing17": {
+    "advance_sum_s": 0.9671146860000022,
+    "exclusive_parts_s": {
+      "GDP_setup": 0.032176697999993564,
+      "GDP_solver": 0.008066361000004463,
+      "RBD": 0.2210860499999754,
+      "air_exchange": 0.020321441000000107,
+      "digest": 0.10002737499993941,
+      "projection": 0.17331209900002165,
+      "surface_setup": 0.15119986499999527,
+      "surface_solver": 0.03117943599998796,
+      "validation": 0.046614976999990176
+    },
+    "median_advance_s": 0.03861713899999586,
+    "median_commit_s": 0.015147225999996294,
+    "n": 25,
+    "unattributed_s": 0.18313038400009418
+  },
+  "timing47": {
+    "advance_sum_s": 2.965729865999947,
+    "exclusive_parts_s": {
+      "GDP_setup": 0.03317591900002981,
+      "GDP_solver": 0.014802505000034216,
+      "RBD": 0.5271880169999577,
+      "air_exchange": 0.1445949970000271,
+      "digest": 0.8333059500000815,
+      "projection": 0.23517208500000208,
+      "surface_setup": 0.18772854299999153,
+      "surface_solver": 0.04177417100000014,
+      "validation": 0.34668674200004546
+    },
+    "median_advance_s": 0.11081402700000353,
+    "median_commit_s": 0.11292760000000612,
+    "n": 25,
+    "unattributed_s": 0.6013009369997775
+  },
+  "total_attempts": 360,
+  "wall_s": 111.088057932
+}
