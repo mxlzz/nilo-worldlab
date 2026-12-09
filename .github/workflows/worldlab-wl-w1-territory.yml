@@ -1,0 +1,143 @@
+name: WorldLab W1 territory generation
+on:
+  push:
+    branches: [research/wl-w1-territory]
+    paths: [.github/workflows/worldlab-wl-w1-territory.yml]
+permissions:
+  contents: write
+concurrency:
+  group: worldlab-w1-territory
+  cancel-in-progress: false
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  seed1:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/wl-w1-territory
+          fetch-depth: 5
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P2/WL_CF_02B_PROTOCOLO.md
+            /research/P2/WL_W1_1_PROTOCOLO.md
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/
+            /evidence/P2/WL_CF_02B/live-run/retained/preflight.json
+            /evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+            /evidence/W1/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Evolve and audit seed 2606120901
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/W1/W1_1_2606120901
+          test ! -e "$d"
+          mkdir -p "$d"
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          lscpu > "$d/lscpu.txt"
+          sha256sum experiments/*.py research/P2/WL_W1_1_PROTOCOLO.md research/P3/RBD_SOURCE_MANIFEST.json evidence/P3/RBD_SOURCE/* evidence/P2/WL_CF_02B/live-run/pip-freeze.txt > "$d/sources.sha256"
+          export d
+          status=0
+          timeout --kill-after=5s 220s bash -c '
+            set -euo pipefail
+            git diff --exit-code "${{ github.sha }}" HEAD -- experiments research/P2/WL_W1_1_PROTOCOLO.md research/P3/RBD_SOURCE_MANIFEST.json evidence/P3/RBD_SOURCE
+            rc=0
+            git grep -n -E "260612090[12]" d32f7756fb401aa5d3b842d13a8a0bd065ae5e11 -- experiments research > "$d/seed-search.txt" || rc=$?
+            test "$rc" = 1
+            python -m pip install --only-binary=:all: -r evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+            python -m pip freeze > "$d/pip-freeze.txt"
+            python -m py_compile experiments/wl_w1*.py
+            /usr/bin/time -v python experiments/wl_w1_smoke.py run "$d" 2606120901
+          ' > "$d/run.log" 2>&1 || status=$?
+          python experiments/wl_w1_smoke.py pack "$d" 2606120901 > "$d/pack.log" 2>&1 || status=1
+          sha256sum -c "$d/sources.sha256" > "$d/sources-after.log" || status=1
+          printf '%s\n' "$status" > "$d/exit.txt"
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add --sparse "$d"
+          git commit -m "Archive W1 seed 2606120901 (status $status)"
+          git push origin HEAD:research/wl-w1-territory
+          tail -n 20 "$d/run.log"
+          exit "$status"
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: w1-2606120901-recovery
+          path: evidence/W1/W1_1_2606120901/
+          retention-days: 1
+  seed2:
+    needs: seed1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/wl-w1-territory
+          fetch-depth: 5
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P2/WL_CF_02B_PROTOCOLO.md
+            /research/P2/WL_W1_1_PROTOCOLO.md
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/
+            /evidence/P2/WL_CF_02B/live-run/retained/preflight.json
+            /evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+            /evidence/W1/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Evolve and audit seed 2606120902
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/W1/W1_1_2606120902
+          test ! -e "$d"
+          mkdir -p "$d"
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          lscpu > "$d/lscpu.txt"
+          sha256sum experiments/*.py research/P2/WL_W1_1_PROTOCOLO.md research/P3/RBD_SOURCE_MANIFEST.json evidence/P3/RBD_SOURCE/* evidence/P2/WL_CF_02B/live-run/pip-freeze.txt > "$d/sources.sha256"
+          export d
+          status=0
+          timeout --kill-after=5s 220s bash -c '
+            set -euo pipefail
+            git diff --exit-code "${{ github.sha }}" HEAD -- experiments research/P2/WL_W1_1_PROTOCOLO.md research/P3/RBD_SOURCE_MANIFEST.json evidence/P3/RBD_SOURCE
+            rc=0
+            git grep -n -E "260612090[12]" d32f7756fb401aa5d3b842d13a8a0bd065ae5e11 -- experiments research > "$d/seed-search.txt" || rc=$?
+            test "$rc" = 1
+            python -m pip install --only-binary=:all: -r evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+            python -m pip freeze > "$d/pip-freeze.txt"
+            python -m py_compile experiments/wl_w1*.py
+            /usr/bin/time -v python experiments/wl_w1_smoke.py run "$d" 2606120902
+          ' > "$d/run.log" 2>&1 || status=$?
+          python experiments/wl_w1_smoke.py pack "$d" 2606120902 > "$d/pack.log" 2>&1 || status=1
+          sha256sum -c "$d/sources.sha256" > "$d/sources-after.log" || status=1
+          printf '%s\n' "$status" > "$d/exit.txt"
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add --sparse "$d"
+          git commit -m "Archive W1 seed 2606120902 (status $status)"
+          git push origin HEAD:research/wl-w1-territory
+          tail -n 20 "$d/run.log"
+          exit "$status"
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: w1-2606120902-recovery
+          path: evidence/W1/W1_1_2606120902/
+          retention-days: 1
