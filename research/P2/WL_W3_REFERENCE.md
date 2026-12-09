@@ -1,0 +1,2 @@
+# W3.1 — candidato ambiental de referencia
+Base W1.1, entorno freeze original. CLI `python experiments/wl_w3_cli.py --seed 2606120901 init /tmp/w3-init`, `advance /tmp/w3-init/checkpoint.json /tmp/w3-out --steps 240`, `inspect /tmp/w3-out/checkpoint.json` con el mismo prefijo de comando. Horizonte480, aire finito homogéneo, lluvia/radiación prescritas. No declarar clima. Pendiente de gates en WL_W3_1_PROTOCOLO.md.
