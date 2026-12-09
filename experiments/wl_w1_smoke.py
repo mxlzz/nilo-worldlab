@@ -20,7 +20,11 @@ def call(label,args,cp=None,seed=SEED,expect_ok=True):
             else:shutil.copy2(ROOT/rel,dst)
         if cp is not None:shutil.copy2(cp,w/"input.json")
         files={str(p.relative_to(w)):sha(p) for p in sorted(w.rglob("*")) if p.is_file()}
-        req(not any("checkpoint" in k for k in files),"unexpected checkpoint")
+        allowed={"experiments/"+p.name for p in (ROOT/"experiments").glob("*.py")}
+        allowed.update(("research/P2/WL_CF_02B_PROTOCOLO.md","research/P2/WL_W1_1_PROTOCOLO.md","research/P3/RBD_SOURCE_MANIFEST.json",PREF))
+        allowed.update(str(p.relative_to(ROOT)) for p in (ROOT/"evidence/P3/RBD_SOURCE").rglob("*") if p.is_file())
+        if cp is not None:allowed.add("input.json")
+        req(set(files)==allowed,"input inventory mismatch")
         save(OUT/(label+"-inputs.json"),files)
         with (OUT/(label+".log")).open("w") as log:
             p=subprocess.run([sys.executable,"experiments/wl_w1_cli.py","--seed",str(seed),*args],cwd=w,stdout=log,stderr=subprocess.STDOUT)
