@@ -11,7 +11,7 @@ def law(ref):
     return {"seed":ref["params"]["seed"],"params_sha256":ref["params_sha256"],"model_sha256":d.sha(MODEL),"protocol_sha256":d.sha(PROTOCOL),"mode":"active","K":m.K,"parent_owner":ref["owner"],"parent_epoch":0,"dt_s":m.DT}
 def configure(seed):
     os.chdir(ROOT)
-    for name,h in (("wl_w3_stratified.py","ee0ef716d7343d5d214d6fec5b4714ccd30cbb9c"),("p4ra_moisture.py","c5ef69f4baab8aef23e5a1b81ad1344b8172e960"),("p4rb_interface.py","3c0ce103852153854ee06c389a1e968284a08c8b")):
+    for name,h in (("wl_w2_layer.py","e72d1ecbae9987e21a8b20871c7a483b81c60cee"),("wl_w3_stratified.py","ee0ef716d7343d5d214d6fec5b4714ccd30cbb9c"),("p4ra_moisture.py","c5ef69f4baab8aef23e5a1b81ad1344b8172e960"),("p4rb_interface.py","3c0ce103852153854ee06c389a1e968284a08c8b")):
         d.req(d.blob(pathlib.Path("experiments")/name)==h,"source pin "+name)
     d.req(d.blob(BASE)=="bfb7af11892d16bf8321d170493f2168b7aef078","W3 reference")
     m.configure_s(seed);st=m.initial();orig=d.read(BASE)
