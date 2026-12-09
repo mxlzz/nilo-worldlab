@@ -1,0 +1,138 @@
+name: WorldLab CF02C geographic function
+on:
+  push:
+    branches: [research/wl-cf-02c]
+    paths: [.github/workflows/worldlab-wl-cf-02c.yml]
+permissions:
+  contents: write
+concurrency:
+  group: worldlab-cf02c
+  cancel-in-progress: false
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  first:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P2/WL_CF_02A_PROTOCOLO.md
+            /research/P2/WL_CF_02B_PROTOCOLO.md
+            /research/P2/WL_CF_02C_PROTOCOLO.md
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/
+            /evidence/P3/P3RF/producer/active/rows-001.json
+            /evidence/P2/WL_CF_02B/live-run/manifest.sha256
+            /evidence/P2/WL_CF_02B/live-run/retained/preflight.json
+            /evidence/P2/WL_CF_02B/live-run/retained/live/checkpoint720.json
+            /evidence/P2/WL_CF_02B/audit/manifest.sha256
+            /evidence/P2/WL_CF_02B/audit/audit.json
+            /evidence/P2/WL_CF_02B/audit/geometry.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Conservative intervention and bounded trajectory
+        shell: bash
+        run: |
+          test "$(git hash-object experiments/wl_cf02c_job.sh)" = e034fc963b75ef93b9fe54ccba797e2356801545
+          bash experiments/wl_cf02c_job.sh first
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: cf02c-first-recovery
+          path: |
+            evidence/P2/WL_CF_02C/first-run/
+            cfwork/
+          retention-days: 1
+          if-no-files-found: warn
+  sham:
+    needs: first
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/wl-cf-02c
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P2/WL_CF_02A_PROTOCOLO.md
+            /research/P2/WL_CF_02B_PROTOCOLO.md
+            /research/P2/WL_CF_02C_PROTOCOLO.md
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/
+            /evidence/P3/P3RF/producer/active/rows-001.json
+            /evidence/P2/WL_CF_02B/live-run/manifest.sha256
+            /evidence/P2/WL_CF_02B/live-run/retained/preflight.json
+            /evidence/P2/WL_CF_02B/live-run/retained/live/checkpoint720.json
+            /evidence/P2/WL_CF_02B/audit/manifest.sha256
+            /evidence/P2/WL_CF_02B/audit/audit.json
+            /evidence/P2/WL_CF_02B/audit/geometry.json
+            /evidence/P2/WL_CF_02C/first-run/p0/
+            /evidence/P2/WL_CF_02C/first-run/manifest.sha256
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Conservative intervention and bounded trajectory
+        shell: bash
+        run: |
+          test "$(git hash-object experiments/wl_cf02c_job.sh)" = e034fc963b75ef93b9fe54ccba797e2356801545
+          bash experiments/wl_cf02c_job.sh sham
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: cf02c-sham-recovery
+          path: |
+            evidence/P2/WL_CF_02C/sham-run/
+            cfwork/
+          retention-days: 1
+          if-no-files-found: warn
+  audit:
+    needs: sham
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/wl-cf-02c
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P2/WL_CF_02A_PROTOCOLO.md
+            /research/P2/WL_CF_02B_PROTOCOLO.md
+            /research/P2/WL_CF_02C_PROTOCOLO.md
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/
+            /evidence/P3/P3RF/producer/active/rows-001.json
+            /evidence/P2/WL_CF_02B/live-run/manifest.sha256
+            /evidence/P2/WL_CF_02B/live-run/retained/preflight.json
+            /evidence/P2/WL_CF_02B/live-run/retained/live/checkpoint720.json
+            /evidence/P2/WL_CF_02B/audit/manifest.sha256
+            /evidence/P2/WL_CF_02B/audit/audit.json
+            /evidence/P2/WL_CF_02B/audit/geometry.json
+            /evidence/P2/WL_CF_02C/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Independent readback and fixed-mask water balance
+        shell: bash
+        run: |
+          test "$(git hash-object experiments/wl_cf02c_job.sh)" = e034fc963b75ef93b9fe54ccba797e2356801545
+          bash experiments/wl_cf02c_job.sh audit
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: cf02c-audit-recovery
+          path: |
+            evidence/P2/WL_CF_02C/audit/
+            cfwork/
+          retention-days: 1
+          if-no-files-found: warn
