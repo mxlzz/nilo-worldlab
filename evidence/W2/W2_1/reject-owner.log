@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/tmp/wl-w2-input-zo_da1u5/experiments/wl_w2_cli.py", line 74, in <module>
+    if __name__=="__main__":main()
+                            ~~~~^^
+  File "/tmp/wl-w2-input-zo_da1u5/experiments/wl_w2_cli.py", line 72, in main
+    st,_=load(x.checkpoint,ref);print(json.dumps(inspect(st),sort_keys=True,allow_nan=False))
+         ~~~~^^^^^^^^^^^^^^^^^^
+  File "/tmp/wl-w2-input-zo_da1u5/experiments/wl_w2_cli.py", line 24, in load
+    x=d.read(p);return d.load(p,law(ref),x["epoch"]),law(ref)
+                       ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/wl-w2-input-zo_da1u5/experiments/wl_cf02b_driver.py", line 26, in load
+    req(x["epoch"]==epoch and x["owner"]==m.digest(x["state"]) and x["state"]["mode"]==l["mode"],"checkpoint integrity")
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/wl-w2-input-zo_da1u5/experiments/wl_cf02b_driver.py", line 15, in req
+    if not bool(v):raise ValueError(msg)
+                   ^^^^^^^^^^^^^^^^^^^^^
+ValueError: checkpoint integrity

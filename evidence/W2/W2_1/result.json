@@ -1,0 +1,84 @@
+{
+  "air_final": {
+    "dry_kg": 135.0,
+    "enthalpy_J": 6637767.6818642495,
+    "vapor_kg": 1.1636813094348368
+  },
+  "buried_m3": 0.5212053527254712,
+  "contrast": {
+    "gw_q_L1_m2s": 0.02678822981069281,
+    "max_fine": 0.0915950713671515,
+    "max_lower_capacity_m3": 0.07775815296306378,
+    "sediment_class_L1_m3": 0.009441457767544967
+  },
+  "corruptions_rejected": [
+    "cross",
+    "owner",
+    "lower"
+  ],
+  "counts": {
+    "fixed": 240,
+    "phase210": 210,
+    "phase240": 30,
+    "replay": 30
+  },
+  "cycles": [
+    {
+      "cond": 0.0,
+      "evap": 1.1636813094348368,
+      "gw": 0.3638943379806214,
+      "solid": 1.470684307917238,
+      "sw": 5184000.0
+    }
+  ],
+  "exposed_m3": 0.5212053527253673,
+  "first_upstream_exact": true,
+  "fixed": {
+    "air_final": {
+      "dry_kg": 135.0,
+      "enthalpy_J": 6637767.681864021,
+      "vapor_kg": 1.1636813094346083
+    },
+    "buried_m3": 0.0,
+    "cycles": [
+      {
+        "cond": 0.0,
+        "evap": 1.1636813094346083,
+        "gw": 0.3622758759492546,
+        "solid": 1.470072067440211,
+        "sw": 5184000.0
+      }
+    ],
+    "exposed_m3": 0.0,
+    "max_residuals": {
+      "air_J": 4.638422979041934e-10,
+      "air_kg": 1.0668549377257364e-16,
+      "class": 0.0,
+      "energy": 0.0002559632994234562,
+      "local_J": 5.9593894263798575e-08,
+      "local_kg": 1.0563592847136725e-13,
+      "water": 5.482990648568483e-13
+    },
+    "mix_residual": 0.0,
+    "owner": "c3222a93cb4fa9d020bc87995801dbe039f8fe2cb08e8fb00044f52b8a953c3a",
+    "steps": 240,
+    "suppression_streak": 235
+  },
+  "max_residuals": {
+    "air_J": 4.656612873077393e-10,
+    "air_kg": 1.0711917464156784e-16,
+    "class": 5.684341886080802e-14,
+    "energy": 0.00026973895728588104,
+    "local_J": 5.9590504974949e-08,
+    "local_kg": 1.1017336199706414e-13,
+    "water": 6.305408454948084e-13
+  },
+  "mix_residual": 9.992007221626409e-15,
+  "owner": "c6ac85fcece0c792a5627fa780d130bbc95e067bd1e58697b89a70a8bc2ed162",
+  "restart_exact": true,
+  "status": "passed_limited",
+  "steps": 240,
+  "suppression_streak": 235,
+  "total_attempts": 510,
+  "wall_s": 65.37313813499999
+}
