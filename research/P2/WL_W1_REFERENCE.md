@@ -1,0 +1,2 @@
+# W1.1 — referencia candidata de territorio
+Usar entorno exacto W0.1. Inicializar `python experiments/wl_w1_cli.py --seed 2606120901 init /tmp/w1-init`; avanzar `python experiments/wl_w1_cli.py --seed 2606120901 advance /tmp/w1-init/checkpoint.json /tmp/w1-phase --steps 240`; consultar con `inspect` y reanudar desde checkpoint. Seed explícita, horizonte960, las dos semillas prospectivas del protocolo y seed histórica sólo para regresión. No arquitectura definitiva; resultados pendientes de ejecución. Ver WL_W1_1_PROTOCOLO.md.
