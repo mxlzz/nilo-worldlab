@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-worldlab",
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
-  "status": "ready",
+  "status": "waiting",
   "stage": "E8",
-  "current_task": "WL_W3_1_finite_atmosphere_contract",
-  "next_action": "W3.1: revisar fuentes P4R exactas del árbol y compatibilidad con W1.1; diseñar/prerregistrar inventario atmosférico finito, energía y transferencia conservativa, control abierto W1 y signed exchange si viable, preparar ejecución agrupada según ADR-WL-0003. No repetir P4RI/J, no forzar condensación, no modificar reloj. W2 diferida por microestado/reserva; W1.1 pin 93f0ac36; Rust diferido a perfil y cuello real. CF02C suspendido.",
-  "scientific_next": "WL_W3_1_finite_atmosphere_contract",
+  "current_task": "WL_W3_1_finite_atmosphere_readback",
+  "next_action": "Reconciliar W3.1 run48326330924, verificar G0 fixtures + contraste upstream, G1–G4 (511 intentos máx), actividad, balances extendidos y supresión, no inferir lluvia/clima/retorno desde seco. Cotejar manifest/ZIP índices, costos y replay exacto; si PASS limitado pin W3.1, si falla preservar prefijo y diagnóstico acotado. W1.1 válida, W2 diferida, CF02C suspendido, Rust diferido.",
+  "scientific_next": "WL_W3_1_finite_atmosphere_readback",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -621,7 +621,9 @@
     "research/P2/WL_W1_1_DICTAMEN.md",
     "https://github.com/mxlzz/nilo-worldlab/tree/93f0ac36fab16698d528228d406b028d07f3f5d1/evidence/W1",
     "research/P2/WL_TECH_001_RUST.md",
-    "research/P2/WL_W2_W3_PRIORIDAD.md"
+    "research/P2/WL_W2_W3_PRIORIDAD.md",
+    "https://github.com/mxlzz/nilo-worldlab/blob/e2d37e8584c04e8da18831559128e86beb9b16f7/research/P2/WL_W3_1_PROTOCOLO.md",
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/48326330924"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -701,7 +703,7 @@
     "research/P2/WL_TECH_001_RUST.md",
     "research/P2/WL_W2_W3_PRIORIDAD.md"
   ],
-  "last_confirmed_non_state_write": "5779e006f0f8e47611539c8b08b94d2a136db13b",
+  "last_confirmed_non_state_write": "06a421f70db04eb8aa748179af45949789e07ea9",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -725,7 +727,20 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-09",
-  "active_units": [],
+  "active_units": [
+    {
+      "id": "WL_W3_1",
+      "branch": "research/wl-w3-atmosphere",
+      "head_sha": "e2d37e8584c04e8da18831559128e86beb9b16f7",
+      "status": "in_progress",
+      "run_id": 48326330924,
+      "workflow": ".github/workflows/worldlab-wl-w3-atmosphere.yml",
+      "physical_attempts_max": 511,
+      "physical_advances_confirmed": 0,
+      "max_jobs": 1,
+      "seed": 2606120901
+    }
+  ],
   "roadmap": {
     "adr": "research/P2/ADR-WL-0003_MUNDO_ACUMULATIVO.md",
     "version": "W3",
@@ -734,7 +749,7 @@
     "W0": "passed_limited",
     "W1": "passed_limited",
     "W2": "deferred_pending_material_contract",
-    "W3": "ready_contract",
+    "W3": "finite_atmosphere_in_progress",
     "W4": "pending",
     "W5": "pending",
     "reference": {
