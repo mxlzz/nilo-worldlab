@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-worldlab",
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
-  "status": "ready",
+  "status": "waiting",
   "stage": "E8",
-  "current_task": "WL_CF_02C_integrated_audit_and_execution",
-  "next_action": "CF02C rama research/wl-cf-02c HEAD 89994e8aed68441c9ffca2484d4aab048dd43db6 protocolo a86a07a4, P0 intervención e990ff0d, modelo horizonte960 66968e72 y driver d15c9043 escritos y releídos (sin ejecutar). Minimax estático CP720 ref10.26608/opening4.59055/sham10.40899m3. Completar auditor evento independiente/filas/máscara común36 y balance firmado, geom, workflow/retención; P0 antes de física; 751 intentos max/3 runners gratuitos seriales, G2 congelado .05m3 vs ambos y sham<=.025m3. No modificar criterios, no rerun históricos, G/CF02A/B intactos, E7/E8 abiertas.",
-  "scientific_next": "WL_CF_02C_integrated_audit_and_execution",
+  "current_task": "WL_CF_02C_function_readback",
+  "next_action": "Reconciliar CF02C workflow commit70a4057f04a3a1123cddeaf465cafcdbc57ea6f5 rama research/wl-cf-02c run48193337174 in_progress. P0 antes de dinámica, tres jobs seriales, 751 intentos máximo. Verificar intervención/DFR/BFS y sham G0, manifest/retención, G1/G3/G4 y G2 export .05m3 vs ambos sham<=.025m3, máscara común balance. Si falla preservar prefijo y fallback, no duplicar por latencia ni cambiar gates. G/CF02A/B intactos, E7/E8 abiertas.",
+  "scientific_next": "WL_CF_02C_function_readback",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -603,7 +603,8 @@
     "research/P2/WL_CF_02B_DICTAMEN.md",
     "https://github.com/mxlzz/nilo-worldlab/tree/13bacc96ed39427b644905cbfcf865cd528df8ca/evidence/P2/WL_CF_02B",
     "https://github.com/mxlzz/nilo-worldlab/blob/479bbf213fcfce915852b1a5e82341361a495c5a/research/P2/WL_CF_02C_PROTOCOLO.md",
-    "https://github.com/mxlzz/nilo-worldlab/commit/89994e8aed68441c9ffca2484d4aab048dd43db6"
+    "https://github.com/mxlzz/nilo-worldlab/commit/89994e8aed68441c9ffca2484d4aab048dd43db6",
+    "https://github.com/mxlzz/nilo-worldlab/commit/70a4057f04a3a1123cddeaf465cafcdbc57ea6f5"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -676,7 +677,7 @@
     "research/P2/WL_CF_02A_DICTAMEN.md",
     "research/P2/WL_CF_02B_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "c4b221c078587fd51b13bace89ee53ea98fcd23c",
+  "last_confirmed_non_state_write": "89f109fe8570683d94909836e3403159804469eb",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -700,5 +701,17 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-08",
-  "active_units": []
+  "active_units": [
+    {
+      "id": "WL_CF_02C",
+      "branch": "research/wl-cf-02c",
+      "head_sha": "70a4057f04a3a1123cddeaf465cafcdbc57ea6f5",
+      "status": "in_progress",
+      "run_id": 48193337174,
+      "workflow": ".github/workflows/worldlab-wl-cf-02c.yml",
+      "physical_attempts_max": 751,
+      "physical_advances_confirmed": 0,
+      "max_jobs": 3
+    }
+  ]
 }
