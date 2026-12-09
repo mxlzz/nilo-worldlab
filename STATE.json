@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-worldlab",
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
-  "status": "ready",
+  "status": "waiting",
   "stage": "E8",
-  "current_task": "WL_W2_1_active_layer_contract",
-  "next_action": "Diseñar e implementar W2.1 prospectiva desde epoch0 W3.1 (225 core): interfaz activa .2m, reclassificación conservativa de Mu/Ms y U/S tras transporte sólido antes de infiltración/recarga, B/SC dinámicos derivados, preservar E/z y único owner, comparar control W3 fijo y variante con fixtures, preregistrar gates/horizonte/presupuesto/replay. Cribado retrospectivo no confirmatorio archivado, no transferir CP histórico ni inferir roca/fractura/p. Si contrato no viable, no-go. W4.1 pin 2025 core/270, W3.1/W1.1 retenidos, Rust diferido a persistencia medida, CF02C suspendido.",
-  "scientific_next": "WL_W2_1_active_layer_contract",
+  "current_task": "WL_W2_1_active_layer_readback",
+  "next_action": "Reconciliar W2.1 run48330626341 y gates G0–G4, 510 intentos max, control W3 fijo240 y activo240+30 replay, balance/reclasificación, contraste causal, persistencia y costo; si PASS pin limitado W2.1, conservar W4.1/W3.1/W1.1; si fallo preservar prefijo y diagnóstico acotado sin relajar gates ni repetir por latencia. CF02C suspendido, Rust diferido.",
+  "scientific_next": "WL_W2_1_active_layer_readback",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -633,7 +633,9 @@
     "https://github.com/mxlzz/nilo-worldlab/tree/27bf28ddbf5e96103038a1cc51dd998f6d196e67/evidence/W4",
     "research/P2/WL_TECH_001_RUST_W4.md",
     "research/P2/WL_W2_1_SELECCION.md",
-    "evidence/W2/W2_1_screen.json"
+    "evidence/W2/W2_1_screen.json",
+    "https://github.com/mxlzz/nilo-worldlab/blob/ae0739daa1926ca163b9748839eb0c42a716ee11/research/P2/WL_W2_1_PROTOCOLO.md",
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/48330626341"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -718,7 +720,7 @@
     "research/P2/WL_TECH_001_RUST_W4.md",
     "research/P2/WL_W2_1_SELECCION.md"
   ],
-  "last_confirmed_non_state_write": "f310edd1307f715558c29968c1b098fc5f1655ce",
+  "last_confirmed_non_state_write": "738e4a957add38bd12d8a97b86c3626daa7a67fa",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -742,7 +744,20 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-09",
-  "active_units": [],
+  "active_units": [
+    {
+      "id": "WL_W2_1",
+      "branch": "research/wl-w2-active-layer",
+      "head_sha": "ae0739daa1926ca163b9748839eb0c42a716ee11",
+      "status": "in_progress",
+      "run_id": 48330626341,
+      "workflow": ".github/workflows/worldlab-wl-w2-active-layer.yml",
+      "physical_attempts_max": 510,
+      "physical_advances_confirmed": 0,
+      "max_jobs": 1,
+      "seed": 2606120901
+    }
+  ],
   "roadmap": {
     "adr": "research/P2/ADR-WL-0003_MUNDO_ACUMULATIVO.md",
     "version": "W2",
@@ -750,7 +765,7 @@
     "fallback": "G/E81RC",
     "W0": "passed_limited",
     "W1": "passed_limited",
-    "W2": "ready_active_layer_contract",
+    "W2": "active_layer_in_progress",
     "W3": "partial_passed_limited",
     "W4": "partial_scale_passed_limited",
     "W5": "pending",
