@@ -25,3 +25,5 @@ Investigación de un mundo físico autónomo, generativo y persistente, independ
 **Referencia W4.1 aprobada limitada:** [dictamen y pin](research/P2/WL_W4_1_DICTAMEN.md). Próxima capacidad [W2.1](research/P2/WL_W2_1_SELECCION.md), [perfil Rust](research/P2/WL_TECH_001_RUST_W4.md).
 
 **Referencia W2.1 aprobada limitada:** [dictamen](research/P2/WL_W2_1_DICTAMEN.md). [Próxima consolidación funcional](research/P2/WL_W2_2_PRIORIDAD.md).
+
+**Referencia W2.2 aprobada limitada:** [dictamen](research/P2/WL_W2_2_DICTAMEN.md), [receta](research/P2/WL_W2_2_REFERENCE.md). Próxima brecha W5.1 persistencia funcional y replicación; E7/E8 abiertas.
