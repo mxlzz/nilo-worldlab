@@ -21,7 +21,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: research/wl-w1-territory
-          fetch-depth: 5
+          fetch-depth: 8
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /experiments/
@@ -39,7 +39,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          d=evidence/W1/W1_1_2606120901
+          d=evidence/W1/W1_1R_2606120901
           test ! -e "$d"
           mkdir -p "$d"
           git rev-parse HEAD > "$d/head.txt"
@@ -74,8 +74,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: failure()
         with:
-          name: w1-2606120901-recovery
-          path: evidence/W1/W1_1_2606120901/
+          name: w1-recovery-2606120901-recovery
+          path: evidence/W1/W1_1R_2606120901/
           retention-days: 1
   seed2:
     needs: seed1
@@ -85,7 +85,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: research/wl-w1-territory
-          fetch-depth: 5
+          fetch-depth: 8
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /experiments/
@@ -103,7 +103,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          d=evidence/W1/W1_1_2606120902
+          d=evidence/W1/W1_1R_2606120902
           test ! -e "$d"
           mkdir -p "$d"
           git rev-parse HEAD > "$d/head.txt"
@@ -138,6 +138,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: failure()
         with:
-          name: w1-2606120902-recovery
-          path: evidence/W1/W1_1_2606120902/
+          name: w1-recovery-2606120902-recovery
+          path: evidence/W1/W1_1R_2606120902/
           retention-days: 1
