@@ -97,8 +97,9 @@ def pack():
             with zipfile.ZipFile(target) as zf:
                 req(zf.testzip() is None and set(zf.namelist())==set(dig) and all(hashlib.sha256(zf.read(n)).hexdigest()==h for n,h in dig.items()),"row archive")
             idx[target.name]={"sha256":sha(target),"bytes":target.stat().st_size,"members":dig}
+            tmp=folder/"row-index.tmp";save(tmp,idx);tmp.replace(folder/"row-index.json")
             for f in group:f.unlink()
-        save(folder/"row-index.json",idx)
+        if not fs:save(folder/"row-index.json",idx)
 if __name__=="__main__":
     if sys.argv[1]=="run":main()
     elif sys.argv[1]=="pack":pack()
