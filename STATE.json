@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-worldlab",
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
-  "status": "ready",
+  "status": "waiting",
   "stage": "E8",
-  "current_task": "WL_W4_1_composed_scale_profile",
-  "next_action": "Diseñar/prerregistrar W4.1 campaña agrupada de extensión espacial W3.1 17/47 (225/2025 core), adaptar e81_scale sin ley G, aire .6kg/core, mismos DX/DT/guards, regresión 17 y candidato 47 prospectivo, horizonte/costo previo, restart/consulta y perfil por componentes mismo host, sin extrapolar W1 diversidad/960. No Rust hasta cuello real. W2 sigue pendiente contrato prospectivo, CF02C suspendido. Si falla preservar prefijo y diagnóstico acotado.",
-  "scientific_next": "WL_W4_1_composed_scale_profile",
+  "current_task": "WL_W4_1_scale_readback",
+  "next_action": "Reconciliar W4.1 run48328129921, 360 intentos máx, verificar G0–G3 y comparación histórica descriptiva, guard W3 intacto, restart/observación, índices ZIP y costo por componente mismo host; si PASS limitado pin 47/270, no cerrar W4 ni sustituir horizonte W3/W1. Si falla preservar prefijo, diagnóstico acotado, no relanzar por latencia. W2 próxima capacidad material, no Rust hasta cuello real, CF02C suspendido.",
+  "scientific_next": "WL_W4_1_scale_readback",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -626,7 +626,9 @@
     "https://github.com/mxlzz/nilo-worldlab/actions/runs/48326330924",
     "research/P2/WL_W3_1_DICTAMEN.md",
     "https://github.com/mxlzz/nilo-worldlab/tree/f543bca30a5d8d6ec4a665fbe7eb12afe24c39b2/evidence/W3",
-    "research/P2/WL_W4_1_PRIORIDAD.md"
+    "research/P2/WL_W4_1_PRIORIDAD.md",
+    "https://github.com/mxlzz/nilo-worldlab/blob/fd11116b5478fd2fe345b91767d1b00c7da5272d/research/P2/WL_W4_1_PROTOCOLO.md",
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/48328129921"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -708,7 +710,7 @@
     "research/P2/WL_W3_1_DICTAMEN.md",
     "research/P2/WL_W4_1_PRIORIDAD.md"
   ],
-  "last_confirmed_non_state_write": "55a8522dc345b892d33878c1f87aff8f284ac88f",
+  "last_confirmed_non_state_write": "f49454eec94b9a2576ae1ce4af879de1598db6ed",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -732,7 +734,24 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-09",
-  "active_units": [],
+  "active_units": [
+    {
+      "id": "WL_W4_1",
+      "branch": "research/wl-w4-scale",
+      "head_sha": "fd11116b5478fd2fe345b91767d1b00c7da5272d",
+      "status": "in_progress",
+      "run_id": 48328129921,
+      "workflow": ".github/workflows/worldlab-wl-w4-scale.yml",
+      "physical_attempts_max": 360,
+      "physical_advances_confirmed": 0,
+      "max_jobs": 1,
+      "seed": 2606120901,
+      "sizes": [
+        17,
+        47
+      ]
+    }
+  ],
   "roadmap": {
     "adr": "research/P2/ADR-WL-0003_MUNDO_ACUMULATIVO.md",
     "version": "W4",
@@ -742,7 +761,7 @@
     "W1": "passed_limited",
     "W2": "deferred_pending_material_contract",
     "W3": "partial_passed_limited",
-    "W4": "ready_scale_profile",
+    "W4": "scale_profile_in_progress",
     "W5": "pending",
     "reference": {
       "version": "W3.1",
