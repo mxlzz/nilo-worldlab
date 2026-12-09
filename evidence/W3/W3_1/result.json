@@ -1,0 +1,52 @@
+{
+  "air_final": {
+    "dry_kg": 135.0,
+    "enthalpy_J": 8296124.556590596,
+    "vapor_kg": 1.8227166577157292
+  },
+  "corruptions_rejected": [
+    "owner",
+    "air",
+    "law"
+  ],
+  "counts": {
+    "first": 1,
+    "open-first": 1,
+    "phase240": 239,
+    "phase450": 210,
+    "phase480": 30,
+    "replay": 30
+  },
+  "cycles": [
+    {
+      "cond": 0.0,
+      "evap": 1.1636813094346083,
+      "gw": 0.3622758759492546,
+      "solid": 1.470072067440211,
+      "sw": 5184000.0
+    },
+    {
+      "cond": 0.0,
+      "evap": 0.6590353482811194,
+      "gw": 0.36245100833025257,
+      "solid": 0.4494736350885636,
+      "sw": 5184000.0
+    }
+  ],
+  "max_residuals": {
+    "air_J": 4.638422979041934e-10,
+    "air_kg": 1.1058862159352145e-16,
+    "class": 5.684341886080802e-14,
+    "energy": 0.00047765206545591354,
+    "local_J": 5.9593894263798575e-08,
+    "local_kg": 1.0996889332579463e-13,
+    "water": 5.482990648568483e-13
+  },
+  "owner": "0385f6d3c52a31a1ac94d7fad01a86b16ec79139bb0cf076ba20c90504e28425",
+  "restart_exact": true,
+  "status": "passed_limited",
+  "steps": 480,
+  "suppression_streak": 475,
+  "total_attempts": 511,
+  "wall_s": 43.27253043500001
+}
