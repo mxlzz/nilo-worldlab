@@ -1,0 +1,15 @@
+{
+  "blob": "c47f07ed765bd24cfb39df4625599c9c0f919942",
+  "law": {
+    "K": 0.001,
+    "dt_s": 0.1,
+    "mode": "active",
+    "model_sha256": "574007d206bfbd812e281f41ab549fd185b929537dfb5bce72e639d880bd6975",
+    "params_sha256": "6c43f42cf607abe3e1622209e4b91eba40313c7aa0e270a83d967e2b7fe6a021",
+    "parent_epoch": 0,
+    "parent_owner": "0098eb3d66e1318983b6f9b570d4366f30e76179e5bfc3bc93ae759c2d58873b",
+    "protocol_sha256": "b3d868199a9260140da524c16e1291d6a4061abe2bd6debbba8a95a227d6ad80",
+    "seed": 2606120901
+  },
+  "owner": "c6ac85fcece0c792a5627fa780d130bbc95e067bd1e58697b89a70a8bc2ed162"
+}
