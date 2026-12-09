@@ -15,3 +15,5 @@ Investigación de un mundo físico autónomo, generativo y persistente, independ
 **Ajuste operativo aprobado 2026-12-08:** [consolidación física y reducción de fragmentación](research/P2/ADR-WL-0002_CONSOLIDACION_FISICA.md). Terminar SR09C, priorizar mundo físico de referencia reversible y evolución conjunta antes de nuevas mejoras aisladas.
 
 **Dirección operativa vigente 2026-12-09:** [desarrollo acumulativo W0–W5](research/P2/ADR-WL-0003_MUNDO_ACUMULATIVO.md). Priorizar versión física ejecutable y persistente, CF02B candidato reversible, G regresión. CF02C suspendido sin invalidar evidencia.
+
+**Referencia W0.1 aprobada limitada:** [dictamen y pin reproducible](research/P2/WL_W0_1_DICTAMEN.md). Próxima versión W1.
