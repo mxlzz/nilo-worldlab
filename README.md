@@ -17,3 +17,5 @@ Investigación de un mundo físico autónomo, generativo y persistente, independ
 **Dirección operativa vigente 2026-12-09:** [desarrollo acumulativo W0–W5](research/P2/ADR-WL-0003_MUNDO_ACUMULATIVO.md). Priorizar versión física ejecutable y persistente, CF02B candidato reversible, G regresión. CF02C suspendido sin invalidar evidencia.
 
 **Referencia W0.1 aprobada limitada:** [dictamen y pin reproducible](research/P2/WL_W0_1_DICTAMEN.md). Próxima versión W1.
+
+**Referencia W1.1 aprobada limitada:** [dictamen](research/P2/WL_W1_1_DICTAMEN.md). Próxima capacidad [W3.1 antes de W2](research/P2/WL_W2_W3_PRIORIDAD.md); [evaluación Rust](research/P2/WL_TECH_001_RUST.md).
