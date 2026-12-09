@@ -1,0 +1,104 @@
+{
+  "cases": {
+    "opening": {
+      "capacity_m3": 4.590551175477893,
+      "escape": {
+        "24": 1.1498851050470738,
+        "26": 1.1498851050470738
+      },
+      "event": {
+        "class_m3": [
+          0.08074530576943341,
+          0.03925469423056659
+        ],
+        "clock_increment": 0,
+        "donor": 25,
+        "label": "opening",
+        "moved_m3": 0.12,
+        "owner": "113537ffc2c8bb6af9faebf59b044f304fc3ef2a9af6169aa2022f113c27c201",
+        "parent_owner": "bc212ee28f02810cd6407ad969276674043e1666996f446ff9089b006fda99c4",
+        "receiver": 42,
+        "sensible_J": 6830656.678542586
+      },
+      "mask_count": 21
+    },
+    "reference": {
+      "capacity_m3": 10.266079733856726,
+      "escape": {
+        "24": 1.1998851050470738,
+        "26": 1.1998851050470738
+      },
+      "event": {
+        "label": "reference",
+        "moved_m3": 0.0,
+        "owner": "bc212ee28f02810cd6407ad969276674043e1666996f446ff9089b006fda99c4",
+        "parent_owner": "bc212ee28f02810cd6407ad969276674043e1666996f446ff9089b006fda99c4"
+      },
+      "mask_count": 36
+    },
+    "sham": {
+      "capacity_m3": 10.408990443933886,
+      "escape": {
+        "24": 1.1998851050470738,
+        "26": 1.1998851050470738
+      },
+      "event": {
+        "class_m3": [
+          0.08074530576943341,
+          0.03925469423056659
+        ],
+        "clock_increment": 0,
+        "donor": 59,
+        "label": "sham",
+        "moved_m3": 0.12,
+        "owner": "d11a6a38308ce41ae5ce74da73cba7db4267ce936d25c8dc2796faeb52347a42",
+        "parent_owner": "bc212ee28f02810cd6407ad969276674043e1666996f446ff9089b006fda99c4",
+        "receiver": 42,
+        "sensible_J": 6830653.452026656
+      },
+      "mask_count": 36
+    }
+  },
+  "corruption_rejected": true,
+  "mask": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    60
+  ],
+  "parent_owner": "bc212ee28f02810cd6407ad969276674043e1666996f446ff9089b006fda99c4",
+  "physical_advances": 0,
+  "status": "passed"
+}

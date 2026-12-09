@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_cf02c_driver.py", line 42, in produce
+    m.validate(st,720);d.write(out/"intervention.json",event["event"]);env=out/"provider";env.mkdir();RBD=m.load_provider(env)
+                                                                                                          ~~~~~~~~~~~~~~~^^^^^
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/p3_reciprocal.py", line 15, in load_provider
+    root=pathlib.Path("rbd-upstream");pkg=root/"river_bed_dynamics";pkg.mkdir(parents=True)
+                                                                    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/pathlib/_local.py", line 722, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileExistsError: [Errno 17] File exists: 'rbd-upstream/river_bed_dynamics'
