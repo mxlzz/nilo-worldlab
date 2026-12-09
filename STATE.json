@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-worldlab",
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
-  "status": "ready",
+  "status": "waiting",
   "stage": "E8",
-  "current_task": "WL_W1_generation_horizon",
-  "next_action": "Diseñar y ejecutar W1 agrupado: generar territorios reproducibles diferenciados con semillas nuevas prospectivas, extender horizonte, reutilizar W0.1/CF02B y validar balances/diversidad/continuidad/costo, sin cambiar operadores ni repetir campañas. Prerregistro antes de avances. CF02C suspendido.",
-  "scientific_next": "WL_W1_generation_horizon",
+  "current_task": "WL_W1_1_territory_readback",
+  "next_action": "Reconciliar run48299003732 y jobs, revisar archivo de ambas semillas, G0–G4, población/índices y hashes, comparar z inicial/final por nodos core maxdiff>=.01m, costos y limitaciones; si PASS pin W1.1 y priorizar W2/W3 según brecha. Si falla, conservar prefijo y diagnóstico acotado; no relanzar por latencia. W0.1 válido, CF02C suspendido.",
+  "scientific_next": "WL_W1_1_territory_readback",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -612,7 +612,9 @@
     "https://github.com/mxlzz/nilo-worldlab/commit/fc80e80e58161608d74526dd0f76852998476660",
     "https://github.com/mxlzz/nilo-worldlab/actions/runs/48295635374",
     "research/P2/WL_W0_1_DICTAMEN.md",
-    "https://github.com/mxlzz/nilo-worldlab/tree/d32f7756fb401aa5d3b842d13a8a0bd065ae5e11/evidence/W0/W0_1"
+    "https://github.com/mxlzz/nilo-worldlab/tree/d32f7756fb401aa5d3b842d13a8a0bd065ae5e11/evidence/W0/W0_1",
+    "https://github.com/mxlzz/nilo-worldlab/blob/ce933cf2d5bff7e3ba7b61cb6a9e3a0e54e33170/research/P2/WL_W1_1_PROTOCOLO.md",
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/48299003732"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -688,7 +690,7 @@
     "research/P2/ADR-WL-0003_MUNDO_ACUMULATIVO.md",
     "research/P2/WL_W0_1_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "94a8c5ebe74ecd945d4c77e5e991c11a8e726b49",
+  "last_confirmed_non_state_write": "a41fab78b4014a227a29ed3085ee89e1c608e9c6",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -712,14 +714,30 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-09",
-  "active_units": [],
+  "active_units": [
+    {
+      "id": "WL_W1_1",
+      "branch": "research/wl-w1-territory",
+      "head_sha": "ce933cf2d5bff7e3ba7b61cb6a9e3a0e54e33170",
+      "status": "in_progress",
+      "run_id": 48299003732,
+      "workflow": ".github/workflows/worldlab-wl-w1-territory.yml",
+      "physical_attempts_max": 1980,
+      "physical_advances_confirmed": 0,
+      "max_jobs": 2,
+      "seeds": [
+        2606120901,
+        2606120902
+      ]
+    }
+  ],
   "roadmap": {
     "adr": "research/P2/ADR-WL-0003_MUNDO_ACUMULATIVO.md",
     "version": "W1",
     "reference_candidate": "CF02B",
     "fallback": "G/E81RC",
     "W0": "passed_limited",
-    "W1": "ready",
+    "W1": "regression_in_progress",
     "W2": "pending",
     "W3": "pending",
     "W4": "pending",
