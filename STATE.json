@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-worldlab",
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
-  "status": "waiting",
+  "status": "active",
   "stage": "E8",
-  "current_task": "WL_W2_2_consolidated_functional_readback",
-  "next_action": "Reconciliar W2.2 run48332636680 (A270/B750 intentos máximos), verificar continuidad A con CP240/ley exactos, B generación W1, G1 cobertura/actividad/balances/replay/diversidad >=.01m inicial/final y G2 contraste B sin sedimento por gates congelados (separado de cobertura). Auditar manifiestos/índices y costos; si control falla conservar cobertura y diagnosticar sin repetir física; no inferir E7 cierre ni almacenamiento estable. W2.1/W4.1/W3.1/W1.1 intactos, CF02C suspendido, Rust diferido.",
-  "scientific_next": "WL_W2_2_consolidated_functional_readback",
+  "current_task": "WL_W2_2_archive_reconciliation",
+  "next_action": "Verificar los 12 ZIP remotos de W2.2 d0aceb9d contra manifiestos/índices (SHA256/CRC, sin física); productor PASS, readback coordinador parcial. Resolver promoción reversible W2.2 y elegir brecha W5/W3/W4 según valor marginal; conservar W2.1 hasta reconciliar, W4.1/W3.1/W1.1 intactos, CF02C suspendido, Rust diferido, E7/E8 abiertas. No relanzar run48332636680.",
+  "scientific_next": "WL_W2_2_archive_reconciliation",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -641,7 +641,9 @@
     "research/P2/WL_W2_2_PRIORIDAD.md",
     "evidence/W2/W2_1_geometry_screen.json",
     "https://github.com/mxlzz/nilo-worldlab/blob/bbeb078280eea79b2b190bb9cf4d1b8032b2d274/research/P2/WL_W2_2_PROTOCOLO.md",
-    "https://github.com/mxlzz/nilo-worldlab/actions/runs/48332636680"
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/48332636680",
+    "research/P2/WL_W2_2_READBACK.md",
+    "https://github.com/mxlzz/nilo-worldlab/tree/d0aceb9de5c5c8d93ab07469b1d8bd00f0729845/evidence/W2"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -726,9 +728,10 @@
     "research/P2/WL_TECH_001_RUST_W4.md",
     "research/P2/WL_W2_1_SELECCION.md",
     "research/P2/WL_W2_1_DICTAMEN.md",
-    "research/P2/WL_W2_2_PRIORIDAD.md"
+    "research/P2/WL_W2_2_PRIORIDAD.md",
+    "research/P2/WL_W2_2_READBACK.md"
   ],
-  "last_confirmed_non_state_write": "208ce6877f9027f46ec611d00420d84fe7f3e00c",
+  "last_confirmed_non_state_write": "023c6409f2f54dd99b1a0a51ea424f2916957203",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -756,17 +759,20 @@
     {
       "id": "WL_W2_2",
       "branch": "research/wl-w2-consolidated",
-      "head_sha": "bbeb078280eea79b2b190bb9cf4d1b8032b2d274",
-      "status": "in_progress",
+      "head_sha": "d0aceb9de5c5c8d93ab07469b1d8bd00f0729845",
+      "status": "completed_success_readback_partial_archive",
       "run_id": 48332636680,
       "workflow": ".github/workflows/worldlab-wl-w2-consolidated.yml",
       "physical_attempts_max": 1020,
-      "physical_advances_confirmed": 0,
+      "physical_advances_confirmed": 1020,
       "max_jobs": 2,
       "seeds": [
         2606120901,
         2606120902
-      ]
+      ],
+      "coverage": "passed_limited_producer",
+      "functional": "supported_limited_3_of_3",
+      "archive": "producer_crc_pass_coordinator_index_manifest_pass_remote_binary_pending"
     }
   ],
   "roadmap": {
@@ -776,7 +782,7 @@
     "fallback": "G/E81RC",
     "W0": "passed_limited",
     "W1": "passed_limited",
-    "W2": "consolidated_coverage_in_progress",
+    "W2": "consolidated_coverage_functional_pass_limited_archive_readback_pending",
     "W3": "partial_passed_limited",
     "W4": "partial_scale_passed_limited",
     "W5": "pending",
