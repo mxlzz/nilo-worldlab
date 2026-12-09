@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "waiting",
   "stage": "E8",
-  "current_task": "WL_W1_1_territory_readback",
-  "next_action": "Reconciliar run48299003732 y jobs, revisar archivo de ambas semillas, G0–G4, población/índices y hashes, comparar z inicial/final por nodos core maxdiff>=.01m, costos y limitaciones; si PASS pin W1.1 y priorizar W2/W3 según brecha. Si falla, conservar prefijo y diagnóstico acotado; no relanzar por latencia. W0.1 válido, CF02C suspendido.",
-  "scientific_next": "WL_W1_1_territory_readback",
+  "current_task": "WL_W1_1_recovery_readback",
+  "next_action": "Reconciliar recuperación W1.1 run48299304365, salida W1_1R_*, G0–G4, 1980 intentos máx (cero en run original), diversidad inicial/final por nodo core, filas exactas/retención/costo. Conservar fallo a5655bc y W0.1. Si PASS limitado pin W1.1 y priorizar W2/W3; si falla preservar prefijo, evaluar causa y valor marginal sin relanzar automáticamente. CF02C suspendido.",
+  "scientific_next": "WL_W1_1_recovery_readback",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -614,7 +614,10 @@
     "research/P2/WL_W0_1_DICTAMEN.md",
     "https://github.com/mxlzz/nilo-worldlab/tree/d32f7756fb401aa5d3b842d13a8a0bd065ae5e11/evidence/W0/W0_1",
     "https://github.com/mxlzz/nilo-worldlab/blob/ce933cf2d5bff7e3ba7b61cb6a9e3a0e54e33170/research/P2/WL_W1_1_PROTOCOLO.md",
-    "https://github.com/mxlzz/nilo-worldlab/actions/runs/48299003732"
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/48299003732",
+    "research/P2/WL_W1_1_INCIDENCIA_1.md",
+    "https://github.com/mxlzz/nilo-worldlab/tree/a5655bcbbecff3b2729fac94b7297ca7e5918c82/evidence/W1/W1_1_2606120901",
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/48299304365"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -688,9 +691,10 @@
     "research/P2/WL_CF_02B_DICTAMEN.md",
     "research/P2/WL_CF_02C_INCIDENCIA_1.md",
     "research/P2/ADR-WL-0003_MUNDO_ACUMULATIVO.md",
-    "research/P2/WL_W0_1_DICTAMEN.md"
+    "research/P2/WL_W0_1_DICTAMEN.md",
+    "research/P2/WL_W1_1_INCIDENCIA_1.md"
   ],
-  "last_confirmed_non_state_write": "a41fab78b4014a227a29ed3085ee89e1c608e9c6",
+  "last_confirmed_non_state_write": "6bb1b8c0dcd952c233ac04dbcfb2863b5b3e2818",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -718,9 +722,9 @@
     {
       "id": "WL_W1_1",
       "branch": "research/wl-w1-territory",
-      "head_sha": "ce933cf2d5bff7e3ba7b61cb6a9e3a0e54e33170",
-      "status": "in_progress",
-      "run_id": 48299003732,
+      "head_sha": "3630a1bc4616db3645a54e58676003030f984219",
+      "status": "recovery_in_progress",
+      "run_id": 48299304365,
       "workflow": ".github/workflows/worldlab-wl-w1-territory.yml",
       "physical_attempts_max": 1980,
       "physical_advances_confirmed": 0,
@@ -728,7 +732,12 @@
       "seeds": [
         2606120901,
         2606120902
-      ]
+      ],
+      "first_run_id": 48299003732,
+      "first_run_conclusion": "failure_zero_solves",
+      "first_archive": "a5655bcbbecff3b2729fac94b7297ca7e5918c82",
+      "remaining_attempts_max": 1980,
+      "max_additional_jobs": 2
     }
   ],
   "roadmap": {
@@ -737,7 +746,7 @@
     "reference_candidate": "CF02B",
     "fallback": "G/E81RC",
     "W0": "passed_limited",
-    "W1": "regression_in_progress",
+    "W1": "instrument_recovery_in_progress",
     "W2": "pending",
     "W3": "pending",
     "W4": "pending",
