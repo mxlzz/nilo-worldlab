@@ -1,0 +1,423 @@
+﻿2026-12-09T00:08:58.2884431Z Current runner version: '2.338.2'
+2026-12-09T00:08:58.2907758Z ##[group]Runner Image Provisioner
+2026-12-09T00:08:58.2908691Z Hosted Compute Agent
+2026-12-09T00:08:58.2909479Z Version: 20261111.635
+2026-12-09T00:08:58.2910105Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-09T00:08:58.2910921Z Build Date: 2026-11-11T01:49:01Z
+2026-12-09T00:08:58.2911689Z Worker ID: {72de54f7-ee77-48ec-9904-d313301295a7}
+2026-12-09T00:08:58.2912430Z Region: westus
+2026-12-09T00:08:58.2912971Z Cloud: Azure
+2026-12-09T00:08:58.2913502Z ##[endgroup]
+2026-12-09T00:08:58.2915309Z ##[group]Operating System
+2026-12-09T00:08:58.2915993Z Ubuntu
+2026-12-09T00:08:58.2916572Z 24.04.5
+2026-12-09T00:08:58.2917104Z LTS
+2026-12-09T00:08:58.2917613Z ##[endgroup]
+2026-12-09T00:08:58.2918215Z ##[group]Runner Image
+2026-12-09T00:08:58.2919241Z Image: ubuntu-24.04
+2026-12-09T00:08:58.2919891Z Version: 20261129.29.1
+2026-12-09T00:08:58.2921202Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-09T00:08:58.2923189Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-09T00:08:58.2924158Z ##[endgroup]
+2026-12-09T00:08:58.2925299Z ##[group]GITHUB_TOKEN Permissions
+2026-12-09T00:08:58.2927426Z Contents: write
+2026-12-09T00:08:58.2928099Z Metadata: read
+2026-12-09T00:08:58.2928713Z ##[endgroup]
+2026-12-09T00:08:58.2931158Z Secret source: Actions
+2026-12-09T00:08:58.2932217Z Cache mode: write
+2026-12-09T00:08:58.2933150Z Prepare workflow directory
+2026-12-09T00:08:58.3333939Z Prepare all required actions
+2026-12-09T00:08:58.3383142Z Getting action download info
+2026-12-09T00:08:58.7212769Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-09T00:08:58.8578635Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-12-09T00:08:58.9357028Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-09T00:08:59.1424350Z Complete job name: first
+2026-12-09T00:08:59.2281959Z ##[group]Run actions/checkout@v4
+2026-12-09T00:08:59.2282848Z with:
+2026-12-09T00:08:59.2283327Z   ref: 70a4057f04a3a1123cddeaf465cafcdbc57ea6f5
+2026-12-09T00:08:59.2283958Z   sparse-checkout-cone-mode: false
+2026-12-09T00:08:59.2287279Z   sparse-checkout: /experiments/
+/research/P2/WL_CF_02A_PROTOCOLO.md
+/research/P2/WL_CF_02B_PROTOCOLO.md
+/research/P2/WL_CF_02C_PROTOCOLO.md
+/research/P3/RBD_SOURCE_MANIFEST.json
+/evidence/P3/RBD_SOURCE/
+/evidence/P3/P3RF/producer/active/rows-001.json
+/evidence/P2/WL_CF_02B/live-run/manifest.sha256
+/evidence/P2/WL_CF_02B/live-run/retained/preflight.json
+/evidence/P2/WL_CF_02B/live-run/retained/live/checkpoint720.json
+/evidence/P2/WL_CF_02B/audit/manifest.sha256
+/evidence/P2/WL_CF_02B/audit/audit.json
+/evidence/P2/WL_CF_02B/audit/geometry.json
+
+2026-12-09T00:08:59.2290860Z   repository: mxlzz/nilo-worldlab
+2026-12-09T00:08:59.2294475Z   token: ***
+2026-12-09T00:08:59.2294909Z   ssh-strict: true
+2026-12-09T00:08:59.2295366Z   ssh-user: git
+2026-12-09T00:08:59.2295887Z   persist-credentials: true
+2026-12-09T00:08:59.2296375Z   clean: true
+2026-12-09T00:08:59.2296790Z   fetch-depth: 1
+2026-12-09T00:08:59.2297226Z   fetch-tags: false
+2026-12-09T00:08:59.2297670Z   show-progress: true
+2026-12-09T00:08:59.2298121Z   lfs: false
+2026-12-09T00:08:59.2298539Z   submodules: false
+2026-12-09T00:08:59.2299131Z   set-safe-directory: true
+2026-12-09T00:08:59.2299638Z   allow-unsafe-pr-checkout: false
+2026-12-09T00:08:59.2300435Z env:
+2026-12-09T00:08:59.2300978Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-09T00:08:59.2301649Z   OPENBLAS_NUM_THREADS: 1
+2026-12-09T00:08:59.2302116Z   OMP_NUM_THREADS: 1
+2026-12-09T00:08:59.2302555Z   MKL_NUM_THREADS: 1
+2026-12-09T00:08:59.2302987Z ##[endgroup]
+2026-12-09T00:08:59.4818479Z Syncing repository: mxlzz/nilo-worldlab
+2026-12-09T00:08:59.4821287Z ##[group]Getting Git version info
+2026-12-09T00:08:59.4822558Z Working directory is '/home/runner/work/nilo-worldlab/nilo-worldlab'
+2026-12-09T00:08:59.4824429Z [command]/usr/bin/git version
+2026-12-09T00:08:59.4891311Z git version 2.56.1
+2026-12-09T00:08:59.4914735Z ##[endgroup]
+2026-12-09T00:08:59.4932603Z Temporarily overriding HOME='/home/runner/work/_temp/016e3cd9-3489-4c5f-b7b1-95c4fa40fe27' before making global git config changes
+2026-12-09T00:08:59.4935038Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-09T00:08:59.4940806Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nilo-worldlab/nilo-worldlab
+2026-12-09T00:08:59.4993001Z Deleting the contents of '/home/runner/work/nilo-worldlab/nilo-worldlab'
+2026-12-09T00:08:59.4997639Z ##[group]Initializing the repository
+2026-12-09T00:08:59.5002881Z [command]/usr/bin/git init /home/runner/work/nilo-worldlab/nilo-worldlab
+2026-12-09T00:08:59.5112573Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-09T00:08:59.5113923Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-09T00:08:59.5114951Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-09T00:08:59.5115701Z hint: call:
+2026-12-09T00:08:59.5116263Z hint:
+2026-12-09T00:08:59.5116966Z hint: 	git config --global init.defaultBranch <name>
+2026-12-09T00:08:59.5117589Z hint:
+2026-12-09T00:08:59.5118174Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-09T00:08:59.5119803Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-09T00:08:59.5121072Z hint:
+2026-12-09T00:08:59.5121750Z hint: 	git branch -m <name>
+2026-12-09T00:08:59.5122530Z hint:
+2026-12-09T00:08:59.5123523Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-09T00:08:59.5124619Z Initialized empty Git repository in /home/runner/work/nilo-worldlab/nilo-worldlab/.git/
+2026-12-09T00:08:59.5135906Z [command]/usr/bin/git remote add origin https://github.com/mxlzz/nilo-worldlab
+2026-12-09T00:08:59.5196097Z ##[endgroup]
+2026-12-09T00:08:59.5197648Z ##[group]Disabling automatic garbage collection
+2026-12-09T00:08:59.5200263Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-09T00:08:59.5262051Z ##[endgroup]
+2026-12-09T00:08:59.5263478Z ##[group]Setting up auth
+2026-12-09T00:08:59.5270234Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-09T00:08:59.5314966Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-09T00:08:59.5731852Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-09T00:08:59.5765709Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-09T00:08:59.6028106Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-09T00:08:59.6073430Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-09T00:08:59.6333839Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-09T00:08:59.6382886Z ##[endgroup]
+2026-12-09T00:08:59.6384352Z ##[group]Fetching the repository
+2026-12-09T00:08:59.6396802Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --filter=blob:none --depth=1 origin 70a4057f04a3a1123cddeaf465cafcdbc57ea6f5
+2026-12-09T00:08:59.9884602Z From https://github.com/mxlzz/nilo-worldlab
+2026-12-09T00:08:59.9885707Z  * branch            70a4057f04a3a1123cddeaf465cafcdbc57ea6f5 -> FETCH_HEAD
+2026-12-09T00:08:59.9890433Z ##[endgroup]
+2026-12-09T00:08:59.9891861Z ##[group]Determining the checkout info
+2026-12-09T00:08:59.9894065Z ##[endgroup]
+2026-12-09T00:08:59.9896284Z ##[group]Setting up sparse checkout
+2026-12-09T00:08:59.9901598Z [command]/usr/bin/git config core.sparseCheckout true
+2026-12-09T00:08:59.9949992Z [command]/usr/bin/git rev-parse --git-path info/sparse-checkout
+2026-12-09T00:08:59.9983745Z .git/info/sparse-checkout
+2026-12-09T00:08:59.9991914Z ##[endgroup]
+2026-12-09T00:08:59.9992693Z ##[group]Checking out the ref
+2026-12-09T00:08:59.9996282Z [command]/usr/bin/git checkout --progress --force 70a4057f04a3a1123cddeaf465cafcdbc57ea6f5
+2026-12-09T00:09:00.5384574Z Note: switching to '70a4057f04a3a1123cddeaf465cafcdbc57ea6f5'.
+2026-12-09T00:09:00.5385344Z 
+2026-12-09T00:09:00.5385806Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-09T00:09:00.5386486Z changes and commit them, and you can discard any commits you make in this
+2026-12-09T00:09:00.5387153Z state without impacting any branches by switching back to a branch.
+2026-12-09T00:09:00.5387506Z 
+2026-12-09T00:09:00.5387768Z If you want to create a new branch to retain commits you create, you may
+2026-12-09T00:09:00.5388437Z do so (now or later) by using -c with the switch command. Example:
+2026-12-09T00:09:00.5389089Z 
+2026-12-09T00:09:00.5389272Z   git switch -c <new-branch-name>
+2026-12-09T00:09:00.5389589Z 
+2026-12-09T00:09:00.5389785Z Or undo this operation with:
+2026-12-09T00:09:00.5390058Z 
+2026-12-09T00:09:00.5390202Z   git switch -
+2026-12-09T00:09:00.5390382Z 
+2026-12-09T00:09:00.5390915Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-09T00:09:00.5391637Z 
+2026-12-09T00:09:00.5392230Z HEAD is now at 70a4057 Launch frozen CF02C conservative geographic functional contrast
+2026-12-09T00:09:00.5447246Z ##[endgroup]
+2026-12-09T00:09:00.5452336Z [command]/usr/bin/git log -1 --format=%H
+2026-12-09T00:09:00.5487671Z 70a4057f04a3a1123cddeaf465cafcdbc57ea6f5
+2026-12-09T00:09:00.5770504Z ##[group]Run actions/setup-python@v5
+2026-12-09T00:09:00.5770937Z with:
+2026-12-09T00:09:00.5771237Z   python-version: 3.13.18
+2026-12-09T00:09:00.5771600Z   check-latest: false
+2026-12-09T00:09:00.5774481Z   token: ***
+2026-12-09T00:09:00.5774792Z   update-environment: true
+2026-12-09T00:09:00.5775146Z   allow-prereleases: false
+2026-12-09T00:09:00.5775484Z   freethreaded: false
+2026-12-09T00:09:00.5775778Z env:
+2026-12-09T00:09:00.5776141Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-09T00:09:00.5776609Z   OPENBLAS_NUM_THREADS: 1
+2026-12-09T00:09:00.5776931Z   OMP_NUM_THREADS: 1
+2026-12-09T00:09:00.5777224Z   MKL_NUM_THREADS: 1
+2026-12-09T00:09:00.5777514Z ##[endgroup]
+2026-12-09T00:09:00.7245991Z ##[group]Installed versions
+2026-12-09T00:09:00.7289411Z (node:2412) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-09T00:09:00.7291049Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-09T00:09:00.7299614Z Successfully set up CPython (3.13.18)
+2026-12-09T00:09:00.7302439Z ##[endgroup]
+2026-12-09T00:09:00.7491704Z ##[group]Run test "$(git hash-object experiments/wl_cf02c_job.sh)" = e034fc963b75ef93b9fe54ccba797e2356801545
+2026-12-09T00:09:00.7492654Z [36;1mtest "$(git hash-object experiments/wl_cf02c_job.sh)" = e034fc963b75ef93b9fe54ccba797e2356801545[0m
+2026-12-09T00:09:00.7493235Z [36;1mbash experiments/wl_cf02c_job.sh first[0m
+2026-12-09T00:09:00.7558388Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-09T00:09:00.7559268Z env:
+2026-12-09T00:09:00.7559801Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-09T00:09:00.7560520Z   OPENBLAS_NUM_THREADS: 1
+2026-12-09T00:09:00.7561000Z   OMP_NUM_THREADS: 1
+2026-12-09T00:09:00.7561421Z   MKL_NUM_THREADS: 1
+2026-12-09T00:09:00.7561966Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-09T00:09:00.7562853Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-12-09T00:09:00.7563679Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-09T00:09:00.7564526Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-09T00:09:00.7565514Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-09T00:09:00.7566229Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-12-09T00:09:00.7566697Z ##[endgroup]
+2026-12-09T00:10:40.6350666Z 	Socket messages sent: 0
+2026-12-09T00:10:40.6351828Z 	Socket messages received: 0
+2026-12-09T00:10:40.6352341Z 	Signals delivered: 0
+2026-12-09T00:10:40.6352777Z 	Page size (bytes): 4096
+2026-12-09T00:10:40.6353223Z 	Exit status: 0
+2026-12-09T00:10:40.6354632Z {"arm": "opening", "status": "inconclusive", "cases": {}, "error": "FileExistsError(17, 'File exists')", "wall_s": 0.061649339000013015, "peak_rss_kib": 207380, "attempts": 0}
+2026-12-09T00:10:40.6356207Z Command exited with non-zero status 1
+2026-12-09T00:10:40.6357270Z 	Command being timed: "python experiments/wl_cf02c_driver.py produce opening cfwork/opening evidence/P2/WL_CF_02C/first-run/p0"
+2026-12-09T00:10:40.6358377Z 	User time (seconds): 1.62
+2026-12-09T00:10:40.6359038Z 	System time (seconds): 0.15
+2026-12-09T00:10:40.6359522Z 	Percent of CPU this job got: 99%
+2026-12-09T00:10:40.6360075Z 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.79
+2026-12-09T00:10:40.6360659Z 	Average shared text size (kbytes): 0
+2026-12-09T00:10:40.6361166Z 	Average unshared data size (kbytes): 0
+2026-12-09T00:10:40.6361488Z 	Average stack size (kbytes): 0
+2026-12-09T00:10:40.6361785Z 	Average total size (kbytes): 0
+2026-12-09T00:10:40.6362079Z 	Maximum resident set size (kbytes): 207380
+2026-12-09T00:10:40.6362407Z 	Average resident set size (kbytes): 0
+2026-12-09T00:10:40.6362940Z 	Major (requiring I/O) page faults: 0
+2026-12-09T00:10:40.6363531Z 	Minor (reclaiming a frame) page faults: 38170
+2026-12-09T00:10:40.6364112Z 	Voluntary context switches: 15
+2026-12-09T00:10:40.6364594Z 	Involuntary context switches: 11
+2026-12-09T00:10:40.6365056Z 	Swaps: 0
+2026-12-09T00:10:40.6365314Z 	File system inputs: 64
+2026-12-09T00:10:40.6365607Z 	File system outputs: 160
+2026-12-09T00:10:40.6365873Z 	Socket messages sent: 0
+2026-12-09T00:10:40.6366144Z 	Socket messages received: 0
+2026-12-09T00:10:40.6366418Z 	Signals delivered: 0
+2026-12-09T00:10:40.6366661Z 	Page size (bytes): 4096
+2026-12-09T00:10:40.6367057Z 	Exit status: 1
+2026-12-09T00:10:40.6586569Z evidence/P2/WL_CF_02C/first-run/exit.txt: OK
+2026-12-09T00:10:40.6587209Z evidence/P2/WL_CF_02C/first-run/head.txt: OK
+2026-12-09T00:10:40.6587856Z evidence/P2/WL_CF_02C/first-run/lscpu.txt: OK
+2026-12-09T00:10:40.6588441Z evidence/P2/WL_CF_02C/first-run/opening/publication.log: OK
+2026-12-09T00:10:40.6589321Z evidence/P2/WL_CF_02C/first-run/opening/retained/attempts.json: OK
+2026-12-09T00:10:40.6590073Z evidence/P2/WL_CF_02C/first-run/opening/retained/intervention.json: OK
+2026-12-09T00:10:40.6590844Z evidence/P2/WL_CF_02C/first-run/opening/retained/preflight.json: OK
+2026-12-09T00:10:40.6591583Z evidence/P2/WL_CF_02C/first-run/opening/retained/producer-error.log: OK
+2026-12-09T00:10:40.6592868Z evidence/P2/WL_CF_02C/first-run/opening/retained/producer.json: OK
+2026-12-09T00:10:40.6593671Z evidence/P2/WL_CF_02C/first-run/opening/retained/publication.json: OK
+2026-12-09T00:10:40.6594395Z evidence/P2/WL_CF_02C/first-run/p0/independent.json: OK
+2026-12-09T00:10:40.6594976Z evidence/P2/WL_CF_02C/first-run/p0/opening.json: OK
+2026-12-09T00:10:40.6595542Z evidence/P2/WL_CF_02C/first-run/p0/reference.json: OK
+2026-12-09T00:10:40.6596136Z evidence/P2/WL_CF_02C/first-run/p0/result.json: OK
+2026-12-09T00:10:40.6596677Z evidence/P2/WL_CF_02C/first-run/p0/sham.json: OK
+2026-12-09T00:10:40.6597295Z evidence/P2/WL_CF_02C/first-run/parent-audit-rehash.log: OK
+2026-12-09T00:10:40.6609647Z evidence/P2/WL_CF_02C/first-run/parent-live-rehash.log: OK
+2026-12-09T00:10:40.6619666Z evidence/P2/WL_CF_02C/first-run/pip-freeze.txt: OK
+2026-12-09T00:10:40.6620245Z evidence/P2/WL_CF_02C/first-run/python.txt: OK
+2026-12-09T00:10:40.6620825Z evidence/P2/WL_CF_02C/first-run/reference/publication.log: OK
+2026-12-09T00:10:40.6621526Z evidence/P2/WL_CF_02C/first-run/reference/retained/attempts.json: OK
+2026-12-09T00:10:40.6622597Z evidence/P2/WL_CF_02C/first-run/reference/retained/intervention.json: OK
+2026-12-09T00:10:40.6623393Z evidence/P2/WL_CF_02C/first-run/reference/retained/live/checkpoint720.json: OK
+2026-12-09T00:10:40.6624219Z evidence/P2/WL_CF_02C/first-run/reference/retained/live/checkpoint840.json: OK
+2026-12-09T00:10:40.6625031Z evidence/P2/WL_CF_02C/first-run/reference/retained/live/checkpoint930.json: OK
+2026-12-09T00:10:40.6625853Z evidence/P2/WL_CF_02C/first-run/reference/retained/live/checkpoint960.json: OK
+2026-12-09T00:10:40.6626643Z evidence/P2/WL_CF_02C/first-run/reference/retained/live/initial.json: OK
+2026-12-09T00:10:40.6627415Z evidence/P2/WL_CF_02C/first-run/reference/retained/live/last_valid.json: OK
+2026-12-09T00:10:40.6628166Z evidence/P2/WL_CF_02C/first-run/reference/retained/live/law.json: OK
+2026-12-09T00:10:40.6629072Z evidence/P2/WL_CF_02C/first-run/reference/retained/live/result.json: OK
+2026-12-09T00:10:40.6629861Z evidence/P2/WL_CF_02C/first-run/reference/retained/observed/initial.json: OK
+2026-12-09T00:10:40.6630729Z evidence/P2/WL_CF_02C/first-run/reference/retained/observed/last_valid.json: OK
+2026-12-09T00:10:40.6631539Z evidence/P2/WL_CF_02C/first-run/reference/retained/observed/law.json: OK
+2026-12-09T00:10:40.6632303Z evidence/P2/WL_CF_02C/first-run/reference/retained/observed/result.json: OK
+2026-12-09T00:10:40.6633084Z evidence/P2/WL_CF_02C/first-run/reference/retained/packed/index.json: OK
+2026-12-09T00:10:40.6634330Z evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-72-d9d24d64975b075c79d3f6ff426efd99b8c3c644f7585a745fc13b87417d74d0.xz: OK
+2026-12-09T00:10:40.6635991Z evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-73-431f5f3605f8c0232554df5c6133f61fcb05d0b677f38d7d44573b271d8a41a3.xz: OK
+2026-12-09T00:10:40.6637628Z evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-74-a5b525f97dd0a7620058e42c0e7351f3971b42baaaa15c0b62da4596f90439c1.xz: OK
+2026-12-09T00:10:40.6639485Z evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-75-b88af384b44d234881fd013d1ee707c0570acdb9128ef6383edfbd42b1ce9411.xz: OK
+2026-12-09T00:10:40.6641120Z evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-76-c06bf9a9b13f6bd413e9c180150039857361d82413747524a040bf66554770cf.xz: OK
+2026-12-09T00:10:40.6647051Z evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-77-5289198abe51de297128d602f12a33135783503a7e997fc9e665bf90820fde12.xz: OK
+2026-12-09T00:10:40.6654388Z evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-78-095f996d845f557952c79cbace937704b62aef96f0ec635d3212ab8021317317.xz: OK
+2026-12-09T00:10:40.6661668Z evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-79-dacf5f352e7f32d742aa1d71845cacf02bb315a8e7016ae96325887d7488cc47.xz: OK
+2026-12-09T00:10:40.6668631Z evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-80-7dc945ace0c0e48d1fa6002cf79d3f0e687f9339f8322a8762e5181e79a17e2e.xz: OK
+2026-12-09T00:10:40.6676102Z evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-81-58e3994aeba01f10354c2c655b8214e02acf22621556777bfd3ac46911cbcc72.xz: OK
+2026-12-09T00:10:40.6682860Z evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-82-c2c65eecec4100a2acb550813f768689ddfb4081660b7716a73d4bb8c7656a8a.xz: OK
+2026-12-09T00:10:40.6689664Z evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-83-4a500c687bf90566962180eea4d9ce7903eab22b9160ec926289ceec503e1d7a.xz: OK
+2026-12-09T00:10:40.6696662Z evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-84-4485033022d34dd3b1180ca83fe878e34f440003e9ad06fc6a2dd8a09a64820e.xz: OK
+2026-12-09T00:10:40.6703798Z evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-85-8f5d902929b08582de60d5cd19b7068f736cff1551ba7d77845c59f272cf6b31.xz: OK
+2026-12-09T00:10:40.6710913Z evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-86-1d69342cca87479e49ea90813cea35d6878070b117e86589f59046d565efc825.xz: OK
+2026-12-09T00:10:40.6718060Z evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-87-1d74d83ee028dd62cf1f7be2720e73501b3a47031c455824e4bdd0877cbfda41.xz: OK
+2026-12-09T00:10:40.6724980Z evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-88-3cfc9908db55032f011ca41c3a03a6080259b37649939e335f18cb296c754c2a.xz: OK
+2026-12-09T00:10:40.6731769Z evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-89-ab7a48e2a4317fbef2189479f8032673c7a987bf2f88a34c3ef331117895b0c6.xz: OK
+2026-12-09T00:10:40.6737943Z evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-90-7c1305a39ca13a84dc3b797b98f86a31c36b822ebcaafd78737da55aa84019e4.xz: OK
+2026-12-09T00:10:40.6744254Z evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-91-792f1e6cf73e5797ba3ed4843fed88bd566b1a34d7a66ad551dd2761f47c946f.xz: OK
+2026-12-09T00:10:40.6750330Z evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-92-be931ba14b7d3db4c56eb88a23f429306abb650f0002c2baeca76ce90108c091.xz: OK
+2026-12-09T00:10:40.6756081Z evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-93-4757c51c34d0690ae28e59fb7586ef2c6c64ba3daddc4052c7c12414c0ce5010.xz: OK
+2026-12-09T00:10:40.6762040Z evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-94-1b4760520f015dcafb1e6cad4a9cead745282ef14718ed5a3afbfe5ea75efff9.xz: OK
+2026-12-09T00:10:40.6767581Z evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-95-f13851b59e23a2bf027492fe5c5b72081f4c05f68bf9a839bd790877b84e6623.xz: OK
+2026-12-09T00:10:40.6769657Z evidence/P2/WL_CF_02C/first-run/reference/retained/packed/observed-84-511ef63a4992d338f7dc0ed8f47499f2cd65417f0ac59e763960aff292e99dd7.xz: OK
+2026-12-09T00:10:40.6771205Z evidence/P2/WL_CF_02C/first-run/reference/retained/preflight.json: OK
+2026-12-09T00:10:40.6772051Z evidence/P2/WL_CF_02C/first-run/reference/retained/producer.json: OK
+2026-12-09T00:10:40.6772773Z evidence/P2/WL_CF_02C/first-run/reference/retained/provider/source_archive_manifest.json: OK
+2026-12-09T00:10:40.6773965Z evidence/P2/WL_CF_02C/first-run/reference/retained/provider/source_manifest.json: OK
+2026-12-09T00:10:40.6775432Z evidence/P2/WL_CF_02C/first-run/reference/retained/provider/upstream_license.md: OK
+2026-12-09T00:10:40.6776290Z evidence/P2/WL_CF_02C/first-run/reference/retained/publication.json: OK
+2026-12-09T00:10:40.6776780Z evidence/P2/WL_CF_02C/first-run/run.log: OK
+2026-12-09T00:10:40.6777179Z evidence/P2/WL_CF_02C/first-run/sources-after.log: OK
+2026-12-09T00:10:40.6777603Z evidence/P2/WL_CF_02C/first-run/sources.sha256: OK
+2026-12-09T00:10:41.3688093Z [detached HEAD 4396736] Archive CF02C first (status 1)
+2026-12-09T00:10:41.3689038Z  70 files changed, 29591 insertions(+)
+2026-12-09T00:10:41.3689631Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/exit.txt
+2026-12-09T00:10:41.3690440Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/head.txt
+2026-12-09T00:10:41.3691278Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/lscpu.txt
+2026-12-09T00:10:41.3692184Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/manifest.sha256
+2026-12-09T00:10:41.3693531Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/opening/publication.log
+2026-12-09T00:10:41.3695079Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/opening/retained/attempts.json
+2026-12-09T00:10:41.3696089Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/opening/retained/intervention.json
+2026-12-09T00:10:41.3696764Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/opening/retained/preflight.json
+2026-12-09T00:10:41.3697462Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/opening/retained/producer-error.log
+2026-12-09T00:10:41.3698131Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/opening/retained/producer.json
+2026-12-09T00:10:41.3699074Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/opening/retained/publication.json
+2026-12-09T00:10:41.3699781Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/p0/independent.json
+2026-12-09T00:10:41.3700329Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/p0/opening.json
+2026-12-09T00:10:41.3700778Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/p0/reference.json
+2026-12-09T00:10:41.3701205Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/p0/result.json
+2026-12-09T00:10:41.3701794Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/p0/sham.json
+2026-12-09T00:10:41.3702234Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/parent-audit-rehash.log
+2026-12-09T00:10:41.3702700Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/parent-live-rehash.log
+2026-12-09T00:10:41.3703136Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/pip-freeze.txt
+2026-12-09T00:10:41.3703529Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/python.txt
+2026-12-09T00:10:41.3703959Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/publication.log
+2026-12-09T00:10:41.3704463Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/attempts.json
+2026-12-09T00:10:41.3704994Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/intervention.json
+2026-12-09T00:10:41.3705570Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/live/checkpoint720.json
+2026-12-09T00:10:41.3706171Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/live/checkpoint840.json
+2026-12-09T00:10:41.3706748Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/live/checkpoint930.json
+2026-12-09T00:10:41.3707328Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/live/checkpoint960.json
+2026-12-09T00:10:41.3707994Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/live/initial.json
+2026-12-09T00:10:41.3708544Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/live/last_valid.json
+2026-12-09T00:10:41.3709334Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/live/law.json
+2026-12-09T00:10:41.3709858Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/live/result.json
+2026-12-09T00:10:41.3710419Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/observed/initial.json
+2026-12-09T00:10:41.3711003Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/observed/last_valid.json
+2026-12-09T00:10:41.3711567Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/observed/law.json
+2026-12-09T00:10:41.3712114Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/observed/result.json
+2026-12-09T00:10:41.3712659Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/packed/index.json
+2026-12-09T00:10:41.3713453Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-72-d9d24d64975b075c79d3f6ff426efd99b8c3c644f7585a745fc13b87417d74d0.xz
+2026-12-09T00:10:41.3714477Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-73-431f5f3605f8c0232554df5c6133f61fcb05d0b677f38d7d44573b271d8a41a3.xz
+2026-12-09T00:10:41.3715502Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-74-a5b525f97dd0a7620058e42c0e7351f3971b42baaaa15c0b62da4596f90439c1.xz
+2026-12-09T00:10:41.3716928Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-75-b88af384b44d234881fd013d1ee707c0570acdb9128ef6383edfbd42b1ce9411.xz
+2026-12-09T00:10:41.3719104Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-76-c06bf9a9b13f6bd413e9c180150039857361d82413747524a040bf66554770cf.xz
+2026-12-09T00:10:41.3721239Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-77-5289198abe51de297128d602f12a33135783503a7e997fc9e665bf90820fde12.xz
+2026-12-09T00:10:41.3723265Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-78-095f996d845f557952c79cbace937704b62aef96f0ec635d3212ab8021317317.xz
+2026-12-09T00:10:41.3725267Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-79-dacf5f352e7f32d742aa1d71845cacf02bb315a8e7016ae96325887d7488cc47.xz
+2026-12-09T00:10:41.3727337Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-80-7dc945ace0c0e48d1fa6002cf79d3f0e687f9339f8322a8762e5181e79a17e2e.xz
+2026-12-09T00:10:41.3729733Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-81-58e3994aeba01f10354c2c655b8214e02acf22621556777bfd3ac46911cbcc72.xz
+2026-12-09T00:10:41.3731792Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-82-c2c65eecec4100a2acb550813f768689ddfb4081660b7716a73d4bb8c7656a8a.xz
+2026-12-09T00:10:41.3733116Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-83-4a500c687bf90566962180eea4d9ce7903eab22b9160ec926289ceec503e1d7a.xz
+2026-12-09T00:10:41.3734146Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-84-4485033022d34dd3b1180ca83fe878e34f440003e9ad06fc6a2dd8a09a64820e.xz
+2026-12-09T00:10:41.3735377Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-85-8f5d902929b08582de60d5cd19b7068f736cff1551ba7d77845c59f272cf6b31.xz
+2026-12-09T00:10:41.3736417Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-86-1d69342cca87479e49ea90813cea35d6878070b117e86589f59046d565efc825.xz
+2026-12-09T00:10:41.3737436Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-87-1d74d83ee028dd62cf1f7be2720e73501b3a47031c455824e4bdd0877cbfda41.xz
+2026-12-09T00:10:41.3738448Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-88-3cfc9908db55032f011ca41c3a03a6080259b37649939e335f18cb296c754c2a.xz
+2026-12-09T00:10:41.3739689Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-89-ab7a48e2a4317fbef2189479f8032673c7a987bf2f88a34c3ef331117895b0c6.xz
+2026-12-09T00:10:41.3740712Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-90-7c1305a39ca13a84dc3b797b98f86a31c36b822ebcaafd78737da55aa84019e4.xz
+2026-12-09T00:10:41.3741738Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-91-792f1e6cf73e5797ba3ed4843fed88bd566b1a34d7a66ad551dd2761f47c946f.xz
+2026-12-09T00:10:41.3742763Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-92-be931ba14b7d3db4c56eb88a23f429306abb650f0002c2baeca76ce90108c091.xz
+2026-12-09T00:10:41.3743790Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-93-4757c51c34d0690ae28e59fb7586ef2c6c64ba3daddc4052c7c12414c0ce5010.xz
+2026-12-09T00:10:41.3744813Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-94-1b4760520f015dcafb1e6cad4a9cead745282ef14718ed5a3afbfe5ea75efff9.xz
+2026-12-09T00:10:41.3745831Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/packed/live-95-f13851b59e23a2bf027492fe5c5b72081f4c05f68bf9a839bd790877b84e6623.xz
+2026-12-09T00:10:41.3746873Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/packed/observed-84-511ef63a4992d338f7dc0ed8f47499f2cd65417f0ac59e763960aff292e99dd7.xz
+2026-12-09T00:10:41.3747851Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/preflight.json
+2026-12-09T00:10:41.3748402Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/producer.json
+2026-12-09T00:10:41.3749257Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/provider/source_archive_manifest.json
+2026-12-09T00:10:41.3749928Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/provider/source_manifest.json
+2026-12-09T00:10:41.3750561Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/provider/upstream_license.md
+2026-12-09T00:10:41.3751140Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/reference/retained/publication.json
+2026-12-09T00:10:41.3751597Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/run.log
+2026-12-09T00:10:41.3751999Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/sources-after.log
+2026-12-09T00:10:41.3752420Z  create mode 100644 evidence/P2/WL_CF_02C/first-run/sources.sha256
+2026-12-09T00:10:44.5261628Z To https://github.com/mxlzz/nilo-worldlab
+2026-12-09T00:10:44.5262067Z    70a4057..4396736  HEAD -> research/wl-cf-02c
+2026-12-09T00:10:44.5323501Z ##[error]Process completed with exit code 1.
+2026-12-09T00:10:44.5411687Z ##[group]Run actions/upload-artifact@v4
+2026-12-09T00:10:44.5411977Z with:
+2026-12-09T00:10:44.5412176Z   name: cf02c-first-recovery
+2026-12-09T00:10:44.5412448Z   path: evidence/P2/WL_CF_02C/first-run/
+cfwork/
+
+2026-12-09T00:10:44.5412743Z   retention-days: 1
+2026-12-09T00:10:44.5413163Z   if-no-files-found: warn
+2026-12-09T00:10:44.5413588Z   compression-level: 6
+2026-12-09T00:10:44.5413914Z   overwrite: false
+2026-12-09T00:10:44.5414133Z   include-hidden-files: false
+2026-12-09T00:10:44.5414359Z env:
+2026-12-09T00:10:44.5414608Z   NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+2026-12-09T00:10:44.5414936Z   OPENBLAS_NUM_THREADS: 1
+2026-12-09T00:10:44.5415150Z   OMP_NUM_THREADS: 1
+2026-12-09T00:10:44.5415349Z   MKL_NUM_THREADS: 1
+2026-12-09T00:10:44.5415613Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-09T00:10:44.5416041Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-12-09T00:10:44.5416513Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-09T00:10:44.5416891Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-09T00:10:44.5417265Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-09T00:10:44.5417642Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-12-09T00:10:44.5417952Z ##[endgroup]
+2026-12-09T00:10:44.7140013Z (node:2567) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-09T00:10:44.7140723Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-09T00:10:44.8718502Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-09T00:10:44.8721500Z The least common ancestor is /home/runner/work/nilo-worldlab/nilo-worldlab. This will be the root directory of the artifact
+2026-12-09T00:10:44.8722627Z With the provided path, there will be 843 files uploaded
+2026-12-09T00:10:44.8727471Z Artifact name is valid!
+2026-12-09T00:10:44.8728274Z Root directory input is valid!
+2026-12-09T00:10:45.2657021Z Beginning upload of artifact content to blob storage
+2026-12-09T00:10:45.6119146Z (node:2567) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-09T00:10:46.5838503Z Uploaded bytes 8388608
+2026-12-09T00:10:46.7917078Z Uploaded bytes 16777216
+2026-12-09T00:10:46.9909584Z Uploaded bytes 25165824
+2026-12-09T00:10:47.0999796Z Uploaded bytes 33554432
+2026-12-09T00:10:47.2845874Z Uploaded bytes 41943040
+2026-12-09T00:10:47.3543297Z Uploaded bytes 50331648
+2026-12-09T00:10:47.6335271Z Uploaded bytes 58720256
+2026-12-09T00:10:47.8780347Z Uploaded bytes 67108864
+2026-12-09T00:10:48.3960146Z Uploaded bytes 75497472
+2026-12-09T00:10:49.1135801Z Uploaded bytes 83886080
+2026-12-09T00:10:49.6528362Z Uploaded bytes 92274688
+2026-12-09T00:10:50.0977981Z Uploaded bytes 100663296
+2026-12-09T00:10:50.1911657Z Uploaded bytes 109051904
+2026-12-09T00:10:50.3226527Z Uploaded bytes 110588893
+2026-12-09T00:10:50.4035232Z Finished uploading artifact content to blob storage!
+2026-12-09T00:10:50.4038263Z SHA256 digest of uploaded artifact zip is 11115e7fd91fba4af8f09ceaacba09f6bc62b5c59c01af7919418b0766b02d6d
+2026-12-09T00:10:50.4040966Z Finalizing artifact upload
+2026-12-09T00:10:50.9352747Z Artifact cf02c-first-recovery.zip successfully finalized. Artifact ID 16232318287
+2026-12-09T00:10:50.9353532Z Artifact cf02c-first-recovery has been successfully uploaded! Final size is 110588893 bytes. Artifact ID is 16232318287
+2026-12-09T00:10:50.9362609Z Artifact download URL: https://github.com/mxlzz/nilo-worldlab/actions/runs/48193337174/artifacts/16232318287
+2026-12-09T00:10:50.9654277Z Post job cleanup.
+2026-12-09T00:10:51.0551883Z [command]/usr/bin/git version
+2026-12-09T00:10:51.0597400Z git version 2.56.1
+2026-12-09T00:10:51.0641904Z Temporarily overriding HOME='/home/runner/work/_temp/e1881eac-36af-4960-a712-55356549844e' before making global git config changes
+2026-12-09T00:10:51.0643334Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-09T00:10:51.0647047Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nilo-worldlab/nilo-worldlab
+2026-12-09T00:10:51.0690224Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-09T00:10:51.0729594Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-09T00:10:51.1019636Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-09T00:10:51.1069736Z http.https://github.com/.extraheader
+2026-12-09T00:10:51.1078945Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-09T00:10:51.1129887Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-09T00:10:51.1408672Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-09T00:10:51.1455180Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-09T00:10:51.1897083Z Cleaning up orphan processes
+2026-12-09T00:10:51.2278210Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
