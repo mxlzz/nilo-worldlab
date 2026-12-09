@@ -1,0 +1,48 @@
+{
+  "status": "retrospective_arithmetic_only",
+  "source_commit": "e9f41aceb86a6c392fd37d3309befd99b3e61a32",
+  "outlet": [
+    8
+  ],
+  "physical_advances": 0,
+  "solves": 0,
+  "method": "JS coordinator; equivalent script retained, not run as node file",
+  "records": [
+    {
+      "path": "init/reference.json",
+      "blob": "3bb37d09b35337a284f4796cf90330bf7a1ec44f",
+      "owner": "0098eb3d66e1318983b6f9b570d4366f30e76179e5bfc3bc93ae759c2d58873b",
+      "capacity_m3": 0.9076620449859796,
+      "max_depth_m": 0.04903551948951579,
+      "nodes_1mm": 7,
+      "water_total_m3": 35.999999999999936,
+      "water_in_mask_m3": 1.12,
+      "z_min": 1.0582996428853917,
+      "z_max": 1.8329689948827692
+    },
+    {
+      "path": "fixed/checkpoint.json",
+      "blob": "d12105dd8b729dbfbaaa5147fa77292e804a2ceb",
+      "owner": "c3222a93cb4fa9d020bc87995801dbe039f8fe2cb08e8fb00044f52b8a953c3a",
+      "capacity_m3": 3.5831080827353876,
+      "max_depth_m": 0.11978697461865817,
+      "nodes_1mm": 18,
+      "water_total_m3": 32.533832049560004,
+      "water_in_mask_m3": 12.385347036763081,
+      "z_min": 1.036144143035541,
+      "z_max": 1.832968786081208
+    },
+    {
+      "path": "phase240/checkpoint.json",
+      "blob": "c47f07ed765bd24cfb39df4625599c9c0f919942",
+      "owner": "c6ac85fcece0c792a5627fa780d130bbc95e067bd1e58697b89a70a8bc2ed162",
+      "capacity_m3": 3.583318366971765,
+      "max_depth_m": 0.11990461117759565,
+      "nodes_1mm": 18,
+      "water_total_m3": 32.53895621726503,
+      "water_in_mask_m3": 12.388082275239668,
+      "z_min": 1.0360293967992267,
+      "z_max": 1.8329687897961842
+    }
+  ]
+}
