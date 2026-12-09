@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "ready",
   "stage": "E8",
-  "current_task": "WL_CF_02C_geographic_function",
-  "next_action": "CF02B PASS limitado research/P2/WL_CF_02B_DICTAMEN.md; CF02C diseñar contraste causal funcional desde CP720 live en 5c8586b2549ae4a2bb781b3359f23ddbb7e894d7 (owner bc212ee2), geometría en 13bacc96ed39427b644905cbfcf865cd528df8ca. Evaluar factibilidad perturbación localizada conservativa del umbral de depresión vs sham y referencia, mantener inventario, causalidad, forcing, máscara común/balance y prerregistrar umbrales/población/costo antes de física. No repetir horizonte por inercia ni SR09C; si no factible, justificar alternativa. G intacto, E7/E8 abiertas, no emergencia funcional aún.",
-  "scientific_next": "WL_CF_02C_geographic_function",
+  "current_task": "WL_CF_02C_integrated_audit_and_execution",
+  "next_action": "CF02C rama research/wl-cf-02c HEAD 89994e8aed68441c9ffca2484d4aab048dd43db6 protocolo a86a07a4, P0 intervención e990ff0d, modelo horizonte960 66968e72 y driver d15c9043 escritos y releídos (sin ejecutar). Minimax estático CP720 ref10.26608/opening4.59055/sham10.40899m3. Completar auditor evento independiente/filas/máscara común36 y balance firmado, geom, workflow/retención; P0 antes de física; 751 intentos max/3 runners gratuitos seriales, G2 congelado .05m3 vs ambos y sham<=.025m3. No modificar criterios, no rerun históricos, G/CF02A/B intactos, E7/E8 abiertas.",
+  "scientific_next": "WL_CF_02C_integrated_audit_and_execution",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -601,7 +601,9 @@
     "https://github.com/mxlzz/nilo-worldlab/blob/c6f4847e63a99db84f12a5c76754a696eeef0545/research/P2/WL_CF_02B_PROTOCOLO.md",
     "https://github.com/mxlzz/nilo-worldlab/commit/60577ffabc4246e07d741c7cf4fce2af32cbd8a6",
     "research/P2/WL_CF_02B_DICTAMEN.md",
-    "https://github.com/mxlzz/nilo-worldlab/tree/13bacc96ed39427b644905cbfcf865cd528df8ca/evidence/P2/WL_CF_02B"
+    "https://github.com/mxlzz/nilo-worldlab/tree/13bacc96ed39427b644905cbfcf865cd528df8ca/evidence/P2/WL_CF_02B",
+    "https://github.com/mxlzz/nilo-worldlab/blob/479bbf213fcfce915852b1a5e82341361a495c5a/research/P2/WL_CF_02C_PROTOCOLO.md",
+    "https://github.com/mxlzz/nilo-worldlab/commit/89994e8aed68441c9ffca2484d4aab048dd43db6"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -674,7 +676,7 @@
     "research/P2/WL_CF_02A_DICTAMEN.md",
     "research/P2/WL_CF_02B_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "2c295227afa4cdf968dde89caa4b85d4b5038cbf",
+  "last_confirmed_non_state_write": "c4b221c078587fd51b13bace89ee53ea98fcd23c",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
