@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-worldlab",
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
-  "status": "waiting",
+  "status": "ready",
   "stage": "E8",
-  "current_task": "WL_CF_02C_function_readback",
-  "next_action": "Reconciliar CF02C workflow commit70a4057f04a3a1123cddeaf465cafcdbc57ea6f5 rama research/wl-cf-02c run48193337174 in_progress. P0 antes de dinámica, tres jobs seriales, 751 intentos máximo. Verificar intervención/DFR/BFS y sham G0, manifest/retención, G1/G3/G4 y G2 export .05m3 vs ambos sham<=.025m3, máscara común balance. Si falla preservar prefijo y fallback, no duplicar por latencia ni cambiar gates. G/CF02A/B intactos, E7/E8 abiertas.",
-  "scientific_next": "WL_CF_02C_function_readback",
+  "current_task": "WL_CF_02C_instrument_recovery",
+  "next_action": "Preparar recuperación CF02C desde archivo439673618fb9e3a96b0ebd7c757e0e151769e003; rehash y auditar población, aislar cwd proveedor, preservar referencia241 y P0 PASS, ejecutar sólo opening240+sham240+replay30 si arnés validado (510 restantes/751 acumulados); replay interhost exacto, registrar perfil sin relajar gates; G1/G2/G3/G4 pendientes, no repetir referencia ni sobrescribir archivo. Ver research/P2/WL_CF_02C_INCIDENCIA_1.md.",
+  "scientific_next": "WL_CF_02C_instrument_recovery",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -604,7 +604,10 @@
     "https://github.com/mxlzz/nilo-worldlab/tree/13bacc96ed39427b644905cbfcf865cd528df8ca/evidence/P2/WL_CF_02B",
     "https://github.com/mxlzz/nilo-worldlab/blob/479bbf213fcfce915852b1a5e82341361a495c5a/research/P2/WL_CF_02C_PROTOCOLO.md",
     "https://github.com/mxlzz/nilo-worldlab/commit/89994e8aed68441c9ffca2484d4aab048dd43db6",
-    "https://github.com/mxlzz/nilo-worldlab/commit/70a4057f04a3a1123cddeaf465cafcdbc57ea6f5"
+    "https://github.com/mxlzz/nilo-worldlab/commit/70a4057f04a3a1123cddeaf465cafcdbc57ea6f5",
+    "https://github.com/mxlzz/nilo-worldlab/tree/439673618fb9e3a96b0ebd7c757e0e151769e003/evidence/P2/WL_CF_02C/first-run",
+    "evidence/P2/WL_CF_02C_incident/job-147926565057.log",
+    "research/P2/WL_CF_02C_INCIDENCIA_1.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -675,9 +678,10 @@
     "research/P2/WL_SR_09C_A_DICTAMEN.md",
     "research/P2/WL_CF_01_REFERENCIA_FISICA.md",
     "research/P2/WL_CF_02A_DICTAMEN.md",
-    "research/P2/WL_CF_02B_DICTAMEN.md"
+    "research/P2/WL_CF_02B_DICTAMEN.md",
+    "research/P2/WL_CF_02C_INCIDENCIA_1.md"
   ],
-  "last_confirmed_non_state_write": "89f109fe8570683d94909836e3403159804469eb",
+  "last_confirmed_non_state_write": "b91a992e0b5c2542db936c9c3066ef19be404a86",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -705,13 +709,18 @@
     {
       "id": "WL_CF_02C",
       "branch": "research/wl-cf-02c",
-      "head_sha": "70a4057f04a3a1123cddeaf465cafcdbc57ea6f5",
-      "status": "in_progress",
+      "head_sha": "439673618fb9e3a96b0ebd7c757e0e151769e003",
+      "status": "failed_instrument_recovery_pending",
       "run_id": 48193337174,
       "workflow": ".github/workflows/worldlab-wl-cf-02c.yml",
       "physical_attempts_max": 751,
-      "physical_advances_confirmed": 0,
-      "max_jobs": 3
+      "physical_advances_confirmed": 241,
+      "max_jobs": 3,
+      "remaining_attempts_max": 510,
+      "first_run_conclusion": "failure",
+      "p0": "passed",
+      "reference": "producer_passed_audit_pending",
+      "opening_attempts": 0
     }
   ]
 }
