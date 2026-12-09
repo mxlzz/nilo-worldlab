@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-worldlab",
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
-  "status": "waiting",
+  "status": "ready",
   "stage": "E8",
-  "current_task": "WL_W4_1_scale_readback",
-  "next_action": "Reconciliar W4.1 run48328129921, 360 intentos máx, verificar G0–G3 y comparación histórica descriptiva, guard W3 intacto, restart/observación, índices ZIP y costo por componente mismo host; si PASS limitado pin 47/270, no cerrar W4 ni sustituir horizonte W3/W1. Si falla preservar prefijo, diagnóstico acotado, no relanzar por latencia. W2 próxima capacidad material, no Rust hasta cuello real, CF02C suspendido.",
-  "scientific_next": "WL_W4_1_scale_readback",
+  "current_task": "WL_W2_1_active_layer_contract",
+  "next_action": "Diseñar e implementar W2.1 prospectiva desde epoch0 W3.1 (225 core): interfaz activa .2m, reclassificación conservativa de Mu/Ms y U/S tras transporte sólido antes de infiltración/recarga, B/SC dinámicos derivados, preservar E/z y único owner, comparar control W3 fijo y variante con fixtures, preregistrar gates/horizonte/presupuesto/replay. Cribado retrospectivo no confirmatorio archivado, no transferir CP histórico ni inferir roca/fractura/p. Si contrato no viable, no-go. W4.1 pin 2025 core/270, W3.1/W1.1 retenidos, Rust diferido a persistencia medida, CF02C suspendido.",
+  "scientific_next": "WL_W2_1_active_layer_contract",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -628,7 +628,12 @@
     "https://github.com/mxlzz/nilo-worldlab/tree/f543bca30a5d8d6ec4a665fbe7eb12afe24c39b2/evidence/W3",
     "research/P2/WL_W4_1_PRIORIDAD.md",
     "https://github.com/mxlzz/nilo-worldlab/blob/fd11116b5478fd2fe345b91767d1b00c7da5272d/research/P2/WL_W4_1_PROTOCOLO.md",
-    "https://github.com/mxlzz/nilo-worldlab/actions/runs/48328129921"
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/48328129921",
+    "research/P2/WL_W4_1_DICTAMEN.md",
+    "https://github.com/mxlzz/nilo-worldlab/tree/27bf28ddbf5e96103038a1cc51dd998f6d196e67/evidence/W4",
+    "research/P2/WL_TECH_001_RUST_W4.md",
+    "research/P2/WL_W2_1_SELECCION.md",
+    "evidence/W2/W2_1_screen.json"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -708,9 +713,12 @@
     "research/P2/WL_TECH_001_RUST.md",
     "research/P2/WL_W2_W3_PRIORIDAD.md",
     "research/P2/WL_W3_1_DICTAMEN.md",
-    "research/P2/WL_W4_1_PRIORIDAD.md"
+    "research/P2/WL_W4_1_PRIORIDAD.md",
+    "research/P2/WL_W4_1_DICTAMEN.md",
+    "research/P2/WL_TECH_001_RUST_W4.md",
+    "research/P2/WL_W2_1_SELECCION.md"
   ],
-  "last_confirmed_non_state_write": "f49454eec94b9a2576ae1ce4af879de1598db6ed",
+  "last_confirmed_non_state_write": "f310edd1307f715558c29968c1b098fc5f1655ce",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -734,46 +742,30 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-09",
-  "active_units": [
-    {
-      "id": "WL_W4_1",
-      "branch": "research/wl-w4-scale",
-      "head_sha": "fd11116b5478fd2fe345b91767d1b00c7da5272d",
-      "status": "in_progress",
-      "run_id": 48328129921,
-      "workflow": ".github/workflows/worldlab-wl-w4-scale.yml",
-      "physical_attempts_max": 360,
-      "physical_advances_confirmed": 0,
-      "max_jobs": 1,
-      "seed": 2606120901,
-      "sizes": [
-        17,
-        47
-      ]
-    }
-  ],
+  "active_units": [],
   "roadmap": {
     "adr": "research/P2/ADR-WL-0003_MUNDO_ACUMULATIVO.md",
-    "version": "W4",
+    "version": "W2",
     "reference_candidate": "CF02B",
     "fallback": "G/E81RC",
     "W0": "passed_limited",
     "W1": "passed_limited",
-    "W2": "deferred_pending_material_contract",
+    "W2": "ready_active_layer_contract",
     "W3": "partial_passed_limited",
-    "W4": "scale_profile_in_progress",
+    "W4": "partial_scale_passed_limited",
     "W5": "pending",
     "reference": {
-      "version": "W3.1",
-      "commit": "f543bca30a5d8d6ec4a665fbe7eb12afe24c39b2",
-      "recipe": "research/P2/WL_W3_REFERENCE.md",
+      "version": "W4.1",
+      "commit": "27bf28ddbf5e96103038a1cc51dd998f6d196e67",
+      "recipe": "research/P2/WL_W4_REFERENCE.md",
       "status": "reversible_pass_limited",
-      "previous": "93f0ac36fab16698d528228d406b028d07f3f5d1",
-      "scope": "225 core, seed2606120901, horizon480; W1.1 separate coverage two seeds/960"
+      "previous": "f543bca30a5d8d6ec4a665fbe7eb12afe24c39b2",
+      "scope": "2025 core, seed2606120901, horizon270; W3.1 separate 225/480; W1.1 two seeds/960"
     },
     "technology_review": {
-      "rust": "defer_hybrid_until_measured_bottleneck",
-      "record": "research/P2/WL_TECH_001_RUST.md"
+      "rust": "defer_hybrid_prioritize_persistence_if_needed",
+      "record": "research/P2/WL_TECH_001_RUST.md",
+      "profile": "research/P2/WL_TECH_001_RUST_W4.md"
     }
   },
   "suspended_units": [
