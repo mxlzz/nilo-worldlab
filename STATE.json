@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-worldlab",
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
-  "status": "waiting",
+  "status": "ready",
   "stage": "E8",
-  "current_task": "WL_W2_1_active_layer_readback",
-  "next_action": "Reconciliar W2.1 run48330626341 y gates G0–G4, 510 intentos max, control W3 fijo240 y activo240+30 replay, balance/reclasificación, contraste causal, persistencia y costo; si PASS pin limitado W2.1, conservar W4.1/W3.1/W1.1; si fallo preservar prefijo y diagnóstico acotado sin relajar gates ni repetir por latencia. CF02C suspendido, Rust diferido.",
-  "scientific_next": "WL_W2_1_active_layer_readback",
+  "current_task": "WL_W2_2_consolidated_functional_contract",
+  "next_action": "Diseñar campaña agrupada W2.2: continuar seed A desde CP240 con ley W2.1 exacta hasta480, segunda seed W1 prospectiva para W2, generación inicial explícita, validar horizonte/actividad/diversidad/continuidad; contrastar posibilidad de control no_sediment para organización funcional E7, prerregistrar antes de avances, no cambiar gates ni inferir retención por capacidad. W4.1, W3.1, W1.1 pins separados; CF02C suspendido; Rust diferido.",
+  "scientific_next": "WL_W2_2_consolidated_functional_contract",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -635,7 +635,11 @@
     "research/P2/WL_W2_1_SELECCION.md",
     "evidence/W2/W2_1_screen.json",
     "https://github.com/mxlzz/nilo-worldlab/blob/ae0739daa1926ca163b9748839eb0c42a716ee11/research/P2/WL_W2_1_PROTOCOLO.md",
-    "https://github.com/mxlzz/nilo-worldlab/actions/runs/48330626341"
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/48330626341",
+    "research/P2/WL_W2_1_DICTAMEN.md",
+    "https://github.com/mxlzz/nilo-worldlab/tree/e9f41aceb86a6c392fd37d3309befd99b3e61a32/evidence/W2",
+    "research/P2/WL_W2_2_PRIORIDAD.md",
+    "evidence/W2/W2_1_geometry_screen.json"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -718,9 +722,11 @@
     "research/P2/WL_W4_1_PRIORIDAD.md",
     "research/P2/WL_W4_1_DICTAMEN.md",
     "research/P2/WL_TECH_001_RUST_W4.md",
-    "research/P2/WL_W2_1_SELECCION.md"
+    "research/P2/WL_W2_1_SELECCION.md",
+    "research/P2/WL_W2_1_DICTAMEN.md",
+    "research/P2/WL_W2_2_PRIORIDAD.md"
   ],
-  "last_confirmed_non_state_write": "738e4a957add38bd12d8a97b86c3626daa7a67fa",
+  "last_confirmed_non_state_write": "aeede4f14a2c2f8d254f195833071c8962896c2b",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -744,20 +750,7 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-09",
-  "active_units": [
-    {
-      "id": "WL_W2_1",
-      "branch": "research/wl-w2-active-layer",
-      "head_sha": "ae0739daa1926ca163b9748839eb0c42a716ee11",
-      "status": "in_progress",
-      "run_id": 48330626341,
-      "workflow": ".github/workflows/worldlab-wl-w2-active-layer.yml",
-      "physical_attempts_max": 510,
-      "physical_advances_confirmed": 0,
-      "max_jobs": 1,
-      "seed": 2606120901
-    }
-  ],
+  "active_units": [],
   "roadmap": {
     "adr": "research/P2/ADR-WL-0003_MUNDO_ACUMULATIVO.md",
     "version": "W2",
@@ -765,17 +758,18 @@
     "fallback": "G/E81RC",
     "W0": "passed_limited",
     "W1": "passed_limited",
-    "W2": "active_layer_in_progress",
+    "W2": "partial_active_layer_passed_limited",
     "W3": "partial_passed_limited",
     "W4": "partial_scale_passed_limited",
     "W5": "pending",
     "reference": {
-      "version": "W4.1",
-      "commit": "27bf28ddbf5e96103038a1cc51dd998f6d196e67",
-      "recipe": "research/P2/WL_W4_REFERENCE.md",
+      "version": "W2.1",
+      "commit": "e9f41aceb86a6c392fd37d3309befd99b3e61a32",
+      "recipe": "research/P2/WL_W2_REFERENCE.md",
       "status": "reversible_pass_limited",
       "previous": "f543bca30a5d8d6ec4a665fbe7eb12afe24c39b2",
-      "scope": "2025 core, seed2606120901, horizon270; W3.1 separate 225/480; W1.1 two seeds/960"
+      "scope": "225 core, seed2606120901, horizon240; W4.1 separate 2025/270, W3.1 225/480, W1.1 two seeds/960",
+      "scale_reference": "27bf28ddbf5e96103038a1cc51dd998f6d196e67"
     },
     "technology_review": {
       "rust": "defer_hybrid_prioritize_persistence_if_needed",
