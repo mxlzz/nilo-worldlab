@@ -1,0 +1,76 @@
+name: WorldLab W0 reference interface
+on:
+  push:
+    branches: [research/wl-w0-reference]
+    paths: [.github/workflows/worldlab-wl-w0-reference.yml]
+permissions:
+  contents: write
+concurrency:
+  group: worldlab-w0-reference
+  cancel-in-progress: false
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P2/WL_CF_02B_PROTOCOLO.md
+            /research/P2/WL_W0_1_PROTOCOLO.md
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/
+            /evidence/P2/WL_CF_02B/live-run/retained/preflight.json
+            /evidence/P2/WL_CF_02B/live-run/retained/live/checkpoint690.json
+            /evidence/P2/WL_CF_02B/live-run/retained/live/checkpoint720.json
+            /evidence/P2/WL_CF_02B/live-run/manifest.sha256
+            /evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+            /evidence/W0/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: W0 bounded interface regression and durable evidence
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/W0/W0_1
+          test ! -e "$d"
+          mkdir -p "$d"
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          lscpu > "$d/lscpu.txt"
+          sha256sum experiments/*.py research/P2/WL_CF_02B_PROTOCOLO.md research/P2/WL_W0_1_PROTOCOLO.md research/P3/RBD_SOURCE_MANIFEST.json evidence/P3/RBD_SOURCE/* evidence/P2/WL_CF_02B/live-run/pip-freeze.txt > "$d/sources.sha256"
+          export d
+          status=0
+          timeout --kill-after=5s 220s bash -c '
+            set -euo pipefail
+            python -m pip install --only-binary=:all: -r evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+            python -m pip freeze > "$d/pip-freeze.txt"
+            python -m py_compile experiments/wl_w0_cli.py experiments/wl_w0_smoke.py
+            /usr/bin/time -v python experiments/wl_w0_smoke.py "$d"
+          ' > "$d/run.log" 2>&1 || status=$?
+          sha256sum -c "$d/sources.sha256" > "$d/sources-after.log" || status=1
+          printf '%s\n' "$status" > "$d/exit.txt"
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add --sparse "$d"
+          git commit -m "Archive W0 interface regression (status $status)"
+          git push origin HEAD:research/wl-w0-reference
+          tail -n 20 "$d/run.log"
+          exit "$status"
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: w0-interface-recovery
+          path: evidence/W0/W0_1/
+          retention-days: 1
