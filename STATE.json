@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-worldlab",
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
-  "status": "waiting",
+  "status": "ready",
   "stage": "E8",
-  "current_task": "WL_CF_02B_multicycle_readback",
-  "next_action": "CF02B run48190440049 live/replay SUCCESS archivo 5c8586b2549ae4a2bb781b3359f23ddbb7e894d7, 511 intentos confirmados por productor/consumidor, P0 PASS, 1533 miembros/52 chunks. Control en ejecución última consulta y auditoría pendiente. Reconciliar control y auditoría, G1–G4/geom y manifest, no duplicar ni declarar PASS antes de readback. Total<=991 intentos, G/CF02A intactos.",
-  "scientific_next": "WL_CF_02B_multicycle_readback",
+  "current_task": "WL_CF_02C_geographic_function",
+  "next_action": "CF02B PASS limitado research/P2/WL_CF_02B_DICTAMEN.md; CF02C diseñar contraste causal funcional desde CP720 live en 5c8586b2549ae4a2bb781b3359f23ddbb7e894d7 (owner bc212ee2), geometría en 13bacc96ed39427b644905cbfcf865cd528df8ca. Evaluar factibilidad perturbación localizada conservativa del umbral de depresión vs sham y referencia, mantener inventario, causalidad, forcing, máscara común/balance y prerregistrar umbrales/población/costo antes de física. No repetir horizonte por inercia ni SR09C; si no factible, justificar alternativa. G intacto, E7/E8 abiertas, no emergencia funcional aún.",
+  "scientific_next": "WL_CF_02C_geographic_function",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -599,7 +599,9 @@
     "research/P2/WL_CF_02A_DICTAMEN.md",
     "https://github.com/mxlzz/nilo-worldlab/tree/1ff16a4be7476fcabf69f9c07c6ea96f457ff604/evidence/P2/WL_CF_02A_R",
     "https://github.com/mxlzz/nilo-worldlab/blob/c6f4847e63a99db84f12a5c76754a696eeef0545/research/P2/WL_CF_02B_PROTOCOLO.md",
-    "https://github.com/mxlzz/nilo-worldlab/commit/60577ffabc4246e07d741c7cf4fce2af32cbd8a6"
+    "https://github.com/mxlzz/nilo-worldlab/commit/60577ffabc4246e07d741c7cf4fce2af32cbd8a6",
+    "research/P2/WL_CF_02B_DICTAMEN.md",
+    "https://github.com/mxlzz/nilo-worldlab/tree/13bacc96ed39427b644905cbfcf865cd528df8ca/evidence/P2/WL_CF_02B"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -669,9 +671,10 @@
     "research/P2/ADR-WL-0002_CONSOLIDACION_FISICA.md",
     "research/P2/WL_SR_09C_A_DICTAMEN.md",
     "research/P2/WL_CF_01_REFERENCIA_FISICA.md",
-    "research/P2/WL_CF_02A_DICTAMEN.md"
+    "research/P2/WL_CF_02A_DICTAMEN.md",
+    "research/P2/WL_CF_02B_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "803ff31fc16b379782fedfbec3eb7a695cd9492c",
+  "last_confirmed_non_state_write": "2c295227afa4cdf968dde89caa4b85d4b5038cbf",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -695,20 +698,5 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-08",
-  "active_units": [
-    {
-      "id": "WL_CF_02B",
-      "branch": "research/wl-cf-02b",
-      "head_sha": "60577ffabc4246e07d741c7cf4fce2af32cbd8a6",
-      "status": "in_progress",
-      "run_id": 48190440049,
-      "workflow": ".github/workflows/worldlab-wl-cf-02b.yml",
-      "physical_attempts_max": 991,
-      "physical_advances_confirmed": 511,
-      "max_jobs": 3,
-      "confirmed_by": "producer/consumer logs, independent audit pending",
-      "live_archive_sha": "5c8586b2549ae4a2bb781b3359f23ddbb7e894d7",
-      "last_observed_job": "control in_progress"
-    }
-  ]
+  "active_units": []
 }
