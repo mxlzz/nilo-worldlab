@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/tmp/wl-w0-input-tm3l4hbj/experiments/wl_w0_cli.py", line 68, in <module>
+    if __name__=="__main__":main()
+                            ~~~~^^
+  File "/tmp/wl-w0-input-tm3l4hbj/experiments/wl_w0_cli.py", line 66, in main
+    st,_=load(x.checkpoint,ref);print(json.dumps(inspect(st),sort_keys=True,allow_nan=False))
+         ~~~~^^^^^^^^^^^^^^^^^^
+  File "/tmp/wl-w0-input-tm3l4hbj/experiments/wl_w0_cli.py", line 18, in load
+    return d.load(p,law,x["epoch"]),law
+           ~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/tmp/wl-w0-input-tm3l4hbj/experiments/wl_cf02b_driver.py", line 27, in load
+    m.validate(x["state"],epoch);return x["state"]
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/tmp/wl-w0-input-tm3l4hbj/experiments/wl_cf02b_stratified.py", line 52, in validate
+    k=s["epoch"];req(type(k) is int and 0<=k<=STEPS and (epoch is None or k==epoch),"epoch")
+                 ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/wl-w0-input-tm3l4hbj/experiments/wl_cf02b_stratified.py", line 35, in req
+    if not bool(b):raise ValueError(msg)
+                   ^^^^^^^^^^^^^^^^^^^^^
+ValueError: epoch

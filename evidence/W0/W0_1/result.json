@@ -1,0 +1,27 @@
+{
+  "archived_exact_retrospective": true,
+  "archived_owner720": "bc212ee28f02810cd6407ad969276674043e1666996f446ff9089b006fda99c4",
+  "attempts": {
+    "direct": 30,
+    "first": 1,
+    "left": 15,
+    "right": 15
+  },
+  "corruptions_rejected": [
+    "hash",
+    "epoch",
+    "schema",
+    "seed",
+    "duplicate",
+    "stock"
+  ],
+  "initial_exact": true,
+  "limits": "same host/profile; finite 720, seed26061208; no new physics",
+  "observation_exact": true,
+  "owner720": "bc212ee28f02810cd6407ad969276674043e1666996f446ff9089b006fda99c4",
+  "restart_exact": true,
+  "rows_exact": true,
+  "status": "passed_limited",
+  "total_attempts": 61,
+  "wall_s": 28.263246335999995
+}
