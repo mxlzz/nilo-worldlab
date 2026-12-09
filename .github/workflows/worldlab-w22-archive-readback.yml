@@ -1,0 +1,78 @@
+name: WorldLab W2.2 remote archive readback
+on:
+  push:
+    branches: [research/wl-w2-consolidated]
+    paths: [.github/workflows/worldlab-w22-archive-readback.yml]
+permissions:
+  contents: write
+concurrency:
+  group: worldlab-w22-archive-readback
+  cancel-in-progress: false
+jobs:
+  readback:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 2
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /evidence/W2/W2_2_2606120901/
+            /evidence/W2/W2_2_2606120902/
+            /.github/workflows/worldlab-w22-archive-readback.yml
+      - name: Independent byte and member verification (no simulation)
+        shell: bash
+        run: |
+          set -euo pipefail
+          git diff --exit-code d0aceb9de5c5c8d93ab07469b1d8bd00f0729845 HEAD -- evidence/W2
+          python3 - <<'PY'
+          import hashlib, json, os, pathlib, subprocess, sys, time, zipfile
+          root = pathlib.Path("evidence/W2")
+          start = time.monotonic()
+          records = []
+          result = {"source_commit": "d0aceb9de5c5c8d93ab07469b1d8bd00f0729845", "producer_run": 48332636680, "audit_run": os.environ["GITHUB_RUN_ID"], "audit_commit": os.environ["GITHUB_SHA"], "physical_advances": 0, "python": sys.version, "files": records}
+          def digest(b):
+              return hashlib.sha256(b).hexdigest()
+          def require(ok, message):
+              if not ok: raise ValueError(message)
+          try:
+              for seed in (2606120901, 2606120902):
+                  base = root / f"W2_2_{seed}"
+                  manifest = dict((p, h) for h, p in (l.split(maxsplit=1) for l in (base / "manifest.sha256").read_text().splitlines() if l.strip()))
+                  require(len(manifest) == (53 if seed == 2606120901 else 83), "manifest cardinality")
+                  actual = {str(p) for p in base.rglob("*") if p.is_file() and p.name != "manifest.sha256"}
+                  require(actual == set(manifest), "manifest coverage")
+                  for name, expected in sorted(manifest.items()):
+                      p = pathlib.Path(name)
+                      require(digest(p.read_bytes()) == expected, "manifest sha256 " + name)
+                      if p.suffix != ".zip": continue
+                      entry = json.loads((p.parent / "row-index.json").read_text())[p.name]
+                      require(p.stat().st_size == entry["bytes"], "ZIP size")
+                      with zipfile.ZipFile(p) as z:
+                          names = z.namelist()
+                          require(len(names) == len(set(names)) and set(names) == set(entry["members"]), "ZIP member coverage")
+                          require(z.testzip() is None, "ZIP CRC " + name)
+                          for member in names:
+                              require(digest(z.read(member)) == entry["members"][member], "member SHA256 " + member)
+                      records.append({"path": name, "sha256": expected, "bytes": p.stat().st_size, "members": len(names), "crc": "pass", "member_sha256": "pass"})
+              totals = [len(records), sum(r["members"] for r in records), sum(r["bytes"] for r in records)]
+              require(totals == [12, 1020, 111367293], f"aggregate {totals}")
+              result["totals"] = totals
+              result["status"] = "pass"
+          except Exception as exc:
+              result["status"] = "fail"
+              result["error"] = repr(exc)
+          result["elapsed_seconds"] = time.monotonic() - start
+          out = root / "W2_2_archive_readback.json"
+          require(not out.exists(), "audit already exists")
+          out.write_text(json.dumps(result, indent=2) + "\n")
+          print(json.dumps(result, indent=2))
+          PY
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add --sparse evidence/W2/W2_2_archive_readback.json
+          git commit -m "Retain W2.2 independent archive readback"
+          git push origin HEAD:research/wl-w2-consolidated
+          python3 -c 'import json; assert json.load(open("evidence/W2/W2_2_archive_readback.json"))["status"] == "pass"'
