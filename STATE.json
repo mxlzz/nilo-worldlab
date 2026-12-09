@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-worldlab",
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
-  "status": "waiting",
+  "status": "ready",
   "stage": "E8",
-  "current_task": "WL_W3_1_finite_atmosphere_readback",
-  "next_action": "Reconciliar W3.1 run48326330924, verificar G0 fixtures + contraste upstream, G1–G4 (511 intentos máx), actividad, balances extendidos y supresión, no inferir lluvia/clima/retorno desde seco. Cotejar manifest/ZIP índices, costos y replay exacto; si PASS limitado pin W3.1, si falla preservar prefijo y diagnóstico acotado. W1.1 válida, W2 diferida, CF02C suspendido, Rust diferido.",
-  "scientific_next": "WL_W3_1_finite_atmosphere_readback",
+  "current_task": "WL_W4_1_composed_scale_profile",
+  "next_action": "Diseñar/prerregistrar W4.1 campaña agrupada de extensión espacial W3.1 17/47 (225/2025 core), adaptar e81_scale sin ley G, aire .6kg/core, mismos DX/DT/guards, regresión 17 y candidato 47 prospectivo, horizonte/costo previo, restart/consulta y perfil por componentes mismo host, sin extrapolar W1 diversidad/960. No Rust hasta cuello real. W2 sigue pendiente contrato prospectivo, CF02C suspendido. Si falla preservar prefijo y diagnóstico acotado.",
+  "scientific_next": "WL_W4_1_composed_scale_profile",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -623,7 +623,10 @@
     "research/P2/WL_TECH_001_RUST.md",
     "research/P2/WL_W2_W3_PRIORIDAD.md",
     "https://github.com/mxlzz/nilo-worldlab/blob/e2d37e8584c04e8da18831559128e86beb9b16f7/research/P2/WL_W3_1_PROTOCOLO.md",
-    "https://github.com/mxlzz/nilo-worldlab/actions/runs/48326330924"
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/48326330924",
+    "research/P2/WL_W3_1_DICTAMEN.md",
+    "https://github.com/mxlzz/nilo-worldlab/tree/f543bca30a5d8d6ec4a665fbe7eb12afe24c39b2/evidence/W3",
+    "research/P2/WL_W4_1_PRIORIDAD.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -701,9 +704,11 @@
     "research/P2/WL_W1_1_INCIDENCIA_1.md",
     "research/P2/WL_W1_1_DICTAMEN.md",
     "research/P2/WL_TECH_001_RUST.md",
-    "research/P2/WL_W2_W3_PRIORIDAD.md"
+    "research/P2/WL_W2_W3_PRIORIDAD.md",
+    "research/P2/WL_W3_1_DICTAMEN.md",
+    "research/P2/WL_W4_1_PRIORIDAD.md"
   ],
-  "last_confirmed_non_state_write": "06a421f70db04eb8aa748179af45949789e07ea9",
+  "last_confirmed_non_state_write": "55a8522dc345b892d33878c1f87aff8f284ac88f",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -727,37 +732,25 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-09",
-  "active_units": [
-    {
-      "id": "WL_W3_1",
-      "branch": "research/wl-w3-atmosphere",
-      "head_sha": "e2d37e8584c04e8da18831559128e86beb9b16f7",
-      "status": "in_progress",
-      "run_id": 48326330924,
-      "workflow": ".github/workflows/worldlab-wl-w3-atmosphere.yml",
-      "physical_attempts_max": 511,
-      "physical_advances_confirmed": 0,
-      "max_jobs": 1,
-      "seed": 2606120901
-    }
-  ],
+  "active_units": [],
   "roadmap": {
     "adr": "research/P2/ADR-WL-0003_MUNDO_ACUMULATIVO.md",
-    "version": "W3",
+    "version": "W4",
     "reference_candidate": "CF02B",
     "fallback": "G/E81RC",
     "W0": "passed_limited",
     "W1": "passed_limited",
     "W2": "deferred_pending_material_contract",
-    "W3": "finite_atmosphere_in_progress",
-    "W4": "pending",
+    "W3": "partial_passed_limited",
+    "W4": "ready_scale_profile",
     "W5": "pending",
     "reference": {
-      "version": "W1.1",
-      "commit": "93f0ac36fab16698d528228d406b028d07f3f5d1",
-      "recipe": "research/P2/WL_W1_REFERENCE.md",
+      "version": "W3.1",
+      "commit": "f543bca30a5d8d6ec4a665fbe7eb12afe24c39b2",
+      "recipe": "research/P2/WL_W3_REFERENCE.md",
       "status": "reversible_pass_limited",
-      "previous": "d32f7756fb401aa5d3b842d13a8a0bd065ae5e11"
+      "previous": "93f0ac36fab16698d528228d406b028d07f3f5d1",
+      "scope": "225 core, seed2606120901, horizon480; W1.1 separate coverage two seeds/960"
     },
     "technology_review": {
       "rust": "defer_hybrid_until_measured_bottleneck",
