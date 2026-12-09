@@ -1,5 +1,7 @@
 # Plan de continuidad
 
+> **Plan operativo vigente desde 2026-12-09:** [ADR-WL-0003](research/P2/ADR-WL-0003_MUNDO_ACUMULATIVO.md), W0–W5 por versiones funcionales acumulativas. El resto de este documento conserva la secuencia científica histórica y evidencia; no constituye cola automática. STATE indica unidad vigente. CF02C aparcado, W0 prioritario. E7/E8 abiertas.
+
 Conservar E0–E8 y sus criterios en inherited/WORLD_RESEARCH/BASES_Y_HOJA_DE_RUTA.md §6. E0–E6 cierres PROVISIONALES limitados; E7 ABIERTA; E8 no iniciada. No renumerar H/P0/P1 ni repetir tareas por migración.
 
 ## WL-M — Traspaso autorizado

@@ -22,3 +22,6 @@ Cuando el mensaje incluya marcadores de cierre de Chat Monitor, emitir exactamen
 
 ## Agrupación y consolidación aprobadas 2026-12-08
 Leer [ADR-WL-0002](research/P2/ADR-WL-0002_CONSOLIDACION_FISICA.md) junto al estado vigente. Tratar las etapas internas compatibles como una sola unidad científica, sin detenerse por cada archivo/fixture ni repetir P0 intacto. Encadenar preparación, pruebas, ejecución y cierre dentro de límites reales; si CI está pendiente, reconciliar sin relanzar ni abrir trabajo dependiente. Preservar gates, evidencia y escritura STATE al final. Priorizar referencia física conjunta tras SR09C; no abrir mejoras aisladas salvo brecha necesaria y valor marginal documentado. No integrar por decreto, no modificar G retrospectivamente ni adoptar arquitectura definitiva.
+
+## Desarrollo acumulativo aprobado 2026-12-09
+Leer ADR-WL-0003 junto a STATE. W0–W5 son la cola operativa; planes históricos conservados como evidencia, no ejecutar automáticamente. Priorizar referencia ejecutable, capacidades incorporadas, pruebas agrupadas y reutilización; aparcar brechas marginales con evidencia. CF02C suspendido, W0 inmediato. No merge, arquitectura definitiva, cambio de alcance ni pago sin autorización. No pedir aprobación para acciones reversibles rutinarias.

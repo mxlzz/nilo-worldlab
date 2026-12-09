@@ -13,3 +13,5 @@ Investigación de un mundo físico autónomo, generativo y persistente, independ
 **Dirección vigente aprobada:** [mundo físico mínimo dinámicamente rico y representación multiescala](research/P2/ADR-WL-0001_DIRECCION_MULTIESCALA.md), P2–P7 en PLAN. E7.1 negativa archivada; E7 abierta, [E8 en preparación experimental](research/E8/E8_DISENO_Y_SECUENCIA.md).
 
 **Ajuste operativo aprobado 2026-12-08:** [consolidación física y reducción de fragmentación](research/P2/ADR-WL-0002_CONSOLIDACION_FISICA.md). Terminar SR09C, priorizar mundo físico de referencia reversible y evolución conjunta antes de nuevas mejoras aisladas.
+
+**Dirección operativa vigente 2026-12-09:** [desarrollo acumulativo W0–W5](research/P2/ADR-WL-0003_MUNDO_ACUMULATIVO.md). Priorizar versión física ejecutable y persistente, CF02B candidato reversible, G regresión. CF02C suspendido sin invalidar evidencia.
