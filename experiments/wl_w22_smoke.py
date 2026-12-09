@@ -133,6 +133,8 @@ def main():
     ref=read(OUT/"init/reference.json");cp=OUT/"init/checkpoint.json";parent=None
     folders=[];counts={};geometries={"initial":geom(ref["state"],ref["params"])}
     if SEED==2606120901:
+        original=ROOT/"evidence/W2/W2_1/init/reference.json";raw0=original.read_bytes()
+        req(hashlib.sha1(b"blob "+str(len(raw0)).encode()+b"\0"+raw0).hexdigest()=="3bb37d09b35337a284f4796cf90330bf7a1ec44f" and ref==read(original),"historical initial exact")
         p=ROOT/"evidence/W2/W2_1/phase240/checkpoint.json";raw=p.read_bytes()
         req(hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()=="c47f07ed765bd24cfb39df4625599c9c0f919942","parent pin")
         parent=read(p);req(parent["owner"]=="c6ac85fcece0c792a5627fa780d130bbc95e067bd1e58697b89a70a8bc2ed162" and parent["law"]==read(cp)["law"],"unchanged law")
@@ -150,6 +152,7 @@ def main():
     result=audit(ref,folders,parent);req(result["owner"]==read(b/"checkpoint.json")["owner"],"owner")
     geometries["480"]=geom(read(b/"checkpoint.json")["state"],ref["params"])
     data={"status":"coverage_passed_limited","seed":SEED,"counts":counts,"total_attempts":sum(counts.values()),"restart_exact":True,"geometry":geometries,**result}
+    data["coverage_wall_s"]=time.monotonic()-start
     save(OUT/"coverage.json",data)
     if SEED==2606120902:
         call("control-init",["init",str(OUT/"control-init")],control=True)
