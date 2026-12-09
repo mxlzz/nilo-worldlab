@@ -21,3 +21,5 @@ Investigación de un mundo físico autónomo, generativo y persistente, independ
 **Referencia W1.1 aprobada limitada:** [dictamen](research/P2/WL_W1_1_DICTAMEN.md). Próxima capacidad [W3.1 antes de W2](research/P2/WL_W2_W3_PRIORIDAD.md); [evaluación Rust](research/P2/WL_TECH_001_RUST.md).
 
 **Referencia W3.1 aprobada limitada:** [dictamen](research/P2/WL_W3_1_DICTAMEN.md), pin y alcance; W1.1 conservada. Próxima unidad [W4.1 escala](research/P2/WL_W4_1_PRIORIDAD.md).
+
+**Referencia W4.1 aprobada limitada:** [dictamen y pin](research/P2/WL_W4_1_DICTAMEN.md). Próxima capacidad [W2.1](research/P2/WL_W2_1_SELECCION.md), [perfil Rust](research/P2/WL_TECH_001_RUST_W4.md).
