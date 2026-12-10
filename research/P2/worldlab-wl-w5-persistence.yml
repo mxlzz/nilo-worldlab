@@ -63,7 +63,7 @@ jobs:
             set -euo pipefail
             test "$(git hash-object experiments/wl_w51_nos_a.py)" = 2a5c726ca19306a643bda6965e1316a98fdf53ef
             test "$(git hash-object experiments/wl_w51_nos_a_cli.py)" = 467a2ec89a02d3696cfb46a808bbcb24199b9776
-            test "$(git hash-object experiments/wl_w51_runner.py)" = 0669d732982262a1df9a2150fdc7e3402f6e4d82
+            test "$(git hash-object experiments/wl_w51_runner.py)" = cc7cdb65fead50f3369e886941f891a121960b48
             test "$(git hash-object experiments/wl_w51_temporal.py)" = c45d5041b2ab63cc817524fe5834342ad034c13c
             test "$(git hash-object experiments/wl_w2_stratified.py)" = 2d93ef96b8fa78ae6c6a37d0ad2b28caa9cf6b6a
             test "$(git hash-object experiments/wl_w22_nos.py)" = 5a54e75019b56cf503f3b5c40036a4a7e0887047
@@ -147,7 +147,7 @@ jobs:
             set -euo pipefail
             test "$(git hash-object experiments/wl_w51_nos_a.py)" = 2a5c726ca19306a643bda6965e1316a98fdf53ef
             test "$(git hash-object experiments/wl_w51_nos_a_cli.py)" = 467a2ec89a02d3696cfb46a808bbcb24199b9776
-            test "$(git hash-object experiments/wl_w51_runner.py)" = 0669d732982262a1df9a2150fdc7e3402f6e4d82
+            test "$(git hash-object experiments/wl_w51_runner.py)" = cc7cdb65fead50f3369e886941f891a121960b48
             test "$(git hash-object experiments/wl_w51_temporal.py)" = c45d5041b2ab63cc817524fe5834342ad034c13c
             test "$(git hash-object experiments/wl_w2_stratified.py)" = 2d93ef96b8fa78ae6c6a37d0ad2b28caa9cf6b6a
             test "$(git hash-object experiments/wl_w22_nos.py)" = 5a54e75019b56cf503f3b5c40036a4a7e0887047
