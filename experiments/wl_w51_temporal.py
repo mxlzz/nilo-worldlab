@@ -60,7 +60,13 @@ def archived(root,seed):
     ini=envelope(root,b/"init/checkpoint.json",mb,ref)
     req(ini["state"]==ref["state"],"initial CP")
     first={};proof={"inputs":{}}
+    model="wl_w2_stratified.py" if seed==2606120901 else "wl_w22_stratified.py"
+    proto="WL_W2_1_PROTOCOLO.md" if seed==2606120901 else "WL_W2_2_PROTOCOLO.md"
+    req(ini["law"]["model_sha256"]==sha(root/"experiments"/model) and ini["law"]["protocol_sha256"]==sha(root/"research/P2"/proto),"active source law")
     def track(path):proof["inputs"][str(path.relative_to(root))]=sha(path)
+    for f in (a/"manifest.sha256",b/"manifest.sha256",b/"init/reference.json",b/"init/checkpoint.json"):
+        track(f)
+    if seed==2606120901: track(a/"init/reference.json");track(a/"init/checkpoint.json")
     def scan(ref,ini,spec,control=False):
         prior=ini["state"]; law=ini["law"]; data={}; parent=ini
         for folder,man,last in spec:
@@ -79,6 +85,9 @@ def archived(root,seed):
                         req(n==f"row{k:04d}.json" and k not in data,"unique epoch")
                         data[k]=checkpoint(row,prior,ref["params"],control)
                         if k==1 and not control:first.update(first_raw_fs_m3=row["raw_fs_m3"],first_raw_p=row["raw_p"])
+                        if control:
+                            req(max(abs(row["state"][key][i][g]-ref["state"][key][i][g]) for key in ("Mu","Ms") for i in ref["params"]["core"] for g in range(2))<=1e-12,"historic fixed stocks")
+                            if k==1: req(row["raw_fs_m3"]==first["first_raw_fs_m3"] and row["raw_p"]==first["first_raw_p"],"historic first proposal")
                         prior=row["state"]
             parent=envelope(root,ep,man,ref);req(parent["state"]==prior and parent["law"]==law and prior["epoch"]==last,"archived CP suffix")
         return data
@@ -89,6 +98,8 @@ def archived(root,seed):
     if seed==2606120902:
         cr=checked(root,b/"control-init/reference.json",mb);require_same_initial(ref,cr)
         ci=envelope(root,b/"control-init/checkpoint.json",mb,cr)
+        req(ci["law"]["model_sha256"]==sha(root/"experiments/wl_w22_nos.py") and ci["law"]["protocol_sha256"]==sha(root/"research/P2/WL_W2_2_PROTOCOLO.md"),"B historical law")
+        track(b/"control-init/reference.json");track(b/"control-init/checkpoint.json")
         control=scan(cr,ci,[(b/"control",mb,240)],True)
         req(set(control)==set(range(1,241)),"historical control population")
     proof.update(first);proof["active_rows"]=len(active);proof["control_rows"]=len(control)
