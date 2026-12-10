@@ -1,0 +1,922 @@
+{
+  "attempts": 270,
+  "control_audit": {
+    "air_final": {
+      "dry_kg": 135.0,
+      "enthalpy_J": 8299520.702382089,
+      "vapor_kg": 1.8240486032142424
+    },
+    "buried_m3": 0.0,
+    "cycles": [
+      {
+        "cond": 0.0,
+        "evap": 0.6618129972370358,
+        "gw": 0.38541394937728696,
+        "solid": 0.0,
+        "sw": 5184000.0
+      }
+    ],
+    "exposed_m3": 0.0,
+    "max_residuals": {
+      "air_J": 4.6475179260596633e-10,
+      "air_kg": 1.1058862159352145e-16,
+      "class": 0.0,
+      "energy": 0.0004874682053923607,
+      "local_J": 5.9604353452868963e-08,
+      "local_kg": 5.5504654488552387e-14,
+      "water": 9.320899675210327e-13
+    },
+    "mix_residual": 4.440892098500626e-16,
+    "owner": "07bc20ea8302f99cc29fe509e3d32ae11b842732c5b4ab105e96a6a8575bd875",
+    "steps": 480,
+    "suppression_streak": 240
+  },
+  "restart_exact": true,
+  "seed": 2606120902,
+  "status": "supported_limited",
+  "wall_s": 33.57378321099999,
+  "windows": [
+    {
+      "capacity_count": 60,
+      "control_out": 1.0135748536652287,
+      "end": 240,
+      "gates": {
+        "capacity": true,
+        "out": true,
+        "subspill": true
+      },
+      "live_out": 0.8190955607777447,
+      "median_capacity": 1.984655332309257,
+      "median_subspill": 1.984655332309257,
+      "min_capacity": 1.500294023382727,
+      "min_subspill": 1.500294023382727,
+      "out_reduction": 0.194479292887484,
+      "pass": true,
+      "rows": [
+        {
+          "capacity_delta": 1.500294023382727,
+          "control_out": 0.01578275022176988,
+          "epoch": 181,
+          "live_out": 0.013300439396576755,
+          "subspill_delta": 1.500294023382727
+        },
+        {
+          "capacity_delta": 1.5167035777362834,
+          "control_out": 0.015822632942894054,
+          "epoch": 182,
+          "live_out": 0.013307883374784344,
+          "subspill_delta": 1.5167035777362834
+        },
+        {
+          "capacity_delta": 1.5330897000481558,
+          "control_out": 0.015861888267038427,
+          "epoch": 183,
+          "live_out": 0.013315249135662685,
+          "subspill_delta": 1.5330897000481558
+        },
+        {
+          "capacity_delta": 1.549452578326818,
+          "control_out": 0.015900569080619188,
+          "epoch": 184,
+          "live_out": 0.013322580342224742,
+          "subspill_delta": 1.549452578326818
+        },
+        {
+          "capacity_delta": 1.565792472016164,
+          "control_out": 0.01593872594349475,
+          "epoch": 185,
+          "live_out": 0.013329917245932299,
+          "subspill_delta": 1.565792472016164
+        },
+        {
+          "capacity_delta": 1.5821096384671263,
+          "control_out": 0.01597640760398465,
+          "epoch": 186,
+          "live_out": 0.013337297318917902,
+          "subspill_delta": 1.5821096384671263
+        },
+        {
+          "capacity_delta": 1.5984043366521075,
+          "control_out": 0.016013661265544387,
+          "epoch": 187,
+          "live_out": 0.013344755619443508,
+          "subspill_delta": 1.5984043366521075
+        },
+        {
+          "capacity_delta": 1.6146768261191289,
+          "control_out": 0.016050532715411743,
+          "epoch": 188,
+          "live_out": 0.013352325018229378,
+          "subspill_delta": 1.6146768261191289
+        },
+        {
+          "capacity_delta": 1.6309273657434913,
+          "control_out": 0.01608706637792374,
+          "epoch": 189,
+          "live_out": 0.013360036342629764,
+          "subspill_delta": 1.6309273657434913
+        },
+        {
+          "capacity_delta": 1.647156212264739,
+          "control_out": 0.01612330532635215,
+          "epoch": 190,
+          "live_out": 0.013367918473194282,
+          "subspill_delta": 1.647156212264739
+        },
+        {
+          "capacity_delta": 1.663363618729119,
+          "control_out": 0.016159291273209735,
+          "epoch": 191,
+          "live_out": 0.013375998412982426,
+          "subspill_delta": 1.663363618729119
+        },
+        {
+          "capacity_delta": 1.67954983290908,
+          "control_out": 0.016195064549959014,
+          "epoch": 192,
+          "live_out": 0.013384301341662026,
+          "subspill_delta": 1.67954983290908
+        },
+        {
+          "capacity_delta": 1.695715095749403,
+          "control_out": 0.016230664065574826,
+          "epoch": 193,
+          "live_out": 0.01339285066147116,
+          "subspill_delta": 1.695715095749403
+        },
+        {
+          "capacity_delta": 1.7118596398706893,
+          "control_out": 0.01626612726950772,
+          "epoch": 194,
+          "live_out": 0.013401668039174565,
+          "subspill_delta": 1.7118596398706893
+        },
+        {
+          "capacity_delta": 1.7281278728006653,
+          "control_out": 0.016301490129195035,
+          "epoch": 195,
+          "live_out": 0.013410773446385109,
+          "subspill_delta": 1.7281278728006653
+        },
+        {
+          "capacity_delta": 1.744831163055709,
+          "control_out": 0.01633678711669487,
+          "epoch": 196,
+          "live_out": 0.013420185199574927,
+          "subspill_delta": 1.744831163055709
+        },
+        {
+          "capacity_delta": 1.7615117902076802,
+          "control_out": 0.016372051202640413,
+          "epoch": 197,
+          "live_out": 0.013429920000457247,
+          "subspill_delta": 1.7615117902076802
+        },
+        {
+          "capacity_delta": 1.7781714702847369,
+          "control_out": 0.016407313856170027,
+          "epoch": 198,
+          "live_out": 0.01343999297768962,
+          "subspill_delta": 1.7781714702847369
+        },
+        {
+          "capacity_delta": 1.794810259579613,
+          "control_out": 0.016442605049807678,
+          "epoch": 199,
+          "live_out": 0.01345041772760956,
+          "subspill_delta": 1.794810259579613
+        },
+        {
+          "capacity_delta": 1.811428199154709,
+          "control_out": 0.016477953268318305,
+          "epoch": 200,
+          "live_out": 0.013461206354161426,
+          "subspill_delta": 1.811428199154709
+        },
+        {
+          "capacity_delta": 1.8280253220979645,
+          "control_out": 0.016513385520648755,
+          "epoch": 201,
+          "live_out": 0.01347236950890981,
+          "subspill_delta": 1.8280253220979645
+        },
+        {
+          "capacity_delta": 1.8446016503601719,
+          "control_out": 0.016548927354504236,
+          "epoch": 202,
+          "live_out": 0.01348391643132118,
+          "subspill_delta": 1.8446016503601719
+        },
+        {
+          "capacity_delta": 1.861157192174856,
+          "control_out": 0.01658460287321754,
+          "epoch": 203,
+          "live_out": 0.013495854989400667,
+          "subspill_delta": 1.861157192174856
+        },
+        {
+          "capacity_delta": 1.877691940083265,
+          "control_out": 0.0166204347546182,
+          "epoch": 204,
+          "live_out": 0.013508191720700663,
+          "subspill_delta": 1.877691940083265
+        },
+        {
+          "capacity_delta": 1.8942058706611187,
+          "control_out": 0.01665644427165999,
+          "epoch": 205,
+          "live_out": 0.013520931873659875,
+          "subspill_delta": 1.8942058706611187
+        },
+        {
+          "capacity_delta": 1.9106989509491745,
+          "control_out": 0.01669265131460247,
+          "epoch": 206,
+          "live_out": 0.01353407944901747,
+          "subspill_delta": 1.9106989509491745
+        },
+        {
+          "capacity_delta": 1.9271711319346965,
+          "control_out": 0.016729074414573657,
+          "epoch": 207,
+          "live_out": 0.013547637240128524,
+          "subspill_delta": 1.9271711319346965
+        },
+        {
+          "capacity_delta": 1.943622345408932,
+          "control_out": 0.016765730768349568,
+          "epoch": 208,
+          "live_out": 0.01356160687104574,
+          "subspill_delta": 1.943622345408932
+        },
+        {
+          "capacity_delta": 1.9600525019898365,
+          "control_out": 0.016802636264204123,
+          "epoch": 209,
+          "live_out": 0.013575988834479273,
+          "subspill_delta": 1.9600525019898365
+        },
+        {
+          "capacity_delta": 1.9764614899457156,
+          "control_out": 0.016839805508690374,
+          "epoch": 210,
+          "live_out": 0.013590782530273533,
+          "subspill_delta": 1.9764614899457156
+        },
+        {
+          "capacity_delta": 1.9928491746727985,
+          "control_out": 0.01687725185422174,
+          "epoch": 211,
+          "live_out": 0.013605986304573235,
+          "subspill_delta": 1.9928491746727985
+        },
+        {
+          "capacity_delta": 2.009215383986496,
+          "control_out": 0.016914987427329952,
+          "epoch": 212,
+          "live_out": 0.013621597489613849,
+          "subspill_delta": 2.009215383986496
+        },
+        {
+          "capacity_delta": 2.0255621735460103,
+          "control_out": 0.01695302315748406,
+          "epoch": 213,
+          "live_out": 0.013637612442635514,
+          "subspill_delta": 2.0255621735460103
+        },
+        {
+          "capacity_delta": 2.0418888132352953,
+          "control_out": 0.016991368806363292,
+          "epoch": 214,
+          "live_out": 0.013654023158934001,
+          "subspill_delta": 2.0418888132352953
+        },
+        {
+          "capacity_delta": 2.0581931821058994,
+          "control_out": 0.017030032997484727,
+          "epoch": 215,
+          "live_out": 0.01367081879987282,
+          "subspill_delta": 2.0581931821058994
+        },
+        {
+          "capacity_delta": 2.074475050377899,
+          "control_out": 0.017069023246095202,
+          "epoch": 216,
+          "live_out": 0.013687989041481366,
+          "subspill_delta": 2.074475050377899
+        },
+        {
+          "capacity_delta": 2.0907341273241347,
+          "control_out": 0.017108345989245183,
+          "epoch": 217,
+          "live_out": 0.013705523604435919,
+          "subspill_delta": 2.0907341273241347
+        },
+        {
+          "capacity_delta": 2.1069701024570424,
+          "control_out": 0.017148006615970227,
+          "epoch": 218,
+          "live_out": 0.013723411858386403,
+          "subspill_delta": 2.1069701024570424
+        },
+        {
+          "capacity_delta": 2.1231826436531387,
+          "control_out": 0.01718800949751233,
+          "epoch": 219,
+          "live_out": 0.01374164266870143,
+          "subspill_delta": 2.1231826436531387
+        },
+        {
+          "capacity_delta": 2.139371410437671,
+          "control_out": 0.01722835801752542,
+          "epoch": 220,
+          "live_out": 0.013760204360043727,
+          "subspill_delta": 2.139371410437671
+        },
+        {
+          "capacity_delta": 2.1555362230524393,
+          "control_out": 0.017269054602208234,
+          "epoch": 221,
+          "live_out": 0.013779084735445452,
+          "subspill_delta": 2.1555362230524393
+        },
+        {
+          "capacity_delta": 2.171676818805568,
+          "control_out": 0.017310100750313674,
+          "epoch": 222,
+          "live_out": 0.013798271097806715,
+          "subspill_delta": 2.171676818805568
+        },
+        {
+          "capacity_delta": 2.1877928849259254,
+          "control_out": 0.017351497063009376,
+          "epoch": 223,
+          "live_out": 0.01381775024793708,
+          "subspill_delta": 2.1877928849259254
+        },
+        {
+          "capacity_delta": 2.20388407096178,
+          "control_out": 0.01739324327354198,
+          "epoch": 224,
+          "live_out": 0.013837508516862322,
+          "subspill_delta": 2.20388407096178
+        },
+        {
+          "capacity_delta": 2.2199499981370243,
+          "control_out": 0.017435338276677145,
+          "epoch": 225,
+          "live_out": 0.013857531810042838,
+          "subspill_delta": 2.2199499981370243
+        },
+        {
+          "capacity_delta": 2.2359902661159117,
+          "control_out": 0.01747778015788312,
+          "epoch": 226,
+          "live_out": 0.013877805654752771,
+          "subspill_delta": 2.2359902661159117
+        },
+        {
+          "capacity_delta": 2.252004457968682,
+          "control_out": 0.017520566222232865,
+          "epoch": 227,
+          "live_out": 0.013898315246135643,
+          "subspill_delta": 2.252004457968682
+        },
+        {
+          "capacity_delta": 2.2679921438271107,
+          "control_out": 0.01756369302300825,
+          "epoch": 228,
+          "live_out": 0.013919045489902668,
+          "subspill_delta": 2.2679921438271107
+        },
+        {
+          "capacity_delta": 2.2839528835965153,
+          "control_out": 0.017607156389976102,
+          "epoch": 229,
+          "live_out": 0.013939981040968606,
+          "subspill_delta": 2.2839528835965153
+        },
+        {
+          "capacity_delta": 2.2998862289896396,
+          "control_out": 0.01765095145732503,
+          "epoch": 230,
+          "live_out": 0.013961106338003584,
+          "subspill_delta": 2.2998862289896396
+        },
+        {
+          "capacity_delta": 2.3157917252614553,
+          "control_out": 0.017695072691244273,
+          "epoch": 231,
+          "live_out": 0.013982405634212311,
+          "subspill_delta": 2.3157917252614553
+        },
+        {
+          "capacity_delta": 2.332666810421964,
+          "control_out": 0.017739513917134412,
+          "epoch": 232,
+          "live_out": 0.014003863024782202,
+          "subspill_delta": 2.332666810421964
+        },
+        {
+          "capacity_delta": 2.3497519634242527,
+          "control_out": 0.017784268346441347,
+          "epoch": 233,
+          "live_out": 0.014025462471469644,
+          "subspill_delta": 2.3497519634242527
+        },
+        {
+          "capacity_delta": 2.366806844869391,
+          "control_out": 0.01782932860450803,
+          "epoch": 234,
+          "live_out": 0.01404718782476476,
+          "subspill_delta": 2.366806844869391
+        },
+        {
+          "capacity_delta": 2.3838309591530047,
+          "control_out": 0.01787468676594159,
+          "epoch": 235,
+          "live_out": 0.014069022844019613,
+          "subspill_delta": 2.3838309591530047
+        },
+        {
+          "capacity_delta": 2.4008238079765585,
+          "control_out": 0.01792033438144767,
+          "epoch": 236,
+          "live_out": 0.014090951215867294,
+          "subspill_delta": 2.4008238079765585
+        },
+        {
+          "capacity_delta": 2.4177848907944846,
+          "control_out": 0.017966262500626714,
+          "epoch": 237,
+          "live_out": 0.014112956571207853,
+          "subspill_delta": 2.4177848907944846
+        },
+        {
+          "capacity_delta": 2.4347137060842536,
+          "control_out": 0.01801246169308111,
+          "epoch": 238,
+          "live_out": 0.014135022500993103,
+          "subspill_delta": 2.4347137060842536
+        },
+        {
+          "capacity_delta": 2.4516097503787417,
+          "control_out": 0.018058922068955995,
+          "epoch": 239,
+          "live_out": 0.014157132570941434,
+          "subspill_delta": 2.4516097503787417
+        },
+        {
+          "capacity_delta": 2.4684725195754655,
+          "control_out": 0.018105633299260095,
+          "epoch": 240,
+          "live_out": 0.014179270335250094,
+          "subspill_delta": 2.4684725195754655
+        }
+      ],
+      "start": 181,
+      "subspill_count": 60
+    },
+    {
+      "capacity_count": 60,
+      "control_out": 1.2597783902743065,
+      "end": 480,
+      "gates": {
+        "capacity": true,
+        "out": true,
+        "subspill": true
+      },
+      "live_out": 0.6379081695885481,
+      "median_capacity": 6.823507424031085,
+      "median_subspill": 6.823507424031085,
+      "min_capacity": 6.302835716675162,
+      "min_subspill": 6.302835716675162,
+      "out_reduction": 0.6218702206857584,
+      "pass": true,
+      "rows": [
+        {
+          "capacity_delta": 6.302835716675162,
+          "control_out": 0.021537818153019833,
+          "epoch": 421,
+          "live_out": 0.011625628714509756,
+          "subspill_delta": 6.302835716675162
+        },
+        {
+          "capacity_delta": 6.32106963807788,
+          "control_out": 0.021522021924208688,
+          "epoch": 422,
+          "live_out": 0.011589478281955647,
+          "subspill_delta": 6.32106963807788
+        },
+        {
+          "capacity_delta": 6.339219189395122,
+          "control_out": 0.021506031584283974,
+          "epoch": 423,
+          "live_out": 0.011553409738178037,
+          "subspill_delta": 6.339219189395122
+        },
+        {
+          "capacity_delta": 6.357284444532756,
+          "control_out": 0.021489854496011557,
+          "epoch": 424,
+          "live_out": 0.01151743102924959,
+          "subspill_delta": 6.357284444532756
+        },
+        {
+          "capacity_delta": 6.375265644543063,
+          "control_out": 0.02147349650681206,
+          "epoch": 425,
+          "live_out": 0.011481548440131571,
+          "subspill_delta": 6.375265644543063
+        },
+        {
+          "capacity_delta": 6.393163035475638,
+          "control_out": 0.021456962609274464,
+          "epoch": 426,
+          "live_out": 0.011445767128508836,
+          "subspill_delta": 6.393163035475638
+        },
+        {
+          "capacity_delta": 6.410976873894093,
+          "control_out": 0.021440257337782796,
+          "epoch": 427,
+          "live_out": 0.011410091472911917,
+          "subspill_delta": 6.410976873894093
+        },
+        {
+          "capacity_delta": 6.428707424754877,
+          "control_out": 0.0214233849943038,
+          "epoch": 428,
+          "live_out": 0.011374525304724247,
+          "subspill_delta": 6.428707424754877
+        },
+        {
+          "capacity_delta": 6.446354930215518,
+          "control_out": 0.02140634977000186,
+          "epoch": 429,
+          "live_out": 0.011339072061800093,
+          "subspill_delta": 6.446354930215518
+        },
+        {
+          "capacity_delta": 6.463919660943175,
+          "control_out": 0.021389155806062463,
+          "epoch": 430,
+          "live_out": 0.01130373488818627,
+          "subspill_delta": 6.463919660943175
+        },
+        {
+          "capacity_delta": 6.481401904327413,
+          "control_out": 0.021371807220469205,
+          "epoch": 431,
+          "live_out": 0.011268516702873961,
+          "subspill_delta": 6.481401904327413
+        },
+        {
+          "capacity_delta": 6.498801952669098,
+          "control_out": 0.021354308116607656,
+          "epoch": 432,
+          "live_out": 0.011233420245038204,
+          "subspill_delta": 6.498801952669098
+        },
+        {
+          "capacity_delta": 6.516120103647518,
+          "control_out": 0.021336662582827584,
+          "epoch": 433,
+          "live_out": 0.01119844810400273,
+          "subspill_delta": 6.516120103647518
+        },
+        {
+          "capacity_delta": 6.533356660266241,
+          "control_out": 0.021318874688037486,
+          "epoch": 434,
+          "live_out": 0.011163602739866297,
+          "subspill_delta": 6.533356660266241
+        },
+        {
+          "capacity_delta": 6.550511930830364,
+          "control_out": 0.021300948476031117,
+          "epoch": 435,
+          "live_out": 0.011128886498010311,
+          "subspill_delta": 6.550511930830364
+        },
+        {
+          "capacity_delta": 6.568191993014885,
+          "control_out": 0.021282887959895875,
+          "epoch": 436,
+          "live_out": 0.011094301619596004,
+          "subspill_delta": 6.568191993014885
+        },
+        {
+          "capacity_delta": 6.585821617357139,
+          "control_out": 0.021264697117102258,
+          "epoch": 437,
+          "live_out": 0.011059850249429175,
+          "subspill_delta": 6.585821617357139
+        },
+        {
+          "capacity_delta": 6.603459092821282,
+          "control_out": 0.021246379885474773,
+          "epoch": 438,
+          "live_out": 0.011025534442087153,
+          "subspill_delta": 6.603459092821282
+        },
+        {
+          "capacity_delta": 6.621547737322874,
+          "control_out": 0.02122794016004449,
+          "epoch": 439,
+          "live_out": 0.010991356166891147,
+          "subspill_delta": 6.621547737322874
+        },
+        {
+          "capacity_delta": 6.6395509033665165,
+          "control_out": 0.02120938179069341,
+          "epoch": 440,
+          "live_out": 0.010957317312099618,
+          "subspill_delta": 6.6395509033665165
+        },
+        {
+          "capacity_delta": 6.6574689534891585,
+          "control_out": 0.02119070858046944,
+          "epoch": 441,
+          "live_out": 0.010923419688560296,
+          "subspill_delta": 6.6574689534891585
+        },
+        {
+          "capacity_delta": 6.675302255369652,
+          "control_out": 0.021171924284448668,
+          "epoch": 442,
+          "live_out": 0.010889665032970175,
+          "subspill_delta": 6.675302255369652
+        },
+        {
+          "capacity_delta": 6.6930511817123675,
+          "control_out": 0.021153032609033475,
+          "epoch": 443,
+          "live_out": 0.010856055010837772,
+          "subspill_delta": 6.6930511817123675
+        },
+        {
+          "capacity_delta": 6.710716110160489,
+          "control_out": 0.021134037211590174,
+          "epoch": 444,
+          "live_out": 0.01082259121920697,
+          "subspill_delta": 6.710716110160489
+        },
+        {
+          "capacity_delta": 6.72829742320304,
+          "control_out": 0.021114941700350612,
+          "epoch": 445,
+          "live_out": 0.01078927518918,
+          "subspill_delta": 6.72829742320304
+        },
+        {
+          "capacity_delta": 6.745795508069651,
+          "control_out": 0.021095749634511704,
+          "epoch": 446,
+          "live_out": 0.01075610838826245,
+          "subspill_delta": 6.745795508069651
+        },
+        {
+          "capacity_delta": 6.7632107566115005,
+          "control_out": 0.021076464524484168,
+          "epoch": 447,
+          "live_out": 0.010723092222545019,
+          "subspill_delta": 6.7632107566115005
+        },
+        {
+          "capacity_delta": 6.7805435651707935,
+          "control_out": 0.021057089832251512,
+          "epoch": 448,
+          "live_out": 0.010690228038733027,
+          "subspill_delta": 6.7805435651707935
+        },
+        {
+          "capacity_delta": 6.797794334440535,
+          "control_out": 0.02103762897180887,
+          "epoch": 449,
+          "live_out": 0.01065751712603253,
+          "subspill_delta": 6.797794334440535
+        },
+        {
+          "capacity_delta": 6.814963469317645,
+          "control_out": 0.021018085309659797,
+          "epoch": 450,
+          "live_out": 0.010624960717900906,
+          "subspill_delta": 6.814963469317645
+        },
+        {
+          "capacity_delta": 6.832051378744526,
+          "control_out": 0.020998462165353546,
+          "epoch": 451,
+          "live_out": 0.010592559993668836,
+          "subspill_delta": 6.832051378744526
+        },
+        {
+          "capacity_delta": 6.849058475554348,
+          "control_out": 0.02097876281205253,
+          "epoch": 452,
+          "live_out": 0.01056031608003941,
+          "subspill_delta": 6.849058475554348
+        },
+        {
+          "capacity_delta": 6.865985175602904,
+          "control_out": 0.020958990477115875,
+          "epoch": 453,
+          "live_out": 0.010528230052473046,
+          "subspill_delta": 6.865985175602904
+        },
+        {
+          "capacity_delta": 6.882831898780654,
+          "control_out": 0.020939148342694277,
+          "epoch": 454,
+          "live_out": 0.01049630293645977,
+          "subspill_delta": 6.882831898780654
+        },
+        {
+          "capacity_delta": 6.899599068800888,
+          "control_out": 0.02091923954632624,
+          "epoch": 455,
+          "live_out": 0.010464535708697043,
+          "subspill_delta": 6.899599068800888
+        },
+        {
+          "capacity_delta": 6.91628711243204,
+          "control_out": 0.020899267181531008,
+          "epoch": 456,
+          "live_out": 0.010432929298144721,
+          "subspill_delta": 6.91628711243204
+        },
+        {
+          "capacity_delta": 6.9328964594543825,
+          "control_out": 0.020879234298393445,
+          "epoch": 457,
+          "live_out": 0.010401484586963976,
+          "subspill_delta": 6.9328964594543825
+        },
+        {
+          "capacity_delta": 6.949427542506325,
+          "control_out": 0.020859143904137123,
+          "epoch": 458,
+          "live_out": 0.010370202411372431,
+          "subspill_delta": 6.949427542506325
+        },
+        {
+          "capacity_delta": 6.965880796918614,
+          "control_out": 0.020838998963682402,
+          "epoch": 459,
+          "live_out": 0.010339083562435352,
+          "subspill_delta": 6.965880796918614
+        },
+        {
+          "capacity_delta": 6.98225666053867,
+          "control_out": 0.020818802400187277,
+          "epoch": 460,
+          "live_out": 0.01030812878679379,
+          "subspill_delta": 6.98225666053867
+        },
+        {
+          "capacity_delta": 6.998555573549514,
+          "control_out": 0.020798557095565114,
+          "epoch": 461,
+          "live_out": 0.010277338787330339,
+          "subspill_delta": 6.998555573549514
+        },
+        {
+          "capacity_delta": 7.014777978300431,
+          "control_out": 0.020778265890978007,
+          "epoch": 462,
+          "live_out": 0.010246714223771696,
+          "subspill_delta": 7.014777978300431
+        },
+        {
+          "capacity_delta": 7.030924318767546,
+          "control_out": 0.020757931587257732,
+          "epoch": 463,
+          "live_out": 0.010216255713228655,
+          "subspill_delta": 7.030924318767546
+        },
+        {
+          "capacity_delta": 7.0474574134813475,
+          "control_out": 0.020737556945223654,
+          "epoch": 464,
+          "live_out": 0.010185963830739525,
+          "subspill_delta": 7.0474574134813475
+        },
+        {
+          "capacity_delta": 7.064125321249324,
+          "control_out": 0.020717144686010457,
+          "epoch": 465,
+          "live_out": 0.010155839109781932,
+          "subspill_delta": 7.064125321249324
+        },
+        {
+          "capacity_delta": 7.080715295177545,
+          "control_out": 0.02069669749143062,
+          "epoch": 466,
+          "live_out": 0.010125882042710671,
+          "subspill_delta": 7.080715295177545
+        },
+        {
+          "capacity_delta": 7.097227803483108,
+          "control_out": 0.020676218004371378,
+          "epoch": 467,
+          "live_out": 0.010096093081110986,
+          "subspill_delta": 7.097227803483108
+        },
+        {
+          "capacity_delta": 7.113663315599921,
+          "control_out": 0.020655708829216163,
+          "epoch": 468,
+          "live_out": 0.01006647263607263,
+          "subspill_delta": 7.113663315599921
+        },
+        {
+          "capacity_delta": 7.130078829974899,
+          "control_out": 0.02063517253227791,
+          "epoch": 469,
+          "live_out": 0.010037021078396258,
+          "subspill_delta": 7.130078829974899
+        },
+        {
+          "capacity_delta": 7.146907335222129,
+          "control_out": 0.020614611642232744,
+          "epoch": 470,
+          "live_out": 0.01000773873874545,
+          "subspill_delta": 7.146907335222129
+        },
+        {
+          "capacity_delta": 7.163657748401275,
+          "control_out": 0.020594028650544872,
+          "epoch": 471,
+          "live_out": 0.00997862590775728,
+          "subspill_delta": 7.163657748401275
+        },
+        {
+          "capacity_delta": 7.180330556154643,
+          "control_out": 0.020573426011875725,
+          "epoch": 472,
+          "live_out": 0.009949682836123462,
+          "subspill_delta": 7.180330556154643
+        },
+        {
+          "capacity_delta": 7.196926245350915,
+          "control_out": 0.020552806144472812,
+          "epoch": 473,
+          "live_out": 0.009920909734652525,
+          "subspill_delta": 7.196926245350915
+        },
+        {
+          "capacity_delta": 7.213445302821085,
+          "control_out": 0.020532171430535207,
+          "epoch": 474,
+          "live_out": 0.009892306774311799,
+          "subspill_delta": 7.213445302821085
+        },
+        {
+          "capacity_delta": 7.22988821512758,
+          "control_out": 0.02051152421654718,
+          "epoch": 475,
+          "live_out": 0.009863874086258812,
+          "subspill_delta": 7.22988821512758
+        },
+        {
+          "capacity_delta": 7.246255468307263,
+          "control_out": 0.0204908668135753,
+          "epoch": 476,
+          "live_out": 0.009835611761880001,
+          "subspill_delta": 7.246255468307263
+        },
+        {
+          "capacity_delta": 7.2625475476459265,
+          "control_out": 0.020470201497558665,
+          "epoch": 477,
+          "live_out": 0.00980751985284773,
+          "subspill_delta": 7.2625475476459265
+        },
+        {
+          "capacity_delta": 7.278764937469126,
+          "control_out": 0.020449530509598503,
+          "epoch": 478,
+          "live_out": 0.009779598371203879,
+          "subspill_delta": 7.278764937469126
+        },
+        {
+          "capacity_delta": 7.294908120949734,
+          "control_out": 0.020428856056243446,
+          "epoch": 479,
+          "live_out": 0.009751847289475028,
+          "subspill_delta": 7.294908120949734
+        },
+        {
+          "capacity_delta": 7.310977579930765,
+          "control_out": 0.020408180309763508,
+          "epoch": 480,
+          "live_out": 0.009724266540821414,
+          "subspill_delta": 7.310977579930765
+        }
+      ],
+      "start": 421,
+      "subspill_count": 60
+    }
+  ]
+}
