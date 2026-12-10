@@ -129,7 +129,7 @@ def geom(s,p):
     return {"capacity_m3":math.fsum(c),"below_spill_m3":math.fsum(min(s["H"][i],v) for i,v in zip(sorted(core),c)),"surface_m3":math.fsum(s["H"]),"out_m3":s["ledger"]["out"],"z":z}
 def pack():
     # Compress and verify exact per-member bytes; preserve incomplete prefix.
-    for label in ("phase240","phase450","phase480","replay","control"):
+    for label in ("phase1","phase240","phase450","phase480","replay","control"):
         folder=OUT/label
         if not folder.exists():continue
         fs=rows(folder);idx={}
@@ -163,21 +163,29 @@ def main():
     call("reject-cross",["inspect","input.json"],ROOT/("evidence/W2/W2_1/init/checkpoint.json" if SEED==2606120901 else "evidence/W2/W2_2_2606120902/init/checkpoint.json"),control=True,expect_ok=False)
     a,b,rp=(OUT/x for x in ("phase450","phase480","replay"))
     n=450 if parent is None else 210
-    call("phase450",["advance","input.json",str(a),"--steps",str(n)],cp,control=True)
+    folders=[]
+    start_cp=cp
     if parent is None:
-        first=read(a/"row0001.json")
+        one=OUT/"phase1"
+        call("phase1",["advance","input.json",str(one),"--steps","1"],cp,control=True)
+        first=read(one/"row0001.json")
         req(first["raw_fs_m3"]==proof["first_raw_fs_m3"] and first["raw_p"]==proof["first_raw_p"],"A initial raw proposal exact")
+        folders.append((one,1));start_cp=one/"checkpoint.json"
+    rest=n-len(folders)
+    call("phase450",["advance","input.json",str(a),"--steps",str(rest)],start_cp,control=True)
+    folders.extend(((a,rest),(b,30)))
     call("inspect450",["inspect","input.json"],a/"checkpoint.json",control=True)
     call("phase480",["advance","input.json",str(b),"--steps","30"],a/"checkpoint.json",control=True)
     call("replay",["advance","input.json",str(rp),"--steps","30","--observe"],a/"checkpoint.json",control=True)
-    req(all(read(p/"attempts.json")["attempts"]==v for p,v in ((a,n),(b,30),(rp,30))),"attempts")
+    req(all(read(p/"attempts.json")["attempts"]==v for p,v in [*folders,(rp,30)]),"attempts")
     req(len(rows(b))==30 and [sha(p) for p in rows(b)]==[sha(p) for p in rows(rp)] and sha(b/"checkpoint.json")==sha(rp/"checkpoint.json"),"restart")
-    result=audit(cref,[a,b],parent=parent,control=True,end=480)
+    result=audit(cref,[p for p,_ in folders],parent=parent,control=True,end=480)
     req(result["owner"]==read(b/"checkpoint.json")["owner"],"final audit owner")
     control=dict(old_control)
     prior=read(cp)["state"]; law0=read(cp)["law"]
-    for folder,count in ((a,n),(b,30)):
+    for folder,count in folders:
         req(sha(folder/"parent.json")==sha(cp),"new parent bytes")
+        req(len(rows(folder))==count,"new row count")
         for file in rows(folder):
             row=read(file); control[row["step"]]=checkpoint(row,prior,cref["params"],control=True);prior=row["state"]
         end=read(folder/"checkpoint.json")
