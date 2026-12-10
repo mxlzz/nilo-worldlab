@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "active",
   "stage": "E8",
-  "current_task": "WL_W4_2_composed_territory_design",
-  "next_action": "Leer WL_W4_2_PRIORIDAD.md y fuentes W4.1/W2.2; diseñar y prerregistrar consolidación de capas activas a 2025 core con regresión 225, balance, restart, perfil y presupuesto antes de física. No alterar operadores ni gates históricos; W2.2 pin intacto; E7/E8 abiertas; CF02C suspendido; no nueva física W5.1.",
-  "scientific_next": "WL_W4_2_composed_territory_design",
+  "current_task": "WL_W4_2_composed_territory_readback",
+  "next_action": "Consultar run48651538988, rama research/wl-w4-composed; reconciliar paridad17, 47/270, replay, balances, capas activas, costo, ZIP y manifiestos contra protocolo. 360 intentos max, no duplicar. Si falla preservar prefijo y distinguir instrumento/guard. W2.2, W4.1 y W5.1 pins intactos; E7/E8 abiertas.",
+  "scientific_next": "WL_W4_2_composed_territory_readback",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -651,7 +651,9 @@
     "research/P2/WL_W5_1_PROTOCOLO.md",
     "research/P2/WL_W5_1_PREPARACION.md",
     "research/P2/WL_W5_1_DICTAMEN.md",
-    "research/P2/WL_W4_2_PRIORIDAD.md"
+    "research/P2/WL_W4_2_PRIORIDAD.md",
+    "research/P2/WL_W4_2_PROTOCOLO.md",
+    "research/P2/WL_W4_2_PREPARACION.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -741,9 +743,10 @@
     "research/P2/WL_W2_2_DICTAMEN.md",
     "research/P2/WL_W5_1_PROTOCOLO.md",
     "research/P2/WL_W5_1_PREPARACION.md",
-    "research/P2/WL_W5_1_DICTAMEN.md"
+    "research/P2/WL_W5_1_DICTAMEN.md",
+    "research/P2/WL_W4_2_PREPARACION.md"
   ],
-  "last_confirmed_non_state_write": "bb73214b89ee919807f05bbc5f747912dee3b4a5",
+  "last_confirmed_non_state_write": "316b4b852164414cf3a7ae1f410b31bb76d4fd85",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -767,7 +770,18 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-10",
-  "active_units": [],
+  "active_units": [
+    {
+      "id": "WL_W4_2",
+      "branch": "research/wl-w4-composed",
+      "head_sha": "73930f375afb539012e8f5896cb21df1b8dc3c60",
+      "run_id": 48651538988,
+      "status": "in_progress",
+      "workflow": ".github/workflows/worldlab-wl-w42-composed.yml",
+      "physical_attempts_max": 360,
+      "max_jobs": 1
+    }
+  ],
   "roadmap": {
     "adr": "research/P2/ADR-WL-0003_MUNDO_ACUMULATIVO.md",
     "version": "W2.2",
@@ -777,7 +791,7 @@
     "W1": "passed_limited",
     "W2": "consolidated_coverage_functional_pass_limited_archive_verified",
     "W3": "partial_passed_limited",
-    "W4": "partial_scale_passed_limited_composed_W4_2_design_pending",
+    "W4": "composed_W4_2_ci_launched_pending_readback",
     "W5": "functional_persistence_passed_limited_W5_1",
     "reference": {
       "version": "W2.2",
