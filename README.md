@@ -27,3 +27,5 @@ Investigación de un mundo físico autónomo, generativo y persistente, independ
 **Referencia W2.1 aprobada limitada:** [dictamen](research/P2/WL_W2_1_DICTAMEN.md). [Próxima consolidación funcional](research/P2/WL_W2_2_PRIORIDAD.md).
 
 **Referencia W2.2 aprobada limitada:** [dictamen](research/P2/WL_W2_2_DICTAMEN.md), [receta](research/P2/WL_W2_2_REFERENCE.md). Próxima brecha W5.1 persistencia funcional y replicación; E7/E8 abiertas.
+
+**W5.1 función temporal aprobada limitada:** [dictamen](research/P2/WL_W5_1_DICTAMEN.md), W2.2 pin intacto. Próxima [consolidación territorial W4.2](research/P2/WL_W4_2_PRIORIDAD.md).
