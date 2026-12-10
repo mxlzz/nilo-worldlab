@@ -1,0 +1,181 @@
+name: WorldLab W5.1 temporal functional persistence
+on:
+  push:
+    branches: [research/wl-w5-persistence]
+    paths: [.github/workflows/worldlab-wl-w5-persistence.yml]
+permissions:
+  contents: write
+concurrency:
+  group: worldlab-w5-persistence
+  cancel-in-progress: false
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  seed_a:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/wl-w5-persistence
+          fetch-depth: 5
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P2/WL_CF_02B_PROTOCOLO.md
+            /research/P2/WL_W1_1_PROTOCOLO.md
+            /research/P2/WL_W3_1_PROTOCOLO.md
+            /research/P2/WL_W2_1_PROTOCOLO.md
+            /research/P2/WL_W2_2_PROTOCOLO.md
+            /research/P2/WL_W5_1_PROTOCOLO.md
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/
+            /evidence/P2/WL_CF_02B/live-run/retained/preflight.json
+            /evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+            /evidence/W1/W1_1R_2606120901/init/reference.json
+            /evidence/W1/W1_1R_2606120902/init/reference.json
+            /evidence/W3/W3_1/init/reference.json
+            /evidence/W2/W2_1/
+            /evidence/W2/W2_2_2606120901/
+            /evidence/W2/W2_2_2606120902/
+            /evidence/W5/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: W5.1 missing control and temporal audit
+        shell: bash
+        run: |
+          set -euo pipefail
+          git diff --exit-code ${{ github.sha }} HEAD -- experiments research/P2 research/P3 evidence/P3 evidence/W1 evidence/W3 evidence/W2 .github/workflows
+          d=evidence/W5/W5_1_2606120901
+          test ! -e "$d"
+          mkdir -p "$d"
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          lscpu > "$d/lscpu.txt"
+          sha256sum experiments/*.py research/P2/WL_CF_02B_PROTOCOLO.md research/P2/WL_W1_1_PROTOCOLO.md research/P2/WL_W3_1_PROTOCOLO.md research/P2/WL_W2_1_PROTOCOLO.md research/P2/WL_W2_2_PROTOCOLO.md research/P2/WL_W5_1_PROTOCOLO.md research/P3/RBD_SOURCE_MANIFEST.json evidence/P3/RBD_SOURCE/* evidence/P2/WL_CF_02B/live-run/pip-freeze.txt evidence/W1/W1_1R_2606120901/init/reference.json evidence/W1/W1_1R_2606120902/init/reference.json evidence/W3/W3_1/init/reference.json > "$d/sources.sha256"
+          export d
+          status=0
+          timeout --kill-after=5s 220s bash -c '
+            set -euo pipefail
+            test "$(git hash-object experiments/wl_w51_nos_a.py)" = 2a5c726ca19306a643bda6965e1316a98fdf53ef
+            test "$(git hash-object experiments/wl_w51_nos_a_cli.py)" = 467a2ec89a02d3696cfb46a808bbcb24199b9776
+            test "$(git hash-object experiments/wl_w51_runner.py)" = 0669d732982262a1df9a2150fdc7e3402f6e4d82
+            test "$(git hash-object experiments/wl_w51_temporal.py)" = c45d5041b2ab63cc817524fe5834342ad034c13c
+            test "$(git hash-object experiments/wl_w2_stratified.py)" = 2d93ef96b8fa78ae6c6a37d0ad2b28caa9cf6b6a
+            test "$(git hash-object experiments/wl_w22_nos.py)" = 5a54e75019b56cf503f3b5c40036a4a7e0887047
+            test "$(git hash-object experiments/wl_w22_nos_cli.py)" = bc9c85edd060d02f61da2f7715606e86d9050b1f
+            test "$(git hash-object experiments/wl_w22_smoke.py)" = 3c0ff4e7f8d65a788f2c8029d3db0ab7f9e63298
+            test "$(git hash-object research/P2/WL_W5_1_PROTOCOLO.md)" = 503ebf265867cbcfd2394f89a1634a960faa9504
+            python -m py_compile experiments/wl_w51*.py
+            PYTHONPATH=experiments python -c "from wl_w51_temporal import fixtures; fixtures()"
+            python -m pip install --only-binary=:all: -r evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+            python -m pip freeze > "$d/pip-freeze.txt"
+            /usr/bin/time -v python experiments/wl_w51_runner.py run "$d" 2606120901
+          ' > "$d/run.log" 2>&1 || status=$?
+          python experiments/wl_w51_runner.py pack "$d" 2606120901 > "$d/pack.log" 2>&1 || status=1
+          sha256sum -c "$d/sources.sha256" > "$d/sources-after.log" || status=1
+          git diff --exit-code -- evidence/W2 || status=1
+          printf '%s\n' "$status" > "$d/exit.txt"
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add --sparse "$d"
+          git commit -m "Archive W5.1 control 2606120901 (status $status)"
+          git push origin HEAD:research/wl-w5-persistence
+          tail -n 20 "$d/run.log"
+          exit "$status"
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: w51-recovery-2606120901
+          path: evidence/W5/W5_1_2606120901/
+          retention-days: 1
+
+  seed_b:
+    needs: seed_a
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/wl-w5-persistence
+          fetch-depth: 5
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P2/WL_CF_02B_PROTOCOLO.md
+            /research/P2/WL_W1_1_PROTOCOLO.md
+            /research/P2/WL_W3_1_PROTOCOLO.md
+            /research/P2/WL_W2_1_PROTOCOLO.md
+            /research/P2/WL_W2_2_PROTOCOLO.md
+            /research/P2/WL_W5_1_PROTOCOLO.md
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/
+            /evidence/P2/WL_CF_02B/live-run/retained/preflight.json
+            /evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+            /evidence/W1/W1_1R_2606120901/init/reference.json
+            /evidence/W1/W1_1R_2606120902/init/reference.json
+            /evidence/W3/W3_1/init/reference.json
+            /evidence/W2/W2_1/
+            /evidence/W2/W2_2_2606120901/
+            /evidence/W2/W2_2_2606120902/
+            /evidence/W5/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: W5.1 missing control and temporal audit
+        shell: bash
+        run: |
+          set -euo pipefail
+          git diff --exit-code ${{ github.sha }} HEAD -- experiments research/P2 research/P3 evidence/P3 evidence/W1 evidence/W3 evidence/W2 .github/workflows
+          d=evidence/W5/W5_1_2606120902
+          test ! -e "$d"
+          mkdir -p "$d"
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          lscpu > "$d/lscpu.txt"
+          sha256sum experiments/*.py research/P2/WL_CF_02B_PROTOCOLO.md research/P2/WL_W1_1_PROTOCOLO.md research/P2/WL_W3_1_PROTOCOLO.md research/P2/WL_W2_1_PROTOCOLO.md research/P2/WL_W2_2_PROTOCOLO.md research/P2/WL_W5_1_PROTOCOLO.md research/P3/RBD_SOURCE_MANIFEST.json evidence/P3/RBD_SOURCE/* evidence/P2/WL_CF_02B/live-run/pip-freeze.txt evidence/W1/W1_1R_2606120901/init/reference.json evidence/W1/W1_1R_2606120902/init/reference.json evidence/W3/W3_1/init/reference.json > "$d/sources.sha256"
+          export d
+          status=0
+          timeout --kill-after=5s 220s bash -c '
+            set -euo pipefail
+            test "$(git hash-object experiments/wl_w51_nos_a.py)" = 2a5c726ca19306a643bda6965e1316a98fdf53ef
+            test "$(git hash-object experiments/wl_w51_nos_a_cli.py)" = 467a2ec89a02d3696cfb46a808bbcb24199b9776
+            test "$(git hash-object experiments/wl_w51_runner.py)" = 0669d732982262a1df9a2150fdc7e3402f6e4d82
+            test "$(git hash-object experiments/wl_w51_temporal.py)" = c45d5041b2ab63cc817524fe5834342ad034c13c
+            test "$(git hash-object experiments/wl_w2_stratified.py)" = 2d93ef96b8fa78ae6c6a37d0ad2b28caa9cf6b6a
+            test "$(git hash-object experiments/wl_w22_nos.py)" = 5a54e75019b56cf503f3b5c40036a4a7e0887047
+            test "$(git hash-object experiments/wl_w22_nos_cli.py)" = bc9c85edd060d02f61da2f7715606e86d9050b1f
+            test "$(git hash-object experiments/wl_w22_smoke.py)" = 3c0ff4e7f8d65a788f2c8029d3db0ab7f9e63298
+            test "$(git hash-object research/P2/WL_W5_1_PROTOCOLO.md)" = 503ebf265867cbcfd2394f89a1634a960faa9504
+            python -m py_compile experiments/wl_w51*.py
+            PYTHONPATH=experiments python -c "from wl_w51_temporal import fixtures; fixtures()"
+            python -m pip install --only-binary=:all: -r evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+            python -m pip freeze > "$d/pip-freeze.txt"
+            /usr/bin/time -v python experiments/wl_w51_runner.py run "$d" 2606120902
+          ' > "$d/run.log" 2>&1 || status=$?
+          python experiments/wl_w51_runner.py pack "$d" 2606120902 > "$d/pack.log" 2>&1 || status=1
+          sha256sum -c "$d/sources.sha256" > "$d/sources-after.log" || status=1
+          git diff --exit-code -- evidence/W2 || status=1
+          printf '%s\n' "$status" > "$d/exit.txt"
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add --sparse "$d"
+          git commit -m "Archive W5.1 control 2606120902 (status $status)"
+          git push origin HEAD:research/wl-w5-persistence
+          tail -n 20 "$d/run.log"
+          exit "$status"
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: w51-recovery-2606120902
+          path: evidence/W5/W5_1_2606120902/
+          retention-days: 1
