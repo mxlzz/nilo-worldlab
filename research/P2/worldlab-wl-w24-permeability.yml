@@ -1,0 +1,105 @@
+name: WorldLab W2.4 material conductivity
+on:
+  push:
+    branches: [research/wl-w24-permeability]
+    paths: [.github/workflows/worldlab-wl-w24-permeability.yml]
+permissions:
+  contents: write
+concurrency:
+  group: worldlab-w24-permeability
+  cancel-in-progress: false
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  causal:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 5
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P2/WL_CF_02B_PROTOCOLO.md
+            /research/P2/WL_W1_1_PROTOCOLO.md
+            /research/P2/WL_W3_1_PROTOCOLO.md
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/
+            /evidence/P2/WL_CF_02B/live-run/retained/preflight.json
+            /evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+            /evidence/W1/W1_1R_2606120901/init/reference.json
+            /evidence/W3/W3_1/init/reference.json
+            /research/P2/WL_W2_1_PROTOCOLO.md
+            /evidence/W2/W2_1/init/reference.json
+            /evidence/W2/W2_1/phase240/checkpoint.json
+            /evidence/W1/W1_1R_2606120902/init/reference.json
+            /research/P2/WL_W2_2_PROTOCOLO.md
+            /evidence/W2/W2_2_2606120902/init/reference.json
+            /research/P2/WL_W2_4_PROTOCOLO.md
+            /evidence/W2/W2_4/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: W2.4 causal material conductivity
+        shell: bash
+        run: |
+          set -euo pipefail
+          git diff --exit-code ${{ github.sha }} HEAD -- experiments research/P2 research/P3 evidence/P3 evidence/W1 evidence/W3 evidence/W2/W2_1 .github/workflows
+          d=evidence/W2/W2_4
+          test ! -e "$d"
+          mkdir -p "$d"
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          lscpu > "$d/lscpu.txt"
+          sha256sum experiments/*.py research/P2/WL_CF_02B_PROTOCOLO.md research/P2/WL_W1_1_PROTOCOLO.md research/P2/WL_W3_1_PROTOCOLO.md research/P3/RBD_SOURCE_MANIFEST.json evidence/P3/RBD_SOURCE/* evidence/P2/WL_CF_02B/live-run/pip-freeze.txt evidence/W1/W1_1R_2606120901/init/reference.json research/P2/WL_W2_1_PROTOCOLO.md evidence/W3/W3_1/init/reference.json research/P2/WL_W2_2_PROTOCOLO.md evidence/W2/W2_1/init/reference.json evidence/W2/W2_1/phase240/checkpoint.json evidence/W1/W1_1R_2606120902/init/reference.json evidence/W2/W2_2_2606120902/init/reference.json research/P2/WL_W2_4_PROTOCOLO.md > "$d/sources.sha256"
+          export d
+          status=0
+          timeout --kill-after=5s 420s bash -c '
+            set -euo pipefail
+            test "$(git hash-object experiments/p4ra_moisture.py)" = c5ef69f4baab8aef23e5a1b81ad1344b8172e960
+            test "$(git hash-object experiments/p4rb_interface.py)" = 3c0ce103852153854ee06c389a1e968284a08c8b
+            test "$(git hash-object experiments/wl_w1_stratified.py)" = e354e550e913926afa8c1fc17d33d302ba3e9b4e
+            test "$(git hash-object experiments/wl_w3_stratified.py)" = ee0ef716d7343d5d214d6fec5b4714ccd30cbb9c
+            test "$(git hash-object research/P2/WL_W3_1_PROTOCOLO.md)" = 9560332d984ca8a45e8de89800fcef3c78d92092
+            python -m pip install --only-binary=:all: -r evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+            python -m pip freeze > "$d/pip-freeze.txt"
+            test "$(git hash-object experiments/wl_w2_layer.py)" = e72d1ecbae9987e21a8b20871c7a483b81c60cee
+            test "$(git hash-object experiments/wl_w2_stratified.py)" = 2d93ef96b8fa78ae6c6a37d0ad2b28caa9cf6b6a
+            test "$(git hash-object research/P2/WL_W2_1_PROTOCOLO.md)" = 179a8059c115eb6887c1f569ac206434062bc909
+            test "$(git hash-object experiments/wl_w22_stratified.py)" = c50e1d40bf80c869548ba5710e30483bf6a30b77
+            test "$(git hash-object experiments/wl_w22_nos.py)" = 5a54e75019b56cf503f3b5c40036a4a7e0887047
+            test "$(git hash-object experiments/wl_w22_smoke.py)" = 3c0ff4e7f8d65a788f2c8029d3db0ab7f9e63298
+            test "$(git hash-object research/P2/WL_W2_2_PROTOCOLO.md)" = f0a027726308d3168d3a4af5a31006b7a50ba524
+            test "$(git hash-object experiments/wl_w24_stratified.py)" = 73b11d12ddfed99057312fbe19e033c9bdff6587
+            test "$(git hash-object experiments/wl_w24_cli.py)" = 2479094c57dc0961fdb1153b5d43d8b11efc4bb7
+            test "$(git hash-object experiments/wl_w24_smoke.py)" = 1b18a8bfa54d1fd78555adb36466959070de395d
+            test "$(git hash-object research/P2/WL_W2_4_PROTOCOLO.md)" = fe718e3058ca5f728631165f6cbe76148ed26366
+            test "$(git hash-object experiments/wl_w22_cli.py)" = 24b8032b41a4f413cef583ddf97f931e52d1f003
+            test "$(git hash-object evidence/W2/W2_2_2606120902/init/reference.json)" = 79253fc3ed61846f7dc94e760923c9d9deea2548
+            python -m py_compile experiments/wl_w2*.py
+            /usr/bin/time -v python experiments/wl_w24_smoke.py run "$d" 2606120902
+          ' > "$d/run.log" 2>&1 || status=$?
+          /usr/bin/time -v python experiments/wl_w24_smoke.py pack "$d" 2606120902 > "$d/pack.log" 2>&1 || status=1
+          sha256sum -c "$d/sources.sha256" > "$d/sources-after.log" || status=1
+          printf '%s\n' "$status" > "$d/exit.txt"
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add --sparse "$d"
+          git commit -m "Archive W2.4 material conductivity (status $status)"
+          git push origin HEAD:research/wl-w24-permeability
+          tail -n 20 "$d/run.log"
+          exit "$status"
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: w24-recovery
+          path: evidence/W2/W2_4/
+          retention-days: 1
+
