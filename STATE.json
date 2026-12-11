@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "active",
   "stage": "E8",
-  "current_task": "WL_W2_4_material_permeability_screen",
-  "next_action": "Leer WL_W2_4_PRIORIDAD.md, P3RA/C, W4.2 GDP/oráculo, clases/diámetros RBD y fuente Landlab2.11; revisar constitutivas K/material y capacidad K por enlace, cribar stocks/gradientes y contraste nominal sin dinámica. Si identificable y relevante, protocolo prospectivo antes de física; si no, aparcar. W2.3 NO-GO limitado, W5.2/W4.2 pins intactos, E7/E8 abiertas.",
-  "scientific_next": "WL_W2_4_material_permeability_screen",
+  "current_task": "WL_W2_4_material_permeability_causal_design",
+  "next_action": "Leer WL_W2_4_DISENO.md, W2.2 B modelo/CLI/auditor por pin, prerregistrar 3 modos constante/fijo/dinámico a225 seed2606120902, fixture GDP2.11 array y scalar equivalence, oráculo y criterio causal/funcional, horizonte/costo/retención y replay antes de física. Cribado B480 supera .001 relativo y 1e-6m3, A no; no confirmación ciega. W5.2/W4.2 intactos, E7/E8 abiertas.",
+  "scientific_next": "WL_W2_4_material_permeability_causal_design",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -666,7 +666,12 @@
     "research/P2/WL_W2_3_DICTAMEN.md",
     "evidence/W2/W2_3_screen.json",
     "experiments/wl_w23_screen.mjs",
-    "research/P2/WL_W2_4_PRIORIDAD.md"
+    "research/P2/WL_W2_4_PRIORIDAD.md",
+    "research/P2/WL_W2_4_CRIBADO_PROTOCOLO.md",
+    "research/P2/WL_W2_4_DICTAMEN.md",
+    "evidence/W2/W2_4_screen.json",
+    "experiments/wl_w24_screen.mjs",
+    "research/P2/WL_W2_4_DISENO.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -761,9 +766,10 @@
     "research/P2/WL_W4_2_DICTAMEN.md",
     "research/P2/WL_W5_2_PREPARACION.md",
     "research/P2/WL_W5_2_DICTAMEN.md",
-    "research/P2/WL_W2_3_DICTAMEN.md"
+    "research/P2/WL_W2_3_DICTAMEN.md",
+    "research/P2/WL_W2_4_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "bc63ee1ac181d69e25dd00f58ad1197156f21379",
+  "last_confirmed_non_state_write": "c3521f50330533db87ab4449808c24d2899e7552",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -795,7 +801,7 @@
     "fallback": "G/E81RC",
     "W0": "passed_limited",
     "W1": "passed_limited",
-    "W2": "W2_2_pass_limited_W2_3_thermal_screen_no_go_W2_4_permeability_screen_pending",
+    "W2": "W2_2_pass_limited_W2_3_thermal_no_go_W2_4_screen_go_limited_causal_design_pending",
     "W3": "partial_passed_limited",
     "W4": "composed_W4_2_passed_limited_2025_core_270_steps",
     "W5": "W5_1_functional_and_W5_2_operational_passed_limited",
