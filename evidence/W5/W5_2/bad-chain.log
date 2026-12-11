@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/tmp/wl-w4-input-4d0no5r0/experiments/wl_w52_operational.py", line 104, in <module>
+    if __name__=="__main__":main()
+                            ~~~~^^
+  File "/tmp/wl-w4-input-4d0no5r0/experiments/wl_w52_operational.py", line 103, in main
+    print(json.dumps(run(x.workspace,x.target,ref,x.attempts,x.profile,x.fault_epoch,x.fault,x.observe),sort_keys=True,allow_nan=False))
+                     ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/wl-w4-input-4d0no5r0/experiments/wl_w52_operational.py", line 56, in run
+    st,l,removed=recover(w,ref);start=st["epoch"]
+                 ~~~~~~~^^^^^^^
+  File "/tmp/wl-w4-input-4d0no5r0/experiments/wl_w52_operational.py", line 47, in recover
+    d.req(set(v)=={"epoch","before","owner","row_sha256","row_bytes","checkpoint_bytes"} and v["epoch"]==i and v["before"]==before and all(isinstance(v[x],str) and len(v[x])==64 and all(z in "0123456789abcdef" for z in v[x]) for x in ("before","owner","row_sha256")) and all(type(v[x]) is int and v[x]>0 for x in ("row_bytes","checkpoint_bytes")),"receipt chain")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/wl-w4-input-4d0no5r0/experiments/wl_cf02b_driver.py", line 15, in req
+    if not bool(v):raise ValueError(msg)
+                   ^^^^^^^^^^^^^^^^^^^^^
+ValueError: receipt chain

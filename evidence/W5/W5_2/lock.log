@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/tmp/wl-w4-input-79ubccpm/experiments/wl_w52_operational.py", line 104, in <module>
+    if __name__=="__main__":main()
+                            ~~~~^^
+  File "/tmp/wl-w4-input-79ubccpm/experiments/wl_w52_operational.py", line 103, in main
+    print(json.dumps(run(x.workspace,x.target,ref,x.attempts,x.profile,x.fault_epoch,x.fault,x.observe),sort_keys=True,allow_nan=False))
+                     ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/wl-w4-input-79ubccpm/experiments/wl_w52_operational.py", line 55, in run
+    with locked(w):
+         ~~~~~~^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/contextlib.py", line 141, in __enter__
+    return next(self.gen)
+  File "/tmp/wl-w4-input-79ubccpm/experiments/wl_w52_operational.py", line 30, in locked
+    fcntl.flock(f,fcntl.LOCK_EX|fcntl.LOCK_NB)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BlockingIOError: [Errno 11] Resource temporarily unavailable

@@ -1,0 +1,105 @@
+{
+  "after_stop": {
+    "epoch": 290,
+    "owner": "e7710156f4366ec8c4aafa8f88851226152986bd61be490028fd0e51a2385b23",
+    "pending_cp": false,
+    "receipt_names": [
+      "0271.json",
+      "0272.json",
+      "0273.json",
+      "0274.json",
+      "0275.json",
+      "0276.json",
+      "0277.json",
+      "0278.json",
+      "0279.json",
+      "0280.json",
+      "0281.json",
+      "0282.json",
+      "0283.json",
+      "0284.json",
+      "0285.json",
+      "0286.json",
+      "0287.json",
+      "0288.json",
+      "0289.json",
+      "0290.json"
+    ],
+    "sha256": "6fe7826b29cefba26506014e782666f35f56fb960fecbe269f0318d899b87eba"
+  },
+  "attempts": 91,
+  "before_stop": {
+    "epoch": 279,
+    "owner": "ec98e735bb4d3b8349d66faed9728a742700401cd2a30b6b7c136b949e23b247",
+    "pending_cp": true,
+    "receipt_names": [
+      "0271.json",
+      "0272.json",
+      "0273.json",
+      "0274.json",
+      "0275.json",
+      "0276.json",
+      "0277.json",
+      "0278.json",
+      "0279.json",
+      "0280.json"
+    ],
+    "sha256": "aacbf00e6aa8cc7cd624d6094357331d914cba2e2a17182ded0cf45e071c0f40"
+  },
+  "corruptions": [
+    "hash",
+    "epoch",
+    "schema",
+    "seed",
+    "duplicate",
+    "stock"
+  ],
+  "counts": [
+    30,
+    30,
+    10,
+    11,
+    10
+  ],
+  "economics_pass": true,
+  "inspect_nonmutation": true,
+  "interrupted": {
+    "checkpoint_sha256": "f2a54a4db2f4abf5c34c0134adf709127b6d8ab6f23263499e71b1b9faf8be65",
+    "operational_retained": 503604,
+    "operational_written": 14781659,
+    "owner": "eae40829aec2068db8e20dfc1d915a091e7e32e370c066b5d1d6f03ead6de8fd",
+    "retained_ratio": 0.0061596777609010415,
+    "rows_exact": 30,
+    "science_retained": 81758173,
+    "science_written": 96036228,
+    "written_ratio": 0.1539175299554664
+  },
+  "lock_rejected": true,
+  "normal": {
+    "checkpoint_sha256": "f2a54a4db2f4abf5c34c0134adf709127b6d8ab6f23263499e71b1b9faf8be65",
+    "operational_retained": 503604,
+    "operational_written": 14781659,
+    "owner": "eae40829aec2068db8e20dfc1d915a091e7e32e370c066b5d1d6f03ead6de8fd",
+    "retained_ratio": 0.0061596777609010415,
+    "rows_exact": 30,
+    "science_retained": 81758173,
+    "science_written": 96036228,
+    "written_ratio": 0.1539175299554664
+  },
+  "operational_timing": {
+    "advance_s": 0.14451366500000518,
+    "commit_s": 0.12360639300000287
+  },
+  "parent_sha256": "38fe4742db25a4eae08d6e733ed0d06ec1fec748f45e117d97cf3846dd11e275",
+  "receipt_corruptions": [
+    "hash",
+    "gap",
+    "chain"
+  ],
+  "science_timing": {
+    "advance_s": 0.14487955699999588,
+    "commit_s": 0.1254377489999996
+  },
+  "status": "passed_limited",
+  "wall_s": 61.976083459
+}
