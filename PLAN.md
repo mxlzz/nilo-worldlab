@@ -501,3 +501,6 @@ W5.1 [cribado y protocolo prospectivo acotado](research/P2/WL_W5_1_PROTOCOLO.md)
 
 ### W2.4 cierre y siguiente capacidad
 [Dictamen causal](research/P2/WL_W2_4_CAUSAL_DICTAMEN.md): NO-GO incorporación; señal directa positiva, funcional insuficiente. Selección W3.2 ambiental frente a brechas W2/W4, sin repetir negativos ni forzar retorno. STATE determina próxima unidad; no nueva ejecución hasta contrato prospectivo.
+
+### W3.2 selección cerrada
+[Dictamen](research/P2/WL_W3_2_DICTAMEN.md): diferir retorno atmosférico en régimen actual; W2.5 selección de estabilidad y transformación gravitacional con generación territorial físicamente coherente. Prerregistro antes de física, no nueva arquitectura.
