@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "active",
   "stage": "E8",
-  "current_task": "WL_W3_2_environmental_capability_selection",
-  "next_action": "Leer dictamen W2.4 causal y W3.1, P4RA/RH/RI/RJ, ADR-WL-0003 y referencia W5.2; seleccionar capacidad ambiental W3.2 (retorno endógeno físicamente justificado) frente a brechas W2 mecánica/subestado y W4 multiescala. Comparar alternativas existentes y no incorporar; no forzar humedad/enfriamiento/reloj ni repetir horizonte seco. Si no hay régimen plausible, aparcar y seleccionar alternativa de valor funcional; preregistro antes de nueva física. W5.2/W4.2 intactos, E7/E8 abiertas.",
-  "scientific_next": "WL_W3_2_environmental_capability_selection",
+  "current_task": "WL_W2_5_gravitational_material_stability_selection",
+  "next_action": "Leer W3.2 dictamen/diagnóstico, ADR-WL-0003, W5.2, H/M/SR mecánicos y evidencia generativa; contrastar proveedores Landlab 2.11 (estabilidad y MassWastingRunout) y alternativas antes de diseñar capacidad material gravitacional. Identificar régimen inicial prospectivo coherente de relieve/material/agua, sin evento impuesto ni microestado inventado; justificar propiedades, iniciación/transporte, owner, balances, controles y costo. Si no hay caso defendible, aparcar y elegir otra brecha generativa/multiescala. Prerregistro antes de física. No merge ni pago.",
+  "scientific_next": "WL_W2_5_gravitational_material_stability_selection",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -675,7 +675,10 @@
     "research/P2/WL_W2_4_PROTOCOLO.md",
     "research/P2/WL_W2_4_PREPARACION.md",
     "research/P2/WL_W2_4_CAUSAL_DICTAMEN.md",
-    "https://github.com/mxlzz/nilo-worldlab/tree/a82c4011a9089fa2ba8e1ffd6f37d1822b7c9b14/evidence/W2/W2_4"
+    "https://github.com/mxlzz/nilo-worldlab/tree/a82c4011a9089fa2ba8e1ffd6f37d1822b7c9b14/evidence/W2/W2_4",
+    "research/P2/WL_W3_2_DICTAMEN.md",
+    "experiments/wl_w32_screen.mjs",
+    "evidence/W3/W3_2_screen.json"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -773,9 +776,10 @@
     "research/P2/WL_W2_3_DICTAMEN.md",
     "research/P2/WL_W2_4_DICTAMEN.md",
     "research/P2/WL_W2_4_PREPARACION.md",
-    "research/P2/WL_W2_4_CAUSAL_DICTAMEN.md"
+    "research/P2/WL_W2_4_CAUSAL_DICTAMEN.md",
+    "research/P2/WL_W3_2_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "70cfc128e451a1cec01ebd3325ca16c14b8c55fe",
+  "last_confirmed_non_state_write": "41809175c4e7608bd43629205f182eee4d9d7610",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -808,7 +812,7 @@
     "W0": "passed_limited",
     "W1": "passed_limited",
     "W2": "W2_2_pass_limited_W2_3_thermal_no_go_W2_4_direct_pass_functional_no_go_archived",
-    "W3": "partial_passed_limited",
+    "W3": "W3_1_partial_pass_limited_W3_2_return_deferred_current_regime_retrospective",
     "W4": "composed_W4_2_passed_limited_2025_core_270_steps",
     "W5": "W5_1_functional_and_W5_2_operational_passed_limited",
     "reference": {
