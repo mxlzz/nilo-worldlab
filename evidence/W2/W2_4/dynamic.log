@@ -1,0 +1,6 @@
+/tmp/worldlab-w2-9g9brx_u/rbd-upstream/river_bed_dynamics/RiverBedDynamics.py:1060: RuntimeWarning: underflow encountered in divide
+  sf = self._dz_ds - dh_ds - (self._u / self._g) * du_ds - 1 / self._g * du_dt
+/tmp/worldlab-w2-9g9brx_u/rbd-upstream/river_bed_dynamics/RiverBedDynamics.py:1060: RuntimeWarning: underflow encountered in multiply
+  sf = self._dz_ds - dh_ds - (self._u / self._g) * du_ds - 1 / self._g * du_dt
+/tmp/worldlab-w2-9g9brx_u/rbd-upstream/river_bed_dynamics/RiverBedDynamics.py:1057: RuntimeWarning: underflow encountered in divide
+  du_dt = (self._u - u_at_prev_time) / self._grid._dt
