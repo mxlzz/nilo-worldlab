@@ -37,3 +37,5 @@ Investigación de un mundo físico autónomo, generativo y persistente, independ
 **W2.4 NO-GO funcional limitado:** [dictamen causal](research/P2/WL_W2_4_CAUSAL_DICTAMEN.md), W5.2 referencia intacta. Próxima selección W3.2 ambiental comparada con brechas W2/W4.
 
 **W3.2 diferida en régimen actual:** [dictamen](research/P2/WL_W3_2_DICTAMEN.md). Próxima selección W2.5 estabilidad y transformación gravitacional; W5.2 intacta.
+
+**W2.5 diferida por dependencia generativa:** [selección](research/P2/WL_W2_5_SELECCION.md). Próxima [W1.2 diversidad territorial](research/P2/WL_W1_2_PROTOCOLO.md), W5.2 intacta.
