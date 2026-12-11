@@ -35,3 +35,5 @@ Investigación de un mundo físico autónomo, generativo y persistente, independ
 **W5.2 referencia operacional aprobada limitada:** [dictamen](research/P2/WL_W5_2_DICTAMEN.md), [receta](research/P2/WL_W5_2_REFERENCE.md). Próxima [capacidad material W2.3](research/P2/WL_W2_3_PRIORIDAD.md).
 
 **W2.4 NO-GO funcional limitado:** [dictamen causal](research/P2/WL_W2_4_CAUSAL_DICTAMEN.md), W5.2 referencia intacta. Próxima selección W3.2 ambiental comparada con brechas W2/W4.
+
+**W3.2 diferida en régimen actual:** [dictamen](research/P2/WL_W3_2_DICTAMEN.md). Próxima selección W2.5 estabilidad y transformación gravitacional; W5.2 intacta.
