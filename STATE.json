@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "active",
   "stage": "E8",
-  "current_task": "WL_W2_5_gravitational_material_stability_selection",
-  "next_action": "Leer W3.2 dictamen/diagnóstico, ADR-WL-0003, W5.2, H/M/SR mecánicos y evidencia generativa; contrastar proveedores Landlab 2.11 (estabilidad y MassWastingRunout) y alternativas antes de diseñar capacidad material gravitacional. Identificar régimen inicial prospectivo coherente de relieve/material/agua, sin evento impuesto ni microestado inventado; justificar propiedades, iniciación/transporte, owner, balances, controles y costo. Si no hay caso defendible, aparcar y elegir otra brecha generativa/multiescala. Prerregistro antes de física. No merge ni pago.",
-  "scientific_next": "WL_W2_5_gravitational_material_stability_selection",
+  "current_task": "WL_W1_2_generative_terrain_diversity_implementation",
+  "next_action": "Implementar W1.2 según protocolo congelado research/P2/WL_W1_2_PROTOCOLO.md sobre rama aislada desde W4.2 pin6595022972a6b9a4896e1e9cdc8a8ccec93ed2fc; preservar baseline/operadores, adaptar auditor y retención, verificar G0 antes de física, 510 intentos max y 1 job público gratuito 10min/420s internos. No relanzar por latencia; preservar prefijo si falla. W2.5 diferida, W5.2 intacta; no merge ni pago.",
+  "scientific_next": "WL_W1_2_generative_terrain_diversity_implementation",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -678,7 +678,9 @@
     "https://github.com/mxlzz/nilo-worldlab/tree/a82c4011a9089fa2ba8e1ffd6f37d1822b7c9b14/evidence/W2/W2_4",
     "research/P2/WL_W3_2_DICTAMEN.md",
     "experiments/wl_w32_screen.mjs",
-    "evidence/W3/W3_2_screen.json"
+    "evidence/W3/W3_2_screen.json",
+    "research/P2/WL_W2_5_SELECCION.md",
+    "research/P2/WL_W1_2_PROTOCOLO.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -777,9 +779,11 @@
     "research/P2/WL_W2_4_DICTAMEN.md",
     "research/P2/WL_W2_4_PREPARACION.md",
     "research/P2/WL_W2_4_CAUSAL_DICTAMEN.md",
-    "research/P2/WL_W3_2_DICTAMEN.md"
+    "research/P2/WL_W3_2_DICTAMEN.md",
+    "research/P2/WL_W2_5_SELECCION.md",
+    "research/P2/WL_W1_2_PROTOCOLO.md"
   ],
-  "last_confirmed_non_state_write": "41809175c4e7608bd43629205f182eee4d9d7610",
+  "last_confirmed_non_state_write": "3add900a1f0250ed7081d0649ab48870b655343c",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -810,8 +814,8 @@
     "reference_candidate": "CF02B",
     "fallback": "G/E81RC",
     "W0": "passed_limited",
-    "W1": "passed_limited",
-    "W2": "W2_2_pass_limited_W2_3_thermal_no_go_W2_4_direct_pass_functional_no_go_archived",
+    "W1": "W1_1_pass_limited_W1_2_matched_generative_diversity_preregistered",
+    "W2": "W2_2_pass_limited_W2_3_thermal_no_go_W2_4_direct_pass_functional_no_go_archived_W2_5_gravity_deferred_generative_dependency",
     "W3": "W3_1_partial_pass_limited_W3_2_return_deferred_current_regime_retrospective",
     "W4": "composed_W4_2_passed_limited_2025_core_270_steps",
     "W5": "W5_1_functional_and_W5_2_operational_passed_limited",
