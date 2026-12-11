@@ -31,3 +31,5 @@ Investigación de un mundo físico autónomo, generativo y persistente, independ
 **W5.1 función temporal aprobada limitada:** [dictamen](research/P2/WL_W5_1_DICTAMEN.md), W2.2 pin intacto. Próxima [consolidación territorial W4.2](research/P2/WL_W4_2_PRIORIDAD.md).
 
 **W4.2 referencia territorial compuesta aprobada limitada:** [dictamen](research/P2/WL_W4_2_DICTAMEN.md), [receta](research/P2/WL_W4_2_REFERENCE.md). Próxima [persistencia operativa W5.2](research/P2/WL_W5_2_PRIORIDAD.md).
+
+**W5.2 referencia operacional aprobada limitada:** [dictamen](research/P2/WL_W5_2_DICTAMEN.md), [receta](research/P2/WL_W5_2_REFERENCE.md). Próxima [capacidad material W2.3](research/P2/WL_W2_3_PRIORIDAD.md).
