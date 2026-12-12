@@ -1,0 +1,57 @@
+{
+  "competition": {
+    "reserve_oracle": true,
+    "sweeps": 8,
+    "volume": 3.441539030917344
+  },
+  "halo": true,
+  "order": {
+    "max_height_difference": 0.055662432702594154,
+    "normal_volume": 3.566667900320917,
+    "reversed_volume": 3.4902577388071405,
+    "within_color_pass": true
+  },
+  "subcritical_ablation": true,
+  "two_cell": {
+    "expected_heat": 5563.251000000003,
+    "expected_v": 0.1743593539448983,
+    "result": {
+      "P_after": 365354.8109999999,
+      "P_before": 370918.0619999999,
+      "after": [
+        0,
+        0
+      ],
+      "before": [
+        1,
+        0
+      ],
+      "heat": 5563.250999999977,
+      "sweeps": 1,
+      "transfers": [
+        {
+          "T_hi": 300.0,
+          "classes": [
+            0.06538475772933657,
+            0.10897459621556094
+          ],
+          "color": 0,
+          "enthalpy": 9924883.145251464,
+          "gap": 1.2999999999999994,
+          "heat": 5563.250999999977,
+          "hi": 0,
+          "lo": 1,
+          "potential_drop": 5563.250999999989,
+          "sweep": 1,
+          "volume": 0.1743593539448975
+        }
+      ],
+      "volume": 0.1743593539448975
+    },
+    "z": [
+      2.927350269189626,
+      1.772649730810374
+    ]
+  },
+  "wet": true
+}

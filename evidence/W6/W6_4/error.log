@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_w64_smoke.py", line 100, in main
+    result["arms"][arm]=run_arm(arm,refs[arm],cps[arm])
+                        ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_w64_smoke.py", line 70, in run_arm
+    au=audit(ref,(a,b),control=arm=="fixed",end=240)
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_w64_audit.py", line 140, in audit
+    req(step==end and all(c["solid"]>1e-9 and c["gw"]>1e-8 and c["evap"]>1e-5 and abs(c["sw"]-5184000*len(core)/225)<=1e-6 for c in cy[:1]),"activity")
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_w43_smoke.py", line 9, in req
+    if not ok:raise ValueError(msg)
+              ^^^^^^^^^^^^^^^^^^^^^
+ValueError: activity

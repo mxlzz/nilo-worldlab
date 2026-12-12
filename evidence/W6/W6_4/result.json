@@ -1,0 +1,12 @@
+{
+  "arms": {},
+  "attempts": {
+    "live-210": 210,
+    "live-replay": 30,
+    "live-tail": 30
+  },
+  "error": "activity",
+  "status": "inconclusive",
+  "total_attempts": 270,
+  "wall_s": 36.223624189999995
+}
