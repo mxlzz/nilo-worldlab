@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "active",
   "stage": "E8",
-  "current_task": "WL_W1_3_generative_replication_readback",
-  "next_action": "Comprobar run por commit9f28eb8d4eede8fb5e25e43831ce1d6d4a8c6ec6 y rama research/wl-w13-replication, no relanzar. Si evidencia archivada, cotejar G0–G3 W1.3/W1.2, dirección y magnitud, manifest/índices/logs y costo; decidir composición 2025 sólo con réplica válida y valor justificado, sin cambiar gates. W5.2 intacta.",
-  "scientific_next": "WL_W1_3_generative_replication_readback",
+  "current_task": "WL_W1_3D_hydraulic_boundary_diagnostic",
+  "next_action": "Leer W1.3 dictamen, CP104 y fuentes p6_horizon_r/p6_limiter, antecedentes P3RT/E81 y Landlab2.11 OverlandFlow exacto. Prerregistrar diagnóstico acotado de propuesta hidráulica sobre copia CP104 sin avance owner, capturar q bruto/hl/h/CFL/vecinos, control legal de salida y reproducción de rechazo; evaluar condición frontera abierta/unidireccional y decidir corrección defendible o diferir. No modificar DT/theta/FILM/relieve/gates ni relanzar campaña por inercia. No escala2025, merge ni pago.",
+  "scientific_next": "WL_W1_3D_hydraulic_boundary_diagnostic",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -687,7 +687,9 @@
     "https://github.com/mxlzz/nilo-worldlab/tree/a9c333b95fa98da541699ecb6fa157325d15f97d/evidence/W1/W1_2",
     "research/P2/WL_W1_3_PROTOCOLO.md",
     "research/P2/WL_W1_3_PREPARACION.md",
-    "https://github.com/mxlzz/nilo-worldlab/commit/9f28eb8d4eede8fb5e25e43831ce1d6d4a8c6ec6"
+    "https://github.com/mxlzz/nilo-worldlab/commit/9f28eb8d4eede8fb5e25e43831ce1d6d4a8c6ec6",
+    "research/P2/WL_W1_3_DICTAMEN.md",
+    "https://github.com/mxlzz/nilo-worldlab/tree/495155045d21594d581dbc0496160dc9a874cc13/evidence/W1/W1_3"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -791,9 +793,10 @@
     "research/P2/WL_W1_2_PROTOCOLO.md",
     "research/P2/WL_W1_2_PREPARACION.md",
     "research/P2/WL_W1_2_DICTAMEN.md",
-    "research/P2/WL_W1_3_PREPARACION.md"
+    "research/P2/WL_W1_3_PREPARACION.md",
+    "research/P2/WL_W1_3_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "a02487c7277b2ff9103df359dff102172a27fb97",
+  "last_confirmed_non_state_write": "4b5842680191969163cc4a85347112e9ef50c875",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -817,25 +820,14 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-12",
-  "active_units": [
-    {
-      "id": "WL_W1_3",
-      "branch": "research/wl-w13-replication",
-      "head_sha": "9f28eb8d4eede8fb5e25e43831ce1d6d4a8c6ec6",
-      "run_id": null,
-      "status": "activation_pending_visibility",
-      "workflow": ".github/workflows/worldlab-wl-w13-replication.yml",
-      "physical_attempts_max": 510,
-      "max_jobs": 1
-    }
-  ],
+  "active_units": [],
   "roadmap": {
     "adr": "research/P2/ADR-WL-0003_MUNDO_ACUMULATIVO.md",
     "version": "W5.2",
     "reference_candidate": "CF02B",
     "fallback": "G/E81RC",
     "W0": "passed_limited",
-    "W1": "W1_1_pass_limited_W1_2_functional_pass_limited_W1_3_activation_readback_pending",
+    "W1": "W1_1_pass_limited_W1_2_functional_pass_limited_W1_3_inconclusive_boundary_guard_W1_3D_diagnostic",
     "W2": "W2_2_pass_limited_W2_3_thermal_no_go_W2_4_direct_pass_functional_no_go_archived_W2_5_gravity_deferred_generative_dependency",
     "W3": "W3_1_partial_pass_limited_W3_2_return_deferred_current_regime_retrospective",
     "W4": "composed_W4_2_passed_limited_2025_core_270_steps",
