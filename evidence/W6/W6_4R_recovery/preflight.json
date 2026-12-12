@@ -1,0 +1,11 @@
+{
+  "cross_law": true,
+  "dry_supercritical": [
+    116,
+    0
+  ],
+  "repeat_exact": true,
+  "same_initial": true,
+  "seed": 2606120922,
+  "status": "passed"
+}
