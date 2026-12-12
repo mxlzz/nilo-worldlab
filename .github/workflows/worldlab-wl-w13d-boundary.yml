@@ -1,0 +1,83 @@
+name: WorldLab W1.3D boundary proposal diagnosis
+on:
+  push:
+    branches: [research/wl-w13d-boundary]
+    paths: [.github/workflows/worldlab-wl-w13d-boundary.yml]
+permissions:
+  contents: write
+concurrency:
+  group: worldlab-w13d-boundary
+  cancel-in-progress: false
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  diagnose:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P2/WL_W1_3D_PROTOCOLO.md
+            /research/P2/WL_W1_3_PROTOCOLO.md
+            /research/P2/WL_W2_2_PROTOCOLO.md
+            /evidence/W1/W1_1R_2606120902/init/reference.json
+            /evidence/W1/W1_3/pip-freeze.txt
+            /evidence/W1/W1_3/candidate/checkpoint.json
+            /evidence/W1/W1_3/baseline/checkpoint.json
+            /evidence/W1/W1_3D/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Diagnose without committing physical state
+        shell: bash
+        run: |
+          set -eu
+          d=evidence/W1/W1_3D
+          test ! -e "$d"
+          mkdir -p "$d"
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          lscpu > "$d/lscpu.txt"
+          sha256sum experiments/*.py research/P2/WL_W1_3D_PROTOCOLO.md research/P2/WL_W1_3_PROTOCOLO.md research/P2/WL_W2_2_PROTOCOLO.md evidence/W1/W1_1R_2606120902/init/reference.json evidence/W1/W1_3/{pip-freeze.txt,candidate/checkpoint.json,baseline/checkpoint.json} > "$d/sources.sha256"
+          export d
+          status=0
+          timeout --kill-after=5s 120s bash -c '
+            set -eu
+            test "$(git hash-object experiments/wl_w13d_probe.py)" = 5b77737293f4f8cad2714c65bbf2bbf4146e3362
+            test "$(git hash-object research/P2/WL_W1_3D_PROTOCOLO.md)" = 43adc9a70066e0b9079bf11b50c9d3c253116af5
+            test "$(git hash-object experiments/p6_horizon_r.py)" = 9cdd824bf9b0537a1f9ac50c6188e235260d077f
+            test "$(git hash-object experiments/p6_limiter.py)" = bd7c7cc30185430c5d9f65a129747034aaba1efd
+            python -m pip install --only-binary=:all: -r evidence/W1/W1_3/pip-freeze.txt
+            python -m pip freeze > "$d/pip-freeze.txt"
+            python -m py_compile experiments/wl_w13d_probe.py
+            set +e
+            /usr/bin/time -v python experiments/wl_w13d_probe.py candidate "$d/candidate.json" > "$d/candidate.log" 2>&1
+            a=$?
+            /usr/bin/time -v python experiments/wl_w13d_probe.py baseline "$d/baseline.json" > "$d/baseline.log" 2>&1
+            b=$?
+            printf "%s %s\n" "$a" "$b" > "$d/cases-exit.txt"
+            test "$a" = 0 && test "$b" = 0
+          ' > "$d/run.log" 2>&1 || status=$?
+          sha256sum -c "$d/sources.sha256" > "$d/sources-after.log" || status=1
+          printf '%s\n' "$status" > "$d/exit.txt"
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add --sparse "$d"
+          git commit -m "Archive W1.3D boundary diagnosis (status $status)"
+          git push origin HEAD:research/wl-w13d-boundary
+          exit "$status"
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: w13d-recovery
+          path: evidence/W1/W1_3D/
+          retention-days: 1
