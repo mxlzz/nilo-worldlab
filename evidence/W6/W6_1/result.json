@@ -1,0 +1,246 @@
+{
+  "cases": [
+    {
+      "control": false,
+      "control_discriminates": true,
+      "events": {
+        "expansion": 21,
+        "initial": 1,
+        "initial_footprint": 480,
+        "merge": 1,
+        "prior_ineligible": 721,
+        "strict_birth": 2
+      },
+      "final_capacity": 8.619815671327048,
+      "initial_capacity": 0.9076620449859796,
+      "initial_cells": 7,
+      "name": "A-live",
+      "rows": 480,
+      "status": "complete",
+      "strict_births": 2,
+      "windows": [
+        {
+          "export": 0.7071531389622105,
+          "frames": 60,
+          "qualifying": [],
+          "start": 181
+        },
+        {
+          "export": 0.5584059754488725,
+          "frames": 60,
+          "qualifying": [],
+          "start": 421
+        }
+      ],
+      "zip_bytes": 57001287,
+      "zip_count": 6
+    },
+    {
+      "control": false,
+      "control_discriminates": true,
+      "events": {
+        "expansion": 19,
+        "initial": 1,
+        "initial_footprint": 479,
+        "merge": 2,
+        "prior_ineligible": 676,
+        "strict_birth": 3
+      },
+      "final_capacity": 7.50386842746105,
+      "initial_capacity": 0.1928908475302853,
+      "initial_cells": 5,
+      "name": "B-live",
+      "rows": 480,
+      "status": "complete",
+      "strict_births": 3,
+      "windows": [
+        {
+          "export": 0.8190955607777447,
+          "frames": 60,
+          "qualifying": [
+            {
+              "birth": 72,
+              "id": 3,
+              "metrics": {
+                "capacity": {
+                  "max": 0.6015981932931362,
+                  "median": 0.4541461743589541,
+                  "min": 0.3140221235155769
+                },
+                "jaccard": {
+                  "max": 1.0,
+                  "median": 1.0,
+                  "min": 0.75
+                },
+                "occupancy": {
+                  "max": 0.6015981932931362,
+                  "median": 0.4541461743589541,
+                  "min": 0.3140221235155769
+                },
+                "overlap": {
+                  "max": 4,
+                  "median": 3.0,
+                  "min": 3
+                },
+                "raw_capacity": {
+                  "max": 0.6015981932931362,
+                  "median": 0.4541461743589541,
+                  "min": 0.3140221235155769
+                },
+                "raw_occupancy": {
+                  "max": 0.6015981932931362,
+                  "median": 0.4541461743589541,
+                  "min": 0.3140221235155769
+                }
+              }
+            }
+          ],
+          "start": 181
+        },
+        {
+          "export": 0.6379081695885481,
+          "frames": 60,
+          "qualifying": [],
+          "start": 421
+        }
+      ],
+      "zip_bytes": 57089345,
+      "zip_count": 5
+    },
+    {
+      "control": true,
+      "control_discriminates": true,
+      "events": {
+        "initial": 1,
+        "initial_footprint": 480,
+        "prior_ineligible": 480
+      },
+      "final_capacity": 0.9076620449859796,
+      "initial_capacity": 0.9076620449859796,
+      "initial_cells": 7,
+      "name": "A-fixed",
+      "rows": 480,
+      "status": "complete",
+      "strict_births": 0,
+      "windows": [
+        {
+          "export": 0.862784296717359,
+          "frames": 60,
+          "qualifying": [],
+          "start": 181
+        },
+        {
+          "export": 1.0930754942610748,
+          "frames": 60,
+          "qualifying": [],
+          "start": 421
+        }
+      ],
+      "zip_bytes": 37767676,
+      "zip_count": 6
+    },
+    {
+      "control": true,
+      "control_discriminates": true,
+      "events": {
+        "initial": 1,
+        "initial_footprint": 480,
+        "prior_ineligible": 480
+      },
+      "final_capacity": 0.1928908475302853,
+      "initial_capacity": 0.1928908475302853,
+      "initial_cells": 5,
+      "name": "B-fixed",
+      "rows": 480,
+      "status": "complete",
+      "strict_births": 0,
+      "windows": [
+        {
+          "export": 1.0135748536652287,
+          "frames": 60,
+          "qualifying": [],
+          "start": 181
+        },
+        {
+          "export": 1.2597783902743065,
+          "frames": 60,
+          "qualifying": [],
+          "start": 421
+        }
+      ],
+      "zip_bytes": 37860640,
+      "zip_count": 5
+    },
+    {
+      "control": false,
+      "control_discriminates": true,
+      "events": {
+        "expansion": 8,
+        "initial": 2,
+        "initial_footprint": 480,
+        "prior_ineligible": 480
+      },
+      "final_capacity": 20.27551189488845,
+      "initial_capacity": 16.299841904818233,
+      "initial_cells": 63,
+      "name": "A-large-base",
+      "rows": 240,
+      "status": "complete",
+      "strict_births": 0,
+      "windows": [
+        {
+          "export": 1.333469071661154,
+          "frames": 60,
+          "qualifying": [],
+          "start": 181
+        }
+      ],
+      "zip_bytes": 254986874,
+      "zip_count": 10
+    },
+    {
+      "control": false,
+      "control_discriminates": true,
+      "events": {
+        "disappearance": 2,
+        "historic_footprint": 1,
+        "initial": 9,
+        "initial_footprint": 1968,
+        "prior_ineligible": 1968
+      },
+      "final_capacity": 296.49985519503105,
+      "initial_capacity": 298.1439448571439,
+      "initial_cells": 394,
+      "name": "A-large-diverse",
+      "rows": 240,
+      "status": "complete",
+      "strict_births": 0,
+      "windows": [
+        {
+          "export": 0.005824450055788021,
+          "frames": 60,
+          "qualifying": [],
+          "start": 181
+        }
+      ],
+      "zip_bytes": 259406365,
+      "zip_count": 11
+    }
+  ],
+  "control_discriminates": true,
+  "hits": [
+    {
+      "case": "B-live",
+      "ids": [
+        3
+      ],
+      "start": 181
+    }
+  ],
+  "physical_advances": 0,
+  "rows": 2400,
+  "status": "screen_positive",
+  "wall_s": 47.785043513000005,
+  "zip_bytes": 704112187,
+  "zip_count": 43
+}
