@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "active",
   "stage": "E8",
-  "current_task": "WL_W1_2_generative_terrain_diversity_implementation",
-  "next_action": "Implementar W1.2 según protocolo congelado research/P2/WL_W1_2_PROTOCOLO.md sobre rama aislada desde W4.2 pin6595022972a6b9a4896e1e9cdc8a8ccec93ed2fc; preservar baseline/operadores, adaptar auditor y retención, verificar G0 antes de física, 510 intentos max y 1 job público gratuito 10min/420s internos. No relanzar por latencia; preservar prefijo si falla. W2.5 diferida, W5.2 intacta; no merge ni pago.",
-  "scientific_next": "WL_W1_2_generative_terrain_diversity_implementation",
+  "current_task": "WL_W1_2_generative_terrain_diversity_readback",
+  "next_action": "Comprobar run por commit de activación fd63d2e327f9a92a50ffabb459dd40c4761e7afe y rama research/wl-w12-diversity; no relanzar. Si no visible, verificar aparición o diagnosticar activación sin duplicar. Si terminó, cotejar G0–G3 del protocolo, logs, manifest e índices; registrar negativo/fallo o resultado limitado sin alterar gates, actualizar STATE al final. W5.2 intacta.",
+  "scientific_next": "WL_W1_2_generative_terrain_diversity_readback",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -680,7 +680,9 @@
     "experiments/wl_w32_screen.mjs",
     "evidence/W3/W3_2_screen.json",
     "research/P2/WL_W2_5_SELECCION.md",
-    "research/P2/WL_W1_2_PROTOCOLO.md"
+    "research/P2/WL_W1_2_PROTOCOLO.md",
+    "research/P2/WL_W1_2_PREPARACION.md",
+    "https://github.com/mxlzz/nilo-worldlab/commit/fd63d2e327f9a92a50ffabb459dd40c4761e7afe"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -781,9 +783,10 @@
     "research/P2/WL_W2_4_CAUSAL_DICTAMEN.md",
     "research/P2/WL_W3_2_DICTAMEN.md",
     "research/P2/WL_W2_5_SELECCION.md",
-    "research/P2/WL_W1_2_PROTOCOLO.md"
+    "research/P2/WL_W1_2_PROTOCOLO.md",
+    "research/P2/WL_W1_2_PREPARACION.md"
   ],
-  "last_confirmed_non_state_write": "3add900a1f0250ed7081d0649ab48870b655343c",
+  "last_confirmed_non_state_write": "6f9a72ce08474c9c90bf4d3037eb42c811f24916",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -807,14 +810,25 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-11",
-  "active_units": [],
+  "active_units": [
+    {
+      "id": "WL_W1_2",
+      "branch": "research/wl-w12-diversity",
+      "head_sha": "fd63d2e327f9a92a50ffabb459dd40c4761e7afe",
+      "run_id": null,
+      "status": "activation_pending_visibility",
+      "workflow": ".github/workflows/worldlab-wl-w12-diversity.yml",
+      "physical_attempts_max": 510,
+      "max_jobs": 1
+    }
+  ],
   "roadmap": {
     "adr": "research/P2/ADR-WL-0003_MUNDO_ACUMULATIVO.md",
     "version": "W5.2",
     "reference_candidate": "CF02B",
     "fallback": "G/E81RC",
     "W0": "passed_limited",
-    "W1": "W1_1_pass_limited_W1_2_matched_generative_diversity_preregistered",
+    "W1": "W1_1_pass_limited_W1_2_activation_committed_readback_pending",
     "W2": "W2_2_pass_limited_W2_3_thermal_no_go_W2_4_direct_pass_functional_no_go_archived_W2_5_gravity_deferred_generative_dependency",
     "W3": "W3_1_partial_pass_limited_W3_2_return_deferred_current_regime_retrospective",
     "W4": "composed_W4_2_passed_limited_2025_core_270_steps",
