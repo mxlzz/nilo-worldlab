@@ -1,0 +1,113 @@
+name: WorldLab W1.3 matched second-seed replication
+on:
+  push:
+    branches: [research/wl-w13-replication]
+    paths: [.github/workflows/worldlab-wl-w13-replication.yml]
+permissions:
+  contents: write
+concurrency:
+  group: worldlab-w13-replication
+  cancel-in-progress: false
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  scale:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P2/WL_CF_02B_PROTOCOLO.md
+            /research/P2/WL_W1_1_PROTOCOLO.md
+            /research/P2/WL_W3_1_PROTOCOLO.md
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/
+            /evidence/P2/WL_CF_02B/live-run/retained/preflight.json
+            /evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+            /evidence/W1/W1_1R_2606120901/init/reference.json
+            /evidence/W3/W3_1/init/reference.json
+            /evidence/W2/W2_1/init/reference.json
+            /evidence/W2/W2_1/phase210/row-index.json
+            /evidence/W4/W4_1/init47/reference.json
+            /research/P2/WL_W2_1_PROTOCOLO.md
+            /research/P2/WL_W4_2_PROTOCOLO.md
+            /research/P2/WL_W1_2_PROTOCOLO.md
+            /research/P2/WL_W1_3_PROTOCOLO.md
+            /research/P2/WL_W2_2_PROTOCOLO.md
+            /evidence/W1/W1_1R_2606120902/init/reference.json
+            /evidence/W2/W2_2_2606120902/init/reference.json
+            /research/P2/WL_W4_1_PROTOCOLO.md
+            /evidence/W1/W1_3/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: W1.3 paired second-seed contrast
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/W1/W1_3
+          test ! -e "$d"
+          mkdir -p "$d"
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          lscpu > "$d/lscpu.txt"
+          sha256sum experiments/*.py research/P2/WL_CF_02B_PROTOCOLO.md research/P2/WL_W1_1_PROTOCOLO.md research/P2/WL_W3_1_PROTOCOLO.md research/P3/RBD_SOURCE_MANIFEST.json evidence/P3/RBD_SOURCE/* evidence/P2/WL_CF_02B/live-run/pip-freeze.txt evidence/W1/W1_1R_2606120901/init/reference.json research/P2/WL_W4_1_PROTOCOLO.md evidence/W3/W3_1/init/reference.json evidence/W2/W2_1/init/reference.json evidence/W2/W2_1/phase210/row-index.json evidence/W4/W4_1/init47/reference.json research/P2/WL_W2_1_PROTOCOLO.md research/P2/WL_W4_2_PROTOCOLO.md research/P2/WL_W1_2_PROTOCOLO.md research/P2/WL_W1_3_PROTOCOLO.md research/P2/WL_W2_2_PROTOCOLO.md evidence/W1/W1_1R_2606120902/init/reference.json evidence/W2/W2_2_2606120902/init/reference.json > "$d/sources.sha256"
+          export d
+          status=0
+          timeout --kill-after=5s 420s bash -c '
+            set -euo pipefail
+            test "$(git hash-object experiments/p4ra_moisture.py)" = c5ef69f4baab8aef23e5a1b81ad1344b8172e960
+            test "$(git hash-object experiments/p4rb_interface.py)" = 3c0ce103852153854ee06c389a1e968284a08c8b
+            test "$(git hash-object experiments/wl_w1_stratified.py)" = e354e550e913926afa8c1fc17d33d302ba3e9b4e
+            test "$(git hash-object experiments/wl_w3_stratified.py)" = ee0ef716d7343d5d214d6fec5b4714ccd30cbb9c
+            test "$(git hash-object research/P2/WL_W3_1_PROTOCOLO.md)" = 9560332d984ca8a45e8de89800fcef3c78d92092
+            python -m pip install --only-binary=:all: -r evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+            python -m pip freeze > "$d/pip-freeze.txt"
+            test "$(git hash-object experiments/wl_w4_stratified.py)" = dc1abb65162215d4ab8db8c4f74b742e7f1564fb
+            test "$(git hash-object research/P2/WL_W4_1_PROTOCOLO.md)" = 5000c1bc317b50d94840fce01416b95b4b8f1549
+            test "$(git hash-object experiments/wl_w42_stratified.py)" = 592001f4e9afa6fb9454ee14caa8716cde42d089
+            test "$(git hash-object experiments/wl_w42_cli.py)" = 5331ce4c26de2aa66a8d000e037c0303ae09c9c7
+            test "$(git hash-object experiments/wl_w42_smoke.py)" = d5b31aa8daf0175dd335edec7231af3e01711a29
+            test "$(git hash-object research/P2/WL_W4_2_PROTOCOLO.md)" = 97632d983b0b803c4ea0ccf746b8b2467e2561ce
+            test "$(git hash-object experiments/wl_w2_stratified.py)" = 2d93ef96b8fa78ae6c6a37d0ad2b28caa9cf6b6a
+            test "$(git hash-object experiments/wl_w2_layer.py)" = e72d1ecbae9987e21a8b20871c7a483b81c60cee
+            test "$(git hash-object experiments/wl_w12_stratified.py)" = 3386caba9618002a135dfa404221b8d1d47b17c2
+            test "$(git hash-object experiments/wl_w12_cli.py)" = ef2bb9aa76a5e493c530e33973d7890f23006b2a
+            test "$(git hash-object experiments/wl_w12_smoke.py)" = 42012f4fef9ed13aa5487951414532560d58f552
+            test "$(git hash-object research/P2/WL_W1_2_PROTOCOLO.md)" = b54ae823d1f4f3864bce8aa8dae75c881958f2ed
+            test "$(git hash-object experiments/wl_w13_stratified.py)" = 9af77fb2280c3fa925bb98dba6e87afad5110f22
+            test "$(git hash-object experiments/wl_w13_cli.py)" = fde11ee1b4efbb3a6c8052842ed48840638edae3
+            test "$(git hash-object experiments/wl_w13_smoke.py)" = 646476efb12c26f137e367f90fabf697aed1666b
+            test "$(git hash-object research/P2/WL_W1_3_PROTOCOLO.md)" = 31bc9b045d274515b34387985efdc5b14cb2f8c5
+            test "$(git hash-object experiments/wl_w22_stratified.py)" = c50e1d40bf80c869548ba5710e30483bf6a30b77
+            test "$(git hash-object experiments/wl_w22_cli.py)" = 24b8032b41a4f413cef583ddf97f931e52d1f003
+            test "$(git hash-object research/P2/WL_W2_2_PROTOCOLO.md)" = f0a027726308d3168d3a4af5a31006b7a50ba524
+            test "$(git hash-object evidence/W2/W2_2_2606120902/init/reference.json)" = 79253fc3ed61846f7dc94e760923c9d9deea2548
+            python -m py_compile experiments/wl_w13*.py experiments/wl_w22*.py
+            /usr/bin/time -v python experiments/wl_w13_smoke.py run "$d"
+          ' > "$d/run.log" 2>&1 || status=$?
+          /usr/bin/time -v python experiments/wl_w13_smoke.py pack "$d" > "$d/pack.log" 2>&1 || status=1
+          sha256sum -c "$d/sources.sha256" > "$d/sources-after.log" || status=1
+          printf '%s\n' "$status" > "$d/exit.txt"
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add --sparse "$d"
+          git commit -m "Archive W1.3 generative replication (status $status)"
+          git push origin HEAD:research/wl-w13-replication
+          tail -n 20 "$d/run.log"
+          exit "$status"
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: w13-replication-recovery
+          path: evidence/W1/W1_3/
+          retention-days: 1
