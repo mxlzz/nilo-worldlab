@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "active",
   "stage": "E8",
-  "current_task": "WL_W6_5_end_to_end_operational_reference_protocol",
-  "next_action": "W6.5: diseñar y prerregistrar consolidación end-to-end W5.3 desde init hasta CP240, misma ley, contraste científico/operativo contemporáneo, reuso de wrapper/arnés, continuidad y recibos; presupuesto gratuito y retención antes de ejecutar, no nueva física ni crash repetido.",
-  "scientific_next": "WL_W6_5_end_to_end_operational_reference_protocol",
+  "current_task": "WL_W6_4R_prepare_and_activate",
+  "next_action": "Derivar rama W6.4-R desde archivo W6.4; pines/transformaciones/fixtures, balance previo, mismos gates, métricas terminales y contraste completo si válido, lanzar un único job si viable.",
+  "scientific_next": "WL_W6_4R_prepare_and_activate",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -734,7 +734,8 @@
     "experiments/wl_w63_screen.mjs",
     "research/P2/WL_W6_4_PROTOCOLO.md",
     "research/P2/WL_W6_4_PREPARACION.md",
-    "research/P2/WL_W6_4_DICTAMEN.md"
+    "research/P2/WL_W6_4_DICTAMEN.md",
+    "research/P2/WL_W6_4R_PROTOCOLO.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -860,9 +861,10 @@
     "research/P2/WL_W6_3_SELECCION.md",
     "research/P2/WL_W6_4_PROTOCOLO.md",
     "research/P2/WL_W6_4_PREPARACION.md",
-    "research/P2/WL_W6_4_DICTAMEN.md"
+    "research/P2/WL_W6_4_DICTAMEN.md",
+    "research/P2/WL_W6_4R_PROTOCOLO.md"
   ],
-  "last_confirmed_non_state_write": "e6df707e73d138079fb5599639c118c8d0289efc",
+  "last_confirmed_non_state_write": "cdb091cf3ee08f26c397c10b84f1634d29685047",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -924,7 +926,7 @@
       "record": "research/P2/WL_W6_0_AUDITORIA_ESTRATEGICA.md",
       "decision": "prioritize_local_organization_screen_no_new_physics",
       "status": "completed_documentary",
-      "next": "W6.5",
+      "next": "W6.4R",
       "screen_status": "positive_limited_retrospective",
       "protocol": "research/P2/WL_W6_1_PROTOCOLO.md",
       "rows": 2400,
@@ -962,7 +964,12 @@
       "material_control_attempts": 0,
       "material_gravity_heat_J": 4818710.762265503,
       "material_max_dz_m": 1.828818026785349,
-      "operational_next": "end_to_end_from_init_same_law"
+      "operational_next": "deferred_until_gravity_recovery",
+      "material_line_status": "open_authorized",
+      "material_recovery_protocol": "research/P2/WL_W6_4R_PROTOCOLO.md",
+      "material_recovery_status": "preregistered",
+      "material_recovery_rain_m3": 1.89,
+      "material_recovery_excess_m3": 0.81
     }
   },
   "suspended_units": [
