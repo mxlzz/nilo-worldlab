@@ -787,3 +787,6 @@ CI45633814018 SUCCESS ya concluida antes de ARCH; log/JSON recuperados. Dos hori
 
 
 - 2026-12-12 — Usuario autoriza W6.4-R, rectifica prioridad W6.5 sin alterar dictamen W6.4 inconcluso. [Prerregistro](research/P2/WL_W6_4R_PROTOCOLO.md): misma semilla/ley/terreno, lluvia supra-KI 2x y1.5x (720/540 nominal mm/h), entrada1.89m³ y exceso bruto .81m³, justificación Horton, benchmark extremo no clima calibrado. Gates originales, diagnóstico por actividad y control aun si actividad falla (si guard válido y presupuesto), sin tuning. 1 job gratuito/510 intentos/300s, no merge. 0 avances ahora, autoverificación. W5.3 intacta.
+
+
+- 2026-12-12 — [W6.4-R preparación y activación](research/P2/WL_W6_4R_PREPARACION.md): rama research/wl-w64r-gravity, preparación c474ddc60c4c49c91460f6c1f351bec784c5cc30, activación 5805cb5f738ed869a9c58277d762bce71ded5a63; run49031209356 in_progress. Gravedad/fixtures intactos, sólo forcing/schema nativo, diagnóstico terminal y ambos brazos cuando G1 actividad falla, G2 no evaluado sin G1 completo. 510 intentos, 1 job gratuito, 300s cálculo+pack. Relectura estática, sin nuevos avances confirmados. No relanzar; verificar CI y evidencia. W6.4 archivada, línea abierta, W5.3 intacta, sin merge, autoverificación.
