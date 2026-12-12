@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "active",
   "stage": "E8",
-  "current_task": "WL_W4_3_diverse_native_theta_scale_composition_preparation",
-  "next_action": "Implementar adaptador CLI size47 theta1 y arnés W1.4/W4.2 según WL_W4_3_PROTOCOLO.md, en rama aislada. Verificar pins, preflight, auditor exacto, 510 intentos, retención lossless, fuente y workflow público estándar 12min/420s; comprobar no duplicación antes de activar. No convertir CP, no tuning, no merge/pago, W5.2 intacta.",
-  "scientific_next": "WL_W4_3_diverse_native_theta_scale_composition_preparation",
+  "current_task": "WL_W4_3_diverse_native_theta_scale_composition_readback",
+  "next_action": "Consultar run48989178013 y rama research/wl-w43-composition. No relanzar. Releer evidencia W4_3, status, attempts, G0–G3, replay, manifest e índices, costo y logs; dictamen y decisión según protocolo. W5.2 intacta.",
+  "scientific_next": "WL_W4_3_diverse_native_theta_scale_composition_readback",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -702,7 +702,10 @@
     "research/P2/WL_W1_4_DICTAMEN.md",
     "https://github.com/mxlzz/nilo-worldlab/tree/e53e1a954ee818afd5c96e8dfc77646cae0ccbc3/evidence/W1/W1_4",
     "research/P2/WL_W4_3_PROTOCOLO.md",
-    "https://github.com/mxlzz/nilo-worldlab/commit/4297aebf644c000af16a224c547e0795c07b8946"
+    "https://github.com/mxlzz/nilo-worldlab/commit/4297aebf644c000af16a224c547e0795c07b8946",
+    "research/P2/WL_W4_3_PREPARACION.md",
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/48989178013",
+    "https://github.com/mxlzz/nilo-worldlab/commit/49a5203b7349f99ce6b2305cf5b1a9dbc6a634ea"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -812,9 +815,10 @@
     "research/P2/WL_W1_3D_DICTAMEN.md",
     "research/P2/WL_W1_4_PREPARACION.md",
     "research/P2/WL_W1_4_DICTAMEN.md",
-    "research/P2/WL_W4_3_PROTOCOLO.md"
+    "research/P2/WL_W4_3_PROTOCOLO.md",
+    "research/P2/WL_W4_3_PREPARACION.md"
   ],
-  "last_confirmed_non_state_write": "4297aebf644c000af16a224c547e0795c07b8946",
+  "last_confirmed_non_state_write": "e8815fb21863e57bb78a6cd4abfbe532acbbd52e",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -838,7 +842,19 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-12",
-  "active_units": [],
+  "active_units": [
+    {
+      "id": "WL_W4_3",
+      "branch": "research/wl-w43-composition",
+      "head_sha": "49a5203b7349f99ce6b2305cf5b1a9dbc6a634ea",
+      "run_id": 48989178013,
+      "workflow": ".github/workflows/worldlab-wl-w43-composition.yml",
+      "status": "in_progress",
+      "physical_attempts_max": 510,
+      "max_jobs": 1,
+      "payment_usd": 0
+    }
+  ],
   "roadmap": {
     "adr": "research/P2/ADR-WL-0003_MUNDO_ACUMULATIVO.md",
     "version": "W5.2",
@@ -848,7 +864,7 @@
     "W1": "W1_1_pass_limited_W1_2_functional_pass_limited_W1_3_inconclusive_W1_3D_mechanism_pass_W1_4_two_seed_functional_pass_limited",
     "W2": "W2_2_pass_limited_W2_3_thermal_no_go_W2_4_direct_pass_functional_no_go_archived_W2_5_gravity_deferred_generative_dependency",
     "W3": "W3_1_partial_pass_limited_W3_2_return_deferred_current_regime_retrospective",
-    "W4": "W4_2_scale_pass_limited_W4_3_paired_native_theta_composition_preregistered",
+    "W4": "W4_2_scale_pass_limited_W4_3_paired_native_theta_composition_active",
     "W5": "W5_1_functional_and_W5_2_operational_passed_limited",
     "reference": {
       "version": "W5.2",
