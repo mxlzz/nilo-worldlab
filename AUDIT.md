@@ -911,3 +911,6 @@ Autoverificación (mismo investigador): máximos globales agua1.36425e-11kg, ene
 
 
 - 2026-12-12 — W6.4 confirmación de CI: consulta por commit de activación 5fd224f54cf7dd4205e10e98955622b382e8d4de devuelve único run [49026539655](https://github.com/mxlzz/nilo-worldlab/actions/runs/49026539655), job150800283023 en progreso. API resumida no expone head_sha; asociación por consulta específica de commit, nombre exacto y job. Se corrige fase activation_unconfirmed registrada inicialmente, sin relanzar ni afirmar avance físico.
+
+
+- 2026-12-12 — [W6.4 dictamen](research/P2/WL_W6_4_DICTAMEN.md): run49026539655/job150800283023 FAILURE, archivo65be2bbc4d8b910aa8c23f22092a1494c88982ba. G0 PASS 116 enlaces secos, fixtures; activo240+replay30 exacto, G1 actividad FAIL evaporación0, export0, U/S absorben .162m³, KI=5x lluvia máxima; ablación no abierta, G2 no evaluado, composición inconclusa (no H0). Max dz1.829m respecto init, heat4.819MJ, balances y reconstrucción por fila hasta gate, sin máximos completos emitidos. 13 ZIP/270 miembros, manifest92, índices/CP cotejados, sin rehash binario independiente; 40.45s RSS214088KiB, pack2.60s, pago0, autoverificación. No tuning/reintento ni promoción. W5.3 intacta, E7/E8 abiertas. GO W6.5 consolidación end-to-end desde init de ley existente, protocolo y costo antes de nueva ejecución.
