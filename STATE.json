@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "active",
   "stage": "E8",
-  "current_task": "WL_W6_4_conditional_granular_gravity_regime_design",
-  "next_action": "Diseñar y prerregistrar W6.4: régimen superficial granular seco nominal, generación independiente del efecto, ley local conservativa y ledger mecánico/energético, contrato de acople con agua/estratos y guard; comparar adaptador vs cierre mínimo y no implementar si no hay dominio. W5.3 intacta.",
-  "scientific_next": "WL_W6_4_conditional_granular_gravity_regime_design",
+  "current_task": "WL_W6_4_granular_gravity_implementation_preflight",
+  "next_action": "Preparar rama W6.4, reutilizar modelo/CLI/arnés fijados y transfer/mix; implementar ley/ledger y régimen compartido según protocolo congelado, verificar transformaciones, fixtures y preflight antes de física, lanzar sólo si presupuesto y guards viables. No tuning ni merge.",
+  "scientific_next": "WL_W6_4_granular_gravity_implementation_preflight",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -731,7 +731,8 @@
     "https://github.com/mxlzz/nilo-worldlab/tree/9615460e68a25a2f0df3eb308855016735b65251/evidence/W6/W6_2",
     "research/P2/WL_W6_3_SELECCION.md",
     "evidence/W6/W6_3_screen.json",
-    "experiments/wl_w63_screen.mjs"
+    "experiments/wl_w63_screen.mjs",
+    "research/P2/WL_W6_4_PROTOCOLO.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -854,9 +855,10 @@
     "research/P2/WL_W6_2_PROTOCOLO.md",
     "research/P2/WL_W6_2_PREPARACION.md",
     "research/P2/WL_W6_2_DICTAMEN.md",
-    "research/P2/WL_W6_3_SELECCION.md"
+    "research/P2/WL_W6_3_SELECCION.md",
+    "research/P2/WL_W6_4_PROTOCOLO.md"
   ],
-  "last_confirmed_non_state_write": "77361a3649e5802e40289968d56389b30ad8465a",
+  "last_confirmed_non_state_write": "4968fe6d8477e63fb356051eb8be6a13a1601b5f",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -918,7 +920,7 @@
       "record": "research/P2/WL_W6_0_AUDITORIA_ESTRATEGICA.md",
       "decision": "prioritize_local_organization_screen_no_new_physics",
       "status": "completed_documentary",
-      "next": "W6.4",
+      "next": "W6.4_implementation",
       "screen_status": "positive_limited_retrospective",
       "protocol": "research/P2/WL_W6_1_PROTOCOLO.md",
       "rows": 2400,
@@ -941,7 +943,11 @@
       "material_selection_status": "conditional_dry_granular_regime_design",
       "material_selection_record": "research/P2/WL_W6_3_SELECCION.md",
       "material_screen": "evidence/W6/W6_3_screen.json",
-      "atmospheric_status": "deferred_current_thermal_regime"
+      "atmospheric_status": "deferred_current_thermal_regime",
+      "material_protocol": "research/P2/WL_W6_4_PROTOCOLO.md",
+      "material_status": "prospective_design_frozen",
+      "material_seed": 2606120922,
+      "material_attempts_max": 510
     }
   },
   "suspended_units": [
