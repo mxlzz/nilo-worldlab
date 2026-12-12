@@ -52,7 +52,7 @@ jobs:
             /evidence/W3/W3_1/init/reference.json
             /evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
             /evidence/W6/W6_4/live-init/reference.json
-            /evidence/W6/W6_4R/
+            /evidence/W6/W6_4R_recovery/
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13.18'
@@ -60,7 +60,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          d=evidence/W6/W6_4R
+          d=evidence/W6/W6_4R_recovery
           test ! -e "$d"
           mkdir -p "$d"
           git rev-parse HEAD > "$d/head.txt"
@@ -76,7 +76,7 @@ jobs:
             test "$(git hash-object experiments/wl_w64r_cli.py)" = ef0eba368b9232fade1b22f3c5c2545b7c905962
             test "$(git hash-object experiments/wl_w64_fixtures.py)" = 08aede8d9e88c944c18b2a7d623754dda7525b3b
             test "$(git hash-object experiments/wl_w64r_audit.py)" = b468dbc8383ff6ba909534a625ba15a64f35e496
-            test "$(git hash-object experiments/wl_w64r_smoke.py)" = ee96adbb152aff45ead8637a24b5a5fd3a5865eb
+            test "$(git hash-object experiments/wl_w64r_smoke.py)" = b2559ea76192e72d767fce1892b2fd629580aaf7
             test "$(git hash-object research/P2/WL_W6_4R_PROTOCOLO.md)" = 96988f669e5818eb323a4eb469573bcff7c2e3d4
             test "$(git hash-object research/P2/WL_W6_4R_SOURCE_TRANSFORMS.json)" = 304d024c5fae7352870c59fb3aa424124baee73d
             test "$(git hash-object experiments/wl_w43_smoke.py)" = 48b2601a48f246401e7dc8f226e26b05612bf02b
