@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "active",
   "stage": "E8",
-  "current_task": "WL_W6_4_granular_gravity_readback",
-  "next_action": "Consultar run push y HEAD de rama W6.4, sin relanzar; cotejar fixtures/preflight/guards, intentos, evidencia/manifest, gates y costos; dictaminar y decidir próxima capacidad. Si run no visible, comprobar trigger y rama.",
-  "scientific_next": "WL_W6_4_granular_gravity_readback",
+  "current_task": "WL_W6_5_end_to_end_operational_reference_protocol",
+  "next_action": "W6.5: diseñar y prerregistrar consolidación end-to-end W5.3 desde init hasta CP240, misma ley, contraste científico/operativo contemporáneo, reuso de wrapper/arnés, continuidad y recibos; presupuesto gratuito y retención antes de ejecutar, no nueva física ni crash repetido.",
+  "scientific_next": "WL_W6_5_end_to_end_operational_reference_protocol",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -733,7 +733,8 @@
     "evidence/W6/W6_3_screen.json",
     "experiments/wl_w63_screen.mjs",
     "research/P2/WL_W6_4_PROTOCOLO.md",
-    "research/P2/WL_W6_4_PREPARACION.md"
+    "research/P2/WL_W6_4_PREPARACION.md",
+    "research/P2/WL_W6_4_DICTAMEN.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -858,9 +859,10 @@
     "research/P2/WL_W6_2_DICTAMEN.md",
     "research/P2/WL_W6_3_SELECCION.md",
     "research/P2/WL_W6_4_PROTOCOLO.md",
-    "research/P2/WL_W6_4_PREPARACION.md"
+    "research/P2/WL_W6_4_PREPARACION.md",
+    "research/P2/WL_W6_4_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "aa081a0775a5611f4e5d58440c057e009bdce92f",
+  "last_confirmed_non_state_write": "e6df707e73d138079fb5599639c118c8d0289efc",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -884,29 +886,7 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-12",
-  "active_units": [
-    {
-      "id": "WL_W6_4",
-      "branch": "research/wl-w64-gravity",
-      "base": "9615460e68a25a2f0df3eb308855016735b65251",
-      "protocol": "research/P2/WL_W6_4_PROTOCOLO.md",
-      "dependencies": [
-        "W6.2 archive",
-        "W6.3 selection"
-      ],
-      "phase": "ci_in_progress",
-      "activation_commit": "5fd224f54cf7dd4205e10e98955622b382e8d4de",
-      "run_id": 49026539655,
-      "budget": {
-        "jobs": 1,
-        "attempts": 510,
-        "compute_pack_s": 300,
-        "paid_usd": 0
-      },
-      "next_action": "readback; no rerun",
-      "job_id": 150800283023
-    }
-  ],
+  "active_units": [],
   "roadmap": {
     "adr": "research/P2/ADR-WL-0003_MUNDO_ACUMULATIVO.md",
     "version": "W5.3",
@@ -944,7 +924,7 @@
       "record": "research/P2/WL_W6_0_AUDITORIA_ESTRATEGICA.md",
       "decision": "prioritize_local_organization_screen_no_new_physics",
       "status": "completed_documentary",
-      "next": "W6.4_readback",
+      "next": "W6.5",
       "screen_status": "positive_limited_retrospective",
       "protocol": "research/P2/WL_W6_1_PROTOCOLO.md",
       "rows": 2400,
@@ -969,13 +949,20 @@
       "material_screen": "evidence/W6/W6_3_screen.json",
       "atmospheric_status": "deferred_current_thermal_regime",
       "material_protocol": "research/P2/WL_W6_4_PROTOCOLO.md",
-      "material_status": "activated_pending_readback",
+      "material_status": "composition_inconclusive_activity_guard_partial_gravity_archived",
       "material_seed": 2606120922,
       "material_attempts_max": 510,
       "material_protocol_rain_m3": 0.162,
       "material_preparation": "research/P2/WL_W6_4_PREPARACION.md",
       "material_activation": "5fd224f54cf7dd4205e10e98955622b382e8d4de",
-      "material_run": 49026539655
+      "material_run": 49026539655,
+      "material_result": "research/P2/WL_W6_4_DICTAMEN.md",
+      "material_archive": "65be2bbc4d8b910aa8c23f22092a1494c88982ba",
+      "material_attempts": 270,
+      "material_control_attempts": 0,
+      "material_gravity_heat_J": 4818710.762265503,
+      "material_max_dz_m": 1.828818026785349,
+      "operational_next": "end_to_end_from_init_same_law"
     }
   },
   "suspended_units": [
