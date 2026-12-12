@@ -531,3 +531,6 @@ W5.1 [cribado y protocolo prospectivo acotado](research/P2/WL_W5_1_PROTOCOLO.md)
 
 
 - 2026-12-12 — [W4.3 PASS limitado](research/P2/WL_W4_3_DICTAMEN.md), [receta](research/P2/WL_W4_3_REFERENCE.md): run48989178013/job150679507941 success, archivo 032275e9a83fc9f7e6e9946999b94c0bb7a30259 status0, 510/510 intentos, G0–G3, 30/30 replay y CP240 exacto, export seco1.333469→.005824m³ (-99.56%), capacidad final20.275512→296.499855m³, cuatro geometrías recalculadas, diferencia inicial ya presente; no emergencia espontánea. 112+manifest,23ZIP/510 miembros/547133867B, fuentes185 OK productor, no rehash binario independiente. Smoke245.94s RSS238140KiB pack45.31s, pago0. Pin científico reversible 2025/240 A, W5.2 operativo intacto. GO W5.3 selección composición operativa de W4.3 con wrapper W5.2, sin cambiar ley ni repetir física por inercia; E7/E8 abiertas, autoverificación, sin merge.
+
+
+- 2026-12-12 — [W5.3 selección y protocolo](research/P2/WL_W5_3_PROTOCOLO.md): composición operativa W4.3 diversa theta1 con wrapper W5.2 intacto, CP240→270 mismo host, 91 intentos, gates W5.2 y control init fresco sin dinámica, ley/hash adapter original; un runner público5min/220s, pago0, ~35MB ZIP estimados, sin artifacts/cache. Sin nueva física ni merge; W5.2 intacta hasta dictamen. Autoverificación documental.
