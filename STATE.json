@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "active",
   "stage": "E8",
-  "current_task": "WL_W6_1_local_organization_retrospective_screen_preparation",
-  "next_action": "Implementar lector/lineage W6.1 y fixtures según WL_W6_1_PROTOCOLO.md. Rama aislada desde W4.3 pin 032275e9, incorporar por blob insumos seleccionados de W5.1 pin 3e48df90, inventario exacto, 2400 filas/43 ZIP/704112187B. Reusar wl_w51_temporal.py stdlib, rehash y controles, congelar código antes de activar un job público10min/300s. Cero física, no cambiar gates ni W5.3, no merge/pago.",
-  "scientific_next": "WL_W6_1_local_organization_retrospective_screen_preparation",
+  "current_task": "WL_W6_1_local_organization_retrospective_screen_readback",
+  "next_action": "Consultar run49001940505 y rama research/wl-w61-screen. No relanzar. Verificar evidence/W6/W6_1 fixtures, inputs, casos, gzip/manifest, gates G0–G2, integridad, costos y dictamen según protocolo W6.1. Cero nueva física, W5.3 intacta.",
+  "scientific_next": "WL_W6_1_local_organization_retrospective_screen_readback",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -717,7 +717,10 @@
     "research/P2/WL_W5_3_REFERENCE.md",
     "https://github.com/mxlzz/nilo-worldlab/tree/cf9d485c533197eafea9712fcfd3cc849b29c10e/evidence/W5/W5_3",
     "research/P2/WL_W6_0_AUDITORIA_ESTRATEGICA.md",
-    "research/P2/WL_W6_1_PROTOCOLO.md"
+    "research/P2/WL_W6_1_PROTOCOLO.md",
+    "research/P2/WL_W6_1_PREPARACION.md",
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/49001940505",
+    "https://github.com/mxlzz/nilo-worldlab/commit/0eb2bf88f1b304122e8089d38d57ad7634d00ae6"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -834,9 +837,10 @@
     "research/P2/WL_W5_3_PREPARACION.md",
     "research/P2/WL_W5_3_DICTAMEN.md",
     "research/P2/WL_W6_0_AUDITORIA_ESTRATEGICA.md",
-    "research/P2/WL_W6_1_PROTOCOLO.md"
+    "research/P2/WL_W6_1_PROTOCOLO.md",
+    "research/P2/WL_W6_1_PREPARACION.md"
   ],
-  "last_confirmed_non_state_write": "2c5dbb9403ce7343c2a335512bb2bfc1675ab02b",
+  "last_confirmed_non_state_write": "8194d257232eeb2ab1a261f27d07d2182414f20a",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -860,7 +864,19 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-12",
-  "active_units": [],
+  "active_units": [
+    {
+      "id": "WL_W6_1",
+      "branch": "research/wl-w61-screen",
+      "head_sha": "0eb2bf88f1b304122e8089d38d57ad7634d00ae6",
+      "run_id": 49001940505,
+      "workflow": ".github/workflows/worldlab-wl-w61-screen.yml",
+      "status": "queued",
+      "physical_attempts_max": 0,
+      "max_jobs": 1,
+      "payment_usd": 0
+    }
+  ],
   "roadmap": {
     "adr": "research/P2/ADR-WL-0003_MUNDO_ACUMULATIVO.md",
     "version": "W5.3",
@@ -899,7 +915,7 @@
       "decision": "prioritize_local_organization_screen_no_new_physics",
       "status": "completed_documentary",
       "next": "W6.1",
-      "screen_status": "preregistered",
+      "screen_status": "active",
       "protocol": "research/P2/WL_W6_1_PROTOCOLO.md",
       "rows": 2400,
       "zip_count": 43,
