@@ -902,3 +902,6 @@ Autoverificación (mismo investigador): máximos globales agua1.36425e-11kg, ene
 
 
 - 2026-12-12 — [W6.4 prerregistro](research/P2/WL_W6_4_PROTOCOLO.md): ley local cuasiestática seca, 30° nominal, rho2650 y g9.81, propietario Mu/Ms único, transfer/mix existentes, ledger calor por pérdida P sólido, dP fluvial no resuelto explícito. Semilla2606120922 no inspeccionada, nueva configuración común seca→lluvia, 225 core, theta1, 240+240+30 replay=510 intentos max, 128 sweeps/epoch, fixtures y gates función directa/compuesta congelados. Riesgo guard hidráulico y convergencia/orden, no tuning. 1 runner público10min/300s pago0 si viable; 0 avances/solves/jobs/pago ahora. GO preparación aislada, W5.3 intacta, E7/E8 abiertas, autoverificación, sin merge.
+
+
+- 2026-12-12 — W6.4 fe de erratas previa a implementación: lluvia total .162m³ (6480/3.6e6 × .1 × 900), no 1.62. Error aritmético de transcripción detectado en revisión del prerregistro; schedule/DT/área/gates y semilla intactos, ningún resultado físico consultado ni ejecución. Corrección prospectiva explícita.
