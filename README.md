@@ -51,3 +51,5 @@ Investigación de un mundo físico autónomo, generativo y persistente, independ
 **W4.3 PASS limitado:** [dictamen](research/P2/WL_W4_3_DICTAMEN.md), [receta](research/P2/WL_W4_3_REFERENCE.md), diversidad funcional a 2025 core con theta1; W5.2 intacta, próxima W5.3 selección composición operativa.
 
 **W5.3 PASS limitado:** [dictamen](research/P2/WL_W5_3_DICTAMEN.md), [receta](research/P2/WL_W5_3_REFERENCE.md), referencia operativa diversa reversible; próxima revisión estratégica acumulativa.
+
+**W6.1 cribado retrospectivo positivo limitado:** [dictamen](research/P2/WL_W6_1_DICTAMEN.md), una estructura local nueva en B histórica, no confirmación prospectiva ni E7; próxima W6.2 selección.
