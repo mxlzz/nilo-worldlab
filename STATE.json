@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "active",
   "stage": "E8",
-  "current_task": "WL_W1_4_native_unmixed_hydraulic_validation_readback",
-  "next_action": "Comprobar run por commit a98b4732aca9cf81168e72e2b1bcca830ab516c2 y rama research/wl-w14-native-theta, no relanzar por latencia. Si archivo disponible, cotejar G0 forks CP104/240, G1–G3 ambos pares A/B, dirección/magnitud, manifest, índices, logs y costo. Si falla, preservar prefijos, distinguir instrumento/guard/función y decidir ruta defendible sin ajustar gates. W5.2 intacta; no escala2025, merge ni pago.",
-  "scientific_next": "WL_W1_4_native_unmixed_hydraulic_validation_readback",
+  "current_task": "WL_W4_3_diverse_native_theta_scale_composition_selection",
+  "next_action": "Leer W1.4 dictamen/receta y W4.2/W5.2; evaluar composición 2025 core desde init, par semilla A fijada por W4.2, theta1 común y perturbación .36m sin tuning. Prerregistrar gates W1.4/W4.2 aplicables y costo/retención; evaluar presupuesto público gratuito y distribución sólo si necesario. No convertir CP ni comparar theta histórico como control causal, no escalar por inercia; W5.2 intacta, no merge/pago.",
+  "scientific_next": "WL_W4_3_diverse_native_theta_scale_composition_selection",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -698,7 +698,9 @@
     "https://github.com/mxlzz/nilo-worldlab/tree/0368588222324b2b99d80f8c88995ce35c6ad3e8/evidence/W1/W1_3D",
     "research/P2/WL_W1_4_PROTOCOLO.md",
     "research/P2/WL_W1_4_PREPARACION.md",
-    "https://github.com/mxlzz/nilo-worldlab/commit/a98b4732aca9cf81168e72e2b1bcca830ab516c2"
+    "https://github.com/mxlzz/nilo-worldlab/commit/a98b4732aca9cf81168e72e2b1bcca830ab516c2",
+    "research/P2/WL_W1_4_DICTAMEN.md",
+    "https://github.com/mxlzz/nilo-worldlab/tree/e53e1a954ee818afd5c96e8dfc77646cae0ccbc3/evidence/W1/W1_4"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -806,9 +808,10 @@
     "research/P2/WL_W1_3_DICTAMEN.md",
     "research/P2/WL_W1_3D_PREPARACION.md",
     "research/P2/WL_W1_3D_DICTAMEN.md",
-    "research/P2/WL_W1_4_PREPARACION.md"
+    "research/P2/WL_W1_4_PREPARACION.md",
+    "research/P2/WL_W1_4_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "83c11ad1ad2c0efc65f8aef25a6defe334e29dac",
+  "last_confirmed_non_state_write": "d07358273ee3b99945ec9b5f12cf04b2a803d17b",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -832,28 +835,17 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-12",
-  "active_units": [
-    {
-      "id": "WL_W1_4",
-      "branch": "research/wl-w14-native-theta",
-      "head_sha": "a98b4732aca9cf81168e72e2b1bcca830ab516c2",
-      "run_id": null,
-      "status": "activation_pending_visibility",
-      "workflow": ".github/workflows/worldlab-wl-w14-native-theta.yml",
-      "physical_attempts_max": 1022,
-      "max_jobs": 1
-    }
-  ],
+  "active_units": [],
   "roadmap": {
     "adr": "research/P2/ADR-WL-0003_MUNDO_ACUMULATIVO.md",
     "version": "W5.2",
     "reference_candidate": "CF02B",
     "fallback": "G/E81RC",
     "W0": "passed_limited",
-    "W1": "W1_1_pass_limited_W1_2_functional_pass_limited_W1_3_inconclusive_W1_3D_mechanism_pass_W1_4_activation_readback_pending",
+    "W1": "W1_1_pass_limited_W1_2_functional_pass_limited_W1_3_inconclusive_W1_3D_mechanism_pass_W1_4_two_seed_functional_pass_limited",
     "W2": "W2_2_pass_limited_W2_3_thermal_no_go_W2_4_direct_pass_functional_no_go_archived_W2_5_gravity_deferred_generative_dependency",
     "W3": "W3_1_partial_pass_limited_W3_2_return_deferred_current_regime_retrospective",
-    "W4": "composed_W4_2_passed_limited_2025_core_270_steps",
+    "W4": "W4_2_scale_pass_limited_W4_3_diverse_native_theta_composition_selection",
     "W5": "W5_1_functional_and_W5_2_operational_passed_limited",
     "reference": {
       "version": "W5.2",
