@@ -555,3 +555,6 @@ W5.1 [cribado y protocolo prospectivo acotado](research/P2/WL_W5_1_PROTOCOLO.md)
 
 
 - 2026-12-12 — [W6.2 protocolo prospectivo agrupado](research/P2/WL_W6_2_PROTOCOLO.md): semilla2606120921 sin ocurrencias en registros/default search, no inspección de terreno. Dos pares a225: réplica histórica R theta.8/.04 y transferencia vigente T theta1/.36, activo/control sin sedimento, 240 cada +30 replay activo, 1020 max. Cuerpos de operadores R/W4.2/W1.2 idénticos, reutilizar CLI/audit/tracker, gates W6.1 intactos. B-live ID3 rehash/relectura en preflight mismo job antes de física (pendiente), no factorial ni atribución theta exclusiva. 1 runner público10min/300s pago0, 0 avances/jobs en selección. W5.3 intacta, autoverificación sin merge.
+
+
+- 2026-12-12 — [W6.2 preparación y activación](research/P2/WL_W6_2_PREPARACION.md): modelos R/T activos/fijos exactas transformaciones, CLI9f687e3c/arnés49f1d1ab, auditor W4.3 y tracker W6.1 intactos, B histórico y fixtures antes de física. 1020 intentos max, activacióncf1d8c12b5136305d9da06ebf781a43e95f775bf, [run49003197994](https://github.com/mxlzz/nilo-worldlab/actions/runs/49003197994) queued, 1 runner público10min/300s pago0. Sin artifacts/cache, sin relanzar, compilación/preflight/resultados pendientes, riesgo de diferencia runtime histórica/timeout/push. Autoverificación, W5.3 intacta, E7/E8 abiertas, sin merge.
