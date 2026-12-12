@@ -160,11 +160,13 @@ def fixtures():
     req(not w2.report()["qualifying"],"59 frames")
     w3=Window(181)
     for k in range(181,241):
-        v=step(Tracker(adj),0,[[5,6]]) if k==200 else c
+        v=[{**x,"gate":False} for x in c] if k==200 else c
         w3.add({"epoch":k,"components":v},0.)
     req(not w3.report()["qualifying"],"single failure")
     t=Tracker(adj);step(t,0,[[1]]);v=step(t,1,[[1,2]])
     req(not v[0]["eligible"] and t.births==0,"expansion")
+    t=Tracker(adj);step(t,0,[[1,2]]);v=step(t,1,[[1],[3]])
+    req(all(not x["eligible"] for x in v) and t.births==0,"near old ambiguous")
     t=Tracker(adj);step(t,0,[[1]]);v=step(t,1,[[2]])
     req(not v[0]["eligible"] and "adjacent_only" in v[0]["reasons"],"adjacent translation")
     t=Tracker(adj);step(t,0,[[1]]);step(t,1,[]);v=step(t,2,[[1]])
