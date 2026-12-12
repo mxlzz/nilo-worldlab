@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "active",
   "stage": "E8",
-  "current_task": "WL_W6_4R_readback",
-  "next_action": "Consultar CI W6.4-R por commit activación y rama, no relanzar; auditar G0/G1 por brazo, G2 si ambos válidos, diagnóstico de dominio y retención; decidir siguiente paso manteniendo línea abierta.",
-  "scientific_next": "WL_W6_4R_readback",
+  "current_task": "WL_W6_4R_instrumental_recovery_readback",
+  "next_action": "Consultar CI de recuperación por commit activación y rama; auditar resultado y retención, no relanzar; preservar intento instrumental0 y criterio original, mantener línea abierta.",
+  "scientific_next": "WL_W6_4R_instrumental_recovery_readback",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -736,7 +736,8 @@
     "research/P2/WL_W6_4_PREPARACION.md",
     "research/P2/WL_W6_4_DICTAMEN.md",
     "research/P2/WL_W6_4R_PROTOCOLO.md",
-    "research/P2/WL_W6_4R_PREPARACION.md"
+    "research/P2/WL_W6_4R_PREPARACION.md",
+    "research/P2/WL_W6_4R_RECUPERACION_INSTRUMENTAL.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -864,9 +865,10 @@
     "research/P2/WL_W6_4_PREPARACION.md",
     "research/P2/WL_W6_4_DICTAMEN.md",
     "research/P2/WL_W6_4R_PROTOCOLO.md",
-    "research/P2/WL_W6_4R_PREPARACION.md"
+    "research/P2/WL_W6_4R_PREPARACION.md",
+    "research/P2/WL_W6_4R_RECUPERACION_INSTRUMENTAL.md"
   ],
-  "last_confirmed_non_state_write": "3254277943cfc60d8e880a2d9149d9ed8c671327",
+  "last_confirmed_non_state_write": "40ed646832c3ac77f25ea89272ab2fdd718ef9f0",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -900,15 +902,20 @@
         "W6.4 archive"
       ],
       "phase": "ci_in_progress",
-      "activation_commit": "5805cb5f738ed869a9c58277d762bce71ded5a63",
-      "run_id": 49031209356,
+      "activation_commit": "715c1d7a911263a5b3c61dc399bce52b6e099c7c",
+      "run_id": 49031429802,
       "budget": {
         "jobs": 1,
         "attempts": 510,
         "compute_pack_s": 300,
-        "paid_usd": 0
+        "paid_usd": 0,
+        "total_jobs_including_instrumental": 2
       },
-      "next_action": "readback; no rerun"
+      "next_action": "readback; no rerun",
+      "previous_run_id": 49031209356,
+      "previous_archive": "db8ae339e27750d271a525c24e70f9d1786d736a",
+      "previous_physical_attempts": 0,
+      "archive_path": "evidence/W6/W6_4R_recovery"
     }
   ],
   "roadmap": {
@@ -948,7 +955,7 @@
       "record": "research/P2/WL_W6_0_AUDITORIA_ESTRATEGICA.md",
       "decision": "prioritize_local_organization_screen_no_new_physics",
       "status": "completed_documentary",
-      "next": "W6.4R_readback",
+      "next": "W6.4R_recovery_readback",
       "screen_status": "positive_limited_retrospective",
       "protocol": "research/P2/WL_W6_1_PROTOCOLO.md",
       "rows": 2400,
@@ -989,12 +996,17 @@
       "operational_next": "deferred_until_gravity_recovery",
       "material_line_status": "open_authorized",
       "material_recovery_protocol": "research/P2/WL_W6_4R_PROTOCOLO.md",
-      "material_recovery_status": "activated_pending_readback",
+      "material_recovery_status": "instrumental_retry_zero_prior_attempts",
       "material_recovery_rain_m3": 1.89,
       "material_recovery_excess_m3": 0.81,
       "material_recovery_preparation": "research/P2/WL_W6_4R_PREPARACION.md",
       "material_recovery_activation": "5805cb5f738ed869a9c58277d762bce71ded5a63",
-      "material_recovery_run": 49031209356
+      "material_recovery_run": 49031209356,
+      "material_recovery_first_archive": "db8ae339e27750d271a525c24e70f9d1786d736a",
+      "material_recovery_first_attempts": 0,
+      "material_recovery_retry_record": "research/P2/WL_W6_4R_RECUPERACION_INSTRUMENTAL.md",
+      "material_recovery_retry_activation": "715c1d7a911263a5b3c61dc399bce52b6e099c7c",
+      "material_recovery_retry_run": 49031429802
     }
   },
   "suspended_units": [
