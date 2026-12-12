@@ -8,6 +8,8 @@ A=DX*DX; C=(1-PHI)*A; TARGET=C*.2; CRIT=DX*math.tan(math.pi/6)
 EPS=1e-6; RESERVE=1e-9; MAX_SWEEPS=128; RG=RHO_S*9.81
 def req(ok,msg):
     if not bool(ok):raise ValueError(msg)
+def available_stock(V):
+    return np.maximum(0.,V-TARGET-RESERVE)
 def potential(mu,ms):
     z=(mu+ms).sum(axis=1)/C
     return .5*RG*C*z*z
@@ -29,7 +31,7 @@ def pairs(shape,core,tail,head):
 def eligible(mu,ms,U,S,H,groups):
     z=(mu+ms).sum(axis=1)/C
     dry=(U==0)&(S==0)&(H==0)
-    available=np.maximum(0.,(mu+ms).sum(axis=1)-TARGET-RESERVE)
+    available=available_stock((mu+ms).sum(axis=1))
     count=blocked=0
     for group in groups:
         for a,b in group:
@@ -60,7 +62,7 @@ def relax(state,core,groups,enabled=True,order=(0,1,2,3)):
                     hi,lo=(a,b) if z[a]>z[b] else (b,a)
                     gap=z[hi]-z[lo]
                     if not (dry[hi] and dry[lo] and gap>CRIT+EPS):continue
-                    v=min(C*(gap-CRIT)/2,.5*TARGET,max(0.,V[hi]-TARGET-RESERVE))
+                    v=min(C*(gap-CRIT)/2,.5*TARGET,float(available_stock(V[hi])))
                     if v<=0:continue
                     ids=np.array([hi,lo]);old_mu=mu[ids].copy();old_ms=ms[ids].copy()
                     old_E=E[ids].copy();d=old_mu[0]*(v/old_mu[0].sum())
@@ -81,7 +83,7 @@ def relax(state,core,groups,enabled=True,order=(0,1,2,3)):
                     req(abs(math.fsum(E[ids])-math.fsum(old_E)-heat)<=.001,"pair energy")
                     trace.append({"sweep":sweeps,"color":color,"hi":int(hi),"lo":int(lo),"classes":d.tolist(),"volume":vol,"T_hi":float(T[hi]),"enthalpy":float(delta[1]),"heat":heat,"gap":float(gap),"potential_drop":dp})
     after=eligible(mu,ms,U,S,H,groups)
-    req(not enabled or after[0]==0,"gravity sweep budget")
+    req(not enabled or after[0]==0,f"gravity sweep budget: sweeps={sweeps}, accessible={after[0]}, blocked={after[1]}")
     heat=math.fsum(x["heat"] for x in trace);p1=math.fsum(potential(mu,ms))
     req(abs(p0-p1-heat)<=.001 and abs(math.fsum(E)-e0-heat)<=.001,"gravity global energy")
     req(np.max(np.abs((mu+ms).sum(axis=0)-class0))<=1e-9,"gravity classes")
