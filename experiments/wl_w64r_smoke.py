@@ -45,7 +45,7 @@ def init_all():
     l,f=refs["live"],refs["fixed"]
     prev_path=ROOT/"evidence/W6/W6_4/live-init/reference.json"
     import subprocess
-    req(subprocess.check_output(["git","hash-object",str(prev_path)],cwd=ROOT,text=True).strip()=="07aff355f186772a5a2dc1d9bc30d63a80696e817b1aff3b80773757e885f9eb","parent init blob")
+    req(subprocess.check_output(["git","hash-object",str(prev_path)],cwd=ROOT,text=True).strip()=="c97b70078ea76cbf36271b4c296d7667480d4b52" and sha(prev_path)=="07aff355f186772a5a2dc1d9bc30d63a80696e817b1aff3b80773757e885f9eb","parent init blob")
     prev=read(prev_path)
     req({**l["state"],"schema":prev["state"]["schema"]}==prev["state"],"parent physical init exact")
     req({**l["params"],"schema":prev["params"]["schema"],"rain_schedule":prev["params"]["rain_schedule"]}==prev["params"],"only forcing and schema changed")
