@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "/tmp/wl-w4-input-5tyru9zs/experiments/wl_w13_cli.py", line 99, in <module>
+    if __name__=="__main__":main()
+                            ~~~~^^
+  File "/tmp/wl-w4-input-5tyru9zs/experiments/wl_w13_cli.py", line 98, in main
+    else:advance(x.checkpoint,x.output,x.steps,x.observe,ref,x.profile)
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/wl-w4-input-5tyru9zs/experiments/wl_w13_cli.py", line 72, in advance
+    new,row=m.advance(st,RBD,observed=observed)
+            ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/wl-w4-input-5tyru9zs/experiments/wl_w13_stratified.py", line 92, in advance
+    h,q,hl,u,prev,rr,out,inc,flowlocal=m.flow(k,False);req(inc==0,"surface inflow")
+                                       ~~~~~~^^^^^^^^^
+  File "/tmp/wl-w4-input-5tyru9zs/experiments/p6_horizon_r.py", line 119, in flow
+    accepted,scale,G=limit(H,f,self.t,self.hd,c,self.act)
+                     ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/wl-w4-input-5tyru9zs/experiments/p6_limiter.py", line 15, in limit
+    req(np.all(mag[~c[src]]==0),"undeclared inflow")
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/wl-w4-input-5tyru9zs/experiments/p3_exner.py", line 15, in req
+    if not bool(ok):raise ValueError(message)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: undeclared inflow
