@@ -860,7 +860,7 @@
     "research/P2/WL_W6_4_PROTOCOLO.md",
     "research/P2/WL_W6_4_PREPARACION.md"
   ],
-  "last_confirmed_non_state_write": "f4e1a5ca1864c54a033b14bbaf5d8b38eaa2e45c",
+  "last_confirmed_non_state_write": "aa081a0775a5611f4e5d58440c057e009bdce92f",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -894,16 +894,17 @@
         "W6.2 archive",
         "W6.3 selection"
       ],
-      "phase": "activation_unconfirmed",
+      "phase": "ci_in_progress",
       "activation_commit": "5fd224f54cf7dd4205e10e98955622b382e8d4de",
-      "run_id": null,
+      "run_id": 49026539655,
       "budget": {
         "jobs": 1,
         "attempts": 510,
         "compute_pack_s": 300,
         "paid_usd": 0
       },
-      "next_action": "readback; no rerun"
+      "next_action": "readback; no rerun",
+      "job_id": 150800283023
     }
   ],
   "roadmap": {
@@ -974,7 +975,7 @@
       "material_protocol_rain_m3": 0.162,
       "material_preparation": "research/P2/WL_W6_4_PREPARACION.md",
       "material_activation": "5fd224f54cf7dd4205e10e98955622b382e8d4de",
-      "material_run": null
+      "material_run": 49026539655
     }
   },
   "suspended_units": [
