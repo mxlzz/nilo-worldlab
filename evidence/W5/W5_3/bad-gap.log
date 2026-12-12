@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/tmp/wl-w4-input-ce113jn6/experiments/wl_w53_operational.py", line 66, in <module>
+    if __name__=="__main__":main()
+                            ~~~~^^
+  File "/tmp/wl-w4-input-ce113jn6/experiments/wl_w53_operational.py", line 65, in main
+    print(json.dumps(op.run(v.workspace,v.target,ref,v.attempts,v.profile,v.fault_epoch,v.fault,v.observe),sort_keys=True,allow_nan=False))
+                     ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/wl-w4-input-ce113jn6/experiments/wl_w52_operational.py", line 56, in run
+    st,l,removed=recover(w,ref);start=st["epoch"]
+                 ~~~~~~~^^^^^^^
+  File "/tmp/wl-w4-input-ce113jn6/experiments/wl_w52_operational.py", line 44, in recover
+    d.req(expected<=names and names<=expected|pending,"receipt population")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/wl-w4-input-ce113jn6/experiments/wl_cf02b_driver.py", line 15, in req
+    if not bool(v):raise ValueError(msg)
+                   ^^^^^^^^^^^^^^^^^^^^^
+ValueError: receipt population
