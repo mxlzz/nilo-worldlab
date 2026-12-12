@@ -1,0 +1,22 @@
+{
+  "parent": "2e3aed2638f5243982a3f0080150179fe959f102",
+  "path": "experiments/wl_w64_native.py",
+  "changes": [
+    [
+      "full*(72*60+36*60)+72*max(0,min(rem-60,60))+36*max(0,min(rem-180,60))",
+      "full*(720*60+540*60)+720*max(0,min(rem-60,60))+540*max(0,min(rem-180,60))"
+    ],
+    [
+      "VERSION=\"W64-S-v1\"",
+      "VERSION=\"W64R-S-v1\""
+    ],
+    [
+      "old.rate=lambda mode,k:(72. if 61<=phase(k)<=120 else 36. if 181<=phase(k)<=240 else 0.)/3.6e6",
+      "old.rate=lambda mode,k:(720. if 61<=phase(k)<=120 else 540. if 181<=phase(k)<=240 else 0.)/3.6e6"
+    ],
+    [
+      "\"rain_schedule\":\"72mm/h phase61-120; 36mm/h phase181-240",
+      "\"rain_schedule\":\"720mm/h phase61-120; 540mm/h phase181-240"
+    ]
+  ]
+}
