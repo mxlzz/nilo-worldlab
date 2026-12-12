@@ -1,0 +1,116 @@
+{
+  "base": "c4f8ccb367a3cb1f51263c563517acb398778cc6",
+  "kind": "descriptive_retrospective_no_stability_inference",
+  "screen": "internal cardinal and diagonal pairs; pore occupancy ratios nominal",
+  "cases": [
+    {
+      "name": "W4.3 2025 candidate",
+      "pin": "032275e9a83fc9f7e6e9946999b94c0bb7a30259",
+      "ref": "evidence/W4/W4_3/candidate-init/reference.json",
+      "cp": "evidence/W4/W4_3/candidate-tail/checkpoint.json",
+      "ref_blob": "76294424ba0ba470f5f22fc8a073e329785c8c70",
+      "cp_blob": "a960d4eb7f107ef91773e4d7bfb2f705e0eedfce",
+      "ref_owner": "1c5d514d3ac1284d870ca43860e4e990fb87b11a5d0df5c7edce19050ad0d852",
+      "cp_owner": "459f0d6dce95b692d6c9523eb6468942b7b356f8685174527778e63832bb4a94",
+      "results": [
+        {
+          "epoch": 0,
+          "core": 2025,
+          "cardinal_links": 3960,
+          "diagonal_pairs": 3872,
+          "max_card_deg": 4.701225209514686,
+          "max_diag_deg": 4.200680628522673,
+          "n_card_ge_15": 0,
+          "n_card_ge_30": 0,
+          "upper_pore_saturation": [
+            0.5,
+            0.5
+          ],
+          "lower_pore_saturation": [
+            0.9989999999999997,
+            0.9990000000000002
+          ],
+          "wet_cells": 2025,
+          "independent_raster_link_exact": true
+        },
+        {
+          "epoch": 240,
+          "core": 2025,
+          "cardinal_links": 3960,
+          "diagonal_pairs": 3872,
+          "max_card_deg": 4.750242062189917,
+          "max_diag_deg": 4.198411742183154,
+          "n_card_ge_15": 0,
+          "n_card_ge_30": 0,
+          "upper_pore_saturation": [
+            0.400841327216358,
+            0.541274987852868
+          ],
+          "lower_pore_saturation": [
+            0.9907751121971369,
+            1.0000000000000002
+          ],
+          "wet_cells": 2025,
+          "independent_raster_link_exact": true
+        }
+      ]
+    },
+    {
+      "name": "W6.2 225 T",
+      "pin": "9615460e68a25a2f0df3eb308855016735b65251",
+      "ref": "evidence/W6/W6_2/t_live-init/reference.json",
+      "cp": "evidence/W6/W6_2/t_live-tail/checkpoint.json",
+      "ref_blob": "f7d349e6b18fb8270266af78c363fec0415ace43",
+      "cp_blob": "c4339b51fc0f7937a0602bb952c67e09caf14c81",
+      "ref_owner": "b200aef104d558ec09bd41387a1c63d90cc810f8f55677b39490345682c363ec",
+      "cp_owner": "87b2526880f2bbd75855956edfbea41ec663da31e7c4f80a72c8f9fc1d4bb530",
+      "results": [
+        {
+          "epoch": 0,
+          "core": 225,
+          "cardinal_links": 420,
+          "diagonal_pairs": 392,
+          "max_card_deg": 4.709825757945886,
+          "max_diag_deg": 4.434373094632878,
+          "n_card_ge_15": 0,
+          "n_card_ge_30": 0,
+          "upper_pore_saturation": [
+            0.5,
+            0.5
+          ],
+          "lower_pore_saturation": [
+            0.9989999999999997,
+            0.9990000000000002
+          ],
+          "wet_cells": 225,
+          "independent_raster_link_exact": true
+        },
+        {
+          "epoch": 240,
+          "core": 225,
+          "cardinal_links": 420,
+          "diagonal_pairs": 392,
+          "max_card_deg": 4.68918371481741,
+          "max_diag_deg": 4.310323924070287,
+          "n_card_ge_15": 0,
+          "n_card_ge_30": 0,
+          "upper_pore_saturation": [
+            0.4023150131816214,
+            0.5384498748976279
+          ],
+          "lower_pore_saturation": [
+            0.968311062614948,
+            1.0000000000000002
+          ],
+          "wet_cells": 225,
+          "independent_raster_link_exact": true
+        }
+      ]
+    }
+  ],
+  "new_physical_steps": 0,
+  "new_solver_calls": 0,
+  "new_jobs": 0,
+  "paid_usd": 0,
+  "execution": "V8 equivalent; Node file not separately executed; Git blob IDs read, no independent rehash of source bytes"
+}
