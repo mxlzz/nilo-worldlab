@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "active",
   "stage": "E8",
-  "current_task": "WL_W4_3_diverse_native_theta_scale_composition_readback",
-  "next_action": "Consultar run48989178013 y rama research/wl-w43-composition. No relanzar. Releer evidencia W4_3, status, attempts, G0–G3, replay, manifest e índices, costo y logs; dictamen y decisión según protocolo. W5.2 intacta.",
-  "scientific_next": "WL_W4_3_diverse_native_theta_scale_composition_readback",
+  "current_task": "WL_W5_3_diverse_territorial_operational_composition_selection",
+  "next_action": "Leer dictamen/receta W4.3 y W5.2 wrapper/protocolo/dictamen. Seleccionar y prerregistrar composición operativa W5.3 sobre CP240 diverso W4.3 (theta1), reutilizar atomic/lock/recover y ley exacta, sufijo mismo host y gates W5.2; valorar 91 intentos/costos y no convertir CP, no merge/pago. W5.2 operativo intacto hasta validar.",
+  "scientific_next": "WL_W5_3_diverse_territorial_operational_composition_selection",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -705,7 +705,10 @@
     "https://github.com/mxlzz/nilo-worldlab/commit/4297aebf644c000af16a224c547e0795c07b8946",
     "research/P2/WL_W4_3_PREPARACION.md",
     "https://github.com/mxlzz/nilo-worldlab/actions/runs/48989178013",
-    "https://github.com/mxlzz/nilo-worldlab/commit/49a5203b7349f99ce6b2305cf5b1a9dbc6a634ea"
+    "https://github.com/mxlzz/nilo-worldlab/commit/49a5203b7349f99ce6b2305cf5b1a9dbc6a634ea",
+    "research/P2/WL_W4_3_DICTAMEN.md",
+    "research/P2/WL_W4_3_REFERENCE.md",
+    "https://github.com/mxlzz/nilo-worldlab/tree/032275e9a83fc9f7e6e9946999b94c0bb7a30259/evidence/W4/W4_3"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -816,9 +819,10 @@
     "research/P2/WL_W1_4_PREPARACION.md",
     "research/P2/WL_W1_4_DICTAMEN.md",
     "research/P2/WL_W4_3_PROTOCOLO.md",
-    "research/P2/WL_W4_3_PREPARACION.md"
+    "research/P2/WL_W4_3_PREPARACION.md",
+    "research/P2/WL_W4_3_DICTAMEN.md"
   ],
-  "last_confirmed_non_state_write": "e8815fb21863e57bb78a6cd4abfbe532acbbd52e",
+  "last_confirmed_non_state_write": "4191bbd95edaf90b66b2f131c4a5818b9949a6df",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -842,19 +846,7 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-12",
-  "active_units": [
-    {
-      "id": "WL_W4_3",
-      "branch": "research/wl-w43-composition",
-      "head_sha": "49a5203b7349f99ce6b2305cf5b1a9dbc6a634ea",
-      "run_id": 48989178013,
-      "workflow": ".github/workflows/worldlab-wl-w43-composition.yml",
-      "status": "in_progress",
-      "physical_attempts_max": 510,
-      "max_jobs": 1,
-      "payment_usd": 0
-    }
-  ],
+  "active_units": [],
   "roadmap": {
     "adr": "research/P2/ADR-WL-0003_MUNDO_ACUMULATIVO.md",
     "version": "W5.2",
@@ -864,8 +856,8 @@
     "W1": "W1_1_pass_limited_W1_2_functional_pass_limited_W1_3_inconclusive_W1_3D_mechanism_pass_W1_4_two_seed_functional_pass_limited",
     "W2": "W2_2_pass_limited_W2_3_thermal_no_go_W2_4_direct_pass_functional_no_go_archived_W2_5_gravity_deferred_generative_dependency",
     "W3": "W3_1_partial_pass_limited_W3_2_return_deferred_current_regime_retrospective",
-    "W4": "W4_2_scale_pass_limited_W4_3_paired_native_theta_composition_active",
-    "W5": "W5_1_functional_and_W5_2_operational_passed_limited",
+    "W4": "W4_2_scale_pass_limited_W4_3_diverse_native_theta_composition_pass_limited",
+    "W5": "W5_1_functional_and_W5_2_operational_passed_limited_W5_3_composition_selection",
     "reference": {
       "version": "W5.2",
       "commit": "d1b5c087e4a184cf5213c241a4b936fe65db18db",
@@ -878,7 +870,9 @@
       "functional_evidence_commit": "3e48df90f14baf68bd1b061791992e0bbe58f502",
       "small_reference": "d0aceb9de5c5c8d93ab07469b1d8bd00f0729845",
       "small_archive_audit_commit": "2029bc7928228ace6b7133a39b7b42f3d4205342",
-      "scientific_reference": "6595022972a6b9a4896e1e9cdc8a8ccec93ed2fc"
+      "scientific_reference": "032275e9a83fc9f7e6e9946999b94c0bb7a30259",
+      "scientific_recipe": "research/P2/WL_W4_3_REFERENCE.md",
+      "scientific_scope": "W4.3 2025 core 8100m2, theta1, seed A paired diversity, both 240 steps and candidate exact replay; W5.2 operational separate historical law"
     },
     "technology_review": {
       "rust": "defer_hybrid_prioritize_persistence_if_needed",
