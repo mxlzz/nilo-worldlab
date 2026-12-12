@@ -49,3 +49,5 @@ Investigación de un mundo físico autónomo, generativo y persistente, independ
 **W1.4 PASS limitado:** [dictamen y receta](research/P2/WL_W1_4_DICTAMEN.md), diversidad funcional replicada A/B con theta1; candidato reversible pequeño, W5.2 intacta; próxima selección W4.3 composición territorial.
 
 **W4.3 PASS limitado:** [dictamen](research/P2/WL_W4_3_DICTAMEN.md), [receta](research/P2/WL_W4_3_REFERENCE.md), diversidad funcional a 2025 core con theta1; W5.2 intacta, próxima W5.3 selección composición operativa.
+
+**W5.3 PASS limitado:** [dictamen](research/P2/WL_W5_3_DICTAMEN.md), [receta](research/P2/WL_W5_3_REFERENCE.md), referencia operativa diversa reversible; próxima revisión estratégica acumulativa.
