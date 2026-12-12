@@ -1,0 +1,66 @@
+{
+  "parent": "128a1fb89c82b6fb5ac02bdb54c27c05f4db0fda",
+  "path": "experiments/wl_w62_t_live.py",
+  "changes": [
+    [
+      "seed==2606120921",
+      "seed==2606120922"
+    ],
+    [
+      "VERSION=\"W2-S-v1\"",
+      "VERSION=\"W64-S-v1\""
+    ],
+    [
+      "noise=gaussian_filter(np.random.Generator(np.random.PCG64(seed)).standard_normal((size-2,size-2)),2.,mode=\"reflect\").ravel()\n    noise-=noise.mean();noise*=.04/np.max(np.abs(noise))\n    # W1.2 frozen intervention: preserve lower material totals by class region.\n    original_noise=noise.copy()\n    left=np.tile(np.arange(1,size-1),size-2)<=((size-1)/2)\n    delta=original_noise.copy()\n    for mask in (left,~left):\n        delta[mask]-=delta[mask].mean()\n    delta*=.36/np.max(np.abs(delta))\n    req(all(abs(math.fsum(delta[mask]))<=1e-12 for mask in (left,~left)),\"group centered\")\n    noise=original_noise+delta",
+      "noise=gaussian_filter(np.random.Generator(np.random.PCG64(seed)).standard_normal((size-2,size-2)),1.,mode=\"reflect\").ravel()\n    noise-=noise.mean();noise*=1.5/np.std(noise,ddof=0)"
+    ],
+    [
+      "z=1.+.025*y+.003*x\n        z[g.core_nodes]+=noise",
+      "z=8.+.025*y+.003*x\n        z[size//2]=.2\n        z[g.core_nodes]+=noise"
+    ],
+    [
+      "req(np.all(vul[C]>0),\"upper geometry\")",
+      "req(np.all(vul[C]>0) and np.all(B[C]>0),\"upper/lower geometry\")"
+    ],
+    [
+      "U=np.where(C,.16,0.);S=.999*SC;H=np.where(C,.16,0.);T=T0.copy()",
+      "U=np.zeros(N);S=np.zeros(N);H=np.zeros(N);T=T0.copy()"
+    ],
+    [
+      "return (72*k if PROFILE==\"F\" else full*(72*60+36*60)+72*min(rem,60)+36*max(0,min(rem-120,60)))/3.6e6*DT*A*int(C.sum())",
+      "return (72*k if PROFILE==\"F\" else full*(72*60+36*60)+72*max(0,min(rem-60,60))+36*max(0,min(rem-180,60)))/3.6e6*DT*A*int(C.sum())"
+    ],
+    [
+      "old.rate=lambda mode,k:(72. if phase(k)<=60 else 36. if 121<=phase(k)<=180 else 0.)/3.6e6",
+      "old.rate=lambda mode,k:(72. if 61<=phase(k)<=120 else 36. if 181<=phase(k)<=240 else 0.)/3.6e6"
+    ],
+    [
+      "\"generator\":\"W1.2 original PCG64 noise plus group-centered .36m perturbation\"",
+      "\"generator\":\"W6.4 PCG64 gaussian sigma1 reflect centered RMS1.5m, base8m, outlet .2m\""
+    ],
+    [
+      "\"rain_schedule\":\"both modes 72mm/h phase1-60; 36mm/h phase121-180; otherwise 0; phase=(epoch-1)%240+1\"",
+      "\"rain_schedule\":\"72mm/h phase61-120; 36mm/h phase181-240; otherwise 0; phase=(epoch-1)%240+1\""
+    ],
+    [
+      "\"rain_J\":0.,\"out_J\":0.,**{k:0. for k in EXT}",
+      "\"rain_J\":0.,\"out_J\":0.,\"gravity_heat_J\":0.,**{k:0. for k in EXT}"
+    ],
+    [
+      "{\"rain\",\"out\",\"rain_J\",\"out_J\",*EXT}",
+      "{\"rain\",\"out\",\"rain_J\",\"out_J\",\"gravity_heat_J\",*EXT}"
+    ],
+    [
+      "-l[\"longwave_in_J\"],-math.fsum(init[\"E\"])",
+      "-l[\"longwave_in_J\"],-l[\"gravity_heat_J\"],-math.fsum(init[\"E\"])"
+    ],
+    [
+      "ledger={n:s[\"ledger\"][n]+val for n,val in (",
+      "ledger={\"gravity_heat_J\":s[\"ledger\"][\"gravity_heat_J\"],**{n:s[\"ledger\"][n]+val for n,val in ("
+    ],
+    [
+      "zip(EXT,(sw,li,lo,si,so,vapor,latent,vsens))))}",
+      "zip(EXT,(sw,li,lo,si,so,vapor,latent,vsens))))}}"
+    ]
+  ]
+}
