@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "active",
   "stage": "E8",
-  "current_task": "WL_W5_3_diverse_territorial_operational_composition_selection",
-  "next_action": "Leer dictamen/receta W4.3 y W5.2 wrapper/protocolo/dictamen. Seleccionar y prerregistrar composición operativa W5.3 sobre CP240 diverso W4.3 (theta1), reutilizar atomic/lock/recover y ley exacta, sufijo mismo host y gates W5.2; valorar 91 intentos/costos y no convertir CP, no merge/pago. W5.2 operativo intacto hasta validar.",
-  "scientific_next": "WL_W5_3_diverse_territorial_operational_composition_selection",
+  "current_task": "WL_W5_3_diverse_territorial_operational_composition_readback",
+  "next_action": "Consultar run48998342148 y rama research/wl-w53-composition. No relanzar. Releer evidencia W5_3, status, attempts, G0–G3, CP0 y CP270/receipts, manifest e índices, costo y logs; dictamen y decisión según protocolo. W5.2/W4.3 intactas hasta validar.",
+  "scientific_next": "WL_W5_3_diverse_territorial_operational_composition_readback",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -708,7 +708,11 @@
     "https://github.com/mxlzz/nilo-worldlab/commit/49a5203b7349f99ce6b2305cf5b1a9dbc6a634ea",
     "research/P2/WL_W4_3_DICTAMEN.md",
     "research/P2/WL_W4_3_REFERENCE.md",
-    "https://github.com/mxlzz/nilo-worldlab/tree/032275e9a83fc9f7e6e9946999b94c0bb7a30259/evidence/W4/W4_3"
+    "https://github.com/mxlzz/nilo-worldlab/tree/032275e9a83fc9f7e6e9946999b94c0bb7a30259/evidence/W4/W4_3",
+    "research/P2/WL_W5_3_PROTOCOLO.md",
+    "research/P2/WL_W5_3_PREPARACION.md",
+    "https://github.com/mxlzz/nilo-worldlab/actions/runs/48998342148",
+    "https://github.com/mxlzz/nilo-worldlab/commit/d24e858efcf6ebd6423bed61e701127a589e007c"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -820,9 +824,11 @@
     "research/P2/WL_W1_4_DICTAMEN.md",
     "research/P2/WL_W4_3_PROTOCOLO.md",
     "research/P2/WL_W4_3_PREPARACION.md",
-    "research/P2/WL_W4_3_DICTAMEN.md"
+    "research/P2/WL_W4_3_DICTAMEN.md",
+    "research/P2/WL_W5_3_PROTOCOLO.md",
+    "research/P2/WL_W5_3_PREPARACION.md"
   ],
-  "last_confirmed_non_state_write": "4191bbd95edaf90b66b2f131c4a5818b9949a6df",
+  "last_confirmed_non_state_write": "54caab5ccda424fcec21a7646f5596843d9fd801",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -846,7 +852,19 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-12",
-  "active_units": [],
+  "active_units": [
+    {
+      "id": "WL_W5_3",
+      "branch": "research/wl-w53-composition",
+      "head_sha": "d24e858efcf6ebd6423bed61e701127a589e007c",
+      "run_id": 48998342148,
+      "workflow": ".github/workflows/worldlab-wl-w53-composition.yml",
+      "status": "queued",
+      "physical_attempts_max": 91,
+      "max_jobs": 1,
+      "payment_usd": 0
+    }
+  ],
   "roadmap": {
     "adr": "research/P2/ADR-WL-0003_MUNDO_ACUMULATIVO.md",
     "version": "W5.2",
@@ -857,7 +875,7 @@
     "W2": "W2_2_pass_limited_W2_3_thermal_no_go_W2_4_direct_pass_functional_no_go_archived_W2_5_gravity_deferred_generative_dependency",
     "W3": "W3_1_partial_pass_limited_W3_2_return_deferred_current_regime_retrospective",
     "W4": "W4_2_scale_pass_limited_W4_3_diverse_native_theta_composition_pass_limited",
-    "W5": "W5_1_functional_and_W5_2_operational_passed_limited_W5_3_composition_selection",
+    "W5": "W5_1_functional_and_W5_2_operational_passed_limited_W5_3_composition_active",
     "reference": {
       "version": "W5.2",
       "commit": "d1b5c087e4a184cf5213c241a4b936fe65db18db",
