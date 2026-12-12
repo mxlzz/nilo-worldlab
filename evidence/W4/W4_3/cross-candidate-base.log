@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/tmp/wl-w4-input-iygq47rk/experiments/wl_w43_cli.py", line 55, in <module>
+    st,_=cli.load(x.checkpoint,ref);print(json.dumps(cli.inspect(st),sort_keys=True,allow_nan=False))
+         ~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/tmp/wl-w4-input-iygq47rk/experiments/wl_w42_cli.py", line 49, in load
+    x=d.read(p);return d.load(p,law(ref),x["epoch"]),law(ref)
+                       ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/wl-w4-input-iygq47rk/experiments/wl_cf02b_driver.py", line 25, in load
+    x=read(p);req(set(x)=={"state","owner","epoch","law","law_sha256"} and x["law"]==l and x["law_sha256"]==m.digest(l),"checkpoint law")
+              ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/wl-w4-input-iygq47rk/experiments/wl_cf02b_driver.py", line 15, in req
+    if not bool(v):raise ValueError(msg)
+                   ^^^^^^^^^^^^^^^^^^^^^
+ValueError: checkpoint law
