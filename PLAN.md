@@ -534,3 +534,6 @@ W5.1 [cribado y protocolo prospectivo acotado](research/P2/WL_W5_1_PROTOCOLO.md)
 
 
 - 2026-12-12 — [W5.3 selección y protocolo](research/P2/WL_W5_3_PROTOCOLO.md): composición operativa W4.3 diversa theta1 con wrapper W5.2 intacto, CP240→270 mismo host, 91 intentos, gates W5.2 y control init fresco sin dinámica, ley/hash adapter original; un runner público5min/220s, pago0, ~35MB ZIP estimados, sin artifacts/cache. Sin nueva física ni merge; W5.2 intacta hasta dictamen. Autoverificación documental.
+
+
+- 2026-12-12 — [W5.3 preparación y activación](research/P2/WL_W5_3_PREPARACION.md): rama research/wl-w53-composition, preparación851adb0c, adaptador0066a112, arnésf0f06701, wrapper W5.2 intacto, configuración W4.3 exacta salvo ruta hash original; 91 intentos max CP240→270 y control init fresco, workflowc0c318d4, activaciónd24e858efcf6ebd6423bed61e701127a589e007c, [run48998342148](https://github.com/mxlzz/nilo-worldlab/actions/runs/48998342148) queued confirmado. Job público5min/220s, pago0 sin artifacts/cache, no relanzar, compilación/preflight/resultado pendientes. W5.2 y W4.3 intactas, autoverificación, sin merge.
