@@ -751,3 +751,6 @@ CI45633814018 SUCCESS ya concluida antes de ARCH; log/JSON recuperados. Dos hori
 
 
 - 2026-12-12 — [W6.1 prerregistro](research/P2/WL_W6_1_PROTOCOLO.md): 2400 filas únicas/6 CP0/43 ZIP/704112187 B de W5.1/W2.2 y W4.3, metadata cotejada sin leer mapas; criterios de nacimiento/lineage conservadores, 60 frames y gates locales predefinidos, controles fijo y fixtures, 0 nueva física, 1 runner público10min/300s análisis, pago0. Reusar minimax/lector W5.1 stdlib; pendiente código y ejecución. E7/E8 abiertas, W5.3 intacta, autoverificación.
+
+
+- 2026-12-12 — [W6.1 preparación y activación](research/P2/WL_W6_1_PREPARACION.md): inventario606c107e, 125 insumos/31 rutas por blobs sin duplicar bytes, 43 ZIP/704112187B/2400 filas; código7ec9607c, fixtures reforzados antes de mapas, minimax/lector W5.1, workflow0c0ced8f, activación0eb2bf88f1b304122e8089d38d57ad7634d00ae6, [run49001940505](https://github.com/mxlzz/nilo-worldlab/actions/runs/49001940505) queued. Un job público10min/300s, pago0, 0 física, sin artifacts/cache; compilación/fixtures/resultado pendientes, riesgo gzip incompleto si timeout y pérdida si push falla. W5.3 intacta, autoverificación, sin merge.
