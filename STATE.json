@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "active",
   "stage": "E8",
-  "current_task": "WL_W1_4_native_unmixed_hydraulic_validation_selection",
-  "next_action": "Leer W1.3D dictamen, P3RT/SR08A y W1.2/W1.3; congelar W1.4 contrato prospectivo theta1 como única intervención de ley discreta. Fork CP104 explícito (no restart), control legal, regresión A/B desde init con original gates, comparación pareada y costo/retención justificados; agrupar si viable. No modificar theta histórico, DT/relieve/seed/halo/FILM/guard; no recortar flujo ni adoptar por contrafactual aritmético. W5.2 intacta; no escala2025, merge ni pago.",
-  "scientific_next": "WL_W1_4_native_unmixed_hydraulic_validation_selection",
+  "current_task": "WL_W1_4_native_unmixed_hydraulic_validation_readback",
+  "next_action": "Comprobar run por commit a98b4732aca9cf81168e72e2b1bcca830ab516c2 y rama research/wl-w14-native-theta, no relanzar por latencia. Si archivo disponible, cotejar G0 forks CP104/240, G1–G3 ambos pares A/B, dirección/magnitud, manifest, índices, logs y costo. Si falla, preservar prefijos, distinguir instrumento/guard/función y decidir ruta defendible sin ajustar gates. W5.2 intacta; no escala2025, merge ni pago.",
+  "scientific_next": "WL_W1_4_native_unmixed_hydraulic_validation_readback",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -695,7 +695,10 @@
     "https://github.com/mxlzz/nilo-worldlab/commit/803fabbcc2906da8464c6cbfc559d0eced2e64b2",
     "research/P2/WL_W1_3D_DICTAMEN.md",
     "experiments/wl_w13d_readback.mjs",
-    "https://github.com/mxlzz/nilo-worldlab/tree/0368588222324b2b99d80f8c88995ce35c6ad3e8/evidence/W1/W1_3D"
+    "https://github.com/mxlzz/nilo-worldlab/tree/0368588222324b2b99d80f8c88995ce35c6ad3e8/evidence/W1/W1_3D",
+    "research/P2/WL_W1_4_PROTOCOLO.md",
+    "research/P2/WL_W1_4_PREPARACION.md",
+    "https://github.com/mxlzz/nilo-worldlab/commit/a98b4732aca9cf81168e72e2b1bcca830ab516c2"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -802,9 +805,10 @@
     "research/P2/WL_W1_3_PREPARACION.md",
     "research/P2/WL_W1_3_DICTAMEN.md",
     "research/P2/WL_W1_3D_PREPARACION.md",
-    "research/P2/WL_W1_3D_DICTAMEN.md"
+    "research/P2/WL_W1_3D_DICTAMEN.md",
+    "research/P2/WL_W1_4_PREPARACION.md"
   ],
-  "last_confirmed_non_state_write": "4377a16cc214db4a2875463b8d9b1118e2aac652",
+  "last_confirmed_non_state_write": "83c11ad1ad2c0efc65f8aef25a6defe334e29dac",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -828,14 +832,25 @@
     "new_repo_experiment_execution": "P1-B.2a_passed"
   },
   "updated_at": "2026-12-12",
-  "active_units": [],
+  "active_units": [
+    {
+      "id": "WL_W1_4",
+      "branch": "research/wl-w14-native-theta",
+      "head_sha": "a98b4732aca9cf81168e72e2b1bcca830ab516c2",
+      "run_id": null,
+      "status": "activation_pending_visibility",
+      "workflow": ".github/workflows/worldlab-wl-w14-native-theta.yml",
+      "physical_attempts_max": 1022,
+      "max_jobs": 1
+    }
+  ],
   "roadmap": {
     "adr": "research/P2/ADR-WL-0003_MUNDO_ACUMULATIVO.md",
     "version": "W5.2",
     "reference_candidate": "CF02B",
     "fallback": "G/E81RC",
     "W0": "passed_limited",
-    "W1": "W1_1_pass_limited_W1_2_functional_pass_limited_W1_3_inconclusive_W1_3D_mechanism_pass_W1_4_native_theta_selection",
+    "W1": "W1_1_pass_limited_W1_2_functional_pass_limited_W1_3_inconclusive_W1_3D_mechanism_pass_W1_4_activation_readback_pending",
     "W2": "W2_2_pass_limited_W2_3_thermal_no_go_W2_4_direct_pass_functional_no_go_archived_W2_5_gravity_deferred_generative_dependency",
     "W3": "W3_1_partial_pass_limited_W3_2_return_deferred_current_regime_retrospective",
     "W4": "composed_W4_2_passed_limited_2025_core_270_steps",
