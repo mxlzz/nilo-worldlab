@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_w64r_smoke.py", line 106, in main
+    refs,cps,informative=init_all()
+                         ~~~~~~~~^^
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_w64r_smoke.py", line 48, in init_all
+    req(subprocess.check_output(["git","hash-object",str(prev_path)],cwd=ROOT,text=True).strip()=="07aff355f186772a5a2dc1d9bc30d63a80696e817b1aff3b80773757e885f9eb","parent init blob")
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_w43_smoke.py", line 9, in req
+    if not ok:raise ValueError(msg)
+              ^^^^^^^^^^^^^^^^^^^^^
+ValueError: parent init blob
