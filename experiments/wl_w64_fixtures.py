@@ -37,7 +37,7 @@ def run():
     checks["halo"]=True
     # Reserve limit is a local algebraic guard; valid equal-area columns cannot
     # be both supercritical and exhaust the lower stock through this projection.
-    req(max(0.,g.TARGET+g.RESERVE-g.TARGET-g.RESERVE)<=1e-15,"reserve oracle")
+    req(float(g.available_stock(g.TARGET))==0. and float(g.available_stock(g.TARGET+g.RESERVE))<=1e-15 and abs(float(g.available_stock(g.TARGET+g.RESERVE+.01))-.01)<=1e-15,"reserve oracle")
     s3,c3=fixture([1.7,5.,1.7]);gg=g.pairs((1,3),c3,[0,1],[1,2]);f3,r3=g.relax(s3,c3,gg)
     req(r3["volume"]>0 and r3["after"][0]==0 and min(map(sum,f3["Ms"]))>0,"competition")
     checks["competition"]={"volume":r3["volume"],"sweeps":r3["sweeps"],"reserve_oracle":True}
