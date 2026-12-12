@@ -543,3 +543,6 @@ W5.1 [cribado y protocolo prospectivo acotado](research/P2/WL_W5_1_PROTOCOLO.md)
 
 
 - 2026-12-12 — [W6.0 auditoría estratégica](research/P2/WL_W6_0_AUDITORIA_ESTRATEGICA.md): W5.3 operativo reversible alineado, deuda central formación espontánea local vs capacidad global/inicial; W5.1 evidencia temporal limitada, W4.3 diversidad inicial, E7 negativos intactos. GO W6.1 cribado retrospectivo espacial sobre archivos W5.1/W2.2 y W4.3, minimax D4/fixtures, criterio previo y controles sin nueva física; si señal, contraste prospectivo independiente; si negativo, nueva capacidad constitutiva justificada. Diferir nueva persistencia, gravedad sin constitución, retorno sin régimen y multiescala sin subestado; no Rust ni horizonte por inercia. 0 avances/solves/jobs/pago, autoverificación documental, E7/E8 abiertas, sin merge ni cambio de alcance.
+
+
+- 2026-12-12 — [W6.1 prerregistro](research/P2/WL_W6_1_PROTOCOLO.md): 2400 filas únicas/6 CP0/43 ZIP/704112187 B de W5.1/W2.2 y W4.3, metadata cotejada sin leer mapas; criterios de nacimiento/lineage conservadores, 60 frames y gates locales predefinidos, controles fijo y fixtures, 0 nueva física, 1 runner público10min/300s análisis, pago0. Reusar minimax/lector W5.1 stdlib; pendiente código y ejecución. E7/E8 abiertas, W5.3 intacta, autoverificación.
