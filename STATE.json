@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "active",
   "stage": "E8",
-  "current_task": "WL_W6_2_prospective_local_organization_contrast_selection",
-  "next_action": "Seleccionar y prerregistrar W6.2 contraste prospectivo independiente según W6.1 dictamen: verificar B-live ID3 desde gzip, comparar réplica familia histórica theta.8 vs transferencia a vigente W5.3 theta1 diversa a225, preasignar semilla nueva sin selección por respuesta, control sin sedimento y gates W6.1 intactos, mismo host y presupuesto acotado. Agrupar verificación, fixtures y pruebas compatibles; no repetir cribado ni ampliar escala por inercia. E7/E8 abiertas, W5.3 intacta.",
-  "scientific_next": "WL_W6_2_prospective_local_organization_contrast_selection",
+  "current_task": "WL_W6_2_prospective_local_organization_contrast_preparation",
+  "next_action": "Preparar W6.2 según protocolo congelado WL_W6_2_PROTOCOLO.md: semilla2606120921, pares R histórico theta.8 y T vigente theta1 diverso a225, 1020 intentos max, cero cambios gates. Rama aislada desde W6.1 archivo a8b8e77a, copiar fuentes necesarias por blob, preflight B-live rehash/lineage desde gzip y fuente, exactas transformaciones, CLI y auditor W4.3, tracker W6.1, retención. Activar un job público10min/300s sólo tras revisar pins/presupuesto. W5.3 intacta, no merge/pago.",
+  "scientific_next": "WL_W6_2_prospective_local_organization_contrast_preparation",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -722,7 +722,8 @@
     "https://github.com/mxlzz/nilo-worldlab/actions/runs/49001940505",
     "https://github.com/mxlzz/nilo-worldlab/commit/0eb2bf88f1b304122e8089d38d57ad7634d00ae6",
     "research/P2/WL_W6_1_DICTAMEN.md",
-    "https://github.com/mxlzz/nilo-worldlab/tree/a8b8e77a45ac063e0c41eb3fa8cfaa7c3a1949e8/evidence/W6/W6_1"
+    "https://github.com/mxlzz/nilo-worldlab/tree/a8b8e77a45ac063e0c41eb3fa8cfaa7c3a1949e8/evidence/W6/W6_1",
+    "research/P2/WL_W6_2_PROTOCOLO.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -841,9 +842,10 @@
     "research/P2/WL_W6_0_AUDITORIA_ESTRATEGICA.md",
     "research/P2/WL_W6_1_PROTOCOLO.md",
     "research/P2/WL_W6_1_PREPARACION.md",
-    "research/P2/WL_W6_1_DICTAMEN.md"
+    "research/P2/WL_W6_1_DICTAMEN.md",
+    "research/P2/WL_W6_2_PROTOCOLO.md"
   ],
-  "last_confirmed_non_state_write": "2d1b991bae54ef718fd0f98b7eb7bfaf944b4f6a",
+  "last_confirmed_non_state_write": "987d673f2f0fe9707ebce8d2ca886087ffa94ae0",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -915,7 +917,11 @@
       "screen_archive": "a8b8e77a45ac063e0c41eb3fa8cfaa7c3a1949e8",
       "hits": 1,
       "strict_births": 5,
-      "physical_advances": 0
+      "physical_advances": 0,
+      "contrast_status": "preregistered",
+      "contrast_protocol": "research/P2/WL_W6_2_PROTOCOLO.md",
+      "contrast_seed": 2606120921,
+      "contrast_attempts_max": 1020
     }
   },
   "suspended_units": [
