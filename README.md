@@ -39,3 +39,5 @@ Investigación de un mundo físico autónomo, generativo y persistente, independ
 **W3.2 diferida en régimen actual:** [dictamen](research/P2/WL_W3_2_DICTAMEN.md). Próxima selección W2.5 estabilidad y transformación gravitacional; W5.2 intacta.
 
 **W2.5 diferida por dependencia generativa:** [selección](research/P2/WL_W2_5_SELECCION.md). Próxima [W1.2 diversidad territorial](research/P2/WL_W1_2_PROTOCOLO.md), W5.2 intacta.
+
+**W1.2 PASS funcional limitado:** [dictamen y receta](research/P2/WL_W1_2_DICTAMEN.md). Candidato reversible pequeño, W5.2 intacta; próxima W1.3 réplica prospectiva y selección de composición.
