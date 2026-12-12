@@ -1,0 +1,135 @@
+name: WorldLab W6.2 prospective local organization
+on:
+  push:
+    branches: [research/wl-w62-contrast]
+    paths: [.github/workflows/worldlab-wl-w62-contrast.yml]
+permissions:
+  contents: write
+concurrency:
+  group: worldlab-w62-contrast
+  cancel-in-progress: false
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  composition:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P2/WL_CF_02B_PROTOCOLO.md
+            /research/P2/WL_W1_1_PROTOCOLO.md
+            /research/P2/WL_W3_1_PROTOCOLO.md
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/
+            /evidence/P2/WL_CF_02B/live-run/retained/preflight.json
+            /evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+            /evidence/W3/W3_1/init/reference.json
+            /evidence/W2/W2_1/init/reference.json
+            /evidence/W4/W4_1/init47/reference.json
+            /research/P2/WL_W2_1_PROTOCOLO.md
+            /research/P2/WL_W4_2_PROTOCOLO.md
+            /research/P2/WL_W1_2_PROTOCOLO.md
+            /research/P2/WL_W1_3_PROTOCOLO.md
+            /research/P2/WL_W2_2_PROTOCOLO.md
+            /evidence/W1/W1_1R_2606120902/init/reference.json
+            /evidence/W2/W2_2_2606120902/init/reference.json
+            /research/P2/WL_W4_1_PROTOCOLO.md
+            /research/P2/WL_W1_4_PROTOCOLO.md
+            /evidence/W1/W1_2/baseline-init/reference.json
+            /evidence/W1/W1_2/candidate-init/reference.json
+            /evidence/W1/W1_3/baseline-init/reference.json
+            /evidence/W1/W1_3/candidate-init/reference.json
+            /research/P2/WL_W4_3_PROTOCOLO.md
+            /evidence/W4/W4_2/init47/reference.json
+            /evidence/W4/W4_2/init47/checkpoint.json
+            /evidence/W2/W2_2_2606120902/init/checkpoint.json
+            /evidence/W2/W2_2_2606120902/manifest.sha256
+            /evidence/W2/W2_2_2606120902/phase240/checkpoint.json
+            /evidence/W2/W2_2_2606120902/phase240/parent.json
+            /evidence/W2/W2_2_2606120902/phase240/row-index.json
+            /evidence/W2/W2_2_2606120902/phase240/rows-000.zip
+            /evidence/W2/W2_2_2606120902/phase240/rows-001.zip
+            /evidence/W2/W2_2_2606120902/phase450/checkpoint.json
+            /evidence/W2/W2_2_2606120902/phase450/parent.json
+            /evidence/W2/W2_2_2606120902/phase450/row-index.json
+            /evidence/W2/W2_2_2606120902/phase450/rows-000.zip
+            /evidence/W2/W2_2_2606120902/phase450/rows-001.zip
+            /evidence/W2/W2_2_2606120902/phase480/checkpoint.json
+            /evidence/W2/W2_2_2606120902/phase480/parent.json
+            /evidence/W2/W2_2_2606120902/phase480/row-index.json
+            /evidence/W2/W2_2_2606120902/phase480/rows-000.zip
+            /evidence/W6/W6_1/B-live.jsonl.gz
+            /evidence/W6/W6_1/manifest.sha256
+            /research/P2/WL_W6_1_INPUTS.json
+            /research/P2/WL_W6_1_PROTOCOLO.md
+            /research/P2/WL_W6_2_PROTOCOLO.md
+            /evidence/W6/W6_2/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: W6.2 grouped prospective contrast and durable archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/W6/W6_2
+          test ! -e "$d"
+          mkdir -p "$d"
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          lscpu > "$d/lscpu.txt"
+          sha256sum experiments/*.py research/P2/WL_CF_02B_PROTOCOLO.md research/P2/WL_W1_1_PROTOCOLO.md research/P2/WL_W3_1_PROTOCOLO.md research/P3/RBD_SOURCE_MANIFEST.json evidence/P3/RBD_SOURCE/* evidence/P2/WL_CF_02B/live-run/pip-freeze.txt evidence/P2/WL_CF_02B/live-run/retained/preflight.json research/P2/WL_W4_1_PROTOCOLO.md evidence/W3/W3_1/init/reference.json evidence/W2/W2_1/init/reference.json evidence/W4/W4_1/init47/reference.json research/P2/WL_W2_1_PROTOCOLO.md research/P2/WL_W4_2_PROTOCOLO.md research/P2/WL_W1_2_PROTOCOLO.md research/P2/WL_W1_3_PROTOCOLO.md research/P2/WL_W2_2_PROTOCOLO.md evidence/W1/W1_1R_2606120902/init/reference.json evidence/W2/W2_2_2606120902/init/reference.json research/P2/WL_W1_4_PROTOCOLO.md evidence/W1/W1_2/baseline-init/reference.json evidence/W1/W1_2/candidate-init/reference.json evidence/W1/W1_3/baseline-init/reference.json evidence/W1/W1_3/candidate-init/reference.json research/P2/WL_W4_3_PROTOCOLO.md evidence/W4/W4_2/init47/reference.json evidence/W4/W4_2/init47/checkpoint.json evidence/W2/W2_2_2606120902/init/checkpoint.json evidence/W2/W2_2_2606120902/init/reference.json evidence/W2/W2_2_2606120902/manifest.sha256 evidence/W2/W2_2_2606120902/phase240/checkpoint.json evidence/W2/W2_2_2606120902/phase240/parent.json evidence/W2/W2_2_2606120902/phase240/row-index.json evidence/W2/W2_2_2606120902/phase240/rows-000.zip evidence/W2/W2_2_2606120902/phase240/rows-001.zip evidence/W2/W2_2_2606120902/phase450/checkpoint.json evidence/W2/W2_2_2606120902/phase450/parent.json evidence/W2/W2_2_2606120902/phase450/row-index.json evidence/W2/W2_2_2606120902/phase450/rows-000.zip evidence/W2/W2_2_2606120902/phase450/rows-001.zip evidence/W2/W2_2_2606120902/phase480/checkpoint.json evidence/W2/W2_2_2606120902/phase480/parent.json evidence/W2/W2_2_2606120902/phase480/row-index.json evidence/W2/W2_2_2606120902/phase480/rows-000.zip evidence/W6/W6_1/B-live.jsonl.gz evidence/W6/W6_1/manifest.sha256 research/P2/WL_W6_1_INPUTS.json research/P2/WL_W6_1_PROTOCOLO.md research/P2/WL_W6_2_PROTOCOLO.md > "$d/sources.sha256"
+          export d
+          status=0
+          timeout --kill-after=5s 300s bash -c '
+            set -euo pipefail
+            test "$(git hash-object experiments/wl_w43_cli.py)" = 52222795e769b1f902a8f02d5a55ad361d2a6961
+            test "$(git hash-object experiments/wl_w43_smoke.py)" = 48b2601a48f246401e7dc8f226e26b05612bf02b
+            test "$(git hash-object experiments/wl_w14_smoke.py)" = 7da6ca1fc846d9dbc2ab4582ed4307dcedf52206
+            test "$(git hash-object research/P2/WL_W4_3_PROTOCOLO.md)" = 5a5074e5de4c68b1a06bdc16442919e611a31b0e
+            test "$(git hash-object experiments/wl_w62_cli.py)" = 9f687e3c8ed56d85c844be59962981a86b3fc4cf
+            test "$(git hash-object experiments/wl_w62_smoke.py)" = 49f1d1aba6837ab336bc53203d1ad7850e0397a6
+            test "$(git hash-object experiments/wl_w62_r_fixed.py)" = dc9a1a23e01073d39e24ffe2c14ef32136066278
+            test "$(git hash-object experiments/wl_w62_r_live.py)" = 7f3f9411b46344ebb4911358f75dc19c01737445
+            test "$(git hash-object experiments/wl_w62_t_fixed.py)" = a0d0b907e6c9007c22414d621812db96c5e21371
+            test "$(git hash-object experiments/wl_w62_t_live.py)" = 128a1fb89c82b6fb5ac02bdb54c27c05f4db0fda
+            test "$(git hash-object experiments/wl_w61_screen.py)" = 7ec9607c301ba3a677500f075c8c9233d40b5272
+            test "$(git hash-object experiments/wl_w51_temporal.py)" = c45d5041b2ab63cc817524fe5834342ad034c13c
+            test "$(git hash-object experiments/wl_w22_stratified.py)" = c50e1d40bf80c869548ba5710e30483bf6a30b77
+            test "$(git hash-object experiments/wl_w12_stratified.py)" = 3386caba9618002a135dfa404221b8d1d47b17c2
+            test "$(git hash-object experiments/wl_w12_cli.py)" = ef2bb9aa76a5e493c530e33973d7890f23006b2a
+            test "$(git hash-object experiments/p6_horizon_r.py)" = 9cdd824bf9b0537a1f9ac50c6188e235260d077f
+            test "$(git hash-object experiments/p6_limiter.py)" = bd7c7cc30185430c5d9f65a129747034aaba1efd
+            test "$(git hash-object experiments/wl_w2_layer.py)" = e72d1ecbae9987e21a8b20871c7a483b81c60cee
+            test "$(git hash-object experiments/p4ra_moisture.py)" = c5ef69f4baab8aef23e5a1b81ad1344b8172e960
+            test "$(git hash-object experiments/p4rb_interface.py)" = 3c0ce103852153854ee06c389a1e968284a08c8b
+            test "$(git hash-object research/P2/WL_W6_2_PROTOCOLO.md)" = adfa590b75d8ebd44e48d7cb0cd104c6caded0be
+            test "$(git hash-object research/P2/WL_W6_1_INPUTS.json)" = 606c107e5593bff446adf2352678b71686991a25
+            python -m pip install --only-binary=:all: -r evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+            python -m pip freeze > "$d/pip-freeze.txt"
+            df -B1 . > "$d/disk-before.txt"
+            test "$(df -B1 --output=avail . | tail -1)" -ge 5000000000
+            python -m py_compile experiments/wl_w62*.py experiments/wl_w61_screen.py experiments/wl_w43_smoke.py
+            /usr/bin/time -v python experiments/wl_w62_smoke.py run "$d" 
+          ' > "$d/run.log" 2>&1 || status=$?
+          /usr/bin/time -v python experiments/wl_w62_smoke.py pack "$d" > "$d/pack.log" 2>&1 || status=1
+          sha256sum -c "$d/sources.sha256" > "$d/sources-after.log" || status=1
+          printf '%s\n' "$status" > "$d/exit.txt"
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          test -z "$(find "$d" -type f -size +99999999c -print)"
+          test "$(du -sb "$d" | cut -f1)" -lt 1900000000
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add --sparse "$d"
+          git commit -m "Archive W6.2 prospective contrast (status $status)"
+          git push origin HEAD:research/wl-w62-contrast || git push origin HEAD:research/wl-w62-contrast
+          tail -n 20 "$d/run.log"
+          exit "$status"
