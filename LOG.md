@@ -730,3 +730,6 @@ CI45633814018 SUCCESS ya concluida antes de ARCH; log/JSON recuperados. Dos hori
 
 
 - 2026-12-12 — [W4.3 selección y prerregistro](research/P2/WL_W4_3_PROTOCOLO.md): GO condicional composición 2025 core A, theta1 común, .36m grupal sin tuning, W4.2/W1.2 operadores y auditor reutilizables; 510 intentos máximo, G0–G3 W1.4/W4.2, un runner público estándar 12min/420s smoke, ~0.55GB ZIP estimados, pago0 sin artifacts/cache, retención lossless; no distribución por ahora, W5.2 intacta. 0 avances nuevos, código y ejecución pendientes, autoverificación documental, E7/E8 abiertas, sin merge.
+
+
+- 2026-12-12 — [W4.3 preparación y activación](research/P2/WL_W4_3_PREPARACION.md): rama research/wl-w43-composition desde archivo W1.4, preparación539488e0, CLI52222795, arnés48b2601a, auditor y cuerpo físico idénticos; referencia inicial W4.2 por blob, theta1 común, 510 intentos max, workflow2b875694, activación49a5203b7349f99ce6b2305cf5b1a9dbc6a634ea, [run48989178013](https://github.com/mxlzz/nilo-worldlab/actions/runs/48989178013) in_progress confirmado. Job público12min/420s, pago0, pack24, sin artifacts/cache, riesgo pérdida si falla push, no relanzar. Compilación/preflight/resultados pendientes; W5.2 intacta, autoverificación, sin merge.
