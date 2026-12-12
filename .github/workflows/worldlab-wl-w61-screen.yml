@@ -1,0 +1,185 @@
+name: WorldLab W6.1 archived organization screen
+on:
+  push:
+    branches: [research/wl-w61-screen]
+    paths: [.github/workflows/worldlab-wl-w61-screen.yml]
+permissions:
+  contents: write
+concurrency:
+  group: worldlab-w61-screen
+  cancel-in-progress: false
+jobs:
+  screen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /evidence/W2/W2_1/manifest.sha256
+            /evidence/W2/W2_1/phase210/checkpoint.json
+            /evidence/W2/W2_1/phase210/parent.json
+            /evidence/W2/W2_1/phase210/row-index.json
+            /evidence/W2/W2_1/phase210/rows-000.zip
+            /evidence/W2/W2_1/phase210/rows-001.zip
+            /evidence/W2/W2_1/phase240/checkpoint.json
+            /evidence/W2/W2_1/phase240/parent.json
+            /evidence/W2/W2_1/phase240/row-index.json
+            /evidence/W2/W2_1/phase240/rows-000.zip
+            /evidence/W2/W2_2_2606120901/init/checkpoint.json
+            /evidence/W2/W2_2_2606120901/init/reference.json
+            /evidence/W2/W2_2_2606120901/manifest.sha256
+            /evidence/W2/W2_2_2606120901/phase450/checkpoint.json
+            /evidence/W2/W2_2_2606120901/phase450/parent.json
+            /evidence/W2/W2_2_2606120901/phase450/row-index.json
+            /evidence/W2/W2_2_2606120901/phase450/rows-000.zip
+            /evidence/W2/W2_2_2606120901/phase450/rows-001.zip
+            /evidence/W2/W2_2_2606120901/phase480/checkpoint.json
+            /evidence/W2/W2_2_2606120901/phase480/parent.json
+            /evidence/W2/W2_2_2606120901/phase480/row-index.json
+            /evidence/W2/W2_2_2606120901/phase480/rows-000.zip
+            /evidence/W2/W2_2_2606120902/control-init/checkpoint.json
+            /evidence/W2/W2_2_2606120902/control-init/reference.json
+            /evidence/W2/W2_2_2606120902/control/checkpoint.json
+            /evidence/W2/W2_2_2606120902/control/parent.json
+            /evidence/W2/W2_2_2606120902/control/row-index.json
+            /evidence/W2/W2_2_2606120902/control/rows-000.zip
+            /evidence/W2/W2_2_2606120902/control/rows-001.zip
+            /evidence/W2/W2_2_2606120902/init/checkpoint.json
+            /evidence/W2/W2_2_2606120902/init/reference.json
+            /evidence/W2/W2_2_2606120902/manifest.sha256
+            /evidence/W2/W2_2_2606120902/phase240/checkpoint.json
+            /evidence/W2/W2_2_2606120902/phase240/parent.json
+            /evidence/W2/W2_2_2606120902/phase240/row-index.json
+            /evidence/W2/W2_2_2606120902/phase240/rows-000.zip
+            /evidence/W2/W2_2_2606120902/phase240/rows-001.zip
+            /evidence/W2/W2_2_2606120902/phase450/checkpoint.json
+            /evidence/W2/W2_2_2606120902/phase450/parent.json
+            /evidence/W2/W2_2_2606120902/phase450/row-index.json
+            /evidence/W2/W2_2_2606120902/phase450/rows-000.zip
+            /evidence/W2/W2_2_2606120902/phase450/rows-001.zip
+            /evidence/W2/W2_2_2606120902/phase480/checkpoint.json
+            /evidence/W2/W2_2_2606120902/phase480/parent.json
+            /evidence/W2/W2_2_2606120902/phase480/row-index.json
+            /evidence/W2/W2_2_2606120902/phase480/rows-000.zip
+            /evidence/W4/W4_3/baseline-init/checkpoint.json
+            /evidence/W4/W4_3/baseline-init/reference.json
+            /evidence/W4/W4_3/baseline/checkpoint.json
+            /evidence/W4/W4_3/baseline/parent.json
+            /evidence/W4/W4_3/baseline/row-index.json
+            /evidence/W4/W4_3/baseline/rows-000.zip
+            /evidence/W4/W4_3/baseline/rows-001.zip
+            /evidence/W4/W4_3/baseline/rows-002.zip
+            /evidence/W4/W4_3/baseline/rows-003.zip
+            /evidence/W4/W4_3/baseline/rows-004.zip
+            /evidence/W4/W4_3/baseline/rows-005.zip
+            /evidence/W4/W4_3/baseline/rows-006.zip
+            /evidence/W4/W4_3/baseline/rows-007.zip
+            /evidence/W4/W4_3/baseline/rows-008.zip
+            /evidence/W4/W4_3/baseline/rows-009.zip
+            /evidence/W4/W4_3/candidate-init/checkpoint.json
+            /evidence/W4/W4_3/candidate-init/reference.json
+            /evidence/W4/W4_3/candidate-tail/checkpoint.json
+            /evidence/W4/W4_3/candidate-tail/parent.json
+            /evidence/W4/W4_3/candidate-tail/row-index.json
+            /evidence/W4/W4_3/candidate-tail/rows-000.zip
+            /evidence/W4/W4_3/candidate-tail/rows-001.zip
+            /evidence/W4/W4_3/candidate/checkpoint.json
+            /evidence/W4/W4_3/candidate/parent.json
+            /evidence/W4/W4_3/candidate/row-index.json
+            /evidence/W4/W4_3/candidate/rows-000.zip
+            /evidence/W4/W4_3/candidate/rows-001.zip
+            /evidence/W4/W4_3/candidate/rows-002.zip
+            /evidence/W4/W4_3/candidate/rows-003.zip
+            /evidence/W4/W4_3/candidate/rows-004.zip
+            /evidence/W4/W4_3/candidate/rows-005.zip
+            /evidence/W4/W4_3/candidate/rows-006.zip
+            /evidence/W4/W4_3/candidate/rows-007.zip
+            /evidence/W4/W4_3/candidate/rows-008.zip
+            /evidence/W4/W4_3/manifest.sha256
+            /evidence/W5/W5_1_2606120901/init/checkpoint.json
+            /evidence/W5/W5_1_2606120901/init/reference.json
+            /evidence/W5/W5_1_2606120901/manifest.sha256
+            /evidence/W5/W5_1_2606120901/phase1/checkpoint.json
+            /evidence/W5/W5_1_2606120901/phase1/parent.json
+            /evidence/W5/W5_1_2606120901/phase1/row-index.json
+            /evidence/W5/W5_1_2606120901/phase1/rows-000.zip
+            /evidence/W5/W5_1_2606120901/phase450/checkpoint.json
+            /evidence/W5/W5_1_2606120901/phase450/parent.json
+            /evidence/W5/W5_1_2606120901/phase450/row-index.json
+            /evidence/W5/W5_1_2606120901/phase450/rows-000.zip
+            /evidence/W5/W5_1_2606120901/phase450/rows-001.zip
+            /evidence/W5/W5_1_2606120901/phase450/rows-002.zip
+            /evidence/W5/W5_1_2606120901/phase450/rows-003.zip
+            /evidence/W5/W5_1_2606120901/phase480/checkpoint.json
+            /evidence/W5/W5_1_2606120901/phase480/parent.json
+            /evidence/W5/W5_1_2606120901/phase480/row-index.json
+            /evidence/W5/W5_1_2606120901/phase480/rows-000.zip
+            /evidence/W5/W5_1_2606120902/manifest.sha256
+            /evidence/W5/W5_1_2606120902/phase450/checkpoint.json
+            /evidence/W5/W5_1_2606120902/phase450/parent.json
+            /evidence/W5/W5_1_2606120902/phase450/row-index.json
+            /evidence/W5/W5_1_2606120902/phase450/rows-000.zip
+            /evidence/W5/W5_1_2606120902/phase450/rows-001.zip
+            /evidence/W5/W5_1_2606120902/phase480/checkpoint.json
+            /evidence/W5/W5_1_2606120902/phase480/parent.json
+            /evidence/W5/W5_1_2606120902/phase480/row-index.json
+            /evidence/W5/W5_1_2606120902/phase480/rows-000.zip
+            /evidence/W6/W6_1/
+            /experiments/p6_horizon_r.py
+            /experiments/p6_limiter.py
+            /experiments/wl_w12_cli.py
+            /experiments/wl_w12_stratified.py
+            /experiments/wl_w22_nos.py
+            /experiments/wl_w22_stratified.py
+            /experiments/wl_w2_stratified.py
+            /experiments/wl_w42_cli.py
+            /experiments/wl_w42_stratified.py
+            /experiments/wl_w43_cli.py
+            /experiments/wl_w51_nos_a.py
+            /experiments/wl_w51_temporal.py
+            /experiments/wl_w61_screen.py
+            /research/P2/WL_W2_1_PROTOCOLO.md
+            /research/P2/WL_W2_2_PROTOCOLO.md
+            /research/P2/WL_W4_3_PROTOCOLO.md
+            /research/P2/WL_W5_1_PROTOCOLO.md
+            /research/P2/WL_W6_1_INPUTS.json
+            /research/P2/WL_W6_1_PROTOCOLO.md
+      - name: Verify and screen archived trajectories
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/W6/W6_1
+          test ! -e "$d"
+          mkdir -p "$d"
+          git rev-parse HEAD > "$d/head.txt"
+          python3 -VV > "$d/python.txt"
+          lscpu > "$d/lscpu.txt"
+          df -B1 . > "$d/disk-before.txt"
+          sha256sum experiments/wl_w61_screen.py experiments/wl_w51_temporal.py research/P2/WL_W6_1_PROTOCOLO.md research/P2/WL_W6_1_INPUTS.json > "$d/sources.sha256"
+          export d
+          status=0
+          timeout --kill-after=5s 300s bash -c '
+            set -euo pipefail
+            test "$(git hash-object experiments/wl_w61_screen.py)" = 7ec9607c301ba3a677500f075c8c9233d40b5272
+            test "$(git hash-object experiments/wl_w51_temporal.py)" = c45d5041b2ab63cc817524fe5834342ad034c13c
+            test "$(git hash-object research/P2/WL_W6_1_PROTOCOLO.md)" = 1cf86c89633d4c6ecc62b09397e7c35b41997bb2
+            test "$(git hash-object research/P2/WL_W6_1_INPUTS.json)" = 606c107e5593bff446adf2352678b71686991a25
+            test "$(df -B1 --output=avail . | tail -1)" -ge 5000000000
+            python3 -m py_compile experiments/wl_w61_screen.py experiments/wl_w51_temporal.py
+            /usr/bin/time -v python3 experiments/wl_w61_screen.py "$d"
+          ' > "$d/run.log" 2>&1 || status=$?
+          sha256sum -c "$d/sources.sha256" > "$d/sources-after.log" || status=1
+          printf '%s\n' "$status" > "$d/exit.txt"
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          test -z "$(find "$d" -type f -size +99999999c -print)"
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add --sparse "$d"
+          git commit -m "Archive W6.1 retrospective screen (status $status)"
+          git push origin HEAD:research/wl-w61-screen || git push origin HEAD:research/wl-w61-screen
+          tail -n 30 "$d/run.log"
+          exit "$status"
