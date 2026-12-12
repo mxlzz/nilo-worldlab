@@ -1,0 +1,96 @@
+name: WorldLab W4.3 paired territorial composition
+on:
+  push:
+    branches: [research/wl-w43-composition]
+    paths: [.github/workflows/worldlab-wl-w43-composition.yml]
+permissions:
+  contents: write
+concurrency:
+  group: worldlab-w43-composition
+  cancel-in-progress: false
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  composition:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P2/WL_CF_02B_PROTOCOLO.md
+            /research/P2/WL_W1_1_PROTOCOLO.md
+            /research/P2/WL_W3_1_PROTOCOLO.md
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/
+            /evidence/P2/WL_CF_02B/live-run/retained/preflight.json
+            /evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+            /evidence/W3/W3_1/init/reference.json
+            /evidence/W2/W2_1/init/reference.json
+            /evidence/W4/W4_1/init47/reference.json
+            /research/P2/WL_W2_1_PROTOCOLO.md
+            /research/P2/WL_W4_2_PROTOCOLO.md
+            /research/P2/WL_W1_2_PROTOCOLO.md
+            /research/P2/WL_W1_3_PROTOCOLO.md
+            /research/P2/WL_W2_2_PROTOCOLO.md
+            /evidence/W1/W1_1R_2606120902/init/reference.json
+            /evidence/W2/W2_2_2606120902/init/reference.json
+            /research/P2/WL_W4_1_PROTOCOLO.md
+            /research/P2/WL_W1_4_PROTOCOLO.md
+            /evidence/W1/W1_2/baseline-init/reference.json
+            /evidence/W1/W1_2/candidate-init/reference.json
+            /evidence/W1/W1_3/baseline-init/reference.json
+            /evidence/W1/W1_3/candidate-init/reference.json
+            /research/P2/WL_W4_3_PROTOCOLO.md
+            /evidence/W4/W4_2/init47/reference.json
+            /evidence/W4/W4_2/init47/checkpoint.json
+            /evidence/W4/W4_3/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: W4.3 paired scientific run and durable archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/W4/W4_3
+          test ! -e "$d"
+          mkdir -p "$d"
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          lscpu > "$d/lscpu.txt"
+          sha256sum experiments/*.py research/P2/WL_CF_02B_PROTOCOLO.md research/P2/WL_W1_1_PROTOCOLO.md research/P2/WL_W3_1_PROTOCOLO.md research/P3/RBD_SOURCE_MANIFEST.json evidence/P3/RBD_SOURCE/* evidence/P2/WL_CF_02B/live-run/pip-freeze.txt evidence/P2/WL_CF_02B/live-run/retained/preflight.json research/P2/WL_W4_1_PROTOCOLO.md evidence/W3/W3_1/init/reference.json evidence/W2/W2_1/init/reference.json evidence/W4/W4_1/init47/reference.json research/P2/WL_W2_1_PROTOCOLO.md research/P2/WL_W4_2_PROTOCOLO.md research/P2/WL_W1_2_PROTOCOLO.md research/P2/WL_W1_3_PROTOCOLO.md research/P2/WL_W2_2_PROTOCOLO.md evidence/W1/W1_1R_2606120902/init/reference.json evidence/W2/W2_2_2606120902/init/reference.json research/P2/WL_W1_4_PROTOCOLO.md evidence/W1/W1_2/baseline-init/reference.json evidence/W1/W1_2/candidate-init/reference.json evidence/W1/W1_3/baseline-init/reference.json evidence/W1/W1_3/candidate-init/reference.json research/P2/WL_W4_3_PROTOCOLO.md evidence/W4/W4_2/init47/reference.json evidence/W4/W4_2/init47/checkpoint.json > "$d/sources.sha256"
+          export d
+          status=0
+          timeout --kill-after=5s 420s bash -c '
+            set -euo pipefail
+            test "$(git hash-object experiments/wl_w43_cli.py)" = 52222795e769b1f902a8f02d5a55ad361d2a6961
+            test "$(git hash-object experiments/wl_w43_smoke.py)" = 48b2601a48f246401e7dc8f226e26b05612bf02b
+            test "$(git hash-object experiments/wl_w14_smoke.py)" = 7da6ca1fc846d9dbc2ab4582ed4307dcedf52206
+            test "$(git hash-object research/P2/WL_W4_3_PROTOCOLO.md)" = 5a5074e5de4c68b1a06bdc16442919e611a31b0e
+            python -m pip install --only-binary=:all: -r evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+            python -m pip freeze > "$d/pip-freeze.txt"
+            df -B1 . > "$d/disk-before.txt"
+            test "$(df -B1 --output=avail . | tail -1)" -ge 5000000000
+            python -m py_compile experiments/wl_w43*.py
+            /usr/bin/time -v python experiments/wl_w43_smoke.py run "$d" 
+          ' > "$d/run.log" 2>&1 || status=$?
+          /usr/bin/time -v python experiments/wl_w43_smoke.py pack "$d" > "$d/pack.log" 2>&1 || status=1
+          sha256sum -c "$d/sources.sha256" > "$d/sources-after.log" || status=1
+          printf '%s\n' "$status" > "$d/exit.txt"
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          test -z "$(find "$d" -type f -size +99999999c -print)"
+          test "$(du -sb "$d" | cut -f1)" -lt 1900000000
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add --sparse "$d"
+          git commit -m "Archive W4.3 paired territorial composition (status $status)"
+          git push origin HEAD:research/wl-w43-composition || git push origin HEAD:research/wl-w43-composition
+          tail -n 20 "$d/run.log"
+          exit "$status"
