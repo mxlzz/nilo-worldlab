@@ -43,3 +43,5 @@ Investigación de un mundo físico autónomo, generativo y persistente, independ
 **W1.2 PASS funcional limitado:** [dictamen y receta](research/P2/WL_W1_2_DICTAMEN.md). Candidato reversible pequeño, W5.2 intacta; próxima W1.3 réplica prospectiva y selección de composición.
 
 **W1.3 réplica inconclusa:** [dictamen](research/P2/WL_W1_3_DICTAMEN.md), guard de frontera hidráulica. W1.2 limitado y W5.2 intacta; próxima W1.3D diagnóstico de frontera.
+
+**W1.3D diagnóstico positivo limitado:** [dictamen](research/P2/WL_W1_3D_DICTAMEN.md), mezcla colineal invierte propuesta de egreso. Próxima W1.4 validación prospectiva theta1; W5.2 intacta.
