@@ -905,3 +905,6 @@ Autoverificación (mismo investigador): máximos globales agua1.36425e-11kg, ene
 
 
 - 2026-12-12 — W6.4 fe de erratas previa a implementación: lluvia total .162m³ (6480/3.6e6 × .1 × 900), no 1.62. Error aritmético de transcripción detectado en revisión del prerregistro; schedule/DT/área/gates y semilla intactos, ningún resultado físico consultado ni ejecución. Corrección prospectiva explícita.
+
+
+- 2026-12-12 — [W6.4 implementación y activación](research/P2/WL_W6_4_PREPARACION.md): rama research/wl-w64-gravity, preparación16f3fe6f220b34666323f0b72c9575fe9766e2ac, activación5fd224f54cf7dd4205e10e98955622b382e8d4de; run todavía no visible por API. Ley seca/ledger y CLI/fixtures/auditor separado/arnés agrupado, protocolo exacto, 510 intentos máx, 1 runner público10min/300s cálculo+pack, pago0. Relectura estática, ejecución G0 no confirmada, riesgo dominio/guard, tiempo y archivo. Autoverificación, W5.3 intacta, E7/E8 abiertas, sin merge. No relanzar, leer CI y archivo.
