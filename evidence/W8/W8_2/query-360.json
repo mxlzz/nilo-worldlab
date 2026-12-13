@@ -1,0 +1,87 @@
+{
+  "air_global": {
+    "dry_kg": 1215.0,
+    "enthalpy_J": 68771482.30082144,
+    "vapor_kg": 14.068771010029137
+  },
+  "cells": [
+    {
+      "elevation_m": 0.8209156440471104,
+      "groundwater_head_m": 0.6209156440471104,
+      "lower_solid_class_m3": [
+        0.3759075176718624,
+        1.1142900280412025
+      ],
+      "lower_thickness_m": 0.6209156440471104,
+      "lower_water_m3": 0.9934650304753767,
+      "node": 48,
+      "surface_depth_m": 0.37471489582790607,
+      "surface_water_m3": 1.4988595833116243,
+      "temperature_bulk_K": 300.00145350400396,
+      "upper_solid_class_m3": [
+        0.35983262145562783,
+        0.12016737854437216
+      ],
+      "upper_water_m3": 0.16983453511455462,
+      "x_m": 2.0,
+      "y_m": 2.0
+    },
+    {
+      "elevation_m": 2.1374450717903,
+      "groundwater_head_m": 1.9374450717902996,
+      "lower_solid_class_m3": [
+        1.1624670430741797,
+        3.4874011292225386
+      ],
+      "lower_thickness_m": 1.9374450717902996,
+      "lower_water_m3": 3.0999121148644795,
+      "node": 1104,
+      "surface_depth_m": 0.04461646283438792,
+      "surface_water_m3": 0.1784658513375517,
+      "temperature_bulk_K": 300.0007099565505,
+      "upper_solid_class_m3": [
+        0.35666074037482975,
+        0.1233392596251702
+      ],
+      "upper_water_m3": 0.16834135165137618,
+      "x_m": 46.0,
+      "y_m": 46.0
+    },
+    {
+      "elevation_m": 3.553412697855903,
+      "groundwater_head_m": 3.347592528050456,
+      "lower_solid_class_m3": [
+        6.036142856140626,
+        2.0120476187135417
+      ],
+      "lower_thickness_m": 3.353412697855903,
+      "lower_water_m3": 5.3561480448807295,
+      "node": 2160,
+      "surface_depth_m": 0.0005484281822548901,
+      "surface_water_m3": 0.0021937127290195604,
+      "temperature_bulk_K": 300.0004342305418,
+      "upper_solid_class_m3": [
+        0.1205888413386124,
+        0.3594111586613876
+      ],
+      "upper_water_m3": 0.17102044695997598,
+      "x_m": 90.0,
+      "y_m": 90.0
+    }
+  ],
+  "epoch": 360,
+  "grid": {
+    "coordinate_system": "local nominal node centers; no interpolation",
+    "core_cells": 2025,
+    "dx_m": 2.0,
+    "shape": [
+      47,
+      47
+    ]
+  },
+  "law_sha256": "de4a9a6e32b4460cde1f9ccfc69fb68c1a35c822ca911ef616fc9bb6e97a013c",
+  "nominal_time_s": 36.0,
+  "owner": "5be0628b073c0be3e306335df0add8a002aa88a242a2d9a58c4d89a8c82dd807",
+  "schema": "WorldLab-physical-view-v1-experimental",
+  "scope": "read-only confirmed snapshot; bulk temperature and derived nominal geometry, no pressure or intervention"
+}

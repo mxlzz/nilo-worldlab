@@ -1,0 +1,74 @@
+{
+  "360": {
+    "checkpoint_sha256": "2e6b63b7b30a676f32dec5b332b2b376b50cdd282630d1d942a686f3059a2406",
+    "epoch": 360,
+    "new_rows_exact": 90,
+    "owner": "5be0628b073c0be3e306335df0add8a002aa88a242a2d9a58c4d89a8c82dd807",
+    "prior_receipts_exact": 270
+  },
+  "480": {
+    "checkpoint_sha256": "c28276784fc5c96f7be6783e4e72b90e69c2c7bf4fa4134266c6935187a9acc6",
+    "epoch": 480,
+    "new_rows_exact": 210,
+    "owner": "f5864048d158bd23c3fed7b4339d61d677ae1233fbb48b97fdbdc082ec2e963d",
+    "prior_receipts_exact": 270
+  },
+  "G0": true,
+  "G1": true,
+  "audit": {
+    "air_final": {
+      "dry_kg": 1215.0,
+      "enthalpy_J": 75414116.19597276,
+      "vapor_kg": 16.698315447999313
+    },
+    "buried_m3": 3.431862030148684,
+    "cycle1_buried_m3": 3.431862030148684,
+    "cycle1_exposed_m3": 3.4318620301473124,
+    "cycles": [
+      {
+        "cond": 0.0,
+        "evap": 6.178616266414243,
+        "gw": 8.444582357697694,
+        "solid": 16.217322709846417,
+        "sw": 46656000.0
+      }
+    ],
+    "exposed_m3": 3.4318620301473124,
+    "max_residuals": {
+      "air_J": 7.450580596923828e-09,
+      "air_kg": 1.7728873924482969e-15,
+      "class": 0.0,
+      "energy": 0.003928974270820618,
+      "local_J": 1.1920792530872859e-07,
+      "local_kg": 2.1854059564069793e-13,
+      "water": 1.850442201193572e-11
+    },
+    "mix_residual": 9.992007221626409e-15,
+    "owner": "f5864048d158bd23c3fed7b4339d61d677ae1233fbb48b97fdbdc082ec2e963d",
+    "steps": 480,
+    "suppression_streak": 240
+  },
+  "dry_export_m3": 0.0,
+  "geometry": {
+    "240": {
+      "below_spill_m3": 110.07512168629638,
+      "capacity_m3": 296.49985519503105,
+      "out_m3": 0.3454644117368255,
+      "surface_m3": 312.69758072392557
+    },
+    "270": {
+      "below_spill_m3": 117.17993422902875,
+      "capacity_m3": 296.275000132416,
+      "out_m3": 0.3468031504408761,
+      "surface_m3": 311.53507942009475
+    },
+    "480": {
+      "below_spill_m3": 166.0859708033281,
+      "capacity_m3": 294.9993326016394,
+      "out_m3": 0.3481988863317422,
+      "surface_m3": 301.0184546250886
+    }
+  },
+  "physical_law_changed": false,
+  "status": "inconclusive"
+}

@@ -1,0 +1,2 @@
+Filesystem              1B-blocks        Used   Available Use% Mounted on
+/dev/mapper/cow-root 154894188544 60508790784 94368620544  40% /
