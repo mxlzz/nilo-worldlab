@@ -60,6 +60,9 @@ def init_all():
     for a,b in (("live","fixed"),("fixed","live")):
         label=a+"-reject-"+b;call(label,["inspect","input.json"],a,cps[b],expect_ok=False)
         req("checkpoint law" in (OUT/(label+".log")).read_text(),"cross-law rejection")
+    bad=OUT/"initial-corrupt.json";v=read(cps["live"]);v["state"]["H"][refs["live"]["params"]["core"][0]]+=.001;save(bad,v)
+    call("initial-corrupt-rejected",["inspect","input.json"],"live",bad,expect_ok=False)
+    req("checkpoint integrity" in (OUT/"initial-corrupt-rejected.log").read_text(),"initial corrupt rejection")
     save(OUT/"preflight.json",{"status":"passed","initial_water_m3":math.fsum(refs["live"]["state"]["H"]),"wet_cells":105,"dry_cells":120,"dry_indices":[i for i in refs["live"]["params"]["core"] if refs["live"]["state"]["H"][i]==0.]})
     return refs,cps
 def analyze(arm,ref,folders):
