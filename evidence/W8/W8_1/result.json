@@ -1,0 +1,9 @@
+{
+  "attempts": {},
+  "checkpoints": {},
+  "error": "query repeated/coordinate identity",
+  "physical_law_changed": false,
+  "status": "inconclusive",
+  "total_attempts": 0,
+  "wall_s": 5.7452545120000025
+}
