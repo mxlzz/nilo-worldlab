@@ -1,0 +1,57 @@
+{
+  "law": {
+    "boundary_sha256": "81662085fbf6f8346d409b7b69367d953a3aa4daffe31725fd4fca7cc9adff38",
+    "energy_sha256": "24f7524c39d493f1a73d0ecbd7e59d43d254f287c8e928f6303b54837c18ea9a",
+    "model_sha256": "85e029152de66ce704cd1b9bf5e92089c99f8859031cf2a8906568c59ac66d1d",
+    "moist_sha256": "ac6d7f3c01b5cc04766fa0ff66ee387b8a3708ff9a5a3bf265fbea9ee1b3f1af",
+    "params": {
+      "CS": 2120000.0,
+      "CW": 4180000.0,
+      "LW": "emissivity .95, sky285K",
+      "SW": "480 W/m2 steps1..120; else0",
+      "TR": 273.15,
+      "air_dry_kg": 1.2,
+      "area_m2": 4.0,
+      "dt_s": 0.1,
+      "dz_mm": [
+        200
+      ],
+      "initial_H_m3": [
+        0.004,
+        0.0
+      ],
+      "k_W_mK": 2.0,
+      "phi": 0.4,
+      "schema": "W71-bulk",
+      "sigma": 5.670374419e-08
+    },
+    "protocol_sha256": "ee8ea63376047220d3f66acdfa394d765b98c007954bafdd8e040396aaceb9aa"
+  },
+  "owner": "dce087f14b50b6b151e5d3e4e00f17d7c029e188e6145a91887c48027a82c05a",
+  "state": {
+    "E": [
+      [
+        27774515.829164833
+      ],
+      [
+        27338787.428686094
+      ]
+    ],
+    "H": [
+      0.003994818087735015,
+      0.0
+    ],
+    "air": {
+      "dry_kg": 1.2,
+      "enthalpy_J": 45603.02402413862,
+      "vapor_kg": 0.005181912264986128
+    },
+    "epoch": 210,
+    "ledger": {
+      "lw_in": 59706.83684224523,
+      "lw_out": 73313.65496720166,
+      "sw": 46080.0
+    },
+    "schema": "W71-bulk"
+  }
+}
