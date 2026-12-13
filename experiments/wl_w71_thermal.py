@@ -46,7 +46,7 @@ def load(p,arm):
     v=read(p);req(set(v)=={"law","state","owner"} and v["law"]==law(arm),"checkpoint law")
     req(v["owner"]==digest(v["state"]),"checkpoint integrity");validate(v["state"],arm);return v["state"]
 def observe(s,arm):
-    h=digest(s);T,w,e=validate(s,arm);o={"owner":h,"epoch":s["epoch"],"surface_K":T[:,0].tolist(),"deep_K":T[:,-1].tolist(),"water_kg":water(s),"energy_J":energy(s),"water_residual_kg":w,"energy_residual_J":e};req(digest(s)==h,"observation mutation");return o
+    h=digest(s);T,w,e=validate(s,arm);o={"owner":h,"epoch":s["epoch"],"surface_K":T[:,0].tolist(),"deep_K":T[:,-1].tolist(),"mean_energy_weighted_K":(TR+np.sum(np.array(s["E"]),axis=1)/np.sum(capacity(arm,s["H"]),axis=1)).tolist(),"water_kg":water(s),"energy_J":energy(s),"water_residual_kg":w,"energy_residual_J":e};req(digest(s)==h,"observation mutation");return o
 def conduct(E,C,G):
     T=TR+E/C;rate=np.zeros(len(C[0]));rate[:-1]+=G;rate[1:]+=G
     f=float(np.max(rate/C));req(f<=1.,"explicit stability")
@@ -117,6 +117,11 @@ def audit(arm,folders):
                         flux=DT*K*A*(t[j]-t[j+1])/((dz[j]+dz[j+1])/2000)
                         near(flux,r["vertical_J"][i][j],1e-7,"vertical flux");dE[j]-=flux;dE[j+1]+=flux;vert[i]+=abs(r["vertical_J"][i][j])
                     for x,y,z in zip(b,dE,s["E"][i]):near(x+y,z,1e-6,"vertical incidence")
+                    rates=[0.]*len(dz)
+                    for j in range(len(dz)-1):
+                        g=DT*K*A/((dz[j]+dz[j+1])/2000);rates[j]+=g;rates[j+1]+=g
+                    req(max(g/c0 for g,c0 in zip(rates,c))<=1.,"independent stability")
+                req(0<=r["local_J"]<=1e-6 and 0<=r["stability"]<=1.,"recorded local/stability")
                 near(s["air"]["vapor_kg"],v+math.fsum(m),1e-10,"air water");near(s["air"]["enthalpy_J"],old["air"]["enthalpy_J"]+math.fsum(flows),.001,"air energy")
                 for key in ("sw","lw_in","lw_out"):near(s["ledger"][key],old["ledger"][key]+math.fsum(r[key]),1e-8,"ledger incidence")
                 T,w,e=validate(s,arm);maxima={key:max(maxima[key],val) for key,val in (("water",w),("energy",e),("local_J",r["local_J"]),("stability",r["stability"]))}
