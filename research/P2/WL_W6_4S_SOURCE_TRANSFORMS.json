@@ -1,0 +1,18 @@
+{
+  "parent": "a342ce55191ea16393a39f973c2e51ebf1f76524",
+  "path": "experiments/wl_w64r_native.py",
+  "changes": [
+    [
+      "VERSION=\"W64R-S-v1\"",
+      "VERSION=\"W64S-S-v1\""
+    ],
+    [
+      "        U=np.zeros(N);S=np.zeros(N);H=np.zeros(N);T=T0.copy()",
+      "        U=np.zeros(N);S=np.where(C,PHI*A*(.6*np.maximum(0,np.arange(N)//SHAPE[1]-8)/7),0.);H=np.zeros(N);T=T0.copy()"
+    ],
+    [
+      "    PARAMS[\"layer_rule\"]=\"active .2m; donor-proportional class/water exchange; lower geometry derived; roundoff overflow to H <=1e-12m3\"",
+      "    PARAMS[\"layer_rule\"]=\"active .2m; donor-proportional class/water exchange; lower geometry derived; roundoff overflow to H <=1e-12m3\"\n    PARAMS[\"initial_aquifer\"]=\"core h=.6*max(0,row-8)/7 m; S=phi*A*h; U=H=0; halo S=0\""
+    ]
+  ]
+}
