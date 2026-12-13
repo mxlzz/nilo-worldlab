@@ -1,0 +1,30 @@
+[
+  [
+    "import copy,hashlib,json,math,pathlib,shutil,subprocess,sys,tempfile,time,zipfile",
+    "import copy,hashlib,json,math,pathlib,shutil,subprocess,sys,tempfile,time,zipfile\nimport wl_w73_scalar as thermal_audit\ndef flatE(s):return [v for rr in s['E'] for v in rr] if isinstance(s['E'][0],list) else s['E']"
+  ],
+  [
+    "ei=math.fsum(ini[\"E\"]+[ini[\"air\"][\"enthalpy_J\"]])",
+    "ei=math.fsum(flatE(ini)+[ini[\"air\"][\"enthalpy_J\"]]);thermal=isinstance(ini[\"E\"][0],list);thermal_max=vertical=sensible=stability=0."
+  ],
+  [
+    "[*s[\"E\"],a[\"enthalpy_J\"]",
+    "[*flatE(s),a[\"enthalpy_J\"]"
+  ],
+  [
+    "le=max(abs(s[\"E\"][i]-ex[\"E_before\"][i]+u+v) for i,u,v in zip(core,me,sen))",
+    "le=max(abs((row[\"thermal\"][\"E_air_top\"][i] if thermal else s[\"E\"][i])-ex[\"E_before\"][i]+u+v) for i,u,v in zip(core,me,sen))"
+  ],
+  [
+    "for key in (\"U\",\"S\",\"H\",\"E\") for x in s[key])",
+    "for key in (\"U\",\"S\",\"H\") for x in s[key]) and all(math.isfinite(x) and x>=0 for x in flatE(s))"
+  ],
+  [
+    "            old=s\n    req(step==end",
+    "            sensible+=math.fsum(abs(x) for x in sen)\n            if thermal:\n                v=thermal_audit.audit_row(p,old,row);thermal_max=max(thermal_max,v[\"max_layer_energy_residual_J\"]);vertical+=v[\"vertical_abs_J\"];stability=max(stability,v[\"stability\"])\n            old=s\n    req(step==end"
+  ],
+  [
+    "\"cycle1_buried_m3\":cycle_down}",
+    "\"cycle1_buried_m3\":cycle_down,\"sensible_abs_J\":sensible,\"vertical_abs_J\":vertical,\"max_layer_energy_residual_J\":thermal_max,\"max_stability\":stability}"
+  ]
+]
