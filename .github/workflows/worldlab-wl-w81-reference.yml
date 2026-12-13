@@ -1,7 +1,7 @@
 name: WorldLab W8.1 fresh operational reference
 on:
   push:
-    branches: [research/wl-w81-reference-disabled]
+    branches: [research/wl-w81-reference]
     paths: [.github/workflows/worldlab-wl-w81-reference.yml]
 permissions:
   contents: write
