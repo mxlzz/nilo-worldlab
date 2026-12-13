@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "active",
   "stage": "E8",
-  "current_task": "WL_W6_4S_mixed_dry_wet_domain_protocol",
-  "next_action": "W6.4-S: revisar alternativas y diseñar régimen territorial con regiones secas supercríticas y acuífero inferior activo, mantener ley seca y forzamiento W6.4-R, preflight analítico de q/espesor/gradiente/agua/guard, congelar criterios y presupuesto antes de física. No tuning ni promoción, línea abierta.",
-  "scientific_next": "WL_W6_4S_mixed_dry_wet_domain_protocol",
+  "current_task": "WL_W6_4S_prepare_and_activate",
+  "next_action": "Derivar rama W6.4-S del archivo R, transformar sólo init/schema/params S, ajustar G0/CLI/pins y diagnósticos por stock/primera fila, verificar arnés y lanzar un job gratuito si viable. No modificar leyes/gates ni retry físico.",
+  "scientific_next": "WL_W6_4S_prepare_and_activate",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -738,7 +738,8 @@
     "research/P2/WL_W6_4R_PROTOCOLO.md",
     "research/P2/WL_W6_4R_PREPARACION.md",
     "research/P2/WL_W6_4R_RECUPERACION_INSTRUMENTAL.md",
-    "research/P2/WL_W6_4R_DICTAMEN.md"
+    "research/P2/WL_W6_4R_DICTAMEN.md",
+    "research/P2/WL_W6_4S_PROTOCOLO.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -868,9 +869,10 @@
     "research/P2/WL_W6_4R_PROTOCOLO.md",
     "research/P2/WL_W6_4R_PREPARACION.md",
     "research/P2/WL_W6_4R_RECUPERACION_INSTRUMENTAL.md",
-    "research/P2/WL_W6_4R_DICTAMEN.md"
+    "research/P2/WL_W6_4R_DICTAMEN.md",
+    "research/P2/WL_W6_4S_PROTOCOLO.md"
   ],
-  "last_confirmed_non_state_write": "956695cbe4b4d8f3899c5a965005aa9693bde30f",
+  "last_confirmed_non_state_write": "b9ffc8a16a33ade35fd095c5a98438dd1e8e9172",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -932,7 +934,7 @@
       "record": "research/P2/WL_W6_0_AUDITORIA_ESTRATEGICA.md",
       "decision": "prioritize_local_organization_screen_no_new_physics",
       "status": "completed_documentary",
-      "next": "W6.4S_protocol",
+      "next": "W6.4S_prepare",
       "screen_status": "positive_limited_retrospective",
       "protocol": "research/P2/WL_W6_1_PROTOCOLO.md",
       "rows": 2400,
@@ -993,7 +995,14 @@
       "material_recovery_solid_reduction": 0.6442204953379189,
       "material_recovery_water_L1_m3": 0.1085102894226854,
       "material_recovery_max_dz_m": 1.828643586489573,
-      "material_next": "mixed_dry_wet_coexistence_design"
+      "material_next": "mixed_dry_wet_coexistence_design",
+      "material_mixed_protocol": "research/P2/WL_W6_4S_PROTOCOLO.md",
+      "material_mixed_status": "preregistered_analytical_go",
+      "material_mixed_initial_S_m3": 57.6,
+      "material_mixed_initial_dry_cells": 120,
+      "material_mixed_eligible": 68,
+      "material_mixed_predicted_after_eligible": 59,
+      "material_mixed_predicted_first_gw_m3": 0.0003085714285714289
     }
   },
   "suspended_units": [
