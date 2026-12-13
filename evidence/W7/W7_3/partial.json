@@ -1,0 +1,81 @@
+{
+  "G0": true,
+  "arms": {
+    "bulk": {
+      "air_final": {
+        "dry_kg": 135.0,
+        "enthalpy_J": 6650349.209700618,
+        "vapor_kg": 1.1686155901093493
+      },
+      "buried_m3": 0.6278946062286068,
+      "cycle1_buried_m3": 0.6278946062286068,
+      "cycle1_exposed_m3": 0.6278946062285868,
+      "cycles": [
+        {
+          "cond": 0.0,
+          "evap": 1.1686155901093493,
+          "gw": 0.6829948124473637,
+          "solid": 1.9601501672100066,
+          "sw": 5184000.0
+        }
+      ],
+      "exposed_m3": 0.6278946062285868,
+      "max_layer_energy_residual_J": 0.0,
+      "max_residuals": {
+        "air_J": 4.638422979041934e-10,
+        "air_kg": 1.1058862159352145e-16,
+        "class": 5.684341886080802e-14,
+        "energy": 0.0002521192654967308,
+        "local_J": 5.956438542398246e-08,
+        "local_kg": 1.1077106571409645e-13,
+        "water": 7.781991129512771e-13
+      },
+      "max_stability": 0.0,
+      "mix_residual": 9.992007221626409e-15,
+      "owner": "87b2526880f2bbd75855956edfbea41ec663da31e7c4f80a72c8f9fc1d4bb530",
+      "sensible_abs_J": 107787.45717865493,
+      "steps": 240,
+      "suppression_streak": 235,
+      "vertical_abs_J": 0.0
+    },
+    "thermal": {
+      "air_final": {
+        "dry_kg": 135.0,
+        "enthalpy_J": 6652321.999643101,
+        "vapor_kg": 1.1691757179210112
+      },
+      "buried_m3": 0.6278945969346756,
+      "cycle1_buried_m3": 0.6278945969346756,
+      "cycle1_exposed_m3": 0.627894596934633,
+      "cycles": [
+        {
+          "cond": 0.0,
+          "evap": 1.1691757179210112,
+          "gw": 0.682994812446343,
+          "solid": 1.9601501343193561,
+          "sw": 5184000.0
+        }
+      ],
+      "exposed_m3": 0.627894596934633,
+      "max_layer_energy_residual_J": 2.9802322387695312e-08,
+      "max_residuals": {
+        "air_J": 4.656612873077393e-10,
+        "air_kg": 1.1058862159352145e-16,
+        "class": 0.0,
+        "energy": 1.588108716532588e-05,
+        "local_J": 1.479378397561959e-08,
+        "local_kg": 1.1080037644220324e-13,
+        "water": 7.925721914165372e-13
+      },
+      "max_stability": 0.17187025540199383,
+      "mix_residual": 9.992007221626409e-15,
+      "owner": "4cf2c7fa74a5c7a4fa25e71f8269ab5bea5a1bd0cd4c3ab058eea6c516b4fe5d",
+      "sensible_abs_J": 107264.158609923,
+      "steps": 240,
+      "suppression_streak": 235,
+      "vertical_abs_J": 553533.9389643706
+    }
+  },
+  "replay_exact": true,
+  "status": "inconclusive"
+}

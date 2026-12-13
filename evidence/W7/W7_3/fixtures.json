@@ -1,0 +1,11 @@
+{
+  "GDP_return_overflow": true,
+  "conduction": true,
+  "export": true,
+  "orientation": true,
+  "overdraw": true,
+  "packets": true,
+  "physical_advances": 0,
+  "roundoff": true,
+  "uniform": true
+}

@@ -1,0 +1,20 @@
+{
+  "air_initial_K": 301,
+  "bulk_historical_init_exact": true,
+  "core": 225,
+  "mass_identical": true,
+  "max_E_projection_J": 1.7881393432617188e-07,
+  "soil_initial_K": 300,
+  "status": "passed",
+  "upper_fractions": [
+    0.005,
+    0.005,
+    0.01,
+    0.02,
+    0.04,
+    0.08,
+    0.16,
+    0.32,
+    0.36
+  ]
+}
