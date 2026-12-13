@@ -1,4 +1,4 @@
-name: WorldLab W8.1 fresh operational reference
+name: WorldLab W8.1-R authorized instrumental recovery
 on:
   push:
     branches: [research/wl-w81-reference]
@@ -35,6 +35,7 @@ jobs:
             /research/P2/WL_W1_2_PROTOCOLO.md
             /research/P2/WL_W5_3_PROTOCOLO.md
             /research/P2/WL_W8_0_AUDITORIA_Y_W8_1_PROTOCOLO.md
+            /research/P2/WL_W8_1R_PROTOCOLO.md
             /evidence/W2/W2_1/init/reference.json
             /evidence/W4/W4_1/init47/reference.json
             /research/P3/RBD_SOURCE_MANIFEST.json
@@ -51,7 +52,7 @@ jobs:
             /evidence/W5/W5_3/normal/checkpoint.json
             /evidence/W5/W5_3/manifest.sha256
             /evidence/W5/W5_3/pip-freeze.txt
-            /evidence/W8/W8_1/
+            /evidence/W8/W8_1R/
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13.18'
@@ -59,19 +60,19 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          d=evidence/W8/W8_1
+          d=evidence/W8/W8_1R
           test ! -e "$d"
           mkdir -p "$d"
           git rev-parse HEAD > "$d/head.txt"
           python -VV > "$d/python.txt"
           lscpu > "$d/lscpu.txt"
           df -B1 . > "$d/disk-before.txt"
-          sha256sum experiments/*.py evidence/P3/RBD_SOURCE/* research/P2/WL_CF_02B_PROTOCOLO.md research/P2/WL_W1_1_PROTOCOLO.md research/P2/WL_W3_1_PROTOCOLO.md research/P2/WL_W4_1_PROTOCOLO.md research/P2/WL_W2_1_PROTOCOLO.md research/P2/WL_W4_2_PROTOCOLO.md research/P2/WL_W5_2_PROTOCOLO.md research/P2/WL_W4_3_PROTOCOLO.md research/P2/WL_W1_2_PROTOCOLO.md research/P2/WL_W5_3_PROTOCOLO.md research/P2/WL_W8_0_AUDITORIA_Y_W8_1_PROTOCOLO.md evidence/W2/W2_1/init/reference.json evidence/W4/W4_1/init47/reference.json research/P3/RBD_SOURCE_MANIFEST.json evidence/P2/WL_CF_02B/live-run/retained/preflight.json evidence/W3/W3_1/init/reference.json evidence/W4/W4_3/candidate-init/reference.json evidence/W4/W4_3/candidate/row-index.json evidence/W4/W4_3/candidate-tail/row-index.json evidence/W4/W4_3/candidate-tail/checkpoint.json evidence/W4/W4_3/manifest.sha256 evidence/W5/W5_3/science/row-index.json evidence/W5/W5_3/fresh-science/checkpoint.json evidence/W5/W5_3/normal/checkpoint.json evidence/W5/W5_3/manifest.sha256 evidence/W5/W5_3/pip-freeze.txt > "$d/sources.sha256"
+          sha256sum experiments/*.py evidence/P3/RBD_SOURCE/* research/P2/WL_CF_02B_PROTOCOLO.md research/P2/WL_W1_1_PROTOCOLO.md research/P2/WL_W3_1_PROTOCOLO.md research/P2/WL_W4_1_PROTOCOLO.md research/P2/WL_W2_1_PROTOCOLO.md research/P2/WL_W4_2_PROTOCOLO.md research/P2/WL_W5_2_PROTOCOLO.md research/P2/WL_W4_3_PROTOCOLO.md research/P2/WL_W1_2_PROTOCOLO.md research/P2/WL_W5_3_PROTOCOLO.md research/P2/WL_W8_0_AUDITORIA_Y_W8_1_PROTOCOLO.md research/P2/WL_W8_1R_PROTOCOLO.md evidence/W2/W2_1/init/reference.json evidence/W4/W4_1/init47/reference.json research/P3/RBD_SOURCE_MANIFEST.json evidence/P2/WL_CF_02B/live-run/retained/preflight.json evidence/W3/W3_1/init/reference.json evidence/W4/W4_3/candidate-init/reference.json evidence/W4/W4_3/candidate/row-index.json evidence/W4/W4_3/candidate-tail/row-index.json evidence/W4/W4_3/candidate-tail/checkpoint.json evidence/W4/W4_3/manifest.sha256 evidence/W5/W5_3/science/row-index.json evidence/W5/W5_3/fresh-science/checkpoint.json evidence/W5/W5_3/normal/checkpoint.json evidence/W5/W5_3/manifest.sha256 evidence/W5/W5_3/pip-freeze.txt > "$d/sources.sha256"
           export d
           status=0
           timeout --kill-after=5s 150s bash -c '
             set -euo pipefail
-            test "$(git hash-object experiments/wl_w81_view.py)" = 3668b912af9d035de9d920877d520c4744f859ed
+            test "$(git hash-object experiments/wl_w81_view.py)" = 389df02dd5ea23a4a6c5a9aecc6e3fa83e930e54
             test "$(git hash-object experiments/wl_w81_smoke.py)" = 6103cc1eed99c4ddd7df10d7c6bf16f949973249
             test "$(git hash-object experiments/wl_w53_smoke.py)" = f0f06701cc78615179eddaf3516ab6e9aa7c5ae1
             test "$(git hash-object experiments/wl_w53_operational.py)" = 0066a11252422d5e03c7eb924d98d03cc19631b5
@@ -82,7 +83,12 @@ jobs:
             python -m pip install --only-binary=:all: -r evidence/W5/W5_3/pip-freeze.txt
             python -m pip freeze > "$d/pip-freeze.txt"
             test "$(df -B1 --output=avail . | tail -1)" -ge 5000000000
+            test "$(git hash-object experiments/wl_w81_selector_fixture.py)" = 4e3f1f390169583d50c4f213a4d0b4c25a4cfc33
+            test "$(git hash-object research/P2/WL_W8_1R_PROTOCOLO.md)" = 8b3e07e6cbcb171cf34fd017e1ac44eea70163fc
+            test "$(git hash-object evidence/W4/W4_3/candidate-init/reference.json)" = 76294424ba0ba470f5f22fc8a073e329785c8c70
+            test "$(git hash-object evidence/W5/W5_3/fresh-science/checkpoint.json)" = 1351c57572425ad0a227b1bd3edaec9ed7baa153
             python -m py_compile experiments/wl_w81*.py
+            python experiments/wl_w81_selector_fixture.py evidence/W4/W4_3/candidate-init/reference.json evidence/W5/W5_3/fresh-science/checkpoint.json > "$d/selector-fixture.json"
           ' > "$d/setup.log" 2>&1 || status=$?
           if [ "$status" = 0 ]; then
             timeout --kill-after=5s 240s /usr/bin/time -v python experiments/wl_w81_smoke.py run "$d" > "$d/run.log" 2>&1 || status=$?
@@ -100,6 +106,6 @@ jobs:
           git config user.name worldlab-ci
           git config user.email worldlab-ci@users.noreply.github.com
           git add --sparse "$d"
-          git commit -m "Archive W8.1 operational reference (status $status)"
+          git commit -m "Archive W8.1-R operational reference (status $status)"
           git push origin HEAD:research/wl-w81-reference || git push origin HEAD:research/wl-w81-reference
           exit "$status"
