@@ -1,7 +1,7 @@
 name: WorldLab W7.3 conservative thermal composition
 on:
   push:
-    branches: [research/wl-w73-thermal-composition-disabled]
+    branches: [research/wl-w73-thermal-composition]
     paths: [.github/workflows/worldlab-wl-w73-composition.yml]
 permissions:
   contents: write
