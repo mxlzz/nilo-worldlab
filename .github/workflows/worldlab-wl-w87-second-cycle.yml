@@ -1,4 +1,4 @@
-name: WorldLab W8.7 archived second-cycle organization
+name: WorldLab W8.7-R authorized receipt recovery
 on:
   push:
     branches: [research/wl-w87-second-cycle]
@@ -20,6 +20,7 @@ jobs:
           sparse-checkout: |
             /experiments/wl_w87_extend.py
             /research/P2/WL_W8_7_PROTOCOLO.md
+            /research/P2/WL_W8_7R_PROTOCOLO.md
             /evidence/W4/W4_3/manifest.sha256
             /evidence/W4/W4_3/candidate-init/reference.json
             /evidence/W4/W4_3/candidate-init/checkpoint.json
@@ -29,7 +30,7 @@ jobs:
             /evidence/W8/W8_2/manifest.sha256
             /evidence/W8/W8_2/science/
             /evidence/W8/W8_2/world/receipts/
-            /evidence/W8/W8_7/
+            /evidence/W8/W8_7R/
       - uses: actions/checkout@v4
         with:
           ref: a8b8e77a45ac063e0c41eb3fa8cfaa7c3a1949e8
@@ -49,7 +50,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          d=evidence/W8/W8_7
+          d=evidence/W8/W8_7R
           test ! -e "$d"
           mkdir -p "$d"
           git rev-parse HEAD > "$d/head.txt"
@@ -58,7 +59,7 @@ jobs:
           lscpu > "$d/lscpu.txt"
           df -B1 . > "$d/disk-before.txt"
           {
-            printf '%s\0' experiments/wl_w87_extend.py research/P2/WL_W8_7_PROTOCOLO.md
+            printf '%s\0' experiments/wl_w87_extend.py research/P2/WL_W8_7_PROTOCOLO.md research/P2/WL_W8_7R_PROTOCOLO.md
             find evidence/W4/W4_3 evidence/W5/W5_3 evidence/W8/W8_2 _w61_history/experiments _w61_history/research/P2 _w61_history/evidence/W6/W6_1 -type f -print0
           } | sort -z | xargs -0 sha256sum > "$d/sources.sha256"
           export d
@@ -66,8 +67,9 @@ jobs:
           timeout --kill-after=5s 180s bash -c '
             set -euo pipefail
             test "$(git -C _w61_history rev-parse HEAD)" = a8b8e77a45ac063e0c41eb3fa8cfaa7c3a1949e8
-            test "$(git hash-object experiments/wl_w87_extend.py)" = 29de5016967970b17c6ed204d005a08a94dd77ed
+            test "$(git hash-object experiments/wl_w87_extend.py)" = efbd6c250eab77e9f36d7f0fc0b02332d91e23d6
             test "$(git hash-object research/P2/WL_W8_7_PROTOCOLO.md)" = c94ebde043e5f1834bacfd64a5c48be0988621ce
+            test "$(git hash-object research/P2/WL_W8_7R_PROTOCOLO.md)" = af55b238f70b442adf014120cea541d8fbcd99c5
             test "$(df -B1 --output=avail . | tail -1)" -ge 5000000000
             python3 -m py_compile experiments/wl_w87_extend.py _w61_history/experiments/wl_w61_screen.py _w61_history/experiments/wl_w51_temporal.py
             /usr/bin/time -v python3 experiments/wl_w87_extend.py "$d"
@@ -80,7 +82,7 @@ jobs:
           git config user.name worldlab-ci
           git config user.email worldlab-ci@users.noreply.github.com
           git add --sparse "$d"
-          git commit -m "Archive W8.7 second-cycle lineage screen (status $status)"
+          git commit -m "Archive W8.7-R second-cycle lineage screen (status $status)"
           git push origin HEAD:research/wl-w87-second-cycle
           tail -n 30 "$d/run.log"
           exit "$status"
