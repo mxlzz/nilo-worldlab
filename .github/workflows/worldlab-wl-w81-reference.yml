@@ -1,0 +1,105 @@
+name: WorldLab W8.1 fresh operational reference
+on:
+  push:
+    branches: [research/wl-w81-reference-disabled]
+    paths: [.github/workflows/worldlab-wl-w81-reference.yml]
+permissions:
+  contents: write
+concurrency:
+  group: worldlab-w81-reference
+  cancel-in-progress: false
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  reference:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P2/WL_CF_02B_PROTOCOLO.md
+            /research/P2/WL_W1_1_PROTOCOLO.md
+            /research/P2/WL_W3_1_PROTOCOLO.md
+            /research/P2/WL_W4_1_PROTOCOLO.md
+            /research/P2/WL_W2_1_PROTOCOLO.md
+            /research/P2/WL_W4_2_PROTOCOLO.md
+            /research/P2/WL_W5_2_PROTOCOLO.md
+            /research/P2/WL_W4_3_PROTOCOLO.md
+            /research/P2/WL_W1_2_PROTOCOLO.md
+            /research/P2/WL_W5_3_PROTOCOLO.md
+            /research/P2/WL_W8_0_AUDITORIA_Y_W8_1_PROTOCOLO.md
+            /evidence/W2/W2_1/init/reference.json
+            /evidence/W4/W4_1/init47/reference.json
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/
+            /evidence/P2/WL_CF_02B/live-run/retained/preflight.json
+            /evidence/W3/W3_1/init/reference.json
+            /evidence/W4/W4_3/candidate-init/reference.json
+            /evidence/W4/W4_3/candidate/row-index.json
+            /evidence/W4/W4_3/candidate-tail/row-index.json
+            /evidence/W4/W4_3/candidate-tail/checkpoint.json
+            /evidence/W4/W4_3/manifest.sha256
+            /evidence/W5/W5_3/science/row-index.json
+            /evidence/W5/W5_3/fresh-science/checkpoint.json
+            /evidence/W5/W5_3/normal/checkpoint.json
+            /evidence/W5/W5_3/manifest.sha256
+            /evidence/W5/W5_3/pip-freeze.txt
+            /evidence/W8/W8_1/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Bounded reference and durable archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/W8/W8_1
+          test ! -e "$d"
+          mkdir -p "$d"
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          lscpu > "$d/lscpu.txt"
+          df -B1 . > "$d/disk-before.txt"
+          sha256sum experiments/*.py evidence/P3/RBD_SOURCE/* research/P2/WL_CF_02B_PROTOCOLO.md research/P2/WL_W1_1_PROTOCOLO.md research/P2/WL_W3_1_PROTOCOLO.md research/P2/WL_W4_1_PROTOCOLO.md research/P2/WL_W2_1_PROTOCOLO.md research/P2/WL_W4_2_PROTOCOLO.md research/P2/WL_W5_2_PROTOCOLO.md research/P2/WL_W4_3_PROTOCOLO.md research/P2/WL_W1_2_PROTOCOLO.md research/P2/WL_W5_3_PROTOCOLO.md research/P2/WL_W8_0_AUDITORIA_Y_W8_1_PROTOCOLO.md evidence/W2/W2_1/init/reference.json evidence/W4/W4_1/init47/reference.json research/P3/RBD_SOURCE_MANIFEST.json evidence/P2/WL_CF_02B/live-run/retained/preflight.json evidence/W3/W3_1/init/reference.json evidence/W4/W4_3/candidate-init/reference.json evidence/W4/W4_3/candidate/row-index.json evidence/W4/W4_3/candidate-tail/row-index.json evidence/W4/W4_3/candidate-tail/checkpoint.json evidence/W4/W4_3/manifest.sha256 evidence/W5/W5_3/science/row-index.json evidence/W5/W5_3/fresh-science/checkpoint.json evidence/W5/W5_3/normal/checkpoint.json evidence/W5/W5_3/manifest.sha256 evidence/W5/W5_3/pip-freeze.txt > "$d/sources.sha256"
+          export d
+          status=0
+          timeout --kill-after=5s 150s bash -c '
+            set -euo pipefail
+            test "$(git hash-object experiments/wl_w81_view.py)" = 3668b912af9d035de9d920877d520c4744f859ed
+            test "$(git hash-object experiments/wl_w81_smoke.py)" = 6103cc1eed99c4ddd7df10d7c6bf16f949973249
+            test "$(git hash-object experiments/wl_w53_smoke.py)" = f0f06701cc78615179eddaf3516ab6e9aa7c5ae1
+            test "$(git hash-object experiments/wl_w53_operational.py)" = 0066a11252422d5e03c7eb924d98d03cc19631b5
+            test "$(git hash-object experiments/wl_w52_operational.py)" = 9588e4de2bd369b09770a8a73f3429bc25f4b122
+            test "$(git hash-object experiments/wl_w43_cli.py)" = 52222795e769b1f902a8f02d5a55ad361d2a6961
+            test "$(git hash-object research/P2/WL_W8_0_AUDITORIA_Y_W8_1_PROTOCOLO.md)" = 239be46cbb2948bd71e169c60458ec3d1e40a89e
+            test "$(git hash-object evidence/W5/W5_3/pip-freeze.txt)" = 697cf147778d67194658f5c993fd55bf513f2ee6
+            python -m pip install --only-binary=:all: -r evidence/W5/W5_3/pip-freeze.txt
+            python -m pip freeze > "$d/pip-freeze.txt"
+            test "$(df -B1 --output=avail . | tail -1)" -ge 5000000000
+            python -m py_compile experiments/wl_w81*.py
+          ' > "$d/setup.log" 2>&1 || status=$?
+          if [ "$status" = 0 ]; then
+            timeout --kill-after=5s 240s /usr/bin/time -v python experiments/wl_w81_smoke.py run "$d" > "$d/run.log" 2>&1 || status=$?
+          fi
+          timeout --kill-after=5s 45s bash -c '
+            set -euo pipefail
+            sha256sum -c "$d/sources.sha256" > "$d/sources-after.log"
+            du -sb "$d" > "$d/retention-size.txt"
+            test "$(cut -f1 "$d/retention-size.txt")" -le 50000000
+          ' > "$d/archive.log" 2>&1 || status=1
+          printf '%s\n' "$status" > "$d/exit.txt"
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          test -z "$(find "$d" -type f -size +99999999c -print)"
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add --sparse "$d"
+          git commit -m "Archive W8.1 operational reference (status $status)"
+          git push origin HEAD:research/wl-w81-reference || git push origin HEAD:research/wl-w81-reference
+          exit "$status"
