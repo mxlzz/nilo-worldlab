@@ -799,3 +799,6 @@ CI45633814018 SUCCESS ya concluida antes de ARCH; log/JSON recuperados. Dos hori
 
 
 - 2026-12-13 — [W6.4-S prerregistro](research/P2/WL_W6_4S_PROTOCOLO.md): mismo terreno/semilla/ley/lluvia R, h0=.6*max(0,fila-8)/7 core, S0=57.6m³, E inicial consistente T300, 120 secos/105 húmedos, sin máscara de barrera. Aritmética previa desde CP0 R: 68 elegibles, 59 estimados tras primer GDP neto, gross primer paso .000308571m³, donor fraction<=5.36e-6, margen B-h>=4.079m, retorno estimado<=7.93e-47m³/celda. No solve ni evidencia nueva de evolución. Reuso GDP, justificación conceptual no calibrada, mismos G1/G2/G3 y 510 intentos/1 job público/300s/pago0, sin tuning. GO implementación condicional, W5.3 intacta, línea abierta, autoverificación.
+
+
+- 2026-12-13 — [W6.4-S preparación/activación](research/P2/WL_W6_4S_PREPARACION.md): rama research/wl-w64s-gravity, preparación abb282e47a34f3b0cb0c8189ad352ff35e38c996, activación bb1b969d2add4677bd435eff47bfeaf6e743ca78; run49115484228 in_progress. Tres transformaciones exactas nativas init/schema/descriptor; G0 aritmético y diagnóstico fila1, auditor/gravedad/fixtures intactos, G1/G2/G3 originales, 510 intentos max/1 job público/300s/pago0. Relectura estática, sin avances confirmados. No relanzar; cotejar CI y evidencia, W5.3 intacta, línea abierta, autoverificación.
