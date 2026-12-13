@@ -1,0 +1,163 @@
+{
+  "status": "passed",
+  "physical_advances": 0,
+  "tests": {
+    "solid_release": {
+      "receipts": [
+        {
+          "phase": "M",
+          "from": 0,
+          "to": 1,
+          "volume_m3": 0.048,
+          "energy_J": 2859456.0000000023,
+          "donor_layer_J": [
+            683064.0000000006,
+            708504.0000000006,
+            1467888.0000000012,
+            0
+          ]
+        },
+        {
+          "phase": "W",
+          "from": 0,
+          "to": 0,
+          "volume_m3": 0.016,
+          "energy_J": 1879328.0000000016,
+          "donor_layer_J": [
+            448932.0000000004,
+            465652.0000000004,
+            964744.0000000008,
+            0
+          ]
+        }
+      ],
+      "residuals": {
+        "solid_m3": 0,
+        "water_m3": 2.220446049250313e-16,
+        "energy_J": 5.960464477539063e-8
+      },
+      "oracle_J": [
+        2859456.0000000023,
+        1879328.0000000016
+      ],
+      "oracle_error_J": [
+        0,
+        0
+      ]
+    },
+    "infiltration": {
+      "receipts": [
+        {
+          "phase": "H",
+          "from": 0,
+          "to": 0,
+          "volume_m3": 0.01,
+          "energy_J": 1122330.000000001,
+          "donor_layer_J": [
+            1122330.000000001,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "residuals": {
+        "solid_m3": 0,
+        "water_m3": 0,
+        "energy_J": 0
+      },
+      "oracle_J": [
+        1122330.000000001
+      ],
+      "oracle_error_J": [
+        0
+      ]
+    },
+    "lower_to_upper": {
+      "receipts": [
+        {
+          "phase": "M",
+          "from": 0,
+          "to": 0,
+          "volume_m3": 0.024,
+          "energy_J": 1315248.0000000012,
+          "donor_layer_J": [
+            0,
+            0,
+            0,
+            1315248.0000000012
+          ]
+        },
+        {
+          "phase": "W",
+          "from": 0,
+          "to": 0,
+          "volume_m3": 0.008,
+          "energy_J": 864424.0000000008,
+          "donor_layer_J": [
+            0,
+            0,
+            0,
+            864424.0000000008
+          ]
+        }
+      ],
+      "residuals": {
+        "solid_m3": 0,
+        "water_m3": 0,
+        "energy_J": 0
+      },
+      "oracle_J": [
+        1315248.0000000012,
+        864424.0000000008
+      ],
+      "oracle_error_J": [
+        0,
+        0
+      ]
+    },
+    "upper_to_lower": {
+      "receipts": [
+        {
+          "phase": "W",
+          "from": 0,
+          "to": 0,
+          "volume_m3": 0.01,
+          "energy_J": 1174580.000000001,
+          "donor_layer_J": [
+            280582.50000000023,
+            291032.50000000023,
+            602965.0000000005,
+            0
+          ]
+        }
+      ],
+      "residuals": {
+        "solid_m3": 0,
+        "water_m3": 0,
+        "energy_J": 0
+      },
+      "oracle_J": [
+        1174580.000000001
+      ],
+      "oracle_error_J": [
+        0
+      ]
+    }
+  },
+  "uniform_limit": true,
+  "link_reversal": true,
+  "overdraw_rejected": true,
+  "bulk_temperature_K": 299.6792062332603,
+  "solid_packet_specific_J": 2859456.0000000023,
+  "solid_packet_bulk_J": 2699612.026296569,
+  "delta_packet_J": 159843.9737034333,
+  "scope": "algebraic fixtures only; no native operator/territory validation; no separate Node execution",
+  "protocol_blob": "c89b742137bef255c52ce09af140399abfe6601f",
+  "protocol_commit": "027265a173e7984d1387f5775fbf856330ba3444",
+  "source_pins": {
+    "T_live": "128a1fb89c82b6fb5ac02bdb54c27c05f4db0fda",
+    "layer": "e72d1ecbae9987e21a8b20871c7a483b81c60cee",
+    "energy": "138748b56755f4aa826f6bd02152f14ce85e2238"
+  }
+}
