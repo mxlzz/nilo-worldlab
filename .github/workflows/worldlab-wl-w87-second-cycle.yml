@@ -1,0 +1,86 @@
+name: WorldLab W8.7 archived second-cycle organization
+on:
+  push:
+    branches: [research/wl-w87-second-cycle]
+    paths: [.github/workflows/worldlab-wl-w87-second-cycle.yml]
+permissions:
+  contents: write
+concurrency:
+  group: worldlab-w87-second-cycle
+  cancel-in-progress: false
+jobs:
+  screen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/wl_w87_extend.py
+            /research/P2/WL_W8_7_PROTOCOLO.md
+            /evidence/W4/W4_3/manifest.sha256
+            /evidence/W4/W4_3/candidate-init/reference.json
+            /evidence/W4/W4_3/candidate-init/checkpoint.json
+            /evidence/W4/W4_3/candidate-tail/checkpoint.json
+            /evidence/W5/W5_3/manifest.sha256
+            /evidence/W5/W5_3/science/
+            /evidence/W8/W8_2/manifest.sha256
+            /evidence/W8/W8_2/science/
+            /evidence/W8/W8_2/world/receipts/
+            /evidence/W8/W8_7/
+      - uses: actions/checkout@v4
+        with:
+          ref: a8b8e77a45ac063e0c41eb3fa8cfaa7c3a1949e8
+          path: _w61_history
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/wl_w61_screen.py
+            /experiments/wl_w51_temporal.py
+            /research/P2/WL_W6_1_PROTOCOLO.md
+            /evidence/W6/W6_1/manifest.sha256
+            /evidence/W6/W6_1/A-large-diverse.jsonl.gz
+            /evidence/W6/W6_1/result.json
+            /evidence/W6/W6_1/fixtures.json
+            /evidence/W6/W6_1/inputs.json
+      - name: Restore lineage history and screen archived second cycle
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/W8/W8_7
+          test ! -e "$d"
+          mkdir -p "$d"
+          git rev-parse HEAD > "$d/head.txt"
+          git -C _w61_history rev-parse HEAD > "$d/history-head.txt"
+          python3 -VV > "$d/python.txt"
+          lscpu > "$d/lscpu.txt"
+          df -B1 . > "$d/disk-before.txt"
+          {
+            printf '%s\0' experiments/wl_w87_extend.py research/P2/WL_W8_7_PROTOCOLO.md
+            find evidence/W4/W4_3 evidence/W5/W5_3 evidence/W8/W8_2 _w61_history/experiments _w61_history/research/P2 _w61_history/evidence/W6/W6_1 -type f -print0
+          } | sort -z | xargs -0 sha256sum > "$d/sources.sha256"
+          export d
+          status=0
+          timeout --kill-after=5s 180s bash -c '
+            set -euo pipefail
+            test "$(git -C _w61_history rev-parse HEAD)" = a8b8e77a45ac063e0c41eb3fa8cfaa7c3a1949e8
+            test "$(git hash-object experiments/wl_w87_extend.py)" = 29de5016967970b17c6ed204d005a08a94dd77ed
+            test "$(git hash-object research/P2/WL_W8_7_PROTOCOLO.md)" = c94ebde043e5f1834bacfd64a5c48be0988621ce
+            test "$(df -B1 --output=avail . | tail -1)" -ge 5000000000
+            python3 -m py_compile experiments/wl_w87_extend.py _w61_history/experiments/wl_w61_screen.py _w61_history/experiments/wl_w51_temporal.py
+            /usr/bin/time -v python3 experiments/wl_w87_extend.py "$d"
+          ' > "$d/run.log" 2>&1 || status=$?
+          sha256sum -c "$d/sources.sha256" > "$d/sources-after.log" || status=1
+          printf '%s\n' "$status" > "$d/exit.txt"
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          test "$(du -sb "$d" | cut -f1)" -le 10000000
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add --sparse "$d"
+          git commit -m "Archive W8.7 second-cycle lineage screen (status $status)"
+          git push origin HEAD:research/wl-w87-second-cycle
+          tail -n 30 "$d/run.log"
+          exit "$status"
