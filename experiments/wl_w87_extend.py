@@ -16,11 +16,24 @@ def manifest(root,folder,b):
 def checked(root,p,m):
     old.checked(root,p,m)
     return read(p) if p.suffix==".json" else None
+def receipt_body(r,k):
+    req(set(r)=={"body","sha256"} and r["sha256"]==hashlib.sha256((json.dumps(r["body"],sort_keys=True,separators=(",",":"),allow_nan=False)+"\n").encode()).hexdigest() and r["body"]["epoch"]==k,"receipt integrity")
+    return r["body"]
 def receipt(k,m):
     p=ROOT/"evidence/W8/W8_2/world/receipts"/f"{k:04d}.json"
-    r=checked(ROOT,p,m);b=r["body"]
-    req(r["sha256"]==digest(b) and b["epoch"]==k,"receipt integrity")
-    return b
+    return receipt_body(checked(ROOT,p,m),k)
+def receipt_fixtures(m,out):
+    samples=[]
+    for k in (1,240):
+        p=ROOT/"evidence/W8/W8_2/world/receipts"/f"{k:04d}.json"
+        r=checked(ROOT,p,m);req(receipt_body(r,k)==r["body"],"historical receipt fixture")
+        samples.append({"epoch":k,"sha256":r["sha256"]})
+    bad=[({**r,"sha256":"0"*64},k),({**r,"body":{**r["body"],"row_bytes":r["body"]["row_bytes"]+1}},k),({**r,"extra":True},k),(r,k+1)]
+    for x,epoch in bad:
+        try:receipt_body(x,epoch)
+        except ValueError as e:req(str(e)=="receipt integrity","fixture rejection")
+        else:raise ValueError("altered receipt accepted")
+    trk.save(out/"receipt-fixtures.json",{"historical":samples,"rejections":len(bad),"status":"passed"})
 def meta(c):
     return {k:c[k] for k in KEYS}
 def saved(tr):
@@ -103,6 +116,7 @@ def main(out):
         m4=manifest(ROOT,a,"3e2cd0ce7493d3a406ea3ce68c63f8e8275b3570")
         m5=manifest(ROOT,b,"2536aefaae296a76a47620e252a28a291886e523")
         m8=manifest(ROOT,c,"98f698d427f8e0d1663f062d390ae24b0540f7f0")
+        receipt_fixtures(m8,out)
         rp=a/"candidate-init/reference.json";pin(rp,"76294424ba0ba470f5f22fc8a073e329785c8c70");ref=checked(ROOT,rp,m4)
         req(ref["owner"]==digest(ref["state"]) and ref["params_sha256"]==digest(ref["params"]),"reference identity")
         p0=a/"candidate-init/checkpoint.json";p240=a/"candidate-tail/checkpoint.json"
