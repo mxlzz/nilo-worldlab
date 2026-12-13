@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_w87_extend.py", line 113, in main
+    t,top,prior=restore(ref,cp0,cp240,m8,out);progress["G0"]=True;trk.save(out/"partial.json",progress)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_w87_extend.py", line 59, in restore
+    r=receipt(k,m8);req(r["before"]==prev_owner and r["owner"]==f["owner"],"prefix owner/receipt chain")
+      ^^^^^^^^^^^^^
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_w87_extend.py", line 22, in receipt
+    req(r["sha256"]==digest(b) and b["epoch"]==k,"receipt integrity")
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/_w61_history/experiments/wl_w51_temporal.py", line 6, in req
+    if not ok: raise ValueError(msg)
+               ^^^^^^^^^^^^^^^^^^^^^
+ValueError: receipt integrity

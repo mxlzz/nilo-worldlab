@@ -1,0 +1,34 @@
+Traceback (most recent call last):
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_w87_extend.py", line 127, in <module>
+    if __name__=="__main__":main(pathlib.Path(sys.argv[1]).resolve())
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_w87_extend.py", line 126, in main
+    req(progress["G0"] and progress["G1"],"screen incomplete")
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/_w61_history/experiments/wl_w51_temporal.py", line 6, in req
+    if not ok: raise ValueError(msg)
+               ^^^^^^^^^^^^^^^^^^^^^
+ValueError: screen incomplete
+Command exited with non-zero status 1
+	Command being timed: "python3 experiments/wl_w87_extend.py evidence/W8/W8_7"
+	User time (seconds): 0.17
+	System time (seconds): 0.02
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.20
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 37972
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 6851
+	Voluntary context switches: 28
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 1392
+	File system outputs: 32
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1

@@ -1,0 +1,13 @@
+{
+  "G0": false,
+  "G1": false,
+  "error": "receipt integrity",
+  "new_control": false,
+  "physical_advances": 0,
+  "rows": 0,
+  "solves": 0,
+  "status": "inconclusive",
+  "wall_s": 0.09621399399999575,
+  "zip_bytes": 0,
+  "zip_count": 0
+}
