@@ -1,0 +1,31 @@
+{
+  "G0": true,
+  "G1": true,
+  "G2": true,
+  "attempts": {
+    "first-attempts.json": 120,
+    "resume-attempts.json": 120,
+    "science/attempts.json": 240
+  },
+  "checkpoint_sha256": "9b8baadac7b446cde1d7714096c7add7b4117fc01bf7c1d5cf738adb99ca83fa",
+  "corruptions": [
+    "hash",
+    "epoch",
+    "schema",
+    "seed",
+    "duplicate",
+    "stock"
+  ],
+  "operational_retained": 150621,
+  "operational_written": 12956541,
+  "owner": "12f3c24b31f2a7e1866558e422f5d16bd2d35cc74da3ba15d8c0eacd2ab1edc2",
+  "retained_ratio": 0.001794958578525228,
+  "rows_exact": 240,
+  "science_retained": 83913357,
+  "science_written": 96719277,
+  "status": "passed_limited",
+  "total_attempts": 480,
+  "wall_s": 51.74104635900001,
+  "workspace_actual_bytes": 150873,
+  "written_ratio": 0.13396027557153886
+}
