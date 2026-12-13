@@ -1,7 +1,7 @@
 name: WorldLab W6.10A archived terminal gate audit
 on:
   push:
-    branches: [research/wl-w610-audit-disabled]
+    branches: [research/wl-w610-audit]
     paths: [.github/workflows/worldlab-wl-w610a.yml]
 permissions:
   contents: write
