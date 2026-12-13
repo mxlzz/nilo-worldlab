@@ -938,3 +938,5 @@ Autoverificación (mismo investigador): máximos globales agua1.36425e-11kg, ene
 
 
 - 2026-12-13 — [W6.5 prerregistro](research/P2/WL_W6_5_PROTOCOLO.md): W6.4-S candidato, reutilizar wrapper W5.2 exacto desde W5.3 (no existe en rama S), adaptar bloque CLI preservando ley/hash original. Ciencia240 vs operativo120+120 observado, CP0 fresco y CP120/240 exactos, 240 recibos/filas, lock/corrupción/consulta sin avances, sin repetir crash; economía <=.6 escrito/<=.1 retenido crudo, 480 intentos/1 job gratuito/300s/<=300MB. Estimación <171s no medida; sin física nueva, GO implementación condicional, W5.3 intacta, autoverificación.
+
+- 2026-12-13 — [Optimización de contexto](operations/2026-12-13-context-optimization.md): política de autonomía ya consolidada en 2a9e513; STATE esquema 1 idéntico por clave, prefijo 1–17, índices completos 18–19, backup exacto; relevo determinista W6.5 sin cambios científicos. Sin jobs/solves/gasto. Autoverificación; continuar W6.5 prerregistrado.
