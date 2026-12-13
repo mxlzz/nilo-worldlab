@@ -1,0 +1,39 @@
+{
+  "air_final": {
+    "dry_kg": 135.0,
+    "enthalpy_J": 5928352.449268531,
+    "vapor_kg": 0.8855158959121703
+  },
+  "cycle1_buried_m3": 0.019960107773306146,
+  "cycle1_exposed_m3": 0.019960107773304592,
+  "cycles": [
+    {
+      "cond": 0.0,
+      "evap": 0.8855158959121703,
+      "gw": 0.07396288407270524,
+      "solid": 0.028690135160664196,
+      "sw": 5184000.0
+    }
+  ],
+  "dry_fluvial": 3.9012423096432635e-40,
+  "gates": {
+    "activity": true,
+    "finite_feedback": true,
+    "layer_activity": true
+  },
+  "gravity_heat": 0.0,
+  "gravity_volume": 0.0,
+  "max_residuals": {
+    "air_J": 4.602043190971017e-10,
+    "air_kg": 5.551115123125783e-17,
+    "class": 0.0,
+    "energy": 0.0012488053762353957,
+    "local_J": 1.1920437259504979e-07,
+    "local_kg": 8.622659877777217e-16,
+    "water": 1.1287475945240266e-12
+  },
+  "native_work": -1400.120438694954,
+  "owner": "977251d1e6b574567922974a4e717cd96bd30e1e93540405a34c71ef452e44f6",
+  "steps": 240,
+  "suppression_streak": 175
+}

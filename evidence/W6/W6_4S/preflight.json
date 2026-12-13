@@ -1,0 +1,15 @@
+{
+  "cross_law": true,
+  "dry_supercritical": [
+    68,
+    0
+  ],
+  "first_dry_links_predicted": 59,
+  "first_gw_predicted_m3": 0.00030857142857142856,
+  "initial_S_m3": 57.6,
+  "initial_dry_cells": 120,
+  "repeat_exact": true,
+  "same_initial": true,
+  "seed": 2606120922,
+  "status": "passed"
+}
