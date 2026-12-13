@@ -1,0 +1,30 @@
+{
+  "G0": true,
+  "checkpoints": {
+    "120": {
+      "checkpoint_sha256": "53b2fc1acc37f90625d81192b061da949d2e1057a36d9d3fd37b538f1381d1e7",
+      "epoch": 120,
+      "mismatches": [],
+      "owner": "b293713d6c90b13022b014d8afa19a39b953661f03a4ff0e0fa3a6fcf1b4dd2f",
+      "rows_equal": 120
+    },
+    "240": {
+      "checkpoint_sha256": "4bf6c07e07d19bae1f6a1d25650b89eaafcdd9a24da389f00971c1d5da8b4d1f",
+      "epoch": 240,
+      "historical_cp_equal": true,
+      "mismatches": [],
+      "owner": "459f0d6dce95b692d6c9523eb6468942b7b356f8685174527778e63832bb4a94",
+      "rows_equal": 240
+    },
+    "270": {
+      "checkpoint_sha256": "d3ed5ddd1b6e29511197d7a7b1edcc3c684dec0b2ca4347a12a1a1475a942151",
+      "epoch": 270,
+      "historical_cp_equal": true,
+      "mismatches": [],
+      "owner": "7052e638c1e5211681be6ea7cba62506400d663be7e78aeb9dde971a8d3c7097",
+      "rows_equal": 270
+    }
+  },
+  "physical_law_changed": false,
+  "status": "inconclusive"
+}
