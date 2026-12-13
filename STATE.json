@@ -4,9 +4,9 @@
   "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
   "status": "active",
   "stage": "E8",
-  "current_task": "WL_W6_5_gravity_candidate_operational_protocol",
-  "next_action": "W6.5: evaluar reutilización de wrapper/contrato W5.3 para candidato científico W6.4-S, diseñar protocolo end-to-end init..CP240, comparación contemporánea y recibos/restart/observación, costo/retención previo. Mantener W5.3 intacta y candidato separado; no física nueva ni merge.",
-  "scientific_next": "WL_W6_5_gravity_candidate_operational_protocol",
+  "current_task": "WL_W6_5_prepare_and_activate",
+  "next_action": "W6.5: crear rama desde S, copiar wrapper W5.2 por pin W5.3, derivar adaptador exacto de CLI S con hash original y rebind, arnés agrupado 240+120+120, verificar pins y activar si viable; W5.3 intacta.",
+  "scientific_next": "WL_W6_5_prepare_and_activate",
   "scientific_state": {
     "E0_E6": "provisional_limited",
     "E7": "open_E71b_P71_negative_P72_inconclusive_P72D_I_J_K_archived_specific_gap_closed_nominal_limited_E7S1_candidate_retrospective_archived_E7S2A_passed_limited_archived_E7S2B_negative_under_metric_archived_paused",
@@ -741,7 +741,8 @@
     "research/P2/WL_W6_4R_DICTAMEN.md",
     "research/P2/WL_W6_4S_PROTOCOLO.md",
     "research/P2/WL_W6_4S_PREPARACION.md",
-    "research/P2/WL_W6_4S_DICTAMEN.md"
+    "research/P2/WL_W6_4S_DICTAMEN.md",
+    "research/P2/WL_W6_5_PROTOCOLO.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -874,9 +875,10 @@
     "research/P2/WL_W6_4R_DICTAMEN.md",
     "research/P2/WL_W6_4S_PROTOCOLO.md",
     "research/P2/WL_W6_4S_PREPARACION.md",
-    "research/P2/WL_W6_4S_DICTAMEN.md"
+    "research/P2/WL_W6_4S_DICTAMEN.md",
+    "research/P2/WL_W6_5_PROTOCOLO.md"
   ],
-  "last_confirmed_non_state_write": "d22255c61a614ddb0ae3cd3eb7558d8afe3894d0",
+  "last_confirmed_non_state_write": "4682ae4b4be1c1fdf5850448263d5dab8396d417",
   "migration": {
     "status": "verified",
     "source_commit": "0448ea6e5e02d77142cec270ea99ac0773493fc1",
@@ -938,7 +940,7 @@
       "record": "research/P2/WL_W6_0_AUDITORIA_ESTRATEGICA.md",
       "decision": "prioritize_local_organization_screen_no_new_physics",
       "status": "completed_documentary",
-      "next": "W6.5_gravity_candidate_protocol",
+      "next": "W6.5_prepare",
       "screen_status": "positive_limited_retrospective",
       "protocol": "research/P2/WL_W6_1_PROTOCOLO.md",
       "rows": 2400,
@@ -976,7 +978,7 @@
       "material_control_attempts": 0,
       "material_gravity_heat_J": 4818710.762265503,
       "material_max_dz_m": 1.828818026785349,
-      "operational_next": "evaluate_reuse_W53_wrapper_for_gravity_candidate",
+      "operational_next": "prepare_gravity_candidate_end_to_end",
       "material_line_status": "supported_limited_mixed_domain",
       "material_recovery_protocol": "research/P2/WL_W6_4R_PROTOCOLO.md",
       "material_recovery_status": "inconclusive_gdp_activity_both_arms_partial_causal_surface",
@@ -1023,7 +1025,10 @@
         "commit": "a0e791e5729fc9440374de89627a12be2f98a29f",
         "recipe": "research/P2/WL_W6_4S_DICTAMEN.md",
         "scope": "225 core/900m2, seed2606120922, nominal240, dry/wet initial gradient; exact replay30, G0-G3 pass; not operational replacement"
-      }
+      },
+      "operational_protocol": "research/P2/WL_W6_5_PROTOCOLO.md",
+      "operational_candidate_status": "preregistered_reuse_compatible_static",
+      "operational_attempts_max": 480
     }
   },
   "suspended_units": [
