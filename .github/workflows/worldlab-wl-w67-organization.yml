@@ -1,0 +1,75 @@
+name: WorldLab W6.7 archival gravity organization
+on:
+  push:
+    branches: [research/wl-w67-gravity-organization-disabled]
+    paths: [.github/workflows/worldlab-wl-w67-organization.yml]
+permissions:
+  contents: write
+concurrency:
+  group: worldlab-w67-organization
+  cancel-in-progress: false
+jobs:
+  screen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P2/WL_W6_4S_PROTOCOLO.md
+            /research/P2/WL_W6_4S_SOURCE_TRANSFORMS.json
+            /research/P2/WL_W6_6_SELECCION_Y_W6_7_PROTOCOLO.md
+            /evidence/W6/W6_4S/manifest.sha256
+            /evidence/W6/W6_4S/live-init/
+            /evidence/W6/W6_4S/fixed-init/
+            /evidence/W6/W6_4S/live-210/
+            /evidence/W6/W6_4S/live-tail/
+            /evidence/W6/W6_4S/fixed-210/
+            /evidence/W6/W6_4S/fixed-tail/
+            /evidence/W6/W6_7/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Read-only lineage screen and durable archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/W6/W6_7
+          test ! -e "$d"
+          mkdir -p "$d"
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          lscpu > "$d/lscpu.txt"
+          df -B1 . > "$d/disk-before.txt"
+          sha256sum experiments/wl_w61_screen.py experiments/wl_w51_temporal.py experiments/wl_w67_organization.py experiments/wl_w64s_native.py experiments/wl_w64s_cli.py experiments/wl_w64_gravity.py experiments/wl_w12_cli.py experiments/wl_w64r_native.py experiments/p6_horizon_r.py experiments/p6_limiter.py research/P2/WL_W6_4S_PROTOCOLO.md research/P2/WL_W6_4S_SOURCE_TRANSFORMS.json research/P2/WL_W6_6_SELECCION_Y_W6_7_PROTOCOLO.md evidence/W6/W6_4S/manifest.sha256 > "$d/sources.sha256"
+          status=0
+          (
+            set -e
+            test "$(git hash-object experiments/wl_w61_screen.py)" = 7ec9607c301ba3a677500f075c8c9233d40b5272
+            test "$(git hash-object experiments/wl_w51_temporal.py)" = c45d5041b2ab63cc817524fe5834342ad034c13c
+            test "$(git hash-object experiments/wl_w67_organization.py)" = cfb341d79d52b8002fdbf046ba26dce1edf3a3c5
+            test "$(git hash-object research/P2/WL_W6_6_SELECCION_Y_W6_7_PROTOCOLO.md)" = 703b8d6cffb755899993c3d13e51c7f9d8d9d66f
+            test "$(git hash-object evidence/W6/W6_4S/manifest.sha256)" = bd5e08334adf47be90bfbea1c6c7cd3be493426e
+            test "$(df -B1 --output=avail . | tail -1)" -ge 2000000000
+            python -m py_compile experiments/wl_w61_screen.py experiments/wl_w51_temporal.py experiments/wl_w67_organization.py
+          ) > "$d/preflight.log" 2>&1 || status=$?
+          if [ "$status" = 0 ]; then
+            timeout --kill-after=10s 120s /usr/bin/time -v python experiments/wl_w67_organization.py "$d" > "$d/run.log" 2>&1 || status=$?
+          fi
+          sha256sum -c "$d/sources.sha256" > "$d/sources-after.log" || status=1
+          git diff --exit-code -- experiments research/P2 evidence/W6/W6_4S > "$d/input-diff.log" || status=1
+          du -sb "$d" > "$d/retention-size.txt"
+          if [ "$(cut -f1 "$d/retention-size.txt")" -gt 30000000 ]; then status=1; echo "retention budget exceeded; preserve prefix" > "$d/retention-error.txt"; fi
+          printf '%s\n' "$status" > "$d/exit.txt"
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          test -z "$(find "$d" -type f -size +99999999c -print)"
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add --sparse "$d"
+          git commit -m "Archive W6.7 gravity organization screen (status $status)"
+          git push origin HEAD:research/wl-w67-gravity-organization || git push origin HEAD:research/wl-w67-gravity-organization
+          exit "$status"
