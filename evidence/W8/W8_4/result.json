@@ -1,0 +1,103 @@
+{
+  "status": "passed_limited",
+  "G0": true,
+  "G1": true,
+  "G2": true,
+  "G3": true,
+  "physical_law": "isolated overdamped hydraulic storage network",
+  "worldlab_territorial_advances": 0,
+  "ci_jobs": 0,
+  "paid_cost": 0,
+  "comparisons": {
+    "A": {
+      "F_final_cross_m3": 0.11522928090784436,
+      "H_final_cross_m3": 0.11522928090784436,
+      "max_V_error_m3": 0,
+      "max_cross_error_m3": 0,
+      "energy_error_J": 0,
+      "promotions": [
+        {
+          "group": 3,
+          "epoch": 1,
+          "reason": "disconnected_wet",
+          "projection_error_m3": 0.00012500000000000003
+        },
+        {
+          "group": 1,
+          "epoch": 2,
+          "reason": "nonuniform_stage",
+          "projection_error_m3": 0.000007500000000000562
+        },
+        {
+          "group": 0,
+          "epoch": 3,
+          "reason": "nonuniform_stage",
+          "projection_error_m3": 7.500000001603446e-8
+        }
+      ],
+      "mean_stored_scalars": 17.821782178217823,
+      "stored_ratio": 0.7425742574257427,
+      "initial_stored": 9,
+      "final_stored": 18,
+      "max_mass_residual_m3": 1.6653345369377348e-16,
+      "max_ledger_residual_J": 8.526512829121202e-14,
+      "fine_max_mass_residual_m3": 1.6653345369377348e-16,
+      "fine_max_ledger_residual_J": 8.526512829121202e-14,
+      "coarse_max_L1_m3": 0.04609969487152995,
+      "coarse_artificial_redistribution_m3": 0.1007826614281078,
+      "coarse_projection_energy_J": 0.0754490734678086
+    },
+    "B": {
+      "F_final_cross_m3": 0,
+      "H_final_cross_m3": 0,
+      "max_V_error_m3": 0,
+      "max_cross_error_m3": 0,
+      "energy_error_J": 0,
+      "promotions": [
+        {
+          "group": 3,
+          "epoch": 1,
+          "reason": "disconnected_wet",
+          "projection_error_m3": 0.00012500000000000003
+        },
+        {
+          "group": 1,
+          "epoch": 2,
+          "reason": "nonuniform_stage",
+          "projection_error_m3": 0.0000012500000000012501
+        }
+      ],
+      "mean_stored_scalars": 14.910891089108912,
+      "stored_ratio": 0.6212871287128713,
+      "initial_stored": 9,
+      "final_stored": 15,
+      "max_mass_residual_m3": 2.220446049250313e-16,
+      "max_ledger_residual_J": 8.526512829121202e-14,
+      "fine_max_mass_residual_m3": 2.220446049250313e-16,
+      "fine_max_ledger_residual_J": 8.526512829121202e-14,
+      "coarse_max_L1_m3": 0.014101653458195113,
+      "coarse_artificial_redistribution_m3": 0.03942295635092717,
+      "coarse_projection_energy_J": 0.012536513378194059
+    },
+    "U": {
+      "F_final_cross_m3": 0,
+      "H_final_cross_m3": 0,
+      "max_V_error_m3": 0,
+      "max_cross_error_m3": 0,
+      "energy_error_J": 0,
+      "promotions": [],
+      "mean_stored_scalars": 6,
+      "stored_ratio": 0.25,
+      "initial_stored": 6,
+      "final_stored": 6,
+      "max_mass_residual_m3": 0,
+      "max_ledger_residual_J": 0,
+      "fine_max_mass_residual_m3": 0,
+      "fine_max_ledger_residual_J": 0
+    }
+  },
+  "attempts": 900,
+  "code_blob": "997e08cb996c031df8ead3ea8686494755d1507a",
+  "execution": "coordinator JS, same function bodies as retained source; no independent Node run",
+  "trajectory_bytes": 608428
+}
