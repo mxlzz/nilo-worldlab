@@ -1,0 +1,17 @@
+{
+  "G0": true,
+  "G1": false,
+  "last_epoch": 480,
+  "last_frame": {
+    "capacity": 294.9993326016394,
+    "subspill": 166.0859708033281
+  },
+  "last_owner": "f5864048d158bd23c3fed7b4339d61d677ae1233fbb48b97fdbdc082ec2e963d",
+  "new_control": false,
+  "physical_advances": 0,
+  "rows": 240,
+  "solves": 0,
+  "status": "inconclusive",
+  "zip_bytes": 260970110,
+  "zip_count": 11
+}

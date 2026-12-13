@@ -1,0 +1,72 @@
+{
+  "G0": true,
+  "G1": true,
+  "events_second_cycle": {
+    "disappearance": 0,
+    "expansion": 2,
+    "historic_footprint": 0,
+    "initial": 0,
+    "initial_footprint": 1920,
+    "prior_ineligible": 1920,
+    "strict_birth": 1
+  },
+  "events_total": {
+    "disappearance": 2,
+    "expansion": 2,
+    "historic_footprint": 1,
+    "initial": 9,
+    "initial_footprint": 3888,
+    "prior_ineligible": 3888,
+    "strict_birth": 1
+  },
+  "first_cycle": {
+    "control": false,
+    "control_discriminates": true,
+    "events": {
+      "disappearance": 2,
+      "historic_footprint": 1,
+      "initial": 9,
+      "initial_footprint": 1968,
+      "prior_ineligible": 1968
+    },
+    "final_capacity": 296.49985519503105,
+    "initial_capacity": 298.1439448571439,
+    "initial_cells": 394,
+    "name": "A-large-diverse",
+    "rows": 240,
+    "status": "complete",
+    "strict_births": 0,
+    "windows": [
+      {
+        "export": 0.005824450055788021,
+        "frames": 60,
+        "qualifying": [],
+        "start": 181
+      }
+    ],
+    "zip_bytes": 259406365,
+    "zip_count": 11
+  },
+  "last_epoch": 480,
+  "last_frame": {
+    "capacity": 294.9993326016394,
+    "subspill": 166.0859708033281
+  },
+  "last_owner": "f5864048d158bd23c3fed7b4339d61d677ae1233fbb48b97fdbdc082ec2e963d",
+  "new_control": false,
+  "physical_advances": 0,
+  "rows": 240,
+  "solves": 0,
+  "status": "descriptive_negative",
+  "strict_births_second_cycle": 1,
+  "strict_births_total": 1,
+  "wall_s": 13.445026388000002,
+  "window421": {
+    "export": 0.0,
+    "frames": 60,
+    "qualifying": [],
+    "start": 421
+  },
+  "zip_bytes": 260970110,
+  "zip_count": 11
+}

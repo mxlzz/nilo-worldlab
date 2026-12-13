@@ -1,0 +1,14 @@
+{
+  "historical": [
+    {
+      "epoch": 1,
+      "sha256": "b0114f1688754308c31b563e91d32cd0495acfbd8034c8fd22cbb85599fad0a0"
+    },
+    {
+      "epoch": 240,
+      "sha256": "cd816984138d3367dcf9dd3581d72277efddb8bfae0992dd85e1141a3b65459e"
+    }
+  ],
+  "rejections": 4,
+  "status": "passed"
+}

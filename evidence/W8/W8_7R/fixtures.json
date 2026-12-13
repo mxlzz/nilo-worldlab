@@ -1,0 +1,4 @@
+{
+  "fixtures": "W5.1 fixtures plus analytic/oracle/epsilon/halo, strict birth, windows, expansion, translation, reappearance, split/merge, Jaccard, initial contact, dry, threshold, order, occupation",
+  "status": "passed"
+}
