@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "audited_fine_hybrid_rows": 600,
+  "exact_fine_hybrid_volume_rows": 300,
+  "coarse_rows_mass_checked": 200,
+  "replay_rows_exact": 100,
+  "max_local_volume_residual_m3": 1.3660947373317356e-17,
+  "max_flux_recalculation_error_m3_s": 0,
+  "max_global_volume_residual_m3": 2.220446049250313e-16,
+  "max_energy_residual_J": 1.4210854715202004e-13,
+  "case_reports": {
+    "A": {
+      "blob": "3e7f9a160f7aa3d1e00cdd6583097f579ea0c5e2",
+      "rows": 350,
+      "finalFine": 0.11522928090784436,
+      "finalHybrid": 0.11522928090784436
+    },
+    "B": {
+      "blob": "c9531c48012d2e29360fd2ce7956461fdfaadbf2",
+      "rows": 350,
+      "finalFine": 0,
+      "finalHybrid": 0
+    },
+    "U": {
+      "blob": "2336011fb7a0e463df71637fe70e2319a7ad8df1",
+      "rows": 200,
+      "finalFine": 0,
+      "finalHybrid": 0
+    }
+  },
+  "limitations": "Independent arithmetic readback by same coordinator; not external auditor or independent solver. No new advances."
+}
