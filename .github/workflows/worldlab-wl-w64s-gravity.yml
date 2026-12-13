@@ -1,0 +1,108 @@
+name: WorldLab W6.4-S granular gravity composition
+on:
+  push:
+    branches: [research/wl-w64s-gravity]
+    paths: [.github/workflows/worldlab-wl-w64s-gravity.yml]
+permissions:
+  contents: write
+concurrency:
+  group: worldlab-w64s-gravity
+  cancel-in-progress: false
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  composition:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P2/WL_W6_4S_PROTOCOLO.md
+            /research/P2/WL_W6_4S_SOURCE_TRANSFORMS.json
+            /research/P2/WL_CF_02B_PROTOCOLO.md
+            /research/P2/WL_W1_1_PROTOCOLO.md
+            /research/P2/WL_W3_1_PROTOCOLO.md
+            /research/P2/WL_W4_1_PROTOCOLO.md
+            /research/P2/WL_W2_1_PROTOCOLO.md
+            /research/P2/WL_W4_2_PROTOCOLO.md
+            /research/P2/WL_W1_2_PROTOCOLO.md
+            /research/P2/WL_W1_3_PROTOCOLO.md
+            /research/P2/WL_W1_4_PROTOCOLO.md
+            /research/P2/WL_W4_3_PROTOCOLO.md
+            /evidence/W4/W4_2/init47/reference.json
+            /evidence/W1/W1_2/baseline-init/reference.json
+            /evidence/W1/W1_2/candidate-init/reference.json
+            /evidence/W1/W1_3/baseline-init/reference.json
+            /evidence/W1/W1_3/candidate-init/reference.json
+            /research/P2/WL_W2_2_PROTOCOLO.md
+            /evidence/W1/W1_1R_2606120902/init/reference.json
+            /evidence/W2/W2_2_2606120902/init/reference.json
+            /evidence/W2/W2_1/init/reference.json
+            /evidence/W4/W4_1/init47/reference.json
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/
+            /evidence/P2/WL_CF_02B/live-run/retained/preflight.json
+            /evidence/W3/W3_1/init/reference.json
+            /evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+            /evidence/W6/W6_4R_recovery/live-init/reference.json
+            /evidence/W6/W6_4S/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: W6.4-S grouped fixtures, contrast and durable archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/W6/W6_4S
+          test ! -e "$d"
+          mkdir -p "$d"
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          lscpu > "$d/lscpu.txt"
+          sha256sum experiments/*.py research/P2/WL_W6_4S_PROTOCOLO.md research/P2/WL_W6_4S_SOURCE_TRANSFORMS.json research/P2/WL_CF_02B_PROTOCOLO.md research/P2/WL_W1_1_PROTOCOLO.md research/P2/WL_W3_1_PROTOCOLO.md research/P2/WL_W4_1_PROTOCOLO.md research/P2/WL_W2_1_PROTOCOLO.md research/P2/WL_W4_2_PROTOCOLO.md research/P2/WL_W1_2_PROTOCOLO.md research/P2/WL_W1_3_PROTOCOLO.md research/P2/WL_W1_4_PROTOCOLO.md research/P2/WL_W4_3_PROTOCOLO.md evidence/W4/W4_2/init47/reference.json evidence/W1/W1_2/baseline-init/reference.json evidence/W1/W1_2/candidate-init/reference.json evidence/W1/W1_3/baseline-init/reference.json evidence/W1/W1_3/candidate-init/reference.json research/P2/WL_W2_2_PROTOCOLO.md evidence/W1/W1_1R_2606120902/init/reference.json evidence/W2/W2_2_2606120902/init/reference.json evidence/W2/W2_1/init/reference.json evidence/W4/W4_1/init47/reference.json research/P3/RBD_SOURCE_MANIFEST.json evidence/P3/RBD_SOURCE/* evidence/P2/WL_CF_02B/live-run/retained/preflight.json evidence/W3/W3_1/init/reference.json evidence/P2/WL_CF_02B/live-run/pip-freeze.txt evidence/W6/W6_4R_recovery/live-init/reference.json > "$d/sources.sha256"
+          export d
+          status=0
+          timeout --kill-after=5s 150s bash -c '
+            set -euo pipefail
+            test "$(git hash-object experiments/wl_w64_gravity.py)" = 28c0b83a5cfe2c9c3436452a6d8bcef46c603d03
+            test "$(git hash-object experiments/wl_w64s_native.py)" = 111ea27c46184b189ff6d585d9613afc8f783f80
+            test "$(git hash-object experiments/wl_w64s_cli.py)" = b97e80c121ca84a8ddc9fbabcd90ebfa6b9c7885
+            test "$(git hash-object experiments/wl_w64_fixtures.py)" = 08aede8d9e88c944c18b2a7d623754dda7525b3b
+            test "$(git hash-object experiments/wl_w64r_audit.py)" = b468dbc8383ff6ba909534a625ba15a64f35e496
+            test "$(git hash-object experiments/wl_w64s_smoke.py)" = 48c3cc8487e978dc5165eb77421dbb797c9cef65
+            test "$(git hash-object research/P2/WL_W6_4S_PROTOCOLO.md)" = fb6a38a6f361a8b926eff8c50f8b70f3b17d6b6e
+            test "$(git hash-object research/P2/WL_W6_4S_SOURCE_TRANSFORMS.json)" = 16fd287f34cdc725821aa3c16acb101b0416e344
+            test "$(git hash-object experiments/wl_w43_smoke.py)" = 48b2601a48f246401e7dc8f226e26b05612bf02b
+            test "$(git hash-object experiments/wl_w51_temporal.py)" = c45d5041b2ab63cc817524fe5834342ad034c13c
+            test "$(git hash-object experiments/wl_w64r_native.py)" = a342ce55191ea16393a39f973c2e51ebf1f76524
+            python -m pip install --only-binary=:all: -r evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+            python -m pip freeze > "$d/pip-freeze.txt"
+            df -B1 . > "$d/disk-before.txt"
+            test "$(df -B1 --output=avail . | tail -1)" -ge 5000000000
+            python -m py_compile experiments/wl_w64*.py
+          ' > "$d/preparation.log" 2>&1 || status=$?
+          if [ "$status" = 0 ]; then
+            timeout --kill-after=5s 235s /usr/bin/time -v python experiments/wl_w64s_smoke.py run "$d" > "$d/run.log" 2>&1 || status=$?
+          fi
+          timeout --kill-after=5s 55s /usr/bin/time -v python experiments/wl_w64s_smoke.py pack "$d" > "$d/pack.log" 2>&1 || status=1
+          sha256sum -c "$d/sources.sha256" > "$d/sources-after.log" || status=1
+          du -sb "$d" > "$d/retention-size.txt"
+          if [ "$(cut -f1 "$d/retention-size.txt")" -gt 300000000 ]; then status=1; echo "retention budget exceeded; preserve evidence" > "$d/retention-error.txt"; fi
+          printf '%s\n' "$status" > "$d/exit.txt"
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          test -z "$(find "$d" -type f -size +99999999c -print)"
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add --sparse "$d"
+          git commit -m "Archive W6.4-S granular gravity contrast (status $status)"
+          git push origin HEAD:research/wl-w64s-gravity || git push origin HEAD:research/wl-w64s-gravity
+          tail -n 20 "$d/run.log" 2>/dev/null || true
+          exit "$status"
