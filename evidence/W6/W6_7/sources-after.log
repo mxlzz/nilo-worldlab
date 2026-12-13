@@ -1,0 +1,14 @@
+experiments/wl_w61_screen.py: OK
+experiments/wl_w51_temporal.py: OK
+experiments/wl_w67_organization.py: OK
+experiments/wl_w64s_native.py: OK
+experiments/wl_w64s_cli.py: OK
+experiments/wl_w64_gravity.py: OK
+experiments/wl_w12_cli.py: OK
+experiments/wl_w64r_native.py: OK
+experiments/p6_horizon_r.py: OK
+experiments/p6_limiter.py: OK
+research/P2/WL_W6_4S_PROTOCOLO.md: OK
+research/P2/WL_W6_4S_SOURCE_TRANSFORMS.json: OK
+research/P2/WL_W6_6_SELECCION_Y_W6_7_PROTOCOLO.md: OK
+evidence/W6/W6_4S/manifest.sha256: OK
