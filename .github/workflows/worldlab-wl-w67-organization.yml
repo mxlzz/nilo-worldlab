@@ -45,9 +45,10 @@ jobs:
           lscpu > "$d/lscpu.txt"
           df -B1 . > "$d/disk-before.txt"
           sha256sum experiments/wl_w61_screen.py experiments/wl_w51_temporal.py experiments/wl_w67_organization.py experiments/wl_w64s_native.py experiments/wl_w64s_cli.py experiments/wl_w64_gravity.py experiments/wl_w12_cli.py experiments/wl_w64r_native.py experiments/p6_horizon_r.py experiments/p6_limiter.py research/P2/WL_W6_4S_PROTOCOLO.md research/P2/WL_W6_4S_SOURCE_TRANSFORMS.json research/P2/WL_W6_6_SELECCION_Y_W6_7_PROTOCOLO.md evidence/W6/W6_4S/manifest.sha256 > "$d/sources.sha256"
+          export d
           status=0
-          (
-            set -e
+          bash -c '
+            set -euo pipefail
             test "$(git hash-object experiments/wl_w61_screen.py)" = 7ec9607c301ba3a677500f075c8c9233d40b5272
             test "$(git hash-object experiments/wl_w51_temporal.py)" = c45d5041b2ab63cc817524fe5834342ad034c13c
             test "$(git hash-object experiments/wl_w67_organization.py)" = cfb341d79d52b8002fdbf046ba26dce1edf3a3c5
@@ -55,7 +56,7 @@ jobs:
             test "$(git hash-object evidence/W6/W6_4S/manifest.sha256)" = bd5e08334adf47be90bfbea1c6c7cd3be493426e
             test "$(df -B1 --output=avail . | tail -1)" -ge 2000000000
             python -m py_compile experiments/wl_w61_screen.py experiments/wl_w51_temporal.py experiments/wl_w67_organization.py
-          ) > "$d/preflight.log" 2>&1 || status=$?
+          ' > "$d/preflight.log" 2>&1 || status=$?
           if [ "$status" = 0 ]; then
             timeout --kill-after=10s 120s /usr/bin/time -v python experiments/wl_w67_organization.py "$d" > "$d/run.log" 2>&1 || status=$?
           fi
