@@ -1,0 +1,60 @@
+{
+  "live": [
+    [
+      "U=np.where(C,.16,0.);S=.999*SC;H=np.where(C,.16,0.);T=T0.copy()",
+      "U=np.zeros(N);S=np.zeros(N);H=np.where(C,A*.04*np.maximum(0,np.arange(N)//SHAPE[1]-8)/7,0.);T=T0.copy()"
+    ],
+    [
+      "    full,rem=divmod(k,240)\n    return (72*k if PROFILE==\"F\" else full*(72*60+36*60)+72*min(rem,60)+36*max(0,min(rem-120,60)))/3.6e6*DT*A*int(C.sum())",
+      "    return 0."
+    ],
+    [
+      "old.rate=lambda mode,k:(72. if phase(k)<=60 else 36. if 121<=phase(k)<=180 else 0.)/3.6e6",
+      "old.rate=lambda mode,k:0."
+    ],
+    [
+      "\"both modes 72mm/h phase1-60; 36mm/h phase121-180; otherwise 0; phase=(epoch-1)%240+1\"",
+      "\"zero external rain all epochs\""
+    ],
+    [
+      "VERSION=\"W2-S-v1\"",
+      "VERSION=\"W610-LIVE-v1\""
+    ],
+    [
+      "    PARAMS[\"layer_rule\"]=",
+      "    PARAMS[\"initial_water\"]=\"H=A*.04*max(0,row-8)/7; U=S=0; finite surface inventory\"\n    PARAMS[\"layer_rule\"]="
+    ]
+  ],
+  "fixed": [
+    [
+      "U=np.where(C,.16,0.);S=.999*SC;H=np.where(C,.16,0.);T=T0.copy()",
+      "U=np.zeros(N);S=np.zeros(N);H=np.where(C,A*.04*np.maximum(0,np.arange(N)//SHAPE[1]-8)/7,0.);T=T0.copy()"
+    ],
+    [
+      "    full,rem=divmod(k,240)\n    return (72*k if PROFILE==\"F\" else full*(72*60+36*60)+72*min(rem,60)+36*max(0,min(rem-120,60)))/3.6e6*DT*A*int(C.sum())",
+      "    return 0."
+    ],
+    [
+      "old.rate=lambda mode,k:(72. if phase(k)<=60 else 36. if 121<=phase(k)<=180 else 0.)/3.6e6",
+      "old.rate=lambda mode,k:0."
+    ],
+    [
+      "\"both modes 72mm/h phase1-60; 36mm/h phase121-180; otherwise 0; phase=(epoch-1)%240+1\"",
+      "\"zero external rain all epochs\""
+    ],
+    [
+      "VERSION=\"W62-T-NOS-v1\"",
+      "VERSION=\"W610-FIXED-v1\""
+    ],
+    [
+      "    PARAMS[\"layer_rule\"]=",
+      "    PARAMS[\"initial_water\"]=\"H=A*.04*max(0,row-8)/7; U=S=0; finite surface inventory\"\n    PARAMS[\"layer_rule\"]="
+    ]
+  ],
+  "audit": [
+    [
+      "rain=(full*6480+72*min(rem,60)+36*max(0,min(rem-120,60)))/3.6e6*p[\"dt_s\"]*p[\"A_m2\"]*len(core)",
+      "rain=0."
+    ]
+  ]
+}
