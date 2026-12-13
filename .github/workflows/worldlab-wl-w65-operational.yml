@@ -1,7 +1,7 @@
 name: WorldLab W6.5 operational gravity candidate
 on:
   push:
-    branches: [research/wl-w65-gravity-operational-disabled]
+    branches: [research/wl-w65-gravity-operational]
     paths: [.github/workflows/worldlab-wl-w65-operational.yml]
 permissions:
   contents: write
