@@ -1,7 +1,7 @@
 name: WorldLab W6.7 archival gravity organization
 on:
   push:
-    branches: [research/wl-w67-gravity-organization-disabled]
+    branches: [research/wl-w67-gravity-organization]
     paths: [.github/workflows/worldlab-wl-w67-organization.yml]
 permissions:
   contents: write
