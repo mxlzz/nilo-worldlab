@@ -1,0 +1,70 @@
+name: WorldLab W6.10A archived terminal gate audit
+on:
+  push:
+    branches: [research/wl-w610-audit-disabled]
+    paths: [.github/workflows/worldlab-wl-w610a.yml]
+permissions:
+  contents: write
+jobs:
+  readback:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/wl_w610_audit.py
+            /experiments/wl_w610a_readback.py
+            /research/P2/WL_W6_10_DICTAMEN_PARCIAL_Y_AUDITORIA.md
+            /evidence/W6/W6_10/manifest.sha256
+            /evidence/W6/W6_10/live-init/
+            /evidence/W6/W6_10/fixed-init/
+            /evidence/W6/W6_10/live-210/
+            /evidence/W6/W6_10/live-tail/
+            /evidence/W6/W6_10/live-replay/
+            /evidence/W6/W6_10/fixed-210/
+            /evidence/W6/W6_10/fixed-tail/
+            /evidence/W6/W6_10/live-propagation.json
+            /evidence/W6/W6_10/fixed-propagation.json
+            /evidence/W6/W6_10A/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Audit archived evidence without physical advances
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/W6/W6_10A
+          test ! -e "$d"
+          mkdir -p "$d"
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          df -B1 . > "$d/disk-before.txt"
+          sha256sum experiments/wl_w610_audit.py experiments/wl_w610a_readback.py research/P2/WL_W6_10_DICTAMEN_PARCIAL_Y_AUDITORIA.md evidence/W6/W6_10/manifest.sha256 > "$d/sources.sha256"
+          export d
+          status=0
+          bash -c '
+            set -euo pipefail
+            test "$(git hash-object experiments/wl_w610_audit.py)" = 2e79eefc2ebf084911239235fb4f9462c7cdc621
+            test "$(git hash-object experiments/wl_w610a_readback.py)" = 50ba2effc0addc284f648674cd6c8b5f7b7ee4ec
+            test "$(git hash-object research/P2/WL_W6_10_DICTAMEN_PARCIAL_Y_AUDITORIA.md)" = 32e696692d1facdb8df83d5a0b076d6ab2850e5d
+            test "$(git hash-object evidence/W6/W6_10/manifest.sha256)" = 983c81f5f507b5f4d02d100a68c8d930ef459305
+            test "$(df -B1 --output=avail . | tail -1)" -ge 2000000000
+            python -m py_compile experiments/wl_w610a_readback.py
+            timeout --kill-after=10s 90s /usr/bin/time -v python experiments/wl_w610a_readback.py audit "$d"
+          ' > "$d/run.log" 2>&1 || status=$?
+          sha256sum -c "$d/sources.sha256" > "$d/sources-after.log" || status=1
+          git diff --exit-code -- experiments research/P2 evidence/W6/W6_10 > "$d/input-diff.log" || status=1
+          du -sb "$d" > "$d/retention-size.txt"
+          if [ "$(cut -f1 "$d/retention-size.txt")" -gt 10000000 ]; then status=1; fi
+          printf '%s\n' "$status" > "$d/exit.txt"
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add --sparse "$d"
+          git commit -m "Archive W6.10A retrospective audit (status $status)"
+          git push origin HEAD:research/wl-w610-audit || git push origin HEAD:research/wl-w610-audit
+          exit "$status"
