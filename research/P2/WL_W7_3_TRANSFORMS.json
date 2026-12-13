@@ -1,0 +1,98 @@
+[
+  [
+    "from wl_w2_layer import mix,lower",
+    "from wl_w2_layer import mix,lower\nimport wl_w73_heat as heat"
+  ],
+  [
+    "E=capacity((MU0+MS0).sum(axis=1),U+S,H)*(T-TR)",
+    "E=heat.initialize(MU0,MS0,U,S,H,T)"
+  ],
+  [
+    "all(x.shape==(N,) for x in (U,S,H,E))",
+    "all(x.shape==(N,) for x in (U,S,H)) and E.shape==(N,10)"
+  ],
+  [
+    "T=temp(E,capacity((Mu+Ms).sum(axis=1),U+S,H),C);req(np.all(T[C]>=290-1e-10) and np.all(T[C]<=310+1e-10),\"T bounds\")",
+    "T=heat.temperature(E,heat.aggregate(Mu,Ms,U,S,H),C)[:,0]"
+  ],
+  [
+    "atm.fields((Mu+Ms).sum(axis=1)[C],(U+S)[C],H[C],E[C],ar)",
+    "atm.fields(heat.F[0]*Mu.sum(axis=1)[C],heat.F[0]*U[C],H[C],E[C,0],ar)"
+  ],
+  [
+    "[*E,ar[\"enthalpy_J\"]",
+    "[*E.ravel(),ar[\"enthalpy_J\"]"
+  ],
+  [
+    "math.fsum(init[\"E\"])",
+    "math.fsum(x for rr in init[\"E\"] for x in rr)"
+  ],
+  [
+    "(\"E_sensible_J\",E)",
+    "(\"E_sensible_J\",E.sum(axis=1))"
+  ],
+  [
+    "    ds=projection(s);m=old.Model(ds,RBD)",
+    "    th=heat.Heat(E,Mu,Ms,U,S,H,C)\n    ds=projection(s);m=old.Model(ds,RBD)"
+  ],
+  [
+    "    Ef=E+rainE+ew;V=(Mu+Ms).sum(axis=1);Tf=temp(Ef,capacity(V,U+S,Hf),C)",
+    "    hout=th.batch(\"surface\",[th.lateral(\"H\",\"H\",q*DX*DT,TAIL,HEAD)]);req(abs(hout-ewout)<=.001,\"surface energy export\")\n    th.rain(rain);th.check(Mu,Ms,U,S,Hf)\n    V=(Mu+Ms).sum(axis=1);Tf=th.T()[:,:9]@heat.F"
+  ],
+  [
+    "    Ep=Ef+es;Vn=(Mun+Ms).sum(axis=1);zerr=",
+    "    th.batch(\"solid_release\",[th.lateral(\"solid\",\"Mu\",signed,TAIL,HEAD),th.localpacket(\"release\",\"U\",\"H\",release)]);th.check(Mun,Ms,Urem,S,Hp)\n    Vn=(Mun+Ms).sum(axis=1);zerr="
+  ],
+  [
+    "    Mun,Ms,Urem,S,Hp,layer=mix(Mun,Ms,Urem,S,Hp,C,PHI,A)",
+    "    Mun,Ms,Urem,S,Hp,layer=mix(Mun,Ms,Urem,S,Hp,C,PHI,A)\n    sm=np.asarray(layer[\"solid_signed\"]).sum(axis=1);wm=np.asarray(layer[\"water_signed\"]);ru=np.asarray(layer[\"roundoff_upper\"]);rs=np.asarray(layer[\"roundoff_lower\"])\n    th.batch(\"mix\",[th.localpacket(\"solid_up\",\"Ms\",\"Mu\",np.maximum(sm,0.)),th.localpacket(\"solid_down\",\"Mu\",\"Ms\",np.maximum(-sm,0.)),th.localpacket(\"water_up\",\"S\",\"U\",np.maximum(wm,0.)),th.localpacket(\"water_down\",\"U\",\"S\",np.maximum(-wm,0.))])\n    th.batch(\"roundoff\",[th.localpacket(\"upper_overflow\",\"U\",\"H\",ru),th.localpacket(\"lower_overflow\",\"S\",\"H\",rs)]);th.check(Mun,Ms,Urem,S,Hp)"
+  ],
+  [
+    "    prop=np.divide(Ui,Ucap,out=np.zeros_like(Ui),where=C)*KR*A*DT",
+    "    th.batch(\"infiltration\",[th.localpacket(\"I\",\"H\",\"U\",I)]);th.check(Mun,Ms,Ui,S,Hi)\n    prop=np.divide(Ui,Ucap,out=np.zeros_like(Ui),where=C)*KR*A*DT"
+  ],
+  [
+    "    Tg=temp(Ep,capacity(Vn,Ur+Sr,Hi),C);hh0=Sr/(PHI*A);",
+    "    th.batch(\"recharge\",[th.localpacket(\"D\",\"U\",\"S\",D)]);th.check(Mun,Ms,Ur,Sr,Hi)\n    Tg=th.T()[:,-1];hh0=Sr/(PHI*A);"
+  ],
+  [
+    "    Ehyd=Ep+eg;Hhyd=Hn.copy();eloc=float(np.max(np.abs(Ehyd-E-rainE-ew-es-eg)));req(eloc<=.001,\"local E\")\n    Tboundary=temp(Ehyd,capacity(Vn,Un+Sn,Hhyd),C)",
+    "    th.batch(\"GDP\",[th.lateral(\"groundwater\",\"S\",qg*DX*DT,TAIL,HEAD)]);th.check(Mun,Ms,Ur,Sr+dg,Hi)\n    req(np.all(R>=O-1e-12),\"return partition\");th.batch(\"return\",[th.localpacket(\"R_upper\",\"S\",\"U\",R-O),th.localpacket(\"R_surface\",\"S\",\"H\",O)]);th.check(Mun,Ms,Un,Sn,Hn)\n    Ehyd=th.E.copy();Hhyd=Hn.copy();eloc=max(th.local,float(np.max(np.abs(Ehyd.sum(axis=1)-E.sum(axis=1)-rainE-ew-es-eg))));req(eloc<=.001,\"local E\")\n    Tboundary=th.T()[:,0]"
+  ],
+  [
+    "    Erad=Ehyd+sw+li-lo+si-so",
+    "    Erad=Ehyd.copy();Erad[:,0]+=sw+li-lo+si-so"
+  ],
+  [
+    "    tr,arrep=atm.exchange(Vn[C],(Un+Sn)[C],Hhyd[C],Erad[C],s[\"air\"])",
+    "    tr,arrep=atm.exchange(heat.F[0]*Mun.sum(axis=1)[C],heat.F[0]*Un[C],Hhyd[C],Erad[C,0],s[\"air\"])"
+  ],
+  [
+    "    Hn=Hhyd.copy();En=Erad.copy();Hn[C]=tr[\"H_new\"];En[C]=tr[\"E_new\"]",
+    "    Hn=Hhyd.copy();En=Erad.copy();Hn[C]=tr[\"H_new\"];En[C,0]=tr[\"E_new\"]"
+  ],
+  [
+    "(En[C]-Erad[C]+flow)",
+    "(En[C,0]-Erad[C,0]+flow)"
+  ],
+  [
+    "    dry_proposal=np.array",
+    "    Eair=En.copy();th.E=En;th.m[\"H\"]=Hn.copy();J,stability,cond_error=th.conduct(A,PHI,DT);En=th.E\n    dry_proposal=np.array"
+  ],
+  [
+    "\"E_before\":Erad.tolist()",
+    "\"E_before\":Erad[:,0].tolist()"
+  ],
+  [
+    "\"layer_exchange\":layer}",
+    "\"layer_exchange\":layer,\"thermal\":{\"receipts\":th.records,\"surface_flux_J\":J.tolist(),\"stability\":stability,\"conduction_local_J\":cond_error,\"E_air_top\":Eair[:,0].tolist()}}"
+  ],
+  [
+    "VERSION=\"W2-S-v1\"",
+    "VERSION=\"W73-THERMAL-v1\""
+  ],
+  [
+    "    PARAMS[\"layer_rule\"]=",
+    "    PARAMS[\"thermal\"]={\"upper_fractions\":heat.F.tolist(),\"lower_layers\":1,\"k_W_mK\":2.,\"E\":\"exclusive 10 sensible energy pools per node\",\"material\":\"mixed in normalized upper coordinate; H at top\"}\n    PARAMS[\"layer_rule\"]="
+  ]
+]
