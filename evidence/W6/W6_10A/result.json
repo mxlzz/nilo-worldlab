@@ -1,0 +1,156 @@
+{
+  "G2_descriptive": {
+    "relief": false,
+    "water": true,
+    "window1": true,
+    "window2": true
+  },
+  "arms": {
+    "fixed": {
+      "audit": {
+        "activity_components": {
+          "evap": true,
+          "gw": false,
+          "solid": true,
+          "steps": true,
+          "sw": true
+        },
+        "air_final": {
+          "dry_kg": 135.0,
+          "enthalpy_J": 5597929.476653937,
+          "vapor_kg": 0.755859636752651
+        },
+        "buried_m3": 0.0,
+        "cycle1_buried_m3": 0.0,
+        "cycle1_exposed_m3": 0.0,
+        "cycles": [
+          {
+            "cond": 0.0,
+            "evap": 0.755859636752651,
+            "gw": 1.271050914879299e-10,
+            "solid": 0.0,
+            "sw": 5184000.0
+          }
+        ],
+        "exposed_m3": 0.0,
+        "max_residuals": {
+          "air_J": 4.6475179260596633e-10,
+          "air_kg": 5.421010862427522e-17,
+          "class": 0.0,
+          "energy": 0.00016855914145708084,
+          "local_J": 2.974810087152946e-08,
+          "local_kg": 5.5042511618464546e-14,
+          "water": 1.1674847418587067e-13
+        },
+        "mix_residual": 8.881784197001252e-16,
+        "owner": "7dbf3af698dea1d58d2d54d8377e7771fcf061a2182a9e0f8c1f9ffe6108472e",
+        "steps": 240,
+        "suppression_streak": 230,
+        "terminal_gates": {
+          "activity": false,
+          "finite feedback": true,
+          "layer activity": true
+        }
+      },
+      "per_row_pass": true,
+      "propagation": {
+        "dry_links": 217,
+        "final": {
+          "air_vapor_kg": 0.755859636752651,
+          "by_reserve": {
+            "H": 2.144381900051216,
+            "S": 0.0018007974316969462,
+            "U": 0.2826789576675961
+          },
+          "epoch": 240,
+          "export_m3": 0.0,
+          "owner": "7dbf3af698dea1d58d2d54d8377e7771fcf061a2182a9e0f8c1f9ffe6108472e",
+          "solid_D_gross_m3": 0.0,
+          "surface_wet_D": 41,
+          "water_D_m3": 2.428861655150509
+        },
+        "windows_gross_m3": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "live": {
+      "audit": {
+        "activity_components": {
+          "evap": true,
+          "gw": false,
+          "solid": true,
+          "steps": true,
+          "sw": true
+        },
+        "air_final": {
+          "dry_kg": 135.0,
+          "enthalpy_J": 5598347.973319461,
+          "vapor_kg": 0.7560237701290718
+        },
+        "buried_m3": 0.07814659074792685,
+        "cycle1_buried_m3": 0.07814659074792685,
+        "cycle1_exposed_m3": 0.07814659074794111,
+        "cycles": [
+          {
+            "cond": 0.0,
+            "evap": 0.7560237701290718,
+            "gw": 3.383218315345756e-10,
+            "solid": 0.1997456134760859,
+            "sw": 5184000.0
+          }
+        ],
+        "exposed_m3": 0.07814659074794111,
+        "max_residuals": {
+          "air_J": 4.6475179260596633e-10,
+          "air_kg": 5.5077470362263625e-17,
+          "class": 5.684341886080802e-14,
+          "energy": 0.00015513412654399872,
+          "local_J": 2.9799913647821086e-08,
+          "local_kg": 5.5309963965625986e-14,
+          "water": 2.3329203753339456e-13
+        },
+        "mix_residual": 9.992007221626409e-15,
+        "owner": "f75e905ab0efb5da2aeb7dc4628cfca1c7bff313ffe2adff9204ac5c32943021",
+        "steps": 240,
+        "suppression_streak": 230,
+        "terminal_gates": {
+          "activity": false,
+          "finite feedback": true,
+          "layer activity": true
+        }
+      },
+      "per_row_pass": true,
+      "propagation": {
+        "dry_links": 217,
+        "final": {
+          "air_vapor_kg": 0.7560237701290718,
+          "by_reserve": {
+            "H": 2.1503560245446107,
+            "S": 0.0019328624722101595,
+            "U": 0.2826689083861597
+          },
+          "epoch": 240,
+          "export_m3": 0.0,
+          "owner": "f75e905ab0efb5da2aeb7dc4628cfca1c7bff313ffe2adff9204ac5c32943021",
+          "solid_D_gross_m3": 0.00011447370566124913,
+          "surface_wet_D": 41,
+          "water_D_m3": 2.4349577954029806
+        },
+        "windows_gross_m3": [
+          0.0015109449538678393,
+          0.006607822073718295
+        ]
+      }
+    }
+  },
+  "max_dz_D_m": 0.0007620403136623007,
+  "physical_advances": 0,
+  "replay_exact": true,
+  "rows": 510,
+  "status": "retrospective_complete",
+  "wall_s": 10.432109667000006,
+  "zip_bytes": 41778690,
+  "zip_count": 24
+}
