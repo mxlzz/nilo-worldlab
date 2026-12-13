@@ -1,7 +1,7 @@
 name: WorldLab W7.1 thermal boundary
 on:
   push:
-    branches: [research/wl-w71-thermal-boundary-disabled]
+    branches: [research/wl-w71-thermal-boundary]
     paths: [.github/workflows/worldlab-wl-w71-thermal.yml]
 permissions:
   contents: write
