@@ -1,7 +1,7 @@
 name: WorldLab W6.10 finite water propagation
 on:
   push:
-    branches: [research/wl-w610-finite-water-disabled]
+    branches: [research/wl-w610-finite-water]
     paths: [.github/workflows/worldlab-wl-w610-finite-water.yml]
 permissions:
   contents: write
