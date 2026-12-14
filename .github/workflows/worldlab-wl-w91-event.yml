@@ -1,0 +1,123 @@
+# Inactive draft; activation requires technical preflight and explicit branch workflow path.
+name: WorldLab W9.1 finite rain event and recession
+on:
+  push:
+    branches: [research/wl-w91-event]
+    paths: [.github/workflows/worldlab-wl-w91-event.yml]
+permissions:
+  contents: write
+concurrency:
+  group: worldlab-w91-event
+  cancel-in-progress: false
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  event:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Start bounded clock
+        shell: bash
+        run: echo "WL_START=$(date +%s)" >> "$GITHUB_ENV"
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P2/WL_CF_02B_PROTOCOLO.md
+            /research/P2/WL_W1_1_PROTOCOLO.md
+            /research/P2/WL_W3_1_PROTOCOLO.md
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/
+            /evidence/P2/WL_CF_02B/live-run/retained/preflight.json
+            /evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+            /evidence/W1/W1_1R_2606120901/init/reference.json
+            /evidence/W3/W3_1/init/reference.json
+            /evidence/W2/W2_1/init/reference.json
+            /evidence/W4/W4_1/init47/reference.json
+            /research/P2/WL_W2_1_PROTOCOLO.md
+            /research/P2/WL_W4_2_PROTOCOLO.md
+            /research/P2/WL_W1_2_PROTOCOLO.md
+            /research/P2/WL_W1_3_PROTOCOLO.md
+            /research/P2/WL_W2_2_PROTOCOLO.md
+            /evidence/W1/W1_1R_2606120902/init/reference.json
+            /evidence/W2/W2_2_2606120902/init/reference.json
+            /research/P2/WL_W4_1_PROTOCOLO.md
+            /research/P2/WL_W1_4_PROTOCOLO.md
+            /evidence/W1/W1_2/baseline-init/reference.json
+            /evidence/W1/W1_2/candidate-init/reference.json
+            /evidence/W1/W1_3/baseline-init/reference.json
+            /evidence/W1/W1_3/candidate-init/reference.json
+            /evidence/W1/W1_4/2606120901/candidate-init/reference.json
+            /evidence/W1/W1_4/2606120901/candidate-init/checkpoint.json
+            /evidence/W1/W1_4/2606120901/candidate/rows-000.zip
+            /evidence/W1/W1_4/2606120901/candidate/row-index.json
+            /research/P2/WL_W9_1_PROTOCOLO.md
+            /evidence/W9/W9_1/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Preflight, bounded physical campaign and durable archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/W9/W9_1
+          test ! -e "$d"
+          mkdir -p "$d"
+          export d
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          lscpu > "$d/lscpu.txt"
+          df -B1 . > "$d/disk-before.txt"
+          status=0
+          git ls-files -z -- experiments research evidence | while IFS= read -r -d '' p; do
+            if test -f "$p"; then sha256sum "$p"; fi
+          done > "$d/sources.sha256" || status=1
+          if test "$status" = 0; then
+            timeout --kill-after=5s 180s bash -c '
+              set -euo pipefail
+              test "$(git hash-object evidence/P2/WL_CF_02B/live-run/pip-freeze.txt)" = 697cf147778d67194658f5c993fd55bf513f2ee6
+              python -m py_compile experiments/wl_w91*.py
+              python experiments/wl_w91_event.py fixture
+              python -m pip install --only-binary=:all: -r evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+              python -m pip freeze > "$d/pip-freeze.txt"
+              diff -u evidence/P2/WL_CF_02B/live-run/pip-freeze.txt "$d/pip-freeze.txt"
+              test "$(df -B1 --output=avail . | tail -1)" -ge 8000000000
+              git push --dry-run origin HEAD:research/wl-w91-event
+              python experiments/wl_w91_campaign.py preflight "$d"
+            ' > "$d/setup.log" 2>&1 || status=$?
+          fi
+          remaining=$((1200 - $(date +%s) + WL_START - 240 - 30))
+          budget=$((remaining < 780 ? remaining : 780))
+          printf 'elapsed=%s run_budget=%s\n' "$(( $(date +%s) - WL_START ))" "$budget" > "$d/time-budget.txt"
+          if test "$status" = 0; then
+            if test "$budget" -ge 650; then
+              timeout --kill-after=5s "${budget}s" /usr/bin/time -v python experiments/wl_w91_campaign.py run "$d" > "$d/run.log" 2>&1 || status=$?
+            else
+              status=124
+              echo "STOP: insufficient remaining time before any advance" > "$d/run.log"
+            fi
+          fi
+          export status
+          # Reserve the complete archival budget for final verification, Git commit and push.
+          # A single overall timeout avoids a separate 55s upload cliff at 585MB.
+          timeout --kill-after=5s 180s bash -c '
+            set -euo pipefail
+            python experiments/wl_w91_campaign.py finalize "$d" > "$d/archive.log" 2>&1 || status=1
+            sha256sum -c "$d/sources.sha256" > "$d/sources-after.log" || status=1
+            printf "%s\n" "$status" > "$d/exit.txt"
+            find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+            sha256sum -c "$d/manifest.sha256"
+            test -z "$(find "$d" -type f -size +99999999c -print)"
+            test "$(du -sb "$d" | cut -f1)" -le 700000000
+            git config user.name worldlab-ci
+            git config user.email worldlab-ci@users.noreply.github.com
+            git add --sparse "$d"
+            git commit -m "Archive W9.1 event and recession (status $status)"
+            git push origin HEAD:research/wl-w91-event
+            exit "$status"
+          '
