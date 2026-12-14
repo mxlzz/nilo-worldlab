@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_w93_operational.py", line 31, in <module>
+    if __name__=="__main__":main()
+                            ~~~~^^
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_w93_operational.py", line 29, in main
+    else:ans=view.query(ref,d.read(x.workspace/"checkpoint.json"),x.law,x.node,[])
+             ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_w81_view.py", line 16, in query
+    req(set(cp)=={"state","owner","epoch","law","law_sha256"} and cp["law_sha256"]==digest(cp["law"])==law_sha,"checkpoint law")
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_w81_view.py", line 4, in req
+    if not ok:raise ValueError(msg)
+              ^^^^^^^^^^^^^^^^^^^^^
+ValueError: checkpoint law

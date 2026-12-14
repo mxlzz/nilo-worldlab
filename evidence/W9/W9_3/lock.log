@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_w93_operational.py", line 31, in <module>
+    if __name__=="__main__":main()
+                            ~~~~^^
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_w93_operational.py", line 27, in main
+    if x.cmd=="run":ans=op.run(x.workspace,x.target,ref,x.attempts,False,observed=x.observe)
+                        ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_w52_operational.py", line 55, in run
+    with locked(w):
+         ~~~~~~^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/contextlib.py", line 141, in __enter__
+    return next(self.gen)
+  File "/home/runner/work/nilo-worldlab/nilo-worldlab/experiments/wl_w52_operational.py", line 30, in locked
+    fcntl.flock(f,fcntl.LOCK_EX|fcntl.LOCK_NB)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BlockingIOError: [Errno 11] Resource temporarily unavailable
