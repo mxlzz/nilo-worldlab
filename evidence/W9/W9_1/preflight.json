@@ -1,0 +1,1 @@
+{"auditor_fixture":["event row passes per-row checks then horizon rejects","control forcing rejected","corrupt chain rejected"],"calendar":{"checks":22,"physical_attempts":0,"rejections":6,"status":"passed"},"checkpoint_rejections":6,"physical_attempts":0,"same_owner":"a0169638c8b7a5d11c3684bb43e2ac11143ce9b426cba61d78423391e4e3ed72","status":"passed"}
