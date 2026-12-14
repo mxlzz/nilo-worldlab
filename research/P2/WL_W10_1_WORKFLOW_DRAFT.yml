@@ -1,0 +1,136 @@
+name: WorldLab W10.1 finite regional coupling
+on:
+  push:
+    branches: [research/wl-w101-regional]
+    paths: [.github/workflows/worldlab-wl-w101-regional.yml]
+permissions:
+  contents: write
+concurrency:
+  group: worldlab-w101-regional
+  cancel-in-progress: false
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  regional:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Start bounded clock
+        shell: bash
+        run: echo "WL_START=$(date +%s)" >> "$GITHUB_ENV"
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P2/WL_CF_02B_PROTOCOLO.md
+            /research/P2/WL_W1_1_PROTOCOLO.md
+            /research/P2/WL_W3_1_PROTOCOLO.md
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/
+            /evidence/P2/WL_CF_02B/live-run/retained/preflight.json
+            /evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+            /evidence/W1/W1_1R_2606120901/init/reference.json
+            /evidence/W3/W3_1/init/reference.json
+            /evidence/W2/W2_1/init/reference.json
+            /evidence/W4/W4_1/init47/reference.json
+            /research/P2/WL_W2_1_PROTOCOLO.md
+            /research/P2/WL_W4_2_PROTOCOLO.md
+            /research/P2/WL_W1_2_PROTOCOLO.md
+            /research/P2/WL_W1_3_PROTOCOLO.md
+            /research/P2/WL_W2_2_PROTOCOLO.md
+            /evidence/W1/W1_1R_2606120902/init/reference.json
+            /evidence/W2/W2_2_2606120902/init/reference.json
+            /research/P2/WL_W4_1_PROTOCOLO.md
+            /research/P2/WL_W1_4_PROTOCOLO.md
+            /evidence/W1/W1_2/baseline-init/reference.json
+            /evidence/W1/W1_2/candidate-init/reference.json
+            /evidence/W1/W1_3/baseline-init/reference.json
+            /evidence/W1/W1_3/candidate-init/reference.json
+            /evidence/W1/W1_4/2606120901/candidate-init/reference.json
+            /evidence/W1/W1_4/2606120901/candidate-init/checkpoint.json
+            /research/P2/WL_W9_1_PROTOCOLO.md
+            /research/P2/WL_W10_0_SELECCION_Y_W10_1_PROTOCOLO.md
+            /evidence/W9/W9_1/control-init/reference.json
+            /evidence/W9/W9_1/control-init/checkpoint.json
+            /evidence/W9/W9_1/control-1/row-index.json
+            /evidence/W9/W9_1/control-1/rows-0001-0120.zip
+            /evidence/W10/W10_1/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Bounded regional campaign and archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/W10/W10_1
+          test ! -e "$d"
+          mkdir -p "$d"
+          export d
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          df -B1 . > "$d/disk-before.txt"
+          lscpu > "$d/lscpu.txt"
+          status=0
+          git ls-files -z -- experiments research evidence | while IFS= read -r -d '' p; do
+            if test -f "$p"; then sha256sum "$p"; fi
+          done > "$d/sources.sha256" || status=1
+          setup_left=$((120 - $(date +%s) + WL_START - 5))
+          if test "$status" = 0 && test "$setup_left" -gt 0; then
+            timeout --kill-after=5s "${setup_left}s" bash -c '
+              set -euo pipefail
+              test "$(git hash-object evidence/P2/WL_CF_02B/live-run/pip-freeze.txt)" = 697cf147778d67194658f5c993fd55bf513f2ee6
+              test "$(git hash-object experiments/wl_w101_regional.py)" = c5670204d78ac8a6cefd00c85b8e4a56e5c8d5c0
+              test "$(git hash-object experiments/wl_w101_audit.py)" = cd7a964ac0def9032d4c06c373590f9cf3a77a44
+              test "$(git hash-object experiments/wl_w101_campaign.py)" = df1d625be5273a8dd9fa4a474c2f8686efc21ea9
+              test "$(git hash-object research/P2/WL_W10_0_SELECCION_Y_W10_1_PROTOCOLO.md)" = 675e74893a46b34b4a400cd730c1e4ac4444119e
+              test "$(git hash-object evidence/W9/W9_1/control-init/reference.json)" = 740545e6985d5a4839882ec82abee4ecc310b667
+              test "$(git hash-object evidence/W9/W9_1/control-1/row-index.json)" = 6735d1444802b8f3c5ed17ad317944775fc475d7
+              python -m py_compile experiments/wl_w101*.py
+              python -m pip install --only-binary=:all: -r evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+              python -m pip freeze > "$d/pip-freeze.txt"
+              diff -u evidence/P2/WL_CF_02B/live-run/pip-freeze.txt "$d/pip-freeze.txt"
+              test "$(df -B1 --output=avail . | tail -1)" -ge 5000000000
+              git push --dry-run origin HEAD:research/wl-w101-regional
+            ' > "$d/setup.log" 2>&1 || status=$?
+          else
+            status=124
+            echo "STOP: setup budget or source manifest" > "$d/setup.log"
+          fi
+          remaining=$((600 - $(date +%s) + WL_START - 130 - 10))
+          budget=$((remaining < 350 ? remaining : 350))
+          printf 'elapsed=%s run_budget=%s\n' "$(( $(date +%s) - WL_START ))" "$budget" > "$d/time-budget.txt"
+          if test "$status" = 0; then
+            if test "$budget" -ge 200; then
+              timeout --kill-after=5s "${budget}s" bash -c '
+                set -euo pipefail
+                /usr/bin/time -v python experiments/wl_w101_campaign.py preflight "$d" > "$d/preflight.log" 2>&1
+                /usr/bin/time -v python experiments/wl_w101_campaign.py run "$d"
+              ' > "$d/run.log" 2>&1 || status=$?
+            else
+              status=124
+              echo "STOP: insufficient campaign time" > "$d/run.log"
+            fi
+          fi
+          export status
+          timeout --kill-after=5s 90s bash -c '
+            set -euo pipefail
+            if test -f "$d/pip-freeze.txt"; then
+              python experiments/wl_w101_campaign.py finalize "$d" > "$d/archive.log" 2>&1 || status=1
+            fi
+            sha256sum -c "$d/sources.sha256" > "$d/sources-after.log" || status=1
+            printf "%s\n" "$status" > "$d/exit.txt"
+            find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+            sha256sum -c "$d/manifest.sha256"
+            test "$(du -sb "$d" | cut -f1)" -le 100000000
+            git config user.name worldlab-ci
+            git config user.email worldlab-ci@users.noreply.github.com
+            git add --sparse "$d"
+            git commit -m "Archive W10.1 regional campaign (status $status)"
+            git push origin HEAD:research/wl-w101-regional
+            exit "$status"
+          '
