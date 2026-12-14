@@ -9,7 +9,7 @@ def topology(p):
     req(len(set(zip(p["tail"],p["head"])))==len(p["tail"]),"duplicate edges")
     return r
 def flux(reg,t,h,active,signed,T,cp,outer=False):
-    req(len(t)==len(h)==len(active)==len(signed) and len(t)==len(set(zip(t,h))),"flux topology")
+    req(len(t)==len(h)==len(active)==len(signed) and len(t)==len({frozenset((x,y)) for x,y in zip(t,h)}),"flux topology")
     net={"D":0.,"U":0.};energy=net.copy();brute={"D_to_U":0.,"U_to_D":0.};out=outE=0.
     for a,b,on,v in zip(t,h,active,signed):
         req(math.isfinite(v) and (on or v==0),"inactive/nonfinite flux")
@@ -34,6 +34,7 @@ def fixtures():
     req(b["net"]=={"D":-.5,"U":.5} and b["energy"]=={"D":-20.,"U":20.} and b["gross"]["D_to_U"]==.5,"reverse fixture")
     c=flux(reg,[0,1],[1,2],[True,True],[0.,0.],T,2,True)
     req(not any(c["net"].values()) and not any(c["energy"].values()) and c["out"]==0,"zero fixture")
+    req(abs(a["net"]["D"]+a["out"]-.5)<=1e-12 and abs(a["energy"]["D"]+a["out_J"]-10.)<=1e-12,"internal/export separation")
     n=0
     for t,h,a,v,outer,reason in (([0,0],[1,1],[1,1],[.1,.1],True,"flux topology"),([0,1],[1,2],[1,1],[0.,-.1],True,"halo donor"),([0,1],[1,2],[1,1],[0.,.1],False,"unexpected export"),([0,1],[1,2],[0,1],[.1,0.],True,"inactive/nonfinite flux")):
         try:flux(reg,t,h,a,v,T,2,outer)
@@ -82,13 +83,15 @@ def audit(ref,folders):
                 evap=sumf(mass[i] for i in v)/1000;airJ=sumf(air[i] for i in v)
                 export=f["out"] if r=="D" else 0.;exportJ=f["out_J"] if r=="D" else 0.
                 solidJ=sumf(c["energy"][r] for c in classes)
-                expected={"water":f["net"][r]+b["net"][r]-evap-export,"class0":classes[0]["net"][r],"class1":classes[1]["net"][r],"E":f["energy"][r]+b["energy"][r]+solidJ+rad-airJ-exportJ}
+                # flux() includes outer losses in net; remove them from internal terms.
+                surface=f["net"][r]+export;surfaceJ=f["energy"][r]+exportJ
+                expected={"water":surface+b["net"][r]-evap-export,"class0":classes[0]["net"][r],"class1":classes[1]["net"][r],"E":surfaceJ+b["energy"][r]+solidJ+rad-airJ-exportJ}
                 residual={k:after[k]-before[k]-expected[k] for k in names}
                 for k in names:
                     req(abs(residual[k])<=tol[k],f"regional {r} {k} at {epoch}: {residual[k]}")
                     maxima[r][k]=max(maxima[r][k],abs(residual[k]));cumulative[r][k]+=expected[k]
                     req(abs(after[k]-initial[r][k]-cumulative[r][k])<=epoch*tol[k],f"cumulative {r} {k} at {epoch}")
-                terms={"surface":f["net"][r],"groundwater":b["net"][r],"surface_J":f["energy"][r],"groundwater_J":b["energy"][r],"solid_J":solidJ,"rain":0.,"evap_net":evap,"air_J":airJ,"radiation_J":rad,"export":export,"export_J":exportJ,"class0":classes[0]["net"][r],"class1":classes[1]["net"][r]}
+                terms={"surface":surface,"groundwater":b["net"][r],"surface_J":surfaceJ,"groundwater_J":b["energy"][r],"solid_J":solidJ,"rain":0.,"evap_net":evap,"air_J":airJ,"radiation_J":rad,"export":export,"export_J":exportJ,"class0":classes[0]["net"][r],"class1":classes[1]["net"][r]}
                 for k,val in terms.items():totals[r][k]+=val
                 report[r]={"stocks":after,"terms":terms,"residual":residual}
             req(abs(l["rain"]-ol["rain"])<=1e-10 and abs(l["rain_J"]-ol["rain_J"])<=.001,"regional dry forcing")
