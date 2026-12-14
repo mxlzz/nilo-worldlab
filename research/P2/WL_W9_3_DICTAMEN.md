@@ -1,0 +1,27 @@
+# W9.3 — referencia operacional ambiental PASS limitado
+2026-12-14. Protocolo798dc4d6105d0e2203f4fbd7d5d08aad628cf24d, activación23e9077df7145235e41c6d038161d868c6c7a582, run49341462348 SUCCESS, job151837599098, archivo [b09254a4f06073eb147b18cd118d1623f3794222](https://github.com/mxlzz/nilo-worldlab/tree/b09254a4f06073eb147b18cd118d1623f3794222/evidence/W9/W9_3), resultado8755389c88665035a9ff5b3704f32f82c20e259f. Único job consumido; no relanzar.
+## G0–G3
+G0 PASS: fixture calendario22/6 y0 avances, fresh exacto CP0 blob0920b09d580524887bcc81ac01b6a5a1460d1051, anchor owner a0169638c8b7a5d11c3684bb43e2ac11143ce9b426cba61d78423391e4e3ed72, ley ba4f9a4c9e43ec5280ff22f81768c3e4795c2de4ffb1845652393dc91c0798e2. Rechazos ley cruzada/CP corrupto/lock comprobados en logs y productor; sin mutación ni intentos. Consulta agregada y espacial en cuatro CP, halo y ley incorrecta rechazados, tres nodos18/144/270, valores directos y owner exactos según productor, readback consulta final.
+G1 PASS: 2400/2400 intentos (1200+1170+30), dos reinicios normales, sufijo observado,2400/2400 recibos row SHA idénticos a índices históricos W9.1. Prefijos conservados; rechazo gap/hash/chain en copias. CP1200 f89cdf13c8bc9bb1a83d09dcef4e4788e14544c2, CP2370 cb48536cc3421c55ee11b03ce5a362b98d035438, CP2400 ed4f582bd174638b96cb56f1ea0d4f5ce7d40e95 (también workspace final) readback blobs exactos. Owner final7417d716b52a9f364fd7c8defe5072fb1a878a14d8c32384307c4f28f189555b. Readback seis recibos de fronteras1/1200/1201/2370/2371/2400 y encadenamiento entre fases exacto; manifiesto2447 entradas únicas y2400 rutas recibos consecutivas. No rehash independiente de todos los recibos ni nueva auditoría física; productor cotejó todos los hashes y guardas nativas, evidencia W9.1 preservada. Exactitud de esta regresión archivada entre ejecuciones bajo perfil fijado, no universal interhost ni crash específico W9.1.
+G2 PASS: escritura lógica científica821806207B vs operacional125180614B, ratio .1523237631 (reducción84.7676%), cap .6. Baseline científico derivado de bytes fila+CP por recibo, no I/O físico medido ni benchmark CPU. Retención cruda equivalente697573783B vs workspace948442B, ratio .00135962965; frente a ZIP histórico del mismo brazo245975931B, ratio .003855832545 (reducción99.6144%, cap .1). Workspace no sustituye archivo científico ni contiene estados completos de todos los epochs, únicamente CP confirmado y recibos. Medición de bytes lógicos, no bloques de FS.
+G3 PASS: setup+checkout24s, budget600s, análisis136.015374584s/wall136.06s, user122.04s/system4.41s, RSS212376KiB,217/217 fuentes OK, exit0, manifiesto ec4c5698822914b2c31f586811d0eb7f6c37fc8b,2447 entradas y cap salida30MB cumplido por workflow (tamaño total exacto no medido en readback), pago0. Sin descarga ZIP W9.1, sin artifacts/cache. Autoverificación, no auditor externo. 
+## GO reversible
+Pin W9.3 perfil ambiental pequeño operacional, no reemplaza W8.2 grande ni W6.5 material; no merge, E7/E8 abiertas, CF02C suspendido. La operación desde init hasta240s bajo evento finito está comprobada, no horizonte indefinido ni clima endógeno. 
+## Receta
+Checkout exacto b09254a4f06073eb147b18cd118d1623f3794222, Linux Ubuntu24.04/Python3.13.18, dependencias freeze W9.1 y variables de workflow. En espacio nuevo fuera del checkout:
+```sh
+export NPY_DISABLE_CPU_FEATURES=X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+python -m pip install --only-binary=:all: -r evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+root=$(mktemp -d)
+python experiments/wl_w93_operational.py fresh "$root/fresh"
+python experiments/wl_w93_operational.py init "$root/fresh/checkpoint.json" "$root/world"
+python experiments/wl_w93_operational.py run "$root/world" "$root/first.json" --target 1200
+python experiments/wl_w93_operational.py inspect "$root/world"
+python experiments/wl_w93_operational.py run "$root/world" "$root/second.json" --target 2370
+python experiments/wl_w93_operational.py run "$root/world" "$root/last.json" --target 2400 --observe
+python experiments/wl_w93_operational.py query "$root/world" --node 18 --node 144 --node 270
+```
+Receta derivada del arnés validado, bloque shell no ejecutado independientemente. No ejecutar por lectura ni reusar ruta existente. Único owner material checkpoint.json; conservar anchor.json, receipts/ y writer.lock, no borrar prefijo. Horizonte2400 nominal, no avanzar más sin contrato. 
+## Próxima unidad W10.0
+Cerrar ciclo W9: no más variantes de forcing, persistencia o repetición por inercia. W9.3 entrega funcional acumulativa, pero perfiles W8.2/W6.5/W9.3 son ramas alternativas, no una composición ni motor definitivo; E7 sin evidencia prospectiva suficiente, E8 sin conversión multiescala integrada. Seleccionar siguiente brecha física de alto valor mediante auditoría estratégica agrupada, usando evidencia E7/E8/P3–P5 y resultados negativos W6–W9; contrastar reutilización de modelos existentes con límite constitutivo y costo de integración. Priorizar un entregable verificable que amplíe capacidad real de la referencia, no otro catálogo de variantes ni wrapper redundante; si no hay camino defendible dentro mandato, consolidar referencia y explicitar decisión crítica. Cotejar qué capacidad ya está disponible y qué restricción material impide llegar al mundo mínimo; no asumir que aumentar horizonte/dt o buscar nacimientos resuelve problema. Esta selección no autoriza reapertura STOP ni gasto/merge, no altera objetivo. 0 avances nuevos fuera de regresión.
