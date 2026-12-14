@@ -112,7 +112,7 @@ def auditor(scenario):
     exec(compile(dst,"W9.1:audit","exec"),env)
     return env["audit"],sm.geom,diff(src,dst)
 def main():
-    a=argparse.ArgumentParser();a.add_argument("command",choices=("fixture","init","inspect","advance"));a.add_argument("--scenario",choices=("event","control"));a.add_argument("--checkpoint",type=pathlib.Path);a.add_argument("--output",type=pathlib.Path);a.add_argument("--steps",type=int);a.add_argument("--observe",action="store_true");x=a.parse_args()
+    a=argparse.ArgumentParser();a.add_argument("command",choices=("fixture","init","inspect","advance"));a.add_argument("--scenario",choices=("event","control"));a.add_argument("--checkpoint",type=pathlib.Path);a.add_argument("--output",type=pathlib.Path);a.add_argument("--steps",type=int);a.add_argument("--observe",action="store_true");a.add_argument("--campaign-root",type=pathlib.Path);x=a.parse_args()
     if x.command=="fixture":print(json.dumps(fixture(),sort_keys=True));return
     req(x.scenario is not None,"scenario required")
     cli,ref,law,patches=configure(x.scenario);d=cli.d
@@ -124,5 +124,12 @@ def main():
     elif x.command=="inspect":
         st,_=cli.load(x.checkpoint.resolve(),ref);print(json.dumps(cli.inspect(st),sort_keys=True,allow_nan=False))
     else:
-        cli.advance(x.checkpoint.resolve(),x.output.resolve(),x.steps,x.observe,ref)
+        import wl_w91_archive as archive
+        root=x.campaign_root.resolve();folder=x.output.resolve()
+        req(folder.parent==root and root.is_dir() and not folder.exists(),"campaign output")
+        archive.install(cli,root,folder)
+        try:cli.advance(x.checkpoint.resolve(),folder,x.steps,x.observe,ref)
+        finally:
+            if folder.exists():archive.pack(folder,True)
+        req(archive.size(root)<=archive.CAP,"archive cap")
 if __name__=="__main__":main()
