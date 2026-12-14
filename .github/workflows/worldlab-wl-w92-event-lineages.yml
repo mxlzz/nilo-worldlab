@@ -1,0 +1,88 @@
+name: WorldLab W9.2 paired archived spatial lineages
+on:
+  push:
+    branches: [research/wl-w92-event-lineages]
+    paths: [.github/workflows/worldlab-wl-w92-event-lineages.yml]
+permissions:
+  contents: write
+concurrency:
+  group: worldlab-w92-event-lineages
+  cancel-in-progress: false
+jobs:
+  lineages:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/wl_w92_lineages.py
+            /experiments/wl_w91_event.py
+            /experiments/wl_w14_cli.py
+            /experiments/wl_w12_cli.py
+            /experiments/wl_w12_stratified.py
+            /experiments/wl_w14_smoke.py
+            /experiments/p6_horizon_r.py
+            /experiments/p6_limiter.py
+            /research/P2/WL_W9_1_PROTOCOLO.md
+            /research/P2/WL_W9_2_PROTOCOLO.md
+            /evidence/W1/W1_4/2606120901/candidate-init/reference.json
+            /evidence/W9/W9_1/manifest.sha256
+            /evidence/W9/W9_1/result.json
+            /evidence/W9/W9_1/audits.json
+            /evidence/W9/W9_1/geometry.json
+            /evidence/W9/W9_1/control-init/
+            /evidence/W9/W9_1/control-1/
+            /evidence/W9/W9_1/control-2/
+            /evidence/W9/W9_1/event-init/
+            /evidence/W9/W9_1/event-1/
+            /evidence/W9/W9_1/event-2/
+            /evidence/W9/W9_1/event-3/
+            /evidence/W9/W9_2/
+      - uses: actions/checkout@v4
+        with:
+          ref: a8b8e77a45ac063e0c41eb3fa8cfaa7c3a1949e8
+          path: _w61_history
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/wl_w61_screen.py
+            /experiments/wl_w51_temporal.py
+      - name: Bounded retrospective analysis and archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/W9/W9_2
+          test ! -e "$d"
+          mkdir -p "$d"
+          export d
+          git rev-parse HEAD > "$d/head.txt"
+          git -C _w61_history rev-parse HEAD > "$d/tracker-head.txt"
+          python3 -VV > "$d/python.txt"
+          df -B1 . > "$d/disk-before.txt"
+          lscpu > "$d/lscpu.txt"
+          status=0
+          find experiments research/P2 evidence/W9/W9_1 evidence/W1/W1_4/2606120901/candidate-init _w61_history/experiments -type f -print0 | sort -z | xargs -0 sha256sum > "$d/sources.sha256" || status=1
+          if test "$status" = 0; then
+            timeout --kill-after=5s 240s bash -c '
+              set -euo pipefail
+              test "$(git -C _w61_history rev-parse HEAD)" = a8b8e77a45ac063e0c41eb3fa8cfaa7c3a1949e8
+              test "$(git hash-object experiments/wl_w92_lineages.py)" = 0d2a96c2901d443ad0e258ffe4a246809c41cdc7
+              test "$(df -B1 --output=avail . | tail -1)" -ge 5000000000
+              python3 -m py_compile experiments/wl_w92_lineages.py _w61_history/experiments/wl_w61_screen.py _w61_history/experiments/wl_w51_temporal.py
+              /usr/bin/time -v python3 experiments/wl_w92_lineages.py "$d"
+            ' > "$d/run.log" 2>&1 || status=$?
+          fi
+          sha256sum -c "$d/sources.sha256" > "$d/sources-after.log" || status=1
+          printf '%s\n' "$status" > "$d/exit.txt"
+          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+          sha256sum -c "$d/manifest.sha256"
+          test "$(du -sb "$d" | cut -f1)" -le 30000000
+          git config user.name worldlab-ci
+          git config user.email worldlab-ci@users.noreply.github.com
+          git add --sparse "$d"
+          git commit -m "Archive W9.2 paired lineage screen (status $status)"
+          git push origin HEAD:research/wl-w92-event-lineages
+          exit "$status"
