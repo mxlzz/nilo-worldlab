@@ -102,19 +102,22 @@ jobs:
               echo "STOP: insufficient remaining time before any advance" > "$d/run.log"
             fi
           fi
+          export status
+          # Reserve the complete archival budget for final verification, Git commit and push.
+          # A single overall timeout avoids a separate 55s upload cliff at 585MB.
           timeout --kill-after=5s 180s bash -c '
             set -euo pipefail
-            python experiments/wl_w91_campaign.py finalize "$d"
-            sha256sum -c "$d/sources.sha256" > "$d/sources-after.log"
-          ' > "$d/archive.log" 2>&1 || status=1
-          printf '%s\n' "$status" > "$d/exit.txt"
-          find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
-          sha256sum -c "$d/manifest.sha256"
-          test -z "$(find "$d" -type f -size +99999999c -print)"
-          test "$(du -sb "$d" | cut -f1)" -le 700000000
-          git config user.name worldlab-ci
-          git config user.email worldlab-ci@users.noreply.github.com
-          git add --sparse "$d"
-          git commit -m "Archive W9.1 event and recession (status $status)"
-          timeout --kill-after=5s 55s git push origin HEAD:research/wl-w91-event
-          exit "$status"
+            python experiments/wl_w91_campaign.py finalize "$d" > "$d/archive.log" 2>&1 || status=1
+            sha256sum -c "$d/sources.sha256" > "$d/sources-after.log" || status=1
+            printf "%s\n" "$status" > "$d/exit.txt"
+            find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+            sha256sum -c "$d/manifest.sha256"
+            test -z "$(find "$d" -type f -size +99999999c -print)"
+            test "$(du -sb "$d" | cut -f1)" -le 700000000
+            git config user.name worldlab-ci
+            git config user.email worldlab-ci@users.noreply.github.com
+            git add --sparse "$d"
+            git commit -m "Archive W9.1 event and recession (status $status)"
+            git push origin HEAD:research/wl-w91-event
+            exit "$status"
+          '
