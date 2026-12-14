@@ -1,5 +1,5 @@
 """Bounded W10.1 paired campaign, archive-first and independent regional/global audit."""
-import json,math,pathlib,subprocess,sys,tempfile
+import json,math,pathlib,subprocess,sys,tempfile,zipfile
 import wl_w101_regional as regional
 import wl_w101_audit as audit
 import wl_w91_event as event
@@ -46,8 +46,27 @@ def preflight(root):
     extra=math.fsum(b["H"][i]-a["H"][i] for i in D);energy=math.fsum(b["E"][i]-a["E"][i] for i in D)
     req(abs(extra-21.294810911597313)<=1e-8 and abs(energy-p["CW"]*extra*(300-p["TR"]))<=.001,"initial stock oracle")
     for arm,other in (("L","R"),("R","L")):call(root,arm+"-cross",arm,"inspect",cp=cps[other],reject="checkpoint law")
+    # One pinned historical no-rain row verifies both adapted readers before any new solve.
+    historical=HIST.parent/"control-1";idx=read(historical/"row-index.json")["rows-0001-0120.zip"]
+    z=historical/"rows-0001-0120.zip"
+    req(arc.sha(z)==idx["sha256"]=="86b4d95027cb7820f39254f78fd2d199d8b8a7c4a8243ec575770594756bce80","fixture ZIP pin")
+    with tempfile.TemporaryDirectory(prefix="wl-w101-fixture-") as tmp:
+        td=pathlib.Path(tmp)
+        with zipfile.ZipFile(z) as f:
+            req(f.testzip() is None,"fixture CRC");raw=f.read("row0001.json")
+        req(arc.sha_bytes(raw)==idx["members"]["row0001.json"]=="357449be0355bf454e5daee06c2a67e170395d0300f380b5024d8a653e09c64a","fixture row pin")
+        (td/"row0001.json").write_bytes(raw)
+        glob,_=regional.audit_global()
+        for reader,reason in ((glob,"complete active horizon"),(audit.audit,"regional population")):
+            try:reader(l,(td,))
+            except ValueError as ex:req(str(ex)==reason,"historical row fixture: "+str(ex))
+            else:raise ValueError("short history accepted")
+        row=read(td/"row0001.json");row["owner"]="corrupt";save(td/"row0001.json",row)
+        try:glob(l,(td,))
+        except ValueError as ex:req(str(ex)=="chain","corruption fixture")
+        else:raise ValueError("corrupt historical row accepted")
     req(attempts(root)==0,"preflight physical count")
-    save(root/"preflight.json",{"status":"passed","calendar":fixture,"regional_fixtures":af,"checkpoint_rejections":6,"initial_extra_m3":extra,"initial_extra_J":energy,"owners":{k:v["owner"] for k,v in refs.items()},"physical_attempts":0})
+    save(root/"preflight.json",{"status":"passed","calendar":fixture,"regional_fixtures":af,"historical_row_fixture":"both per-row audits pass; short population rejected; corrupt owner rejected","checkpoint_rejections":6,"initial_extra_m3":extra,"initial_extra_J":energy,"owners":{k:v["owner"] for k,v in refs.items()},"physical_attempts":0})
 def run(root):
     req(read(root/"preflight.json")["status"]=="passed" and attempts(root)==0,"fresh preflight")
     for label,(arm,n,parent) in SEGS.items():
