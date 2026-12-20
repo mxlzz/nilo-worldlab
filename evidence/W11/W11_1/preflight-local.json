@@ -1,0 +1,72 @@
+{
+  "G0": false,
+  "actual_physical_attempts": 0,
+  "attempts": 0,
+  "base": "da877e861a8938fc47f5b336f9d32cce59412bac",
+  "calendar": {
+    "checks": 22,
+    "physical_attempts": 0,
+    "rejections": 6,
+    "status": "passed"
+  },
+  "coordinator_head": "06f458ea127e96d796e6c047a98fb254adc0c4f2",
+  "decision": "STOP_before_CI; exact CP0 failed on nonhistorical environment; no claim of intrinsic incompatibility; recover pinned environment and missing real row fixtures, then finish G0 before activation",
+  "environment": {
+    "NPY_DISABLE_CPU_FEATURES": "X86_V3,X86_V4,AVX512_ICL,AVX512_SPR",
+    "historical_numpy": "2.5.5",
+    "historical_python": "3.13.18",
+    "historical_scipy": "1.18.1",
+    "landlab": "2.11.0",
+    "numpy": "2.3.5",
+    "python": "3.12.16",
+    "scipy": "1.17.0",
+    "threads": 1
+  },
+  "jobs": 0,
+  "paid": 0,
+  "profiles": {
+    "W10.1-R": {
+      "CP0_exact": false,
+      "different_fields": [
+        "E",
+        "H",
+        "Ms",
+        "S"
+      ],
+      "expected_owner": "7c4b2fe1a01b2aa8373b90d9a1276c0c6b90e421d342b7cc684d16e0b8a235c6",
+      "guard_rejections": 7,
+      "index_count": 240,
+      "projected_owner": "b247e216168196945ec24e388cbf989a11f17267e93883f12ba739a6323667fe",
+      "repeat_exact": true,
+      "row_error": "missing real row fixture W10.1-R",
+      "row_fixture": false
+    },
+    "W6.5": {
+      "CP0_exact": true,
+      "different_fields": [],
+      "expected_owner": "4f18f3fd480d5f1c82efaa3b1576486921dd536672cd9f12d771c4cba58a1141",
+      "guard_rejections": 7,
+      "index_count": 240,
+      "projected_owner": "4f18f3fd480d5f1c82efaa3b1576486921dd536672cd9f12d771c4cba58a1141",
+      "repeat_exact": true,
+      "row_fixture": true
+    },
+    "W9.3": {
+      "CP0_exact": false,
+      "different_fields": [
+        "E",
+        "Ms",
+        "S"
+      ],
+      "expected_owner": "a0169638c8b7a5d11c3684bb43e2ac11143ce9b426cba61d78423391e4e3ed72",
+      "guard_rejections": 7,
+      "index_count": 2400,
+      "projected_owner": "aa625b80b82bb45f41d071e6277618e895ed7a2bbf19f48855acec78a4eca64d",
+      "repeat_exact": true,
+      "row_error": "missing real row fixture W9.3",
+      "row_fixture": false
+    }
+  },
+  "source_audit": true,
+  "status": "partial_preflight_no_CI"
+}
