@@ -1,0 +1,53 @@
+name: W11.1 instrumental G0
+on:
+  push:
+    branches: [research/wl-w111-shared-core]
+    paths: ['.github/workflows/wl-w111-g0.yml']
+permissions:
+  contents: read
+jobs:
+  preflight:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            experiments
+            evidence/W11/W11_1/fixtures
+            evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+            evidence/W9/W9_1/event-1/rows-0001-0120.zip
+            evidence/W10/W10_1/R-1/rows-0001-0120.zip
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Exact environment and zero-advance preflight
+        run: |
+          python -m pip install --disable-pip-version-check -r evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+          python - <<'PY'
+          import zipfile,pathlib,hashlib
+          for profile,src,pin in [
+              ('W9.3','evidence/W9/W9_1/event-1/rows-0001-0120.zip','4ce589d2ede9ff40b26ece8092ed4ba4241b6a93'),
+              ('W10.1-R','evidence/W10/W10_1/R-1/rows-0001-0120.zip','5ab1f014f5b56aabfbbc68cabb14e55112cc58eb')]:
+              b=pathlib.Path(src).read_bytes()
+              assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==pin
+              with zipfile.ZipFile(src) as z:
+                  pathlib.Path('evidence/W11/W11_1/fixtures',profile,'row0001.json').write_bytes(z.read('row0001.json'))
+          PY
+          python experiments/wl_w111_campaign.py preflight /tmp/w111-g0
+          cat /tmp/w111-g0/preflight.json
+      - name: Retain diagnostic result
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: w111-g0-diagnostic
+          path: /tmp/w111-g0/preflight.json
+          retention-days: 1
+          if-no-files-found: ignore
