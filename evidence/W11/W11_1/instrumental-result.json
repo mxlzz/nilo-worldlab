@@ -1,0 +1,42 @@
+{
+  "run": 50699262768,
+  "job": 156444102354,
+  "activation": "89d85656f8badf1b9bf41ce447b2e454743605fd",
+  "artifact": 17395024803,
+  "diagnostic": {
+    "G0": false,
+    "attempts": 0,
+    "calendar": {
+      "checks": 22,
+      "physical_attempts": 0,
+      "rejections": 6,
+      "status": "passed"
+    },
+    "profiles": {
+      "W10.1-R": {
+        "CP0_exact": true,
+        "guard_rejections": 7,
+        "index_count": 240,
+        "repeat_exact": true,
+        "row_fixture": true
+      },
+      "W6.5": {
+        "CP0_exact": true,
+        "guard_rejections": 7,
+        "index_count": 240,
+        "repeat_exact": true,
+        "row_fixture": true
+      },
+      "W9.3": {
+        "CP0_exact": true,
+        "guard_rejections": 7,
+        "index_count": 2400,
+        "repeat_exact": true,
+        "row_fixture": true
+      }
+    },
+    "source_audit": true,
+    "status": "partial_preflight_no_CI"
+  },
+  "decision": "Historical environment restores exact CP0 and row fixtures; G0 remains false pending manifest and gravity/guard audit; no campaign activation."
+}
