@@ -1,0 +1,88 @@
+name: W11.1 shared physical core campaign
+on:
+  push:
+    branches: [research/wl-w111-shared-core]
+    paths: ['.github/workflows/wl-w111-campaign.yml']
+permissions:
+  contents: write
+concurrency:
+  group: wl-w111-shared-core
+  cancel-in-progress: false
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  regression:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Start bounded clock
+        run: echo "WL_START=$(date +%s)" >> "$GITHUB_ENV"
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/
+            /evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+            /evidence/W11/W11_1/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Bounded setup, campaign and durable archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/W11/W11_1/campaign
+          test ! -e "$d"
+          mkdir -p "$d"
+          export d
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          df -B1 . > "$d/disk-before.txt"
+          lscpu > "$d/lscpu.txt"
+          status=0
+          remain=$((120 - $(date +%s) + WL_START))
+          if test "$remain" -gt 0; then
+            timeout --kill-after=2s "${remain}s" bash -c '
+              set -euo pipefail
+              test "$(git hash-object evidence/P2/WL_CF_02B/live-run/pip-freeze.txt)" = 697cf147778d67194658f5c993fd55bf513f2ee6
+              test "$(git hash-object evidence/W11/W11_1/g0-gate.json)" = 37443af53de7793f62ed8f3e1bd4245c0d02a82d
+              test "$(df -B1 --output=avail . | tail -1)" -ge 5000000000
+              python -m pip install --only-binary=:all: -r evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+              python -m pip freeze > "$d/pip-freeze.txt"
+              diff -u evidence/P2/WL_CF_02B/live-run/pip-freeze.txt "$d/pip-freeze.txt"
+              PYTHONPATH=experiments python -c "import wl_w111_grouped as g; assert g.gate()[\"G0\"]"
+              git push --dry-run origin HEAD:research/wl-w111-shared-core
+            ' > "$d/setup.log" 2>&1 || status=$?
+          else
+            status=124
+          fi
+          elapsed=$(( $(date +%s) - WL_START ))
+          printf '%s\n' "$elapsed" > "$d/setup-seconds.txt"
+          if test "$elapsed" -gt 120; then status=124; fi
+          remaining=$((900 - elapsed - 90 - 60 - 5))
+          budget=$((remaining < 600 ? remaining : 600))
+          printf '%s\n' "$budget" > "$d/campaign-budget.txt"
+          if test "$status" = 0 && test "$budget" -ge 350; then
+            timeout --kill-after=3s "${budget}s" /usr/bin/time -v python experiments/wl_w111_grouped.py group "$d" > "$d/run.log" 2>&1 || status=$?
+          elif test "$status" = 0; then status=124; fi
+          export status
+          timeout --kill-after=3s 87s bash -c '
+            set -euo pipefail
+            printf "%s\n" "$status" > "$d/exit.txt"
+            df -B1 . > "$d/disk-after.txt"
+            find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+            sha256sum -c "$d/manifest.sha256" >/dev/null
+            test "$(du -sb "$d" | cut -f1)" -le 30000000
+            git config user.name worldlab-ci
+            git config user.email worldlab-ci@users.noreply.github.com
+            git add --sparse "$d"
+            git commit -m "Archive W11.1 shared core campaign (status $status)"
+            git push origin HEAD:research/wl-w111-shared-core
+            exit "$status"
+          '
