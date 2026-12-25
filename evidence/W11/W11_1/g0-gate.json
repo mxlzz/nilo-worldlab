@@ -1,0 +1,64 @@
+{
+  "G0": true,
+  "attempts": 0,
+  "decision": "PASS combined pinned historical environment diagnostic and zero-advance offline integrity, gravity and transactional fixtures; not a G1 scientific result",
+  "instrumental": {
+    "run": 50699262768,
+    "job": 156444102354,
+    "head": "89d85656f8badf1b9bf41ce447b2e454743605fd",
+    "result": {
+      "G0": false,
+      "attempts": 0,
+      "calendar": {
+        "checks": 22,
+        "physical_attempts": 0,
+        "rejections": 6,
+        "status": "passed"
+      },
+      "profiles": {
+        "W10.1-R": {
+          "CP0_exact": true,
+          "guard_rejections": 7,
+          "index_count": 240,
+          "repeat_exact": true,
+          "row_fixture": true
+        },
+        "W6.5": {
+          "CP0_exact": true,
+          "guard_rejections": 7,
+          "index_count": 240,
+          "repeat_exact": true,
+          "row_fixture": true
+        },
+        "W9.3": {
+          "CP0_exact": true,
+          "guard_rejections": 7,
+          "index_count": 2400,
+          "repeat_exact": true,
+          "row_fixture": true
+        }
+      },
+      "source_audit": true,
+      "status": "partial_preflight_no_CI"
+    }
+  },
+  "core_blob": "84950e20597dbd600092380f076a30bd331a4d01",
+  "projection_blob": "e33b34c572d7f9cc5a006d1c61f7e1091689d5f5",
+  "local_evidence": [
+    "g0-integrity.json",
+    "g0-guards.json",
+    "g0-projection.json"
+  ],
+  "limits": {
+    "physical_attempts": 2880,
+    "setup_s": 120,
+    "campaign_s": 600,
+    "archive_s": 90,
+    "termination_s": 60,
+    "job_minutes": 15,
+    "disk_min_bytes": 5000000000,
+    "durable_max_bytes": 30000000,
+    "paid": 0
+  },
+  "limitations": "local Python 3.12.16/NumPy 2.3.5, not evidence of new fresh parity; exact fresh parity from pinned diagnostic. ZIP digests linked, not ZIP bytes redownloaded. Gravity fixture executes isolated archived state, never territory advance."
+}

@@ -1,0 +1,68 @@
+{
+  "manifests": {
+    "W10.1-R": {
+      "blob": "cced783798c30488d883d45f147d79744f6762d8",
+      "entries": 102
+    },
+    "W6.5": {
+      "blob": "d4f0deb9f8a6e704eb1292d9d0b87a1dfe126e4e",
+      "entries": 337
+    },
+    "W9.1": {
+      "blob": "b102f299415163657f6a3eb4a52a5a95cb1e8f24",
+      "entries": 192
+    },
+    "W9.3": {
+      "blob": "ec4c5698822914b2c31f586811d0eb7f6c37fc8b",
+      "entries": 2447
+    }
+  },
+  "physical_attempts": 0,
+  "profiles": {
+    "W10.1-R": {
+      "checkpoints": {
+        "0": "be1194095a68699b904c7396c1c6114ba32d371fed7438dde0b752b2fdd0bd4d",
+        "210": "13fe164d931991f160f7d8406dced96456a996ba67016ed58dd2426440d9c18c",
+        "240": "3df678a12d2d268a94aa84c3d5d94f5e731b3c54cc6572b45de46fe864b9c9aa"
+      },
+      "fixture_sha256": "203553eedfffbe2314b15961a509c4f86514065d345768d1a125c21959805125",
+      "indexes": {
+        "0": "f23c3e06036814722ceece14499d86f24a5baf5c76f4d238f0c5b70815076657",
+        "1": "b6380768611e3730c88c0e9e711a4a9963cc50cb055adcf35b90fc591a31fbc1"
+      },
+      "rows": 240,
+      "zip_digest_links": 3
+    },
+    "W6.5": {
+      "checkpoints": {
+        "0": "229dfd0d4a909af0c5c86fc0064afb4db92f6aac9467528d1872e0fe223d8e60",
+        "120": "84f4ba292d5983f6c6ac78c434425631ae68d1a23d061e58cbcbd43b4fd45cb0",
+        "240": "9b8baadac7b446cde1d7714096c7add7b4117fc01bf7c1d5cf738adb99ca83fa"
+      },
+      "fixture_sha256": "5c5694faac49e503a3771c055a75e0068210ec18c572fc53458ecb36b184dbdf",
+      "indexes": {
+        "0": "e958c8278cb6dae1e679efb7dfdbe5945f1b4fbaf64438fa68cd8b0a7e6e41ed"
+      },
+      "receipt": "177ee15186088b2c8a87728af4955bc7b247f15794c0a20d656f86130e609dbe",
+      "rows": 240,
+      "zip_digest_links": 10
+    },
+    "W9.3": {
+      "checkpoints": {
+        "0": "7b3b0651525750f33b9cd3344677f2da314117e049d70029fe110ea62637ad94",
+        "1200": "d6e6a6266740642b685c70c308666a3027d615f80a4c59ecfe1342ef321e42c3",
+        "2370": "0c15fd9457908772d1523e3b6ee8c67b59a33731e0e8a3c2004831482ea001fb",
+        "2400": "b1cfc106122299fd36c065eb4b8a6ce6befb599445ab29c1f85caa517bb968b9"
+      },
+      "fixture_sha256": "f365391bb6b398dabcdb01077a5e43f112fa910a27523b879f0757a4d0592384",
+      "indexes": {
+        "0": "9066f49b22ffc052b8905d556717917d08ac71159f39ed8a2d522aa1d5591d87",
+        "1": "061c516bf750d72ade17142c979e913816fca9ab53c21994f1570abc830184c4",
+        "2": "dabd812df89dd0036c36d5d05fb746aa1ebdacde49a7aa06bd4edcec2b78c5e1"
+      },
+      "rows": 2400,
+      "zip_digest_links": 21
+    }
+  },
+  "status": "pass"
+}

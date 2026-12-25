@@ -1,0 +1,18 @@
+{
+  "profiles": {
+    "W6.5": {
+      "epoch": 1,
+      "exact": true
+    },
+    "W9.3": {
+      "epoch": 2371,
+      "exact": true
+    },
+    "W10.1-R": {
+      "epoch": 211,
+      "exact": true
+    }
+  },
+  "source_audit": true,
+  "physical_attempts": 0
+}
