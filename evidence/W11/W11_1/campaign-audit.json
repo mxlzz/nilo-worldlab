@@ -1,0 +1,164 @@
+{
+  "manifest_samples_exact": 81,
+  "profiles": {
+    "W6.5": {
+      "CP_exact": [
+        0,
+        120,
+        240
+      ],
+      "segments": [
+        {
+          "CP_exact": true,
+          "attempts": 120,
+          "end": 120,
+          "prefix_unchanged": true,
+          "query_unchanged": true,
+          "rows_exact": 120,
+          "start": 0
+        },
+        {
+          "CP_exact": true,
+          "attempts": 120,
+          "end": 240,
+          "prefix_unchanged": true,
+          "query_unchanged": true,
+          "rows_exact": 120,
+          "start": 120
+        }
+      ],
+      "receipt_samples": 6,
+      "gravity_heat_J": 2908615.627650874,
+      "law_sha256": "f6d63761b933be427e228b6cb5ded17757f27b5a4d24fe2eca77400400c008e0"
+    },
+    "W9.3": {
+      "CP_exact": [
+        0,
+        1200,
+        2370,
+        2400
+      ],
+      "segments": [
+        {
+          "CP_exact": true,
+          "attempts": 1200,
+          "end": 1200,
+          "prefix_unchanged": true,
+          "query_unchanged": true,
+          "rows_exact": 1200,
+          "start": 0
+        },
+        {
+          "CP_exact": true,
+          "attempts": 1170,
+          "end": 2370,
+          "prefix_unchanged": true,
+          "query_unchanged": true,
+          "rows_exact": 1170,
+          "start": 1200
+        },
+        {
+          "CP_exact": true,
+          "attempts": 30,
+          "end": 2400,
+          "prefix_unchanged": true,
+          "query_unchanged": true,
+          "rows_exact": 30,
+          "start": 2370
+        }
+      ],
+      "receipt_samples": 9,
+      "gravity_heat_J": 0,
+      "law_sha256": "c5c2e97e4cdcd6074de5480f000296d173f9d8e26153a15feff88c5a979250fd"
+    },
+    "W10.1-R": {
+      "CP_exact": [
+        0,
+        210,
+        240
+      ],
+      "segments": [
+        {
+          "CP_exact": true,
+          "attempts": 210,
+          "end": 210,
+          "prefix_unchanged": true,
+          "query_unchanged": true,
+          "rows_exact": 210,
+          "start": 0
+        },
+        {
+          "CP_exact": true,
+          "attempts": 30,
+          "end": 240,
+          "prefix_unchanged": true,
+          "query_unchanged": true,
+          "rows_exact": 30,
+          "start": 210
+        }
+      ],
+      "receipt_samples": 6,
+      "gravity_heat_J": 0,
+      "law_sha256": "ea98979a3d5ac581e8ad18290200605ab6d55776282800001ec9a688f527469f"
+    }
+  },
+  "physical_attempts": 0,
+  "audit": "remote readback; CI whole archive SHA256 check; no full re-download",
+  "gates": {
+    "G0": "PASS pre-execution f5a1c3ded51c38935f8084978e34ff3237722b2a",
+    "G1": "PASS exact 2880/2880",
+    "G2": "PASS limited reversible shared core; fresh/init/run/inspect via common APIs, fixed profiles",
+    "G3": "PASS bounded and archived"
+  },
+  "provenance": {
+    "repo": "mxlzz/nilo-worldlab",
+    "archive": "2ccc9c3890e13e19dae62d989ec76e2d16c90e55",
+    "activation": "a448d051e57f3f65824409c3395ab272372d3a5d",
+    "run": 51832559103,
+    "job": 160244522697,
+    "manifest_blob": "c8bd6a49f0e3d4d299bf418bd4b93d50ed53a0c0",
+    "run_attempt": 1,
+    "conclusion": "success"
+  },
+  "archive": {
+    "missing": [],
+    "extra": [],
+    "n": 5805,
+    "bytes": 3011128,
+    "manifest_complete": true,
+    "comparison_files": 2880,
+    "receipt_files": 2880,
+    "ci_manifest_check": "passed by workflow before archive commit",
+    "independent_readback": "exact 81 selected blobs; full path coverage; not rehashed every distant blob"
+  },
+  "resources": {
+    "attempts": 2880,
+    "setup_s": 31,
+    "campaign_s": 495.78741044000003,
+    "campaign_wall_s": 495.95,
+    "job_log_start": "2026-12-25T18:55:44.0058605Z",
+    "job_log_cleanup": "2026-12-25T19:04:37.0844964Z",
+    "archive_and_termination_conservative_bound_s": 40,
+    "archive_push": "2026-12-25T19:04:36.9214075Z",
+    "rss_KiB": 213816,
+    "disk_before_available_bytes": 91088637952,
+    "disk_after_available_bytes": 90023735296,
+    "repo_public": true,
+    "artifact_count": 0,
+    "cache_configured": false,
+    "paid_resources_configured": false
+  },
+  "recipe": {
+    "source": "experiments/wl_w111_core.py",
+    "fresh": "wl_w111_campaign.fresh(profile, path)",
+    "init": "wl_w52_operational.create(parent, world, ref) after wl_w111_campaign.bind(profile)",
+    "run": "wl_w52_operational.run(world, target, ref, attempts, False, observed=True) using common binding; wl_w111_grouped.segment uses pinned regression",
+    "inspect": "wl_w12_cli.inspect(state) after same binding; no mutation"
+  },
+  "limits": [
+    "No new physical capacity or novel regime demonstrated; separate runs, not simultaneous composition.",
+    "No cross-host exactness claim, general emergence or multiscale result.",
+    "No new GUI or general-purpose CLI beyond fixed-profile candidate APIs.",
+    "Autoverification; no independent auditor; archive/termination duration bounded using job log, not separately timed."
+  ]
+}
