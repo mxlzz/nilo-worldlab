@@ -1,0 +1,26 @@
+{
+  "CP0_exact": true,
+  "G0": true,
+  "arm_law_sha256": {
+    "C": "4ed590cd03f5444ff9248e31cffd45e88c941579015a3ad7ee129ceedbecc798",
+    "F": "ba9df3f373d09006f1743464ccf90e77d0bd33cd6e7185d42bc1489c74c6df4c",
+    "L": "fedb033e584a3acd174731fe30b527fecbdb4b8339e30a2979a54b060a3f3042"
+  },
+  "env": {
+    "landlab": "2.11.0",
+    "numpy": "2.5.5",
+    "python": "3.13.18 (main, Oct 26 2026, 14:20:56) [GCC 13.3.0]",
+    "scipy": "1.18.1"
+  },
+  "fixture": {
+    "active_faces": 12,
+    "scalar_vs_variable": true,
+    "uniform_oracle_max_error": 5.551115123125783e-17,
+    "uniform_vector_exact": true,
+    "vector_oracle_max_error": 5.551115123125783e-17
+  },
+  "fresh_repeat_exact": true,
+  "physical_attempts": 0,
+  "rejections": 12,
+  "source_audit": true
+}
