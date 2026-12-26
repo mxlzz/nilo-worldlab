@@ -1,0 +1,91 @@
+name: W11.2 texture-dependent groundwater conductivity
+on:
+  push:
+    branches: [research/wl-w112-texture-permeability]
+    paths: ['.github/workflows/wl-w112-campaign.yml']
+permissions:
+  contents: write
+concurrency:
+  group: wl-w112-texture-permeability
+  cancel-in-progress: false
+env:
+  NPY_DISABLE_CPU_FEATURES: X86_V3,X86_V4,AVX512_ICL,AVX512_SPR
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  campaign:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Start bounded clock
+        run: echo "WL_START=$(date +%s)" >> "$GITHUB_ENV"
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/
+            /research/P3/RBD_SOURCE_MANIFEST.json
+            /evidence/P3/RBD_SOURCE/
+            /evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+            /evidence/W11/W11_1/fixtures/
+            /evidence/W11/W11_2/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.18'
+      - name: Bounded setup, study and durable archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/W11/W11_2/campaign
+          test ! -e "$d"
+          mkdir -p "$d"
+          export d
+          git rev-parse HEAD > "$d/head.txt"
+          python -VV > "$d/python.txt"
+          df -B1 . > "$d/disk-before.txt"
+          lscpu > "$d/lscpu.txt"
+          status=0
+          remain=$((120 - $(date +%s) + WL_START))
+          if test "$remain" -gt 0; then
+            timeout --kill-after=2s "${remain}s" bash -c '
+              set -euo pipefail
+              test "$(git hash-object evidence/P2/WL_CF_02B/live-run/pip-freeze.txt)" = 697cf147778d67194658f5c993fd55bf513f2ee6
+              test "$(git hash-object evidence/W11/W11_2/g0.json)" = fd6479d4ea961d5f1e14900a720e6ea3ea2c882f
+              test "$(git hash-object experiments/wl_w112_campaign.py)" = 08a92f5826b3a2d8618c50e044efd977475e1a5d
+              test "$(df -B1 --output=avail . | tail -1)" -ge 5000000000
+              python -m pip install --only-binary=:all: -r evidence/P2/WL_CF_02B/live-run/pip-freeze.txt
+              python -m pip freeze > "$d/pip-freeze.txt"
+              diff -u evidence/P2/WL_CF_02B/live-run/pip-freeze.txt "$d/pip-freeze.txt"
+              python experiments/wl_w112_g0.py > "$d/runner-g0.json"
+              python -c "import json; a=json.load(open(\"evidence/W11/W11_2/g0.json\")); b=json.load(open(\"evidence/W11/W11_2/campaign/runner-g0.json\")); assert b[\"G0\"] and a[\"arm_law_sha256\"]==b[\"arm_law_sha256\"]"
+              git push --dry-run origin HEAD:research/wl-w112-texture-permeability
+            ' > "$d/setup.log" 2>&1 || status=$?
+          else
+            status=124
+          fi
+          elapsed=$(( $(date +%s) - WL_START ))
+          printf '%s\n' "$elapsed" > "$d/setup-seconds.txt"
+          if test "$elapsed" -gt 120; then status=124; fi
+          remaining=$((900 - elapsed - 90 - 60 - 5))
+          budget=$((remaining < 600 ? remaining : 600))
+          printf '%s\n' "$budget" > "$d/campaign-budget.txt"
+          if test "$status" = 0 && test "$budget" -ge 450; then
+            timeout --kill-after=3s "${budget}s" /usr/bin/time -v python experiments/wl_w112_campaign.py group "$d" --budget "$((budget-5))" > "$d/run.log" 2>&1 || status=$?
+          elif test "$status" = 0; then status=124; fi
+          export status
+          timeout --kill-after=3s 87s bash -c '
+            set -euo pipefail
+            printf "%s\n" "$status" > "$d/exit.txt"
+            df -B1 . > "$d/disk-after.txt"
+            find "$d" -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > "$d/manifest.sha256"
+            sha256sum -c "$d/manifest.sha256" >/dev/null
+            test "$(du -sb "$d" | cut -f1)" -le 30000000
+            git config user.name worldlab-ci
+            git config user.email worldlab-ci@users.noreply.github.com
+            git add --sparse "$d"
+            git commit -m "Archive W11.2 texture conductivity campaign (status $status)"
+            git push origin HEAD:research/wl-w112-texture-permeability
+            exit "$status"
+          '
