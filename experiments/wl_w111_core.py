@@ -80,6 +80,9 @@ def projection(s):
     return ds
 def observe(s):
     d=digest(s);v=projection(s);v["W"].values[:]=-1;req(digest(s)==d,"observation")
+def groundwater_conductivity(Ms):
+    return K
+
 def _native_advance(s,RBD,observed=False,disable_gw=False):
     Mu,Ms,U,S,H,E,q0,hl0,T,_=validate(s);oldhash=digest(s);k=s["epoch"]+1
     if observed:observe(s)
@@ -118,9 +121,12 @@ def _native_advance(s,RBD,observed=False,disable_gw=False):
     gg=RasterModelGrid(SHAPE,xy_spacing=DX);gg.set_closed_boundaries_at_grid_edges(True,True,True,True)
     gg.add_field("topographic__elevation",Bstep.copy(),at="node");gg.add_field("aquifer_base__elevation",np.zeros(N),at="node");gg.add_field("water_table__elevation",hh0.copy(),at="node")
     req(not disable_gw,"CF02 no groundwater ablation")
-    kg=K
+    kg=groundwater_conductivity(Ms)
+    if not np.isscalar(kg):
+        req(kg.shape==(NL,) and np.all(np.isfinite(kg)) and np.all(kg>0),"conductivity links")
+    kactive=kg if np.isscalar(kg) else kg[GA]
     gdp=GroundwaterDupuitPercolator(gg,hydraulic_conductivity=kg,porosity=PHI,recharge_rate=0.,regularization_f=REG)
-    qref=np.zeros(NL);qref[GA]=-kg*np.maximum(hh0[TAIL[GA]],hh0[HEAD[GA]])*(hh0[HEAD[GA]]-hh0[TAIL[GA]])/DX
+    qref=np.zeros(NL);qref[GA]=-kactive*np.maximum(hh0[TAIL[GA]],hh0[HEAD[GA]])*(hh0[HEAD[GA]]-hh0[TAIL[GA]])/DX
     net=np.zeros(N);np.add.at(net,TAIL,-qref*DX*DT);np.add.at(net,HEAD,qref*DX*DT)
     a=net/(A*DT);hh=hh0+a*DT/PHI;req(np.all(hh>=0),"GDP overdraw net")
     R=np.zeros(N)

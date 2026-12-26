@@ -1,0 +1,57 @@
+{
+  "cells": 225,
+  "checkpoints": {
+    "0": {
+      "fine_fraction_minmax": [
+        0.25,
+        0.7500000000000001
+      ],
+      "link_K_minmax_m_s": [
+        0.0007346938775510204,
+        0.0014399999999999999
+      ],
+      "node_K_change_max_relative": 0.0,
+      "node_K_minmax_m_s": [
+        0.0007346938775510204,
+        0.0014399999999999999
+      ],
+      "node_K_span_relative": 0.7053061224489795,
+      "q_C_gross_proxy_m2_s": 0.013942619202844345,
+      "q_F_minus_C_relative": 0.30784972388765713,
+      "q_L_minus_F_relative_to_C": 0.0
+    },
+    "1200": {
+      "fine_fraction_minmax": [
+        0.24999999999999994,
+        0.7500000000000001
+      ],
+      "link_K_minmax_m_s": [
+        0.0007346938775510204,
+        0.0014399999999999999
+      ],
+      "node_K_change_max_relative": 0.012692804898480027,
+      "node_K_minmax_m_s": [
+        0.0007346938775510204,
+        0.0014399999999999999
+      ],
+      "node_K_span_relative": 0.7053061224489795,
+      "q_C_gross_proxy_m2_s": 0.013579515288737123,
+      "q_F_minus_C_relative": 0.3109118282715395,
+      "q_L_minus_F_relative_to_C": 0.00038027524721291324
+    }
+  },
+  "gates": {
+    "frozen_q_difference": true,
+    "initial_K_span": true,
+    "texture_evolution": true
+  },
+  "jobs": 0,
+  "limitation": "instantaneous proxy, no dynamics, no calibrated K",
+  "links": 420,
+  "physical_attempts": 0,
+  "pins": {
+    "0": "0920b09d580524887bcc81ac01b6a5a1460d1051",
+    "1200": "f89cdf13c8bc9bb1a83d09dcef4e4788e14544c2"
+  },
+  "status": "GO_design"
+}
