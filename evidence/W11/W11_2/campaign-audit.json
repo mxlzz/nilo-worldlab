@@ -1,0 +1,222 @@
+{
+  "manifest_samples_exact": 126,
+  "arms": {
+    "C": {
+      "samples": 30,
+      "segments": [
+        {
+          "attempts": 30,
+          "end": 30,
+          "prefix_unchanged": true,
+          "query_unchanged": true,
+          "start": 0
+        }
+      ],
+      "sample_residual_max": {
+        "class_m3": 6.821210263296962e-13,
+        "water_m3": 1.1368683772161603e-13,
+        "energy_J": 0.00012905895709991455,
+        "gw_local_m3": 5.933294271344555e-16,
+        "head_m": 2.220446049250313e-16,
+        "q_m2s": 2.710505431213761e-20,
+        "endpoint_m_s": 1.395910297075087e-18
+      },
+      "law_sha256": "4ed590cd03f5444ff9248e31cffd45e88c941579015a3ad7ee129ceedbecc798",
+      "CP0_exact": true
+    },
+    "F": {
+      "samples": 8,
+      "segments": [
+        {
+          "attempts": 600,
+          "end": 600,
+          "prefix_unchanged": true,
+          "query_unchanged": true,
+          "start": 0
+        },
+        {
+          "attempts": 600,
+          "end": 1200,
+          "prefix_unchanged": true,
+          "query_unchanged": true,
+          "start": 600
+        }
+      ],
+      "sample_residual_max": {
+        "class_m3": 2.2737367544323206e-13,
+        "water_m3": 3.865352482534945e-12,
+        "energy_J": 0.005637651775032282,
+        "gw_local_m3": 5.321196499923075e-16,
+        "head_m": 2.220446049250313e-16,
+        "q_m2s": 2.710505431213761e-20,
+        "endpoint_m_s": 7.453889935837843e-19
+      },
+      "law_sha256": "ba9df3f373d09006f1743464ccf90e77d0bd33cd6e7185d42bc1489c74c6df4c",
+      "CP0_exact": true
+    },
+    "L": {
+      "samples": 8,
+      "segments": [
+        {
+          "attempts": 600,
+          "end": 600,
+          "prefix_unchanged": true,
+          "query_unchanged": true,
+          "start": 0
+        },
+        {
+          "attempts": 600,
+          "end": 1200,
+          "prefix_unchanged": true,
+          "query_unchanged": true,
+          "start": 600
+        }
+      ],
+      "sample_residual_max": {
+        "class_m3": 5.115907697472721e-13,
+        "water_m3": 4.206412995699793e-12,
+        "energy_J": 0.005630165804177523,
+        "gw_local_m3": 5.18671307888751e-16,
+        "head_m": 2.220446049250313e-16,
+        "q_m2s": 2.710505431213761e-20,
+        "endpoint_m_s": 4.946672411965114e-19
+      },
+      "law_sha256": "fedb033e584a3acd174731fe30b527fecbdb4b8339e30a2979a54b060a3f3042",
+      "CP0_exact": true
+    }
+  },
+  "additional_physical_attempts": 0,
+  "F_vs_C_L1": {
+    "U": 0.3236602072584573,
+    "S": 0.1140035763933529,
+    "H": 0.00009076281011666068,
+    "E": 49131631.454114735,
+    "Mu": 0.0000034942809240268158,
+    "Ms": 0.0000057280048461616495
+  },
+  "L_vs_F_L1": {
+    "U": 0.0009489057240530396,
+    "S": 0.0000538229132553969,
+    "H": 3.119778018046406e-7,
+    "E": 112569.41816276312,
+    "Mu": 1.9167674836229054e-8,
+    "Ms": 2.5568892170202417e-8
+  },
+  "final_node_K_change_relative": 0.012692852055361291,
+  "G2": {
+    "static": true,
+    "dynamic": false
+  },
+  "provenance": {
+    "archive": "a8ec4711954343a8c56dd8c0a10e0ca0153cb966",
+    "activation": "e1fee626cad4b0a72e593f0dcba9dee956172a81",
+    "run": 51875309638,
+    "job": 160381767191,
+    "manifest_blob": "fa2850606965313824c3bb3ec4375c27871e8b9e",
+    "run_attempt": 1
+  },
+  "gates": {
+    "G0": "PASS local and runner, exact CP0 and law hashes",
+    "G1": "PASS 2430 attempts, 30/30 control exact; F/L conserved, restart",
+    "G2": "valid negative dynamic; fixed heterogeneity supported under nominal closure",
+    "G3": "PASS bounded public runner"
+  },
+  "archive": {
+    "missing": [],
+    "extra": [],
+    "n": 4900,
+    "bytes": 5034782,
+    "metrics_files": 2430,
+    "receipt_files": 2430,
+    "ci_manifest_check": "passed before push",
+    "readback": "126 selected blobs SHA256 exact; 46 receipt/metric pairs, all 30 C projected rows; 4900 paths exact; not full remote rehash"
+  },
+  "resources": {
+    "setup_s": 29,
+    "campaign_s": 242.062276321,
+    "wall_s": 242.14,
+    "job_log_start": "2026-12-26T01:07:59.6857093Z",
+    "job_finished": "2026-12-26T01:12:38Z",
+    "noncampaign_upper_bound_s": 40,
+    "peak_RSS_KiB": 213444,
+    "disk_before_available_bytes": 91085455360,
+    "disk_after_available_bytes": 90024603648,
+    "public_repo": true,
+    "artifact_count": 0,
+    "paid_resources_configured": false,
+    "attempts": 2430
+  },
+  "result": {
+    "C_baseline": "archived CP1200; C30 exact same runner; F/L same host",
+    "F_vs_C_L1": {
+      "E": 49131631.454114735,
+      "H": 0.00009076281011666068,
+      "Ms": 0.0000057280048461616495,
+      "Mu": 0.0000034942809240268158,
+      "S": 0.1140035763933529,
+      "U": 0.3236602072584573
+    },
+    "G1": true,
+    "G2": {
+      "dynamic": false,
+      "static": true
+    },
+    "L_vs_F_L1": {
+      "E": 112569.41816276312,
+      "H": 3.119778018046406e-7,
+      "Ms": 2.5568892170202417e-8,
+      "Mu": 1.9167674836229054e-8,
+      "S": 0.0000538229132553969,
+      "U": 0.0009489057240530396
+    },
+    "arms": {
+      "F": {
+        "GDP_gross_m3": 3.325078772111637,
+        "maximum_K_live_vs_frozen_m_s": 0.000010423300723204874,
+        "return_m3": 0.8258084503793484
+      },
+      "L": {
+        "GDP_gross_m3": 3.325021071009361,
+        "maximum_K_live_vs_frozen_m_s": 0.000010423300700382202,
+        "return_m3": 0.8256949270332398
+      }
+    },
+    "attempts": 2430,
+    "campaign_s": 242.062276321,
+    "completed": [
+      {
+        "arm": "C",
+        "epoch": 30
+      },
+      {
+        "arm": "F",
+        "epoch": 600
+      },
+      {
+        "arm": "F",
+        "epoch": 1200
+      },
+      {
+        "arm": "L",
+        "epoch": 600
+      },
+      {
+        "arm": "L",
+        "epoch": 1200
+      }
+    ],
+    "final_node_K_change_relative": 0.012692852055361291,
+    "status": "valid_negative_dynamic"
+  },
+  "decision": {
+    "static": "nominal fixed heterogeneity supported, retain evidence as reversible option, not default trunk",
+    "dynamic": "negative at 120s and preregistered threshold; no repeat or tuning",
+    "next": "retain W11.1 common trunk; select distinct physical capability with demand and material effect, without reopening STOP"
+  },
+  "limits": [
+    "F vs C1200 uses historical control, C30 exact same runner only; F versus L same host.",
+    "L1 stock is spatial difference, not added water; no general calibration or multiscale/emergence conclusion.",
+    "Autoverification; sampled readback does not recompute every remote metric or whole trajectory, CI checked all receipts and guards.",
+    "No monetary billing independently verified; standard public runner and no paid artifacts/cache configured."
+  ]
+}
