@@ -47,6 +47,10 @@ def z(Mu,Ms):return np.where(C,(Mu+Ms).sum(axis=1)/((1-PHI)*A),Z0)
 def initial(mode="active"):
     req(mode=="active" and _initial is not None,"configured active profile")
     return copy.deepcopy(_initial)
+DRAIN=False
+DRAIN_NODE=8
+DRAIN_LINK=24
+
 def validate(s,epoch=None):
     req(set(s)==set(initial()) and s["schema"]==VERSION and s["mode"] in MODES,"schema/duplicate")
     k=s["epoch"];req(type(k) is int and 0<=k<=STEPS and (epoch is None or k==epoch),"epoch")
@@ -56,7 +60,7 @@ def validate(s,epoch=None):
     req(np.all(Ms.sum(axis=1)[C]>0) and np.all(np.abs(Mu.sum(axis=1)[C]-(1-PHI)*A*.2)<=1e-12) and np.all(U<=uc(Mu)+1e-14) and np.all(S<=sc+1e-14) and np.all(S/(PHI*A)<=bb),"layer/capacity")
     req(np.all(q[~ACT]==0) and np.all(hl[ACT]>0) and np.all(hl[~ACT]==FILM),"hydraulic cache")
     T=temp(E,capacity((Mu+Ms).sum(axis=1),U+S,H),C);req(np.all(T[C]>=290-1e-10) and np.all(T[C]<=310+1e-10),"T bounds")
-    l=s["ledger"];req(set(l)=={"rain","out","rain_J","out_J","gravity_heat_J",*EXT} and all(math.isfinite(v) and v>=0 for v in l.values()),"ledger")
+    l=s["ledger"];req(set(l)==({"rain","out","rain_J","out_J","gravity_heat_J",*EXT}|({"gw_out","gw_out_J"} if DRAIN else set())) and all(math.isfinite(v) and v>=0 for v in l.values()),"ledger")
     init=initial(s["mode"]);req(abs(l["rain"]-rain_total(s["mode"],k))<=1e-10 and abs(l["rain_J"]-l["rain"]*CW*(300-TR))<=.001,"forcing")
     cl=float(np.max(np.abs((Mu+Ms).sum(axis=0)-(MU0+MS0).sum(axis=0))))
     req(all(l[k]==0. for k in ("sensible_in_J","sensible_out_J","vapor_kg","vapor_latent_J","vapor_sensible_J")),"closed exchange boundary ledger")
@@ -67,8 +71,8 @@ def validate(s,epoch=None):
     expected_sw=sw_prefix(k) if s["mode"]=="active" else 0.
     req(abs(l["shortwave_J"]-expected_sw)<=1e-6,"shortwave forcing")
     if s["mode"]=="no_external":req(all(l[x]==0. for x in EXT),"control boundary ledger")
-    wr=abs(math.fsum(U.tolist()+S.tolist()+H.tolist())+l["out"]+ar["vapor_kg"]/RHOW-l["rain"]-math.fsum(init["U"]+init["S"]+init["H"])-ini["vapor_kg"]/RHOW)
-    er=abs(math.fsum([*E,ar["enthalpy_J"],l["out_J"],l["longwave_out_J"],-l["rain_J"],-l["shortwave_J"],-l["longwave_in_J"],-l["gravity_heat_J"],-math.fsum(init["E"]),-ini["enthalpy_J"]]))
+    wr=abs(math.fsum(U.tolist()+S.tolist()+H.tolist())+l["out"]+l.get("gw_out",0.)+ar["vapor_kg"]/RHOW-l["rain"]-math.fsum(init["U"]+init["S"]+init["H"])-ini["vapor_kg"]/RHOW)
+    er=abs(math.fsum([*E,ar["enthalpy_J"],l["out_J"],l.get("gw_out_J",0.),l["longwave_out_J"],-l["rain_J"],-l["shortwave_J"],-l["longwave_in_J"],-l["gravity_heat_J"],-math.fsum(init["E"]),-ini["enthalpy_J"]]))
     req(cl<=1e-9 and wr<=1e-8 and er<=.01,"global balance")
     return Mu,Ms,U,S,H,E,q,hl,T,{"class_m3":cl,"water_m3":wr,"energy_J":er}
 def projection(s):
@@ -116,13 +120,21 @@ def _native_advance(s,RBD,observed=False,disable_gw=False):
     req(all(np.all(x>=0) for x in (I,Hi,D,Ur)),"vertical bounds")
     Tg=temp(Ep,capacity(Vn,Ur+Sr,Hi),C);hh0=Sr/(PHI*A);req(np.all(hh0<=Bstep),"GDP preflight")
     gg=RasterModelGrid(SHAPE,xy_spacing=DX);gg.set_closed_boundaries_at_grid_edges(True,True,True,True)
+    gactive=GA
+    if DRAIN:
+        req(SHAPE==(17,17) and TAIL[DRAIN_LINK]==DRAIN_NODE and HEAD[DRAIN_LINK]==25 and not C[DRAIN_NODE] and C[25] and not GA[DRAIN_LINK] and hh0[DRAIN_NODE]==0,"drain geometry")
+        gg.status_at_node[DRAIN_NODE]=gg.BC_NODE_IS_FIXED_VALUE
+        gactive=GA.copy();gactive[DRAIN_LINK]=True
+        mask=np.zeros(NL,bool);mask[gg.active_links]=True;req(np.array_equal(mask,gactive),"drain faces")
     gg.add_field("topographic__elevation",Bstep.copy(),at="node");gg.add_field("aquifer_base__elevation",np.zeros(N),at="node");gg.add_field("water_table__elevation",hh0.copy(),at="node")
     req(not disable_gw,"CF02 no groundwater ablation")
     kg=K
     gdp=GroundwaterDupuitPercolator(gg,hydraulic_conductivity=kg,porosity=PHI,recharge_rate=0.,regularization_f=REG)
-    qref=np.zeros(NL);qref[GA]=-kg*np.maximum(hh0[TAIL[GA]],hh0[HEAD[GA]])*(hh0[HEAD[GA]]-hh0[TAIL[GA]])/DX
+    qref=np.zeros(NL);qref[gactive]=-kg*np.maximum(hh0[TAIL[gactive]],hh0[HEAD[gactive]])*(hh0[HEAD[gactive]]-hh0[TAIL[gactive]])/DX
     net=np.zeros(N);np.add.at(net,TAIL,-qref*DX*DT);np.add.at(net,HEAD,qref*DX*DT)
-    a=net/(A*DT);hh=hh0+a*DT/PHI;req(np.all(hh>=0),"GDP overdraw net")
+    a=net/(A*DT)
+    if DRAIN:a[~C]=0.
+    hh=hh0+a*DT/PHI;req(np.all(hh>=0),"GDP overdraw net")
     R=np.zeros(N)
     for i in np.flatnonzero(C&(a>0)):
         J=math.log1p(math.exp((hh0[i]/Bstep[i]-1)/REG)*math.expm1(a[i]*DT/(PHI*Bstep[i]*REG)));hh[i]-=Bstep[i]*REG*J;R[i]=A*PHI*Bstep[i]*REG*J
@@ -131,8 +143,12 @@ def _native_advance(s,RBD,observed=False,disable_gw=False):
     errs={"head_m":float(np.max(np.abs(hn-hh))),"q_m2s":float(np.max(np.abs(qg-qref))),"endpoint_m_s":float(np.max(np.abs(ep-epoint)))}
     req(all(np.isfinite(x) and x<=1e-12 for x in errs.values()) and np.all(hn>=0) and np.all(hn<=Bstep),"GDP native oracle")
     Sn=PHI*A*hn;Un=np.minimum(Ucap,Ur+R);O=np.maximum(Ur+R-Ucap,0.);Hn=Hi+O
-    eg,dg,egout,gout,_,ggross=transfer(Sr,Tg,qg*DX*DT,TAIL,HEAD,C,GA,CW)
-    req(egout==gout==0 and np.all(ggross<=Sr+1e-12),"GDP transfer")
+    eg,dg,egout,gout,_,ggross=transfer(Sr,Tg,qg*DX*DT,TAIL,HEAD,C,gactive,CW)
+    if DRAIN:
+        req(qg[DRAIN_LINK]<=0 and np.all(qg[~gactive]==0) and hn[DRAIN_NODE]==0 and ep[DRAIN_NODE]==0,"drain unilateral")
+        req(abs(gout+qg[DRAIN_LINK]*DX*DT)<=1e-12 and abs(egout-gout*CW*(Tg[25]-TR))<=.001,"drain export")
+    else:req(egout==gout==0,"GDP closed export")
+    req(np.all(ggross<=Sr+1e-12),"GDP transfer")
     gerr=float(np.max(np.abs(Sn-Sr+R-dg)));werr=float(np.max(np.abs(Un+Sn+Hn-Urem-S-Hp-dg)));req(max(gerr,werr)<=1e-10,"GDP local stock")
     Ehyd=Ep+eg;Hhyd=Hn.copy();eloc=float(np.max(np.abs(Ehyd-E-rainE-ew-es-eg)));req(eloc<=.001,"local E")
     Tboundary=temp(Ehyd,capacity(Vn,Un+Sn,Hhyd),C)
@@ -157,11 +173,13 @@ def _native_advance(s,RBD,observed=False,disable_gw=False):
     for key,value in zip(INTERNAL,(actual,arrep["condensed_kg"],math.fsum(tr["mass_enthalpy"].tolist()),math.fsum(tr["sensible"].tolist()))):internal[key]+=value
     exchange={"report":arrep,"mass_kg":mass.tolist(),"proposal_kg":tr["proposal"].tolist(),"mass_enthalpy_J":tr["mass_enthalpy"].tolist(),"sensible_J":tr["sensible"].tolist(),"surface_T":tr["surface_T"].tolist(),"H_before":Hhyd.tolist(),"E_before":Erad.tolist(),"dry_accepted_kg":dry_mass,"suppression":1.-actual/dry_mass if dry_mass>1e-12 else None}
     ledger={"gravity_heat_J":s["ledger"]["gravity_heat_J"],**{n:s["ledger"][n]+val for n,val in (("rain",float(rain.sum())),("out",out),("rain_J",float(rainE.sum())),("out_J",ewout),*((n,float(a.sum())) for n,a in zip(EXT,(sw,li,lo,si,so,vapor,latent,vsens))))}}
+    if DRAIN:ledger.update(gw_out=s["ledger"]["gw_out"]+gout,gw_out_J=s["ledger"]["gw_out_J"]+egout)
     n={"schema":VERSION,"mode":s["mode"],"epoch":k,"Mu":Mun.tolist(),"Ms":Ms.tolist(),"U":Un.tolist(),"S":Sn.tolist(),"H":Hn.tolist(),"E":En.tolist(),"q":q.tolist(),"hl":hl.tolist(),"ledger":ledger,"air":air,"internal":internal}
     *_,bal=validate(n,k)
     if observed:observe(n)
     req(digest(s)==oldhash,"input mutation")
     metrics={"solid_gross_m3":float(gv.sum()),"infiltration_corrections":int(icorr.sum()),"recharge_corrections":int(dcorr.sum()),"vapor_kg":float(vapor.sum()),"max_dz_m":float(np.max(np.abs(z(Mun,Ms)-Z0))),"release_m3":float(release.sum()),"I_m3":float(I.sum()),"D_m3":float(D.sum()),"gw_gross_m3":float(np.abs(qg*DX*DT).sum()),"R_m3":float(R.sum()),"O_m3":float(O.sum()),"limited_nodes":int(np.count_nonzero(C&(fac<1))),"out_m3":out,"rain_m3":float(rain.sum()),"surface_local_m3":ferr,"native_surface_local_m":flowlocal,"raw_exner_m3":rawerr,"accepted_exner_m3":zerr,"gw_local_m3":gerr,"water_local_m3":werr,"energy_local_J":eloc,**bal,**errs}
+    if DRAIN:metrics.update(gw_export_m3=gout,gw_export_J=egout)
     row={"step":k,"before":oldhash,"owner":digest(n),"state":n,"metrics":metrics,"gw_disabled":bool(disable_gw or s["mode"]=="no_gw"),"raw_fs_m3":fs.tolist(),"raw_p":p.tolist(),"factor":fac.tolist(),"accepted_class_m3":accepted.tolist(),"native_z":nativez.tolist(),"release_m3":release.tolist(),"I_m3":I.tolist(),"D_m3":D.tolist(),"R_m3":R.tolist(),"O_m3":O.tolist(),"gw_q_m2s":qg.tolist(),"gw_h_before_m":hh0.tolist(),"gw_h_after_m":hn.tolist(),"gw_endpoint_m_s":ep.tolist(),"T_surface_K":T.tolist(),"T_solid_K":Tf.tolist(),"T_gw_K":Tg.tolist(),"external":{n:a.tolist() for n,a in zip(EXT,(sw,li,lo,si,so,vapor,latent,vsens))},"air_exchange":exchange,"layer_exchange":layer}
     return n,row
 
