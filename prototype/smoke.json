@@ -1,0 +1,125 @@
+{
+  "G0": true,
+  "G1": true,
+  "steps": 60,
+  "exact_historic_rows": 60,
+  "epochs": [
+    0,
+    30,
+    60
+  ],
+  "separate_processes": true,
+  "prefix_receipts_exact": 30,
+  "observation_world_file_hashes_unchanged": true,
+  "invalid_advance_rejected": true,
+  "view_layers": 6,
+  "view_cells_per_layer": 225,
+  "view_sha256": {
+    "30": "c8256dc8c1b32d6c98440b693076b0ead172414ce14e4af48545247d834774ae",
+    "60": "40d955587c0398bb1cb2f5d246a470bb0651bf96e473683c3184e1f5ed3472ad"
+  },
+  "owner": [
+    "001c66bd351d7d1c52241a58599431810add7eb6c09e26a1a20f5c944b795d8b",
+    "c948ab0b9da1a5d2512d7a7c3e7324e850dc9c4b8ebc9b785c139e34e5fd4f50",
+    "53f11952e38f2a8884d2fddf6fcec84faabbe69cae2b14702f4b75e51ba2489e"
+  ],
+  "wall_seconds": [
+    4.2392698100002235,
+    4.184822090000125
+  ],
+  "water_m3": [
+    {
+      "lower": 448.83072000000004,
+      "surface": 36.0,
+      "upper": 36.0
+    },
+    {
+      "lower": 448.856792924641,
+      "surface": 35.72356471932294,
+      "upper": 36.184104728038015
+    },
+    {
+      "lower": 448.8697656401532,
+      "surface": 35.53198962552664,
+      "upper": 36.317213518940996
+    }
+  ],
+  "residuals": [
+    {
+      "class_m3": 0.0,
+      "energy_J": 1.9073486328125e-06,
+      "water_m3": 0.0
+    },
+    {
+      "class_m3": 2.2737367544323206e-13,
+      "energy_J": 0.00012905895709991455,
+      "water_m3": 1.1368683772161603e-13
+    },
+    {
+      "class_m3": 2.2737367544323206e-13,
+      "energy_J": 0.00026126857846975327,
+      "water_m3": 1.1368683772161603e-13
+    }
+  ],
+  "paid": 0,
+  "CI_jobs": 0,
+  "environment": {
+    "landlab": "2.11.0",
+    "numpy": "2.5.5",
+    "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+    "scipy": "1.18.1"
+  },
+  "limitations": [
+    "Linux/WSL design; tested Linux Python3.12.16 only",
+    "closed scenario C; D not re-executed in prototype",
+    "no long-running autonomous service or arbitrary seed; horizon capped",
+    "static visualisation not dynamically linked to clock",
+    "HTML structure checked; Chromium local binary absent, no actual visual browser render"
+  ],
+  "source_core_blob": "f2e91515313be36d6e2dfddeec0fc08044b63a45",
+  "source_base_commit": "8b0d14d49180421c789496d73a65f3ee5c46ddc2",
+  "G0_evidence": {
+    "CP0_exact": true,
+    "D_physical_CP0_exact": true,
+    "G0": true,
+    "arm_law_sha256": {
+      "C": "ad5df5c9ff71c0c71eb13303c9289f9858cff6ea3afb1363a3b085359babd042",
+      "D": "a54b140197a4dc5bd971897b6ae6d9a697d5d1e7054b51c2f201487f40501e66"
+    },
+    "env": {
+      "landlab": "2.11.0",
+      "numpy": "2.5.5",
+      "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+      "scipy": "1.18.1"
+    },
+    "fixture": {
+      "closed": {
+        "active_faces": 12,
+        "export_J": 0.0,
+        "export_m3": 0.0,
+        "native_max_error": 1.1102230246251565e-16
+      },
+      "dry": {
+        "active_faces": 13,
+        "export_J": 0.0,
+        "export_m3": 0.0,
+        "native_max_error": 0.0
+      },
+      "open": {
+        "active_faces": 13,
+        "export_J": 1631.324191406251,
+        "export_m3": 1.4535156249999998e-05,
+        "native_max_error": 1.1102230246251565e-16
+      }
+    },
+    "fresh_repeat_exact": true,
+    "physical_attempts": 0,
+    "rejections": 6,
+    "source_audit": true,
+    "territory_faces": {
+      "added": 24,
+      "closed": 420,
+      "open": 421
+    }
+  }
+}
